@@ -256,7 +256,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "AAPL scores 2/10 \u2014 Weak.\nValue (0/2): P/E 39.9 is above its usual 18.9 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 34; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 65).\nBacking (0/2): insiders sold $128.4M of shares in the last 3 months; big funds roughly balanced ($45.3M net).\nSentiment (1/2): analysts rate it a Buy on average (2.18 from 39 analysts); their average target is $345.63, 4% below the price; options trading leaned bullish (put/call 0.33).\n\ud83d\udd3a Overvalued \u2014 P/E 39.9 vs its 15y median of 18.9, forward P/E 33.9.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+     "summary": "OpenAI filed a countersuit against Apple (NasdaqGS:AAPL) alleging theft of trade secrets and supplier interference, escalating their legal\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-28T22:08:07+00:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html"
+    },
+    {
+     "title": "Apple\u2019s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
+     "summary": "Apple's supply chain chief just sent a second sale notice to the SEC while the stock sits at a record high. Only one of the two trades is\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-11-28T12:18:37+00:00",
+     "url": "https://247wallst.com/investing/2026/11/28/apples-coo-has-now-filed-to-sell-39-million-of-stock-in-3-days/"
+    }
+   ]
   },
   {
    "ticker": "ACGL",
@@ -450,15 +465,7 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 0,
    "score_tier": "Mixed",
    "score_tip": "ACGL scores 4/10 \u2014 Mixed.\nValue (2/2): P/E 9.0 is below its usual 11.1 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score 12; strong is over 40); generates cash and holds more cash than debt.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 69).\nBacking (0/2): insider buying and selling roughly balanced ($24.8M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.30 from 19 analysts); their average target is $114.26, 4% above the price; no usable options data.",
-   "news": [
-    {
-     "title": "Why Is Arch Capital (ACGL) Up 7.6% Since Last Earnings Report?",
-     "summary": "Arch Capital (ACGL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-     "provider": "Zacks",
-     "pubDate": "2026-11-26T15:30:06+00:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-arch-capital-acgl-7-153006411.html"
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "ADP",
@@ -1350,6 +1357,13 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
      "provider": "Zacks",
      "pubDate": "2026-11-26T13:15:00+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-watch-announced-dividend-131500607.html"
+    },
+    {
+     "title": "Assurant: 3 Key Takeaways for Long-Term Investors",
+     "summary": "Lender-placed housing coverage keeps mortgage-linked fees flowing, while AI tools quietly trim costs in the background.",
+     "provider": "Motley Fool",
+     "pubDate": "2026-11-24T01:56:51+00:00",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/23/assurant-3-key-takeaways-for-long-term-investors/"
     }
    ]
   },
@@ -1605,7 +1619,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "AJG scores 2/10 \u2014 Weak.\nValue (0/2): P/E 44.7 is above its usual 26.1 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 38; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 68).\nBacking (0/2): insider buying and selling roughly balanced ($24.7M net); big funds roughly balanced ($6.0M net).\nSentiment (1/2): analysts rate it a Buy on average (2.09 from 18 analysts); their average target is $301.50, 3% above the price; options trading leaned bullish (put/call 0.46).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 21.2% over 3 years, so each share owns a smaller slice of the company.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Did Financial Wellbeing Launch Just Shift Gallagher's (AJG) Investment Narrative?",
+     "summary": "Arthur J. Gallagher launched Gallagher Guide's Financial Wellbeing platform for US employers and employees, combining digital tools\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T11:11:12+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/did-financial-wellbeing-launch-just-111112996.html"
+    }
+   ]
   },
   {
    "ticker": "AOS",
@@ -2356,7 +2378,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "AVY scores 3/10 \u2014 Weak.\nValue (1/2): P/E 20.8 is below its usual 21.2 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 64).\nBacking (0/2): insider buying and selling roughly balanced ($0.7M net); big funds roughly balanced ($37.1M net).\nSentiment (1/2): analysts rate it a Buy on average (1.55 from 10 analysts); their average target is $203.30, 6% above the price; no usable options data.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Avery Dennison: 3 Key Takeaways for Long-Term Investors",
+     "summary": "Structural cost discipline is offsetting wage and material inflation, helping protect margins as the company scales intelligent labels into\u2026",
+     "provider": "Motley Fool",
+     "pubDate": "2026-11-22T21:20:02+00:00",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/22/avery-dennison-3-key-takeaways-for-long-term-investors/"
+    }
+   ]
   },
   {
    "ticker": "AWK",
@@ -3113,7 +3143,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "BBY scores 2/10 \u2014 Weak.\nValue (0/2): P/E 14.9 is above its usual 13.3 over the last 13 years.\nHealth (0/2): growth and cash margins are weak (score 10; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 65).\nBacking (0/2): insider buying and selling roughly balanced ($10.7M net); big funds sold $106.1M last quarter.\nSentiment (1/2): analysts rate it a Hold on average (2.81 from 21 analysts); their average target is $99.05, 5% below the price; options trading leaned bullish (put/call 0.22).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "What Investors Got Wrong Before Best Buy\u2019s Rally",
+     "summary": "Best Buy\u2019s latest quarter put hard numbers behind its push into retail media, with Best Buy Ads and Marketplace helping lift profitability\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T12:09:47+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-best-buy-120947207.html"
+    }
+   ]
   },
   {
    "ticker": "BIIB",
@@ -3579,7 +3617,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "BRK-B scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growth and cash margins are weak (score 24; strong is over 40); generates cash and holds more cash than debt.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 70).\nBacking (0/2): insider buying and selling roughly balanced ($19.7M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Hold on average (2.75 from 3 analysts); their average target is $564.67, 3% below the price; only 3 analysts cover it, so the rating counts for less; options trading leaned bullish (put/call 0.30).",
-   "news": []
+   "news": [
+    {
+     "title": "Berkshire Hathaway (BRK.A) Takes $930 Million Equity Stake In A Private Tech Company",
+     "summary": "Berkshire Hathaway (NYSE:BRK.A) has taken a significant equity stake in Bending Spoons valued at about US$930m. The capital injection gives\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T20:08:38+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-takes-930-200838928.html"
+    },
+    {
+     "title": "Berkshire Hathaway\u2019s CEO, Greg Abel, Just Bought $9.6 Billion Worth of 1 of Buffett\u2019s Favorite Stocks",
+     "summary": "The buyback era is still ongoing at Berkshire.",
+     "provider": "Motley Fool",
+     "pubDate": "2026-11-27T15:05:02+00:00",
+     "url": "https://www.fool.com/investing/2026/11/27/berkshire-hathaway-s-ceo-greg-abel-just-bought-usd9-6-billion-worth-of-1-of-buffett-s-favorite-stocks/"
+    }
+   ]
   },
   {
    "ticker": "BRO",
@@ -4262,6 +4315,13 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tip": "CB scores 3/10 \u2014 Weak.\nValue (1/2): P/E 13.4 is below its usual 13.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 18; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 68).\nBacking (0/2): insider buying and selling roughly balanced ($10.0M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.48 from 23 analysts); their average target is $375.61, 1% below the price; options trading leaned bullish (put/call 0.79).",
    "news": [
     {
+     "title": "CB Partners With Lockton to Expand Specialist Motor Insurance Offerings",
+     "summary": "Chubb partners with Lockton to expand its UK specialist motor insurance offerings, unlocking opportunities in the collector vehicle and\u2026",
+     "provider": "Zacks",
+     "pubDate": "2026-11-27T16:06:00+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cb-partners-lockton-expand-specialist-160600053.html"
+    },
+    {
      "title": "Chubb (CB) Stock May Be 44% Undervalued After Accounting Lawsuit",
      "summary": "Chubb has delivered a powerful long term share price run, and that kind of performance naturally raises the question of whether the current\u2026",
      "provider": "Simply Wall St.",
@@ -4507,7 +4567,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "CCEP scores 1/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 12; strong is over 40).\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 66).\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.15 from 12 analysts); their average target is $113.96, 3% below the price; no usable options data.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "EU Probes Coca-Cola Bottler, Citing Antitrust Concerns",
+     "summary": "The European Commission said it is concerned the company might have abused its dominance in the wholesale supply of soft drinks to\u2026",
+     "provider": "The Wall Street Journal",
+     "pubDate": "2026-11-23T17:27:00+00:00",
+     "url": "https://www.wsj.com/world/europe/eu-probes-coca-cola-bottler-citing-antitrust-concerns-7717c957?siteid=yhoof2&yptr=yahoo"
+    }
+   ]
   },
   {
    "ticker": "CDW",
@@ -4759,7 +4827,29 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "CDW scores 3/10 \u2014 Weak.\nValue (1/2): P/E 20.9 is below its usual 22.0 over the last 13 years.\nHealth (0/2): growth and cash margins are weak (score 21; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 64).\nBacking (0/2): no insider trades in the last 3 months; big funds sold $127.8M last quarter.\nSentiment (1/2): analysts rate it a Buy on average (1.80 from 9 analysts); their average target is $185.89, 4% above the price; no usable options data.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "CDW Stock Earnings Beat Has The Bull Case Changed?",
+     "summary": "CDW Corporation recently reported solid Q3 results, including a 20.8% year over year rise in commercial net sales and new AI focused\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-26T06:14:45+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cdw-stock-earnings-beat-bull-061445024.html"
+    },
+    {
+     "title": "CDW Launches Advanced AI Tools to Boost Enterprise Adoption",
+     "summary": "CDW unveils three new AI capabilities to tackle rising costs, engineering talent shortages and governance challenges while accelerating\u2026",
+     "provider": "Zacks",
+     "pubDate": "2026-11-24T13:01:00+00:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cdw-launches-advanced-ai-tools-130100584.html"
+    },
+    {
+     "title": "Madison Large Cap Fund Sold CDW CORP. (CDW) Following Recent Price Recovery",
+     "summary": "Madison Investments, an investment advisor, released its third-quarter 2026 investor letter for the \u201cMadison Large Cap Fund\u201d. The letter\u2026",
+     "provider": "Insider Monkey",
+     "pubDate": "2026-11-24T15:47:20+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/madison-large-cap-fund-sold-154720141.html"
+    }
+   ]
   },
   {
    "ticker": "CHD",
@@ -5005,25 +5095,11 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tip": "CHD scores 2/10 \u2014 Weak.\nValue (0/2): P/E 34.5 is above its usual 27.8 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 13; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 67).\nBacking (0/2): insider buying and selling roughly balanced ($15.6M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.25 from 18 analysts); their average target is $111.83, 1% below the price; options trading leaned bullish (put/call 0.99).\n\ud83d\udd3a Overvalued \u2014 P/E 34.5 vs its 15y median of 27.8, forward P/E 27.8.",
    "news": [
     {
-     "title": "Church & Dwight to Acquire 45 Percent of Bali Treatment for Close to $225M",
-     "summary": "The Austrian company\u2019s portfolio includes the Bali Curls and Bali Gents brands.",
-     "provider": "WWD",
-     "pubDate": "2026-11-20T18:14:43+00:00",
-     "url": "https://wwd.com/beauty-industry-news/hair/church-dwight-acquire-45-bali-treatment-close-to-225-million-1239429573/"
-    },
-    {
      "title": "Can CHD's TheraBreath Toothpaste Become the Next Growth Engine?",
      "summary": "Church & Dwight is expanding TheraBreath's growth through innovation, rising market share and repeat purchases, creating new long-term\u2026",
      "provider": "Zacks",
      "pubDate": "2026-11-25T15:50:00+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/chds-therabreath-toothpaste-become-next-155000785.html"
-    },
-    {
-     "title": "Church & Dwight (CHD) Stock Sees Modest Fair Value Lift After Analyst Target Increases",
-     "summary": "Church & Dwight\u2019s updated valuation work has nudged Fair Value from US$108.84 to US$111.39, giving you an updated reference point for where\u2026",
-     "provider": "Simply Wall St.",
-     "pubDate": "2026-11-20T08:09:31+00:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/church-dwight-chd-stock-sees-080931149.html"
     }
    ]
   },
@@ -5950,7 +6026,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "COST scores 3/10 \u2014 Weak.\nValue (0/2): P/E 52.9 is above its usual 35.7 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 13; strong is over 40); generates cash and holds more cash than debt.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 71).\nBacking (0/2): insider buying and selling roughly balanced ($4.8M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.00 from 36 analysts); their average target is $1,083.69, 1% below the price; options trading leaned bearish (put/call 3.47).\n\ud83d\udd3a Overvalued \u2014 P/E 52.9 vs its 15y median of 35.7, forward P/E 43.8.",
-   "news": []
+   "news": [
+    {
+     "title": "Black Friday Push Could Be A Big Moment For Costco Stock (COST)",
+     "summary": "Costco Wholesale has been in focus after a holiday period that combined wider Black Friday discounts, strong online promotion, and extended\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-28T00:13:31+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/black-friday-push-could-big-001331089.html"
+    },
+    {
+     "title": "12 Big Funds Bought Costco Wholesale Last Quarter, While 7 Sold. Who\u2019s Right?",
+     "summary": "Key TakeawaysOf 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 12 bought Costco Wholesale and 7 sold, and the sellers\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-11-27T13:35:31+00:00",
+     "url": "https://www.tikr.com/blog/12-big-funds-bought-costco-wholesale-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261127-8v84xf62"
+    }
+   ]
   },
   {
    "ticker": "CPAY",
@@ -6207,7 +6298,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "CPAY scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 25.2 is above its usual 24.2 over the last 15 years.\nHealth (1/2): growing fast with strong cash margins (score 56; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 66).\nBacking (0/2): insiders sold $85.3M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.69 from 15 analysts); their average target is $496.67, 8% above the price; options trading leaned bullish (put/call 0.20).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "UBS downgrades BILL after Corpay\u2019s $1.1B investment",
+     "summary": "Corpay agreed to invest $1.1 billion for about a third of BILL in a deal that gives TPG majority ownership, and UBS downgraded BILL to\u2026",
+     "provider": "Proactive",
+     "pubDate": "2026-11-23T19:29:00+00:00",
+     "url": "https://www.proactiveinvestors.com/companies/news/1102287/ubs-downgrades-bill-after-corpay-s-1-1b-investment-1102287.html"
+    },
+    {
+     "title": "Corpay CEO Ron Clarke Unloads $85.3 Million of Stock Outside a 10b5-1 Plan",
+     "summary": "Corpay's CEO sold again without a pre-set plan, just months after another big unplanned sale, and both came near record highs. Before\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-11-26T18:02:11+00:00",
+     "url": "https://247wallst.com/investing/2026/11/26/corpay-ceo-ron-clarke-unloads-85-3-million-of-stock-outside-a-10b5-1-plan/"
+    }
+   ]
   },
   {
    "ticker": "CSGP",
@@ -6484,7 +6590,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "CSGP scores 2/10 \u2014 Weak.\nValue (1/2): P/E 81.2 is below its usual 107.2 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 26; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 53).\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); big funds roughly balanced ($3.3M net).\nSentiment (0/2): analysts rate it a Buy on average (2.14 from 20 analysts); their average target is $35.85, 3% above the price; options trading leaned bearish (put/call 1.05).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Did Improved Market Outlooks Just Shift CoStar's (CSGP) Investment Narrative?",
+     "summary": "CoStar Group recently appointed Catrina Harding as Chief Human Resources Officer and published upgraded outlooks for Canadian retail rents\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-25T23:14:11+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/did-improved-market-outlooks-just-231411770.html"
+    },
+    {
+     "title": "CoStar, Tourism Economics \u2018significantly\u2019 raise US hotel performance outlook",
+     "summary": "In their final forecast revision of the year, the pair upgraded their projections for 2026 RevPAR, ADR and occupancy, prompted by solid\u2026",
+     "provider": "Hotel Dive",
+     "pubDate": "2026-11-24T14:17:41+00:00",
+     "url": "https://www.hoteldive.com/news/costar-tourism-economics-upgrade-2026-hotel-performance-outlook/875559/"
+    }
+   ]
   },
   {
    "ticker": "CTAS",
@@ -6738,7 +6859,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "CTAS scores 2/10 \u2014 Weak.\nValue (0/2): P/E 45.1 is above its usual 28.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 26; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 67).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($66.6M net).\nSentiment (1/2): analysts rate it a Buy on average (2.25 from 16 analysts); their average target is $218.44, 4% below the price; options trading leaned bullish (put/call 0.36).\n\ud83d\udd3a Overvalued \u2014 P/E 45.1 vs its 15y median of 28.7, forward P/E 37.1.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Learn Why The Bull Case For Cintas (CTAS) Could Change Following Raised Revenue Guidance",
+     "summary": "Cintas raised its fiscal 2027 revenue guidance to a range of US$12.15b to US$12.27b and highlighted First Aid and Safety Services as its\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-25T16:10:26+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cintas-161026894.html"
+    }
+   ]
   },
   {
    "ticker": "DD",
@@ -6996,7 +7125,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "DD scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 54.8 is above its usual 16.3 over the last 9 years.\nHealth (1/2): growing fast with strong cash margins (score 71; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 65).\nBacking (0/2): insider buying and selling roughly balanced ($14.1M net); no big-fund moves last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.61 from 17 analysts); their average target is $172.47, 10% above the price; options trading leaned bullish (put/call 0.45).\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 16.1% over 3 years, so each share owns a bigger slice of the company.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "How First US Wastewater Project At DuPont de Nemours DD Has Changed Its Investment Story",
+     "summary": "DuPont de Nemours reported that its OxyMem membrane aerated biofilm reactor modules were chosen to upgrade the Windsor Water Reclamation\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T12:10:27+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/first-us-wastewater-project-dupont-121027650.html"
+    }
+   ]
   },
   {
    "ticker": "DG",
@@ -7250,7 +7387,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "DG scores 3/10 \u2014 Weak.\nValue (1/2): P/E 18.0 is below its usual 18.9 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 9; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 60).\nBacking (0/2): insider buying and selling roughly balanced ($0.7M net); big funds roughly balanced ($22.6M net).\nSentiment (1/2): analysts rate it a Buy on average (2.31 from 30 analysts); their average target is $143.57, 3% above the price; options trading leaned bullish (put/call 0.75).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Dollar General Is Winning Wealthier Shoppers as Its Core Customers Cut Back",
+     "summary": "Dollar General's Q2 earnings beat estimates as higher-income shoppers traded down, but core customers remain financially strained, leaving\u2026",
+     "provider": "MarketBeat",
+     "pubDate": "2026-11-27T14:55:00+00:00",
+     "url": "https://www.marketbeat.com/articles/dollar-general-is-winning-wealthier-shoppers-as-its-core-customers-cut-back/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    }
+   ]
   },
   {
    "ticker": "DGX",
@@ -7507,7 +7652,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "DGX scores 2/10 \u2014 Weak.\nValue (0/2): P/E 26.2 is above its usual 17.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 17; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 71).\nBacking (0/2): insider buying and selling roughly balanced ($14.3M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.06 from 15 analysts); their average target is $257.53, 2% below the price; options trading leaned bullish (put/call 0.04).\n\ud83d\udd3a Overvalued \u2014 P/E 26.2 vs its 15y median of 17.6, forward P/E 22.0.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom",
+     "summary": "Quest Diagnostics (NYSE:DGX) expects continued strength in testing demand and its hospital partnerships, while preparing for a potential\u2026",
+     "provider": "MarketBeat",
+     "pubDate": "2026-11-22T04:12:10+00:00",
+     "url": "https://www.marketbeat.com/instant-alerts/event-quest-diagnostics-sees-hospital-deal-growth-as-2027-medicare-cuts-loom-2026-11-21/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    }
+   ]
   },
   {
    "ticker": "DHI",
@@ -8024,7 +8177,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "DIS scores 3/10 \u2014 Weak.\nValue (0/2): P/E 22.6 is above its usual 19.6 over the last 9 years.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 71).\nBacking (0/2): insiders sold $41.8M of shares in the last 3 months; big funds sold $157.9M last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.56 from 31 analysts); their average target is $131.34, 3% above the price; options trading leaned bullish (put/call 0.45).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Disney\u2019s $200 Million \u201cHexed\u201d Is Missing Its Thanksgiving Box Office Targets",
+     "summary": "Three forecast cuts in a single week have Disney's biggest original animated bet sliding behind a franchise and a comedy. A strong audience\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-11-28T16:43:30+00:00",
+     "url": "https://247wallst.com/investing/2026/11/28/disneys-200-million-hexed-is-missing-its-thanksgiving-box-office-targets/"
+    },
+    {
+     "title": "Walt Disney (DIS) Lifts Dividend On Strong Earnings, Is The Stock Still Cheap?",
+     "summary": "Why Disney\u2019s latest earnings and dividend move matter Walt Disney (DIS) just paired a strong quarterly report with a higher dividend, and\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-26T20:09:09+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-lifts-dividend-200909244.html"
+    }
+   ]
   },
   {
    "ticker": "DLTR",
@@ -8257,7 +8425,29 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "DLTR scores 2/10 \u2014 Weak.\nValue (1/2): P/E 18.0 is below its usual 20.2 over the last 12 years.\nHealth (0/2): growth and cash margins are weak (score 13; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 68).\nBacking (0/2): insider buying and selling roughly balanced ($0.5M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Hold on average (2.53 from 27 analysts); their average target is $152.44, 3% above the price; options trading leaned bearish (put/call 8.77).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Dollar Tree Just Crushed Earnings Expectations. 3 Reasons DLTR Stock Could Keep Climbing in 2027",
+     "summary": "Dollar Tree stripped itself down to one banner and Wall Street is still scrambling to price it. The math behind the next leg higher hinges\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-11-26T17:09:11+00:00",
+     "url": "https://247wallst.com/investing/2026/11/26/dollar-tree-just-crushed-earnings-expectations-3-reasons-dltr-stock-could-keep-climbing-in-2027/"
+    },
+    {
+     "title": "Dollar Tree (DLTR) Stock Sees Fair Value Lift After Analyst Target Changes",
+     "summary": "Dollar Tree is back in focus as analysts reset their price targets across a wide band, from about US$121 to US$165. These moves reflect\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-26T12:12:20+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-dltr-stock-sees-121220686.html"
+    },
+    {
+     "title": "Dollar Tree shoppers may soon pay more or get less",
+     "summary": "The CEO called the chain\u2019s last big price increase its worst day ever, so he\u2019s trying four other moves first.",
+     "provider": "TheStreet",
+     "pubDate": "2026-11-26T00:15:00+00:00",
+     "url": "https://www.thestreet.com/retail/dollar-tree-ceo-makes-a-price-promise-consumers-may-not-like"
+    }
+   ]
   },
   {
    "ticker": "DRI",
@@ -8768,7 +8958,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "DUK scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 19.3 is below its usual 20.8 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -12; strong is over 40); not generating cash and carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 64).\nBacking (1/2): insider buying and selling roughly balanced ($2.6M net); big funds added $150.4M last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.13 from 19 analysts); their average target is $134.66, 2% above the price; options trading leaned bullish (put/call 0.19).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Should 9% Rate Increase Require Action From Duke Energy (DUK) Investors?",
+     "summary": "The North Carolina Utilities Commission has approved a 9% rate increase for Duke Energy, effective January 1, 2027, alongside new rules\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-25T12:13:27+00:00",
+     "url": "https://finance.yahoo.com/energy/articles/9-rate-increase-require-action-121327315.html"
+    }
+   ]
   },
   {
    "ticker": "ECL",
@@ -9460,11 +9658,11 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tip": "EG scores 3/10 \u2014 Weak.\nValue (1/2): P/E 9.2 is above its usual 9.1 over the last 14 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score -4; strong is over 40); generates cash and holds more cash than debt.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 75).\nBacking (0/2): insider buying and selling roughly balanced ($3.2M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.41 from 16 analysts); their average target is $440.31, 1% above the price; options trading leaned bearish (put/call 9.95).",
    "news": [
     {
-     "title": "How Reserve Buffer Disclosure At Everest Group Stock Has Changed Its Investment Story",
-     "summary": "Everest Group recently reported a reserve buffer of more than US$850m above actuarial central estimates, maintained disciplined liability\u2026",
+     "title": "Everest Group (EG), Why Is It Getting Fresh Attention Now?",
+     "summary": "Everest Group (EG) is drawing fresh attention after disclosing an $850 million reserve buffer above actuarial estimates, stepping up share\u2026",
      "provider": "Simply Wall St.",
-     "pubDate": "2026-11-26T09:12:49+00:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/buffer-disclosure-everest-group-stock-091249440.html"
+     "pubDate": "2026-11-26T02:10:59+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-why-getting-021059147.html"
     }
    ]
   },
@@ -9730,7 +9928,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "EW scores 3/10 \u2014 Weak.\nValue (0/2): P/E 61.6 is above its usual 35.9 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 28; strong is over 40); generates cash and holds more cash than debt.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 67).\nBacking (0/2): insider buying and selling roughly balanced ($7.6M net); big funds roughly balanced ($74.5M net).\nSentiment (1/2): analysts rate it a Buy on average (1.53 from 27 analysts); their average target is $114.02, 8% above the price; options trading leaned bearish (put/call 1.14).\n\ud83d\udd3a Overvalued \u2014 P/E 61.6 vs its 15y median of 35.9, forward P/E 31.3.",
-   "news": []
+   "news": [
+    {
+     "title": "Is Edwards Lifesciences (EW) Fully Priced Following Its New $750 Million Credit Agreement?",
+     "summary": "Edwards Lifesciences (EW) recently refreshed its core borrowing toolkit through an amended five year credit agreement, giving the medical\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T19:11:35+00:00",
+     "url": "https://finance.yahoo.com/healthcare/articles/edwards-lifesciences-ew-fully-priced-191135785.html"
+    }
+   ]
   },
   {
    "ticker": "EXR",
@@ -10514,7 +10720,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "GEHC scores 2/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 66).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($38.4M net).\nSentiment (1/2): analysts rate it a Buy on average (1.86 from 20 analysts); their average target is $88.25, 4% above the price; options trading leaned bearish (put/call 1.50).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 10.7% over 3 years, so each share owns a smaller slice of the company.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "GEHC Advances Omni 128 cm Total Body PET/CT Toward U.S. Market Entry",
+     "summary": "GE HealthCare's Omni 128 cm PET/CT system enters FDA review, bringing its next-gen molecular imaging technology closer to potential U.S.\u2026",
+     "provider": "Zacks",
+     "pubDate": "2026-11-26T14:27:00+00:00",
+     "url": "https://finance.yahoo.com/healthcare/articles/gehc-advances-omni-128-cm-142700417.html"
+    },
+    {
+     "title": "GE HealthCare Expands CT Portfolio With New Systems and AI Innovations",
+     "summary": "GEHC expands CT portfolio with advanced imaging systems, AI-powered tools and streamlined workflows, creating opportunities for long-term\u2026",
+     "provider": "Zacks",
+     "pubDate": "2026-11-25T15:40:00+00:00",
+     "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-expands-ct-portfolio-154000497.html"
+    }
+   ]
   },
   {
    "ticker": "GILD",
@@ -10770,7 +10991,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "GILD scores 3/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (1/2): growing fast with strong cash margins (score 41; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 72).\nBacking (0/2): insider buying and selling roughly balanced ($16.0M net); big funds sold $208.1M last quarter.\nSentiment (1/2): analysts rate it a Buy on average (1.66 from 26 analysts); their average target is $175.92, 1% below the price; options trading leaned bearish (put/call 2.36).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Gilead Sciences (GILD) Raised Guidance, Is The Stock Already Fully Valued?",
+     "summary": "Gilead Sciences (GILD) has just pushed to a new 52 week high after upbeat analyst coverage, a higher full year sales forecast, and growing\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-25T16:12:37+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/gilead-sciences-gild-raised-guidance-161237388.html"
+    },
+    {
+     "title": "Can Gilead's Trodelvy Growth and ADC Pipeline Drive Further Upside?",
+     "summary": "Gilead Sciences' Trodelvy delivers strong sales growth, while pipeline advances and new partnerships could strengthen its oncology business.",
+     "provider": "Zacks",
+     "pubDate": "2026-11-27T16:55:00+00:00",
+     "url": "https://finance.yahoo.com/healthcare/articles/gileads-trodelvy-growth-adc-pipeline-165500785.html"
+    }
+   ]
   },
   {
    "ticker": "HLT",
@@ -11035,7 +11271,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "HLT scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 49.9 is above its usual 38.4 over the last 12 years.\nHealth (0/2): growth and cash margins are weak (score 34; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 66).\nBacking (1/2): insider buying and selling roughly balanced ($8.2M net); big funds added $108.9M last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.90 from 27 analysts); their average target is $375.48, 1% above the price; options trading leaned bullish (put/call 0.89).\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 14.1% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 49.9 vs its 12y median of 38.4, forward P/E 35.4.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Does Room Expansion Change The Bull Case For Hilton Stock?",
+     "summary": "Hilton Worldwide Holdings is operating a 1.41 million room system across 28 brands, with net unit growth of 6.0% as of September 30, 2026.\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-25T15:13:09+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-room-expansion-change-bull-151309221.html"
+    }
+   ]
   },
   {
    "ticker": "HSIC",
@@ -11589,7 +11833,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "ICE scores 5/10 \u2014 Mixed.\nValue (1/2): P/E 24.3 is below its usual 25.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 17; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 65).\nBacking (1/2): insiders sold $37.1M of shares in the last 3 months; big funds added $1.41B last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.88 from 15 analysts); their average target is $193.53, 8% above the price; options trading leaned bullish (put/call 0.53).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Intercontinental Exchange (ICE) Plans Tokenized Stock Venue With 113 Assets",
+     "summary": "Intercontinental Exchange (NYSE:ICE) plans to launch a tokenized stock venue offering 113 assets, expanding its digital securities\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-25T14:11:50+00:00",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/intercontinental-exchange-ice-plans-tokenized-141150821.html"
+    }
+   ]
   },
   {
    "ticker": "IDXX",
@@ -11852,15 +12104,7 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "IDXX scores 2/10 \u2014 Weak.\nValue (0/2): P/E 48.5 is above its usual 48.1 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 33; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 71).\nBacking (0/2): insiders sold $25.8M of shares in the last 3 months; big funds roughly balanced ($46.1M net).\nSentiment (1/2): no analyst rating available; options trading leaned bullish (put/call 0.30).\n\ud83d\udd3a Overvalued \u2014 P/E 48.5 vs its 15y median of 48.1, forward P/E 42.6.",
-   "news": [
-    {
-     "title": "Earnings Strength: 3 Companies Raising Guidance",
-     "summary": "Notable winners in this earnings cycle include BWX Technologies (BWXT), IDEXX Laboratories (IDXX), and TG Therapeutics (TGTX), all of which\u2026",
-     "provider": "Zacks",
-     "pubDate": "2026-11-24T00:02:00+00:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-strength-3-companies-raising-000200165.html"
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "JKHY",
@@ -12648,7 +12892,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "LOW scores 5/10 \u2014 Mixed.\nValue (1/2): P/E 19.8 is below its usual 21.5 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 61).\nBacking (1/2): no insider trades in the last 3 months; big funds added $208.1M last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.91 from 33 analysts); their average target is $249.91, 6% above the price; options trading leaned bullish (put/call 0.76).\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 11.3% over 3 years, so each share owns a bigger slice of the company.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Home Depot and Lowe's sent U.S. jobs to India before Kroger",
+     "summary": "The savings are huge, but many of the people who shop there won\u2019t like it when they find out how.",
+     "provider": "TheStreet",
+     "pubDate": "2026-11-25T00:17:00+00:00",
+     "url": "https://www.thestreet.com/retail/home-depot-and-lowes-quietly-send-american-jobs-to-india"
+    }
+   ]
   },
   {
    "ticker": "MA",
@@ -12938,7 +13190,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "MA scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 34.9 is above its usual 34.0 over the last 15 years.\nHealth (1/2): growing fast with strong cash margins (score 60; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 68).\nBacking (1/2): insider buying and selling roughly balanced ($11.1M net); big funds added $1.83B last quarter.\nSentiment (1/2): analysts rate it a Strong Buy on average (1.48 from 39 analysts); their average target is $722.73, 8% above the price; options trading leaned bearish (put/call 3.36).\n\ud83d\udd3a Overvalued \u2014 P/E 34.9 vs its 15y median of 34.0, forward P/E 28.8.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+     "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-11-27T21:59:30+00:00",
+     "url": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/"
+    },
+    {
+     "title": "Mastercard (MA) Signs Up For Live AI Commerce Pilot Testing",
+     "summary": "Mastercard (NYSE:MA) and Debia signed a Memorandum of Understanding to pilot AI driven agentic commerce solutions. The pilot links\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-26T17:09:54+00:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-signs-live-ai-170954794.html"
+    }
+   ]
   },
   {
    "ticker": "MAS",
@@ -14132,7 +14399,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "MRSH scores 2/10 \u2014 Weak.\nValue (0/2): P/E 26.1 is above its usual 24.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 72).\nBacking (0/2): insider buying and selling roughly balanced ($5.5M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.39 from 21 analysts); their average target is $210.48, 3% below the price; options trading leaned bullish (put/call 0.84).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Ken Fisher and 13 Other Big Funds Bought Marsh & McLennan Companies Last Quarter, While 6 Sold. Who\u2019s Right?",
+     "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 14 bought Marsh & McLennan Companies and 6 sold\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-11-27T12:59:32+00:00",
+     "url": "https://www.tikr.com/blog/ken-fisher-and-13-other-big-funds-bought-marsh-mclennan-companies-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261127-3hwmmqg7"
+    }
+   ]
   },
   {
    "ticker": "MSI",
@@ -14410,7 +14685,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "MSI scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 43.8 is above its usual 27.9 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 27; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 72).\nBacking (1/2): insiders sold $163.8M of shares in the last 3 months; big funds added $166.2M last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.64 from 11 analysts); their average target is $548.09, 1% above the price; options trading leaned bullish (put/call 0.17).\n\ud83d\udd3a Overvalued \u2014 P/E 43.8 vs its 14y median of 27.9, forward P/E 27.9.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "MSI Rides on Healthy Operating Margin Growth: Will it Sustain?",
+     "summary": "Motorola Solutions boosts its 2026 operating margin outlook on strong segment growth and AI adoption, but rising memory costs pose a\u2026",
+     "provider": "Zacks",
+     "pubDate": "2026-11-23T13:19:00+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/msi-rides-healthy-operating-margin-131900282.html"
+    }
+   ]
   },
   {
    "ticker": "NDAQ",
@@ -14676,7 +14959,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "NDAQ scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 29.8 is above its usual 23.8 over the last 15 years.\nHealth (1/2): growing fast with strong cash margins (score 48; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 65).\nBacking (0/2): insider buying and selling roughly balanced ($3.4M net); big funds roughly balanced ($83.2M net).\nSentiment (2/2): analysts rate it a Buy on average (1.83 from 16 analysts); their average target is $115.38, 6% above the price; options trading leaned bullish (put/call 0.55).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 16.2% over 3 years, so each share owns a smaller slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 29.8 vs its 15y median of 23.8, forward P/E 23.0.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "A $4.3 Billion Fund Just Bought These 3 Stocks",
+     "summary": "Key TakeawaysPrana Capital Management, which manages $4. 31 billion, made Nasdaq, Citigroup and Charles Schwab its three biggest new or\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-11-23T22:20:28+00:00",
+     "url": "https://www.tikr.com/blog/a-4-3-billion-fund-just-bought-these-3-stocks-2?ref=yahoofinance&tlnk=yf-261124-693q4x6g"
+    }
+   ]
   },
   {
    "ticker": "OMC",
@@ -15436,7 +15727,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "OTIS scores 2/10 \u2014 Weak.\nValue (1/2): P/E 19.8 is below its usual 26.4 over the last 6 years.\nHealth (0/2): growth and cash margins are weak (score 15; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 60).\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.40 from 13 analysts); their average target is $86.31, 9% above the price; no usable options data.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Otis (OTIS) Stock Could Be 27% Below Fair Value Following Project Awards",
+     "summary": "Otis Worldwide has seen its share price slip year to date even as it collects industry awards for major elevator modernization projects\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-26T22:07:59+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/otis-otis-stock-could-27-220759602.html"
+    }
+   ]
   },
   {
    "ticker": "PG",
@@ -15679,7 +15978,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "PG scores 2/10 \u2014 Weak.\nValue (0/2): P/E 26.0 is above its usual 24.1 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 18; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 77).\nBacking (0/2): insiders sold $30.9M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.12 from 23 analysts); their average target is $176.70, 2% above the price; options trading leaned bullish (put/call 0.84).\n\ud83d\udd3a Overvalued \u2014 P/E 26.0 vs its 15y median of 24.1, forward P/E 23.3.",
-   "news": []
+   "news": [
+    {
+     "title": "Why Procter & Gamble (PG) Is Getting Attention Today",
+     "summary": "Procter & Gamble (PG) just delivered fiscal Q1 2027 earnings and revenue that came in ahead of analyst expectations, as stronger sales\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T22:15:55+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-getting-221555441.html"
+    }
+   ]
   },
   {
    "ticker": "PGR",
@@ -16419,7 +16726,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "PPG scores 2/10 \u2014 Weak.\nValue (1/2): P/E 17.5 is below its usual 22.3 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 13; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 61).\nBacking (0/2): insider buying and selling roughly balanced ($0.3M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.12 from 22 analysts); their average target is $130.14, 4% above the price; options trading leaned bearish (put/call 3.20).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Inflation and Destocking Drag Down PPG Industries  (PPG)",
+     "summary": "Pzena Investment Management recently released its third-quarter 2026 commentary for \u201cPzena Focused Value Strategy.\u201d The letter can be\u2026",
+     "provider": "Insider Monkey",
+     "pubDate": "2026-11-27T15:06:06+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/inflation-destocking-drag-down-ppg-150606446.html"
+    }
+   ]
   },
   {
    "ticker": "REGN",
@@ -17996,7 +18311,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "TGT scores 1/10 \u2014 Weak.\nValue (0/2): P/E 16.0 is above its usual 14.6 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 9; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 72).\nBacking (0/2): insider buying and selling roughly balanced ($7.3M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.49 from 35 analysts); their average target is $172.54, 0% above the price; options trading leaned bearish (put/call 1.81).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Target makes big delivery change shoppers need to know about",
+     "summary": "The company\u2019s focus on speed and convenience could give competitors like Amazon and Walmart a run for their money.",
+     "provider": "TheStreet",
+     "pubDate": "2026-11-28T13:03:00+00:00",
+     "url": "https://www.thestreet.com/retail/target-makes-big-delivery-change-shoppers-need-to-know-about"
+    }
+   ]
   },
   {
    "ticker": "TRV",
@@ -18193,7 +18516,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "TRV scores 3/10 \u2014 Weak.\nValue (2/2): P/E 10.7 is below its usual 11.9 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 32; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 68).\nBacking (0/2): insider buying and selling roughly balanced ($13.3M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Hold on average (2.97 from 24 analysts); their average target is $376.62, 8% below the price; options trading leaned bearish (put/call 1.08).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Travelers Casualty Lines Improved, Property Mixed, Truist Says",
+     "summary": "Travelers' (TRV) casualty insurance lines improved, while property lines were mixed, Truist Securiti",
+     "provider": "MT Newswires",
+     "pubDate": "2026-11-25T19:48:24+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/travelers-casualty-lines-improved-property-194824085.html"
+    }
+   ]
   },
   {
    "ticker": "TSCO",
@@ -18709,13 +19040,6 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tip": "TSN scores 2/10 \u2014 Weak.\nValue (0/2): P/E 49.4 is above its usual 14.8 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 8; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 61).\nBacking (0/2): insider buying and selling roughly balanced ($0.3M net); big funds roughly balanced ($27.8M net).\nSentiment (1/2): analysts rate it a Hold on average (2.62 from 12 analysts); their average target is $66.92, 6% above the price; options trading leaned bullish (put/call 0.92).",
    "news": [
     {
-     "title": "Tyson Foods lost $654M on beef as America\u2019s cattle herd hits a 75-year low. How to protect your grocery budget",
-     "summary": "Experts say there\u2019s no quick relief in sight for high beef prices.",
-     "provider": "Moneywise",
-     "pubDate": "2026-11-25T11:45:00+00:00",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/tyson-foods-lost-654m-beef-114500382.html"
-    },
-    {
      "title": "Why Is Tyson Foods (TSN) Refreshing Its Board With New Independent Leadership?",
      "summary": "Tyson Foods (NYSE: TSN) announced a refreshed board structure, including new and departing directors, in a recent governance update. The\u2026",
      "provider": "Simply Wall St.",
@@ -18723,11 +19047,11 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-tyson-foods-tsn-refreshing-221258570.html"
     },
     {
-     "title": "Tyson Foods changes course after meat plant closures",
-     "summary": "The meatpacking giant takes an important decision amid higher beef prices and cattle shortages.",
-     "provider": "TheStreet",
-     "pubDate": "2026-11-21T15:07:00+00:00",
-     "url": "https://www.thestreet.com/retail/tyson-foods-changes-course-after-meat-plant-closures"
+     "title": "Tyson Foods lost $654M on beef as America\u2019s cattle herd hits a 75-year low. How to protect your grocery budget",
+     "summary": "Experts say there\u2019s no quick relief in sight for high beef prices.",
+     "provider": "Moneywise",
+     "pubDate": "2026-11-25T11:45:00+00:00",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/tyson-foods-lost-654m-beef-114500382.html"
     }
    ]
   },
@@ -19019,7 +19343,22 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "V scores 5/10 \u2014 Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 59; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 69).\nBacking (1/2): insiders sold $41.2M of shares in the last 3 months; big funds added $484.3M last quarter.\nSentiment (2/2): analysts rate it a Strong Buy on average (1.44 from 38 analysts); their average target is $454.10, 6% above the price; options trading leaned bullish (put/call 0.72).\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 16.0% over 3 years, so each share owns a bigger slice of the company.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+     "summary": "One of the savviest hedge funds just bought a giant new Mastercard position while selling down Visa, yet it never abandoned the rival. What\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-11-27T21:59:30+00:00",
+     "url": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/"
+    },
+    {
+     "title": "What Is Visa (V) Doing With Stablecoin Payments In Europe And Asia?",
+     "summary": "Visa (NYSE: V) is expanding stablecoin-based payment options through new partnerships with Norwegian Block Exchange and Triple-A in 2026.\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-27T12:09:39+00:00",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/visa-v-doing-stablecoin-payments-120939492.html"
+    }
+   ]
   },
   {
    "ticker": "VLTO",
@@ -19275,15 +19614,7 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "VLTO scores 2/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 21; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 76).\nBacking (0/2): insider buying and selling roughly balanced ($4.1M net); no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (1.82 from 16 analysts); their average target is $124.81, 4% above the price; options trading leaned bearish (put/call 2.65).",
-   "news": [
-    {
-     "title": "Veralto's Q3 Margin Expands 170 Bps: Can VLTO Maintain Gains?",
-     "summary": "VLTO's Q3 adjusted operating margin rises 170 basis points as sales gain 7.5% and adjusted EPS climbs 19.2%. Can the company sustain its\u2026",
-     "provider": "Zacks",
-     "pubDate": "2026-11-20T16:58:00+00:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/veraltos-q3-margin-expands-170-165800302.html"
-    }
-   ]
+   "news": []
   },
   {
    "ticker": "VRSN",
@@ -19555,7 +19886,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "VRSN scores 3/10 \u2014 Weak.\nValue (0/2): P/E 34.5 is above its usual 30.8 over the last 14 years.\nHealth (1/2): growing fast with strong cash margins (score 52; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 65).\nBacking (0/2): insider buying and selling roughly balanced ($14.5M net); big funds sold $686.5M last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.00 from 5 analysts); their average target is $339.60, 6% above the price; options trading leaned bearish (put/call 2.42).\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 13.1% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 34.5 vs its 14y median of 30.8, forward P/E 29.2.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
+     "summary": "Key TakeawaysHawk Ridge Capital Management, which manages $4. 53 billion, sold all of its VeriSign, CarMax and WEX shares in the third\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-11-23T22:25:13+00:00",
+     "url": "https://www.tikr.com/blog/a-4-5-billion-fund-dumps-these-3-stocks?ref=yahoofinance&tlnk=yf-261124-6753j7r3"
+    }
+   ]
   },
   {
    "ticker": "WEC",
@@ -20057,7 +20396,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_tip": "WELL scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 105.8 is above its usual 60.6 over the last 15 years.\nHealth (1/2): growing fast with strong cash margins (score 101; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 64).\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.55 from 22 analysts); their average target is $265.45, 6% above the price; options trading leaned bullish (put/call 0.54).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 46.1% over 3 years, so each share owns a smaller slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 105.8 vs its 15y median of 60.6, forward P/E 83.9.",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "How Earnings Beat At Welltower (WELL) Has Changed Its Investment Story",
+     "summary": "Welltower reported third quarter 2026 normalized FFO of $1.67 per share, ahead of estimates. The company raised its full year normalized\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-26T08:13:13+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-welltower-well-changed-081313444.html"
+    }
+   ]
   },
   {
    "ticker": "WMT",
@@ -20290,11 +20637,18 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tip": "WMT scores 3/10 \u2014 Weak.\nValue (0/2): P/E 48.2 is above its usual 28.8 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 69).\nBacking (0/2): insiders sold $26.8M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.55 from 41 analysts); their average target is $136.80, 3% above the price; options trading leaned bullish (put/call 0.62).\n\ud83d\udd3a Overvalued \u2014 P/E 48.2 vs its 15y median of 28.8, forward P/E 41.2.",
    "news": [
     {
-     "title": "Meta Platforms Just Partnered With Walmart. Here's Why Investors Should Pay Attention",
-     "summary": "Meta landing Walmart as a shopping partner may signal that the tech leader's AI spending could eventually pay off.",
-     "provider": "Motley Fool",
-     "pubDate": "2026-11-26T16:25:02+00:00",
-     "url": "https://www.fool.com/investing/2026/11/26/meta-platforms-just-partnered-with-walmart-here-s-why-investors-should-pay-attention/"
+     "title": "Learn Why The Bull Case For Walmart (WMT) Could Change Following Earnings Beat",
+     "summary": "Walmart has reported third quarter revenue of US$188.8b and net income of US$4.9b, raised full year guidance, ramped up holiday value\u2026",
+     "provider": "Simply Wall St.",
+     "pubDate": "2026-11-28T02:07:43+00:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-walmart-020743257.html"
+    },
+    {
+     "title": "Walmart bets shoppers won't notice its holiday price increases",
+     "summary": "The retail giant made a big change heading into Black Friday, and one expert warns it can only get away with it for so long.",
+     "provider": "TheStreet",
+     "pubDate": "2026-11-28T19:56:10+00:00",
+     "url": "https://www.thestreet.com/retail/walmart-quietly-cancels-thousands-of-discounts-as-the-holidays-approach"
     }
    ]
   },
@@ -20981,7 +21335,15 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "score_tier": "Weak",
    "score_tip": "YUM scores 2/10 \u2014 Weak.\nValue (1/2): P/E 13.4 is below its usual 23.4 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 19; strong is over 40); carries more debt than cash.\nTiming (1/2): short-term trend is rising; not oversold yet (RSI 63).\nBacking (0/2): insider buying and selling roughly balanced ($6.0M net); no big-fund moves last quarter.\nSentiment (0/2): analysts rate it a Buy on average (2.19 from 23 analysts); their average target is $175.92, 5% above the price; options trading leaned bearish (put/call 1.66).",
    "is_new": true,
-   "news": []
+   "news": [
+    {
+     "title": "Yum!: 3 Key Takeaways for Long-Term Investors",
+     "summary": "Yum's voice AI in drive-thrus lifted satisfaction and sales, a tech bet that matters as the company redeploys its Pizza Hut proceeds.",
+     "provider": "Motley Fool",
+     "pubDate": "2026-11-22T22:35:02+00:00",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/22/yum-3-key-takeaways-for-long-term-investors/"
+    }
+   ]
   },
   {
    "ticker": "ZBH",
