@@ -358,7 +358,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 45.84186863164337,
      "rsi_d": 47.23790861783833,
-     "rsi_4h": 51.68886428106095,
+     "rsi_4h": 51.68997941957349,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -532,7 +532,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 4,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 5,
+       "level_broke": true,
+       "level_broke_days": 3,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 245.0,
@@ -541,7 +547,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 4,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 36,
+       "level_broke": true,
+       "level_broke_days": 33,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 232.5,
       "expiries": [
@@ -554,7 +566,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4365216843563982,
      "atr_pct": 3.6824759136631484,
-     "atr_pct_rank": 39.8406374501992
+     "atr_pct_rank": 39.8406374501992,
+     "changes": []
     },
     {
      "ticker": "AMD",
@@ -567,7 +580,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 44.69277480904832,
      "rsi_d": 40.8393645048995,
-     "rsi_4h": 40.3420050822967,
+     "rsi_4h": 40.34148589904677,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -758,7 +771,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 25,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 500.0,
@@ -767,7 +786,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 18,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 49,
+       "level_broke": true,
+       "level_broke_days": 46,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 415.0,
       "expiries": [
@@ -780,7 +805,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4739375925145317,
      "atr_pct": 10.64986667684597,
-     "atr_pct_rank": 98.80478087649402
+     "atr_pct_rank": 98.80478087649402,
+     "changes": []
     },
     {
      "ticker": "AMZN",
@@ -793,7 +819,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 51.14170142599937,
      "rsi_d": 48.63770318842801,
-     "rsi_4h": 48.74024029864164,
+     "rsi_4h": 48.74021785804263,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -955,7 +981,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 11,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 265.0,
@@ -964,7 +996,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 4,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 11,
+       "level_broke": true,
+       "level_broke_days": 8,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 250.0,
       "expiries": [
@@ -977,7 +1015,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4924991389922565,
      "atr_pct": 4.122101994103092,
-     "atr_pct_rank": 99.60159362549801
+     "atr_pct_rank": 99.60159362549801,
+     "changes": []
     },
     {
      "ticker": "ANT",
@@ -1004,7 +1043,8 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": null,
      "atr_pct": null,
      "atr_pct_rank": null,
-     "fundamentals_note": "no usable history on Yahoo yet (too few bars)"
+     "fundamentals_note": "no usable history on Yahoo yet (too few bars)",
+     "changes": []
     },
     {
      "ticker": "ARM",
@@ -1017,7 +1057,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 40.358237201951795,
      "rsi_d": 42.214698258279405,
-     "rsi_4h": 44.68964350655904,
+     "rsi_4h": 44.68910979457709,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1186,7 +1226,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 1,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 5,
+       "level_broke": true,
+       "level_broke_days": 4,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 200.0,
@@ -1195,7 +1241,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 17,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 50,
+       "level_broke": true,
+       "level_broke_days": 47,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 170.0,
       "expiries": [
@@ -1208,7 +1260,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.43615071207522244,
      "atr_pct": 9.981828688813748,
-     "atr_pct_rank": 89.2430278884462
+     "atr_pct_rank": 89.2430278884462,
+     "changes": []
     },
     {
      "ticker": "AVGO",
@@ -1221,7 +1274,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 42.6999403702302,
      "rsi_d": 44.73378336791734,
-     "rsi_4h": 45.46458252128165,
+     "rsi_4h": 45.46668647898345,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -1388,7 +1441,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 18,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 330.0,
@@ -1397,7 +1456,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 6,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 56,
+       "level_broke": true,
+       "level_broke_days": 49,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 310.0,
       "expiries": [
@@ -1410,7 +1475,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.5277341395698096,
      "atr_pct": 6.217468208327729,
-     "atr_pct_rank": 98.00796812749005
+     "atr_pct_rank": 98.00796812749005,
+     "changes": []
     },
     {
      "ticker": "AXP",
@@ -1423,7 +1489,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 47.430007669636474,
      "rsi_d": 50.58947630607888,
-     "rsi_4h": 54.13008601278417,
+     "rsi_4h": 54.13161768561666,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -1573,7 +1639,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 15,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 375.0,
@@ -1582,7 +1654,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 19,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 312.5,
       "expiries": [
@@ -1595,7 +1673,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.39787080476362324,
      "atr_pct": 2.3659778614917704,
-     "atr_pct_rank": 60.95617529880478
+     "atr_pct_rank": 60.95617529880478,
+     "changes": []
     },
     {
      "ticker": "BA",
@@ -1608,7 +1687,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 34.374912709264564,
      "rsi_d": 43.82957872902831,
-     "rsi_4h": 51.51581793233873,
+     "rsi_4h": 51.51616141633688,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1787,7 +1866,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 4,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 4,
+       "level_broke": true,
+       "level_broke_days": 1,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 170.0,
@@ -1796,7 +1881,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 2,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 56,
+       "level_broke": true,
+       "level_broke_days": 53,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 160.0,
       "expiries": [
@@ -1809,7 +1900,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.41012891286717623,
      "atr_pct": 3.237615852255952,
-     "atr_pct_rank": 71.71314741035857
+     "atr_pct_rank": 71.71314741035857,
+     "changes": []
     },
     {
      "ticker": "BE",
@@ -1822,7 +1914,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 42.12477139369721,
      "rsi_d": 41.880849867512616,
-     "rsi_4h": 45.48672905491663,
+     "rsi_4h": 45.48762632794343,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -1986,7 +2078,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 14,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 1,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 180.0,
@@ -1995,7 +2093,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 59,
+       "level_broke": true,
+       "level_broke_days": 53,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 175.0,
       "expiries": [
@@ -2010,7 +2114,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.5595624959257919,
      "atr_pct": 12.725936853432893,
-     "atr_pct_rank": 87.25099601593625
+     "atr_pct_rank": 87.25099601593625,
+     "changes": []
     },
     {
      "ticker": "BMNR",
@@ -2023,7 +2128,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 35.39071710889584,
      "rsi_d": 33.13143639038793,
-     "rsi_4h": 37.509747605272835,
+     "rsi_4h": 37.511597824940075,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -2070,9 +2175,9 @@ window.__BOLLINGER_TA__ = {
        "j": 40.3
       },
       "4h": {
-       "k": 35.5,
-       "d": 26.2,
-       "j": 54.1
+       "k": 35.4,
+       "d": 26.1,
+       "j": 54.0
       }
      },
      "structure": {
@@ -2195,7 +2300,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 50,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 17.0,
@@ -2204,7 +2315,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 22,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 55,
+       "level_broke": true,
+       "level_broke_days": 55,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 15.5,
       "expiries": [
@@ -2217,7 +2334,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.5915874090046377,
      "atr_pct": 10.869980380607451,
-     "atr_pct_rank": 91.63346613545816
+     "atr_pct_rank": 91.63346613545816,
+     "changes": []
     },
     {
      "ticker": "CEG",
@@ -2230,7 +2348,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 43.2201882593537,
      "rsi_d": 40.414342055048294,
-     "rsi_4h": 36.03162226748325,
+     "rsi_4h": 36.0274394082522,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -2392,7 +2510,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 16,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 245.0,
@@ -2401,7 +2525,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 3,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 61,
+       "level_broke": true,
+       "level_broke_days": 59,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 252.5,
       "expiries": [
@@ -2414,7 +2544,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.6188797586914758,
      "atr_pct": 5.557738647759804,
-     "atr_pct_rank": 97.21115537848605
+     "atr_pct_rank": 97.21115537848605,
+     "changes": []
     },
     {
      "ticker": "CELH",
@@ -2427,7 +2558,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 48.125188196296364,
      "rsi_d": 50.60510410375935,
-     "rsi_4h": 48.90524498080447,
+     "rsi_4h": 48.907491670190375,
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -2606,7 +2737,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 17,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 32.0,
@@ -2615,7 +2752,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 6,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 14,
+       "level_broke": true,
+       "level_broke_days": 7,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 29.0,
       "expiries": [
@@ -2628,7 +2771,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.3622181444352863,
      "atr_pct": 5.204255664506119,
-     "atr_pct_rank": 49.00398406374502
+     "atr_pct_rank": 49.00398406374502,
+     "changes": []
     },
     {
      "ticker": "CRM",
@@ -2641,7 +2785,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 45.77610072611108,
      "rsi_d": 39.555587648554244,
-     "rsi_4h": 45.971429253568964,
+     "rsi_4h": 45.971431459449995,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -2803,7 +2947,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 7,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 4,
+       "level_broke": true,
+       "level_broke_days": 2,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 220.0,
@@ -2812,7 +2962,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 11,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 50,
+       "level_broke": true,
+       "level_broke_days": 49,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 192.5,
       "expiries": [
@@ -2825,7 +2981,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.34205271063140297,
      "atr_pct": 4.435181638507042,
-     "atr_pct_rank": 77.68924302788844
+     "atr_pct_rank": 77.68924302788844,
+     "changes": []
     },
     {
      "ticker": "FOUR",
@@ -2838,7 +2995,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 51.99143732816184,
      "rsi_d": 61.55730789101205,
-     "rsi_4h": 64.77995949887855,
+     "rsi_4h": 64.77996523537769,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -2985,7 +3142,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 24,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 50.0,
@@ -2994,7 +3157,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 9,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 40.0,
       "expiries": [
@@ -3007,7 +3176,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.49718449274384807,
      "atr_pct": 6.007776855941121,
-     "atr_pct_rank": 51.39442231075697
+     "atr_pct_rank": 51.39442231075697,
+     "changes": []
     },
     {
      "ticker": "GOOG",
@@ -3020,7 +3190,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 35.64232557831171,
      "rsi_d": 37.34617266465873,
-     "rsi_4h": 41.67229621993974,
+     "rsi_4h": 41.666617156868185,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -3191,7 +3361,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 1,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 2,
+       "level_broke": true,
+       "level_broke_days": 1,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 305.0,
@@ -3200,7 +3376,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 12,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 43,
+       "level_broke": true,
+       "level_broke_days": 43,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 275.0,
       "expiries": [
@@ -3213,7 +3395,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4662281116753751,
      "atr_pct": 4.149824951710259,
-     "atr_pct_rank": 99.20318725099602
+     "atr_pct_rank": 99.20318725099602,
+     "changes": []
     },
     {
      "ticker": "GRAB",
@@ -3226,7 +3409,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 42.522115331560926,
      "rsi_d": 42.13895880830966,
-     "rsi_4h": 43.03552580311359,
+     "rsi_4h": 43.035438205794925,
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -3397,7 +3580,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 13,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 3.5,
@@ -3406,7 +3595,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 22,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 8,
+       "level_broke": true,
+       "level_broke_days": 3,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 1.0,
       "expiries": [
@@ -3419,7 +3614,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.7410824428383872,
      "atr_pct": 5.062997085554547,
-     "atr_pct_rank": 98.40637450199203
+     "atr_pct_rank": 98.40637450199203,
+     "changes": []
     },
     {
      "ticker": "META",
@@ -3432,7 +3628,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 49.6025148631443,
      "rsi_d": 50.33813973322987,
-     "rsi_4h": 56.81678768254624,
+     "rsi_4h": 56.81644711520665,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -3621,7 +3817,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 11,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 1,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 630.0,
@@ -3630,7 +3832,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 0,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 44,
+       "level_broke": true,
+       "level_broke_days": 37,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 600.0,
       "expiries": [
@@ -3645,7 +3853,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.6089871718397468,
      "atr_pct": 4.046863223404431,
-     "atr_pct_rank": 93.22709163346613
+     "atr_pct_rank": 93.22709163346613,
+     "changes": []
     },
     {
      "ticker": "NBIS",
@@ -3658,7 +3867,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 33.78633968527629,
      "rsi_d": 35.17133470720036,
-     "rsi_4h": 37.40636114107648,
+     "rsi_4h": 37.405363040779314,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -3841,7 +4050,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 44,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 100.0,
@@ -3850,7 +4065,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 12,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 60,
+       "level_broke": true,
+       "level_broke_days": 58,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 91.0,
       "expiries": [
@@ -3863,7 +4084,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.6046903111563863,
      "atr_pct": 18.127020807432793,
-     "atr_pct_rank": 98.80478087649402
+     "atr_pct_rank": 98.80478087649402,
+     "changes": []
     },
     {
      "ticker": "NEXT",
@@ -3876,7 +4098,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 46.58889429773524,
      "rsi_d": 51.73363811356095,
-     "rsi_4h": 56.80066229050686,
+     "rsi_4h": 56.79356138336549,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4050,7 +4272,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 21,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 7.0,
@@ -4059,7 +4287,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 20,
+       "level_broke": true,
+       "level_broke_days": 16,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 6.0,
       "expiries": [
@@ -4072,7 +4306,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4495278499629906,
      "atr_pct": 5.40678290393365,
-     "atr_pct_rank": 35.85657370517929
+     "atr_pct_rank": 35.85657370517929,
+     "changes": []
     },
     {
      "ticker": "NFLX",
@@ -4085,7 +4320,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 35.482655590304745,
      "rsi_d": 44.58305652151237,
-     "rsi_4h": 51.34984170024964,
+     "rsi_4h": 51.34804484136132,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4259,7 +4494,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 62.0,
@@ -4268,7 +4509,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 2,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 56,
+       "level_broke": true,
+       "level_broke_days": 54,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 58.0,
       "expiries": [
@@ -4281,7 +4528,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.536102480296459,
      "atr_pct": 3.2810485940806786,
-     "atr_pct_rank": 72.11155378486056
+     "atr_pct_rank": 72.11155378486056,
+     "changes": []
     },
     {
      "ticker": "NOW",
@@ -4294,7 +4542,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 39.27193336731885,
      "rsi_d": 32.06742266841101,
-     "rsi_4h": 39.930758345528965,
+     "rsi_4h": 39.93076752208409,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4468,7 +4716,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 19,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 102.0,
@@ -4477,7 +4731,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 55,
+       "level_broke": true,
+       "level_broke_days": 52,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 96.0,
       "expiries": [
@@ -4490,7 +4750,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.3402323119096609,
      "atr_pct": 5.979098809994322,
-     "atr_pct_rank": 76.89243027888446
+     "atr_pct_rank": 76.89243027888446,
+     "changes": []
     },
     {
      "ticker": "NVDA",
@@ -4503,7 +4764,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 35.713309084696746,
      "rsi_d": 38.11728710759187,
-     "rsi_4h": 43.0158607518163,
+     "rsi_4h": 43.01367565722356,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -4543,8 +4804,8 @@ window.__BOLLINGER_TA__ = {
       },
       "4h": {
        "k": 52.8,
-       "d": 50.5,
-       "j": 57.4
+       "d": 50.4,
+       "j": 57.5
       }
      },
      "structure": {
@@ -4682,7 +4943,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 1,
+       "level_broke": true,
+       "level_broke_days": 1,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 200.0,
@@ -4691,7 +4958,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 33,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 48,
+       "level_broke": true,
+       "level_broke_days": 48,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 152.5,
       "expiries": [
@@ -4704,7 +4977,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.5292597190247668,
      "atr_pct": 8.570547707428318,
-     "atr_pct_rank": 99.20318725099602
+     "atr_pct_rank": 99.20318725099602,
+     "changes": []
     },
     {
      "ticker": "NVO",
@@ -4717,7 +4991,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 46.31557481453717,
      "rsi_d": 55.03439531105205,
-     "rsi_4h": 59.5140212840194,
+     "rsi_4h": 59.51388245641717,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4900,7 +5174,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 2,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 45.0,
@@ -4909,7 +5189,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 10,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 8,
+       "level_broke": true,
+       "level_broke_days": 7,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 40.5,
       "expiries": [
@@ -4922,7 +5208,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.43095073524528005,
      "atr_pct": 2.7982158891204962,
-     "atr_pct_rank": 23.50597609561753
+     "atr_pct_rank": 23.50597609561753,
+     "changes": []
     },
     {
      "ticker": "ONDS",
@@ -5109,7 +5396,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 15,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 1,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 5.0,
@@ -5118,7 +5411,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 22,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 55,
+       "level_broke": true,
+       "level_broke_days": 54,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 4.5,
       "expiries": [
@@ -5133,7 +5432,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.3544453172180913,
      "atr_pct": 11.524705239951471,
-     "atr_pct_rank": 81.67330677290838
+     "atr_pct_rank": 81.67330677290838,
+     "changes": []
     },
     {
      "ticker": "ORCL",
@@ -5146,7 +5446,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 36.960396395319584,
      "rsi_d": 40.59387019047501,
-     "rsi_4h": 41.3608364935174,
+     "rsi_4h": 41.385693729585206,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -5185,7 +5485,7 @@ window.__BOLLINGER_TA__ = {
        "j": 26.2
       },
       "4h": {
-       "k": 34.2,
+       "k": 34.3,
        "d": 35.1,
        "j": 32.5
       }
@@ -5320,7 +5620,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 7,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 1,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 135.0,
@@ -5329,7 +5635,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 26,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 37,
+       "level_broke": true,
+       "level_broke_days": 33,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 117.0,
       "expiries": [
@@ -5344,7 +5656,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.3819805174813118,
      "atr_pct": 7.627140329516865,
-     "atr_pct_rank": 98.00796812749005
+     "atr_pct_rank": 98.00796812749005,
+     "changes": []
     },
     {
      "ticker": "PATH",
@@ -5357,7 +5670,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 48.62675274160765,
      "rsi_d": 48.9845349223783,
-     "rsi_4h": 54.5956301467984,
+     "rsi_4h": 54.59067156402957,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -5536,7 +5849,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 13,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 1,
+       "level_broke": true,
+       "level_broke_days": 1,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 13.0,
@@ -5545,7 +5864,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 3,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 53,
+       "level_broke": true,
+       "level_broke_days": 47,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 13.0,
       "expiries": [
@@ -5558,7 +5883,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4817597901247802,
      "atr_pct": 5.076488846888153,
-     "atr_pct_rank": 15.936254980079681
+     "atr_pct_rank": 15.936254980079681,
+     "changes": []
     },
     {
      "ticker": "PLTR",
@@ -5571,7 +5897,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 51.79812978124343,
      "rsi_d": 51.544134693704684,
-     "rsi_4h": 58.51691657603557,
+     "rsi_4h": 58.51676258758189,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5736,7 +6062,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 51,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 175.0,
@@ -5745,7 +6077,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 2,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 44,
+       "level_broke": true,
+       "level_broke_days": 38,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 160.0,
       "expiries": [
@@ -5758,7 +6096,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.5828468533064542,
      "atr_pct": 5.633675844826726,
-     "atr_pct_rank": 86.05577689243027
+     "atr_pct_rank": 86.05577689243027,
+     "changes": []
     },
     {
      "ticker": "RDDT",
@@ -5771,7 +6110,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 35.186068454708746,
      "rsi_d": 38.05528503732502,
-     "rsi_4h": 47.4626101094044,
+     "rsi_4h": 47.46257712790508,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5947,7 +6286,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 15,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 95.0,
@@ -5956,7 +6301,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 1,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 59,
+       "level_broke": true,
+       "level_broke_days": 52,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 92.0,
       "expiries": [
@@ -5969,7 +6320,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.25540747909914613,
      "atr_pct": 7.391245670992038,
-     "atr_pct_rank": 80.47808764940238
+     "atr_pct_rank": 80.47808764940238,
+     "changes": []
     },
     {
      "ticker": "SMCI",
@@ -5982,7 +6334,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 39.05181196520087,
      "rsi_d": 38.13893039081195,
-     "rsi_4h": 43.4193388480488,
+     "rsi_4h": 43.41908330448506,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -6170,7 +6522,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 12,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 30.0,
@@ -6179,7 +6537,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 26,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 49,
+       "level_broke": true,
+       "level_broke_days": 48,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 21.5,
       "expiries": [
@@ -6194,7 +6558,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4381687426445057,
      "atr_pct": 10.358228425161627,
-     "atr_pct_rank": 90.43824701195219
+     "atr_pct_rank": 90.43824701195219,
+     "changes": []
     },
     {
      "ticker": "SOFI",
@@ -6207,7 +6572,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 37.589553610409595,
      "rsi_d": 38.00571197393276,
-     "rsi_4h": 40.36638341925282,
+     "rsi_4h": 40.36615945253252,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -6386,7 +6751,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 3,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 3,
+       "level_broke": true,
+       "level_broke_days": 2,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 17.0,
@@ -6395,7 +6766,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 27,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 25,
+       "level_broke": true,
+       "level_broke_days": 16,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 14.0,
       "expiries": [
@@ -6408,7 +6785,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4329471159837736,
      "atr_pct": 6.186182658633867,
-     "atr_pct_rank": 89.2430278884462
+     "atr_pct_rank": 89.2430278884462,
+     "changes": []
     },
     {
      "ticker": "UBER",
@@ -6421,7 +6799,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 43.66534426437043,
      "rsi_d": 46.3423320497063,
-     "rsi_4h": 49.11486580084179,
+     "rsi_4h": 49.11489033579247,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -6583,7 +6961,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": false,
        "dist_pct": 7,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 68.0,
@@ -6592,7 +6976,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 2,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 53,
+       "level_broke": true,
+       "level_broke_days": 48,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 65.0,
       "expiries": [
@@ -6605,7 +6995,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4024777764573736,
      "atr_pct": 3.6135113908477177,
-     "atr_pct_rank": 87.64940239043824
+     "atr_pct_rank": 87.64940239043824,
+     "changes": []
     },
     {
      "ticker": "VEEV",
@@ -6618,7 +7009,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 54.66427264537006,
      "rsi_d": 34.65589192517159,
-     "rsi_4h": 35.63135539451089,
+     "rsi_4h": 35.64218343633608,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -6804,7 +7195,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 8,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 0,
+       "level_broke": false,
+       "level_broke_days": 0,
+       "virgin": true,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 280.0,
@@ -6813,7 +7210,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 3,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 45,
+       "level_broke": true,
+       "level_broke_days": 38,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 270.0,
       "expiries": [
@@ -6826,7 +7229,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.5499360500646178,
      "atr_pct": 3.670047371546794,
-     "atr_pct_rank": 43.02788844621514
+     "atr_pct_rank": 43.02788844621514,
+     "changes": []
     },
     {
      "ticker": "VG",
@@ -6839,7 +7243,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 46.42462800074922,
      "rsi_d": 44.35851910894888,
-     "rsi_4h": 46.123089798001836,
+     "rsi_4h": 46.12310506103711,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -7010,7 +7414,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 1,
        "near": true,
-       "very_near": true
+       "very_near": true,
+       "level_touches": 12,
+       "level_broke": true,
+       "level_broke_days": 7,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 15.0,
@@ -7019,7 +7429,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 24,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 9,
+       "level_broke": true,
+       "level_broke_days": 6,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 12.0,
       "expiries": [
@@ -7035,7 +7451,8 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.32155503854329875,
      "atr_pct": 5.279958095389622,
-     "atr_pct_rank": 18.326693227091635
+     "atr_pct_rank": 18.326693227091635,
+     "changes": []
     },
     {
      "ticker": "VZ",
@@ -7048,7 +7465,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 53.79188630916724,
      "rsi_d": 62.88646972013232,
-     "rsi_4h": 61.75105150688786,
+     "rsi_4h": 61.75016563588052,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -7234,7 +7651,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 6,
        "near": false,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 17,
+       "level_broke": true,
+       "level_broke_days": 11,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "call_wall": {
        "strike": 49.0,
@@ -7243,7 +7666,13 @@ window.__BOLLINGER_TA__ = {
        "oi_extreme": true,
        "dist_pct": 3,
        "near": true,
-       "very_near": false
+       "very_near": false,
+       "level_touches": 14,
+       "level_broke": true,
+       "level_broke_days": 13,
+       "virgin": false,
+       "wall_touches": 0,
+       "wall_since": "2026-11-28"
       },
       "max_pain": 45.5,
       "expiries": [
@@ -7258,9 +7687,12 @@ window.__BOLLINGER_TA__ = {
      },
      "vol_ratio": 0.4583160791949946,
      "atr_pct": 2.1986832652473325,
-     "atr_pct_rank": 52.191235059760956
+     "atr_pct_rank": 52.191235059760956,
+     "changes": []
     }
-   ]
+   ],
+   "major_changes": [],
+   "changes_vs": null
   }
  ]
 };
