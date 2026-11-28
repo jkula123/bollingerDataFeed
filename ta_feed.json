@@ -3,6 +3,10 @@
   {
    "date": "2026-11-28",
    "as_of": "2026-11-27",
+   "market_regime": {
+    "SPY": "Down",
+    "QQQ": "Down"
+   },
    "warnings": [
     {
      "ticker": "NBIS",
@@ -370,6 +374,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -0.0,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 47 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 price 56% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -522,7 +529,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -0.0,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -592,6 +601,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -19.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly no weekly trend, daily RSI 41 weak",
      "fundamentals_note": "confirm \u2014 insiders net sold $107M (3mo); 13F net selling $1.07B; price 146% above fair value",
      "turnaround": null,
@@ -761,7 +773,9 @@
        "weekly": true,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -19.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -831,6 +845,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 9.6,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly uptrend intact, daily RSI 49 mid-range",
      "fundamentals_note": "lean positive \u2014 13F net buying $691M; price 24% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -971,7 +988,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 9.6,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -1031,6 +1050,9 @@
      "resistance": null,
      "sr_near": null,
      "rationale": "",
+     "rs20": null,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "turnaround": null,
      "area": null,
      "sell_zone": null,
@@ -1069,6 +1091,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -19.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 42 weak, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 price 375% above fair value; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1216,7 +1241,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -19.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -1286,6 +1313,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -4.1,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 45 weak",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1431,7 +1461,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -4.1,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -1501,6 +1533,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 3.1,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 51 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 insiders net sold $38M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1629,7 +1664,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 3.1,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -1699,6 +1736,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 2.2,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 44 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 13F net buying $352M; P/E cheap vs own history/sector; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -1856,7 +1896,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 2.2,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -1926,6 +1968,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -21.3,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 42 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": {
@@ -2068,7 +2113,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -21.3,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -2140,6 +2187,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -30.6,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 33 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -2290,7 +2340,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -30.6,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -2360,6 +2412,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -4.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 40 weak, daily MACD deteriorating",
      "fundamentals_note": "mixed \u2014 no strong fundamental signals",
      "turnaround": null,
@@ -2500,7 +2555,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -4.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -2570,6 +2627,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 12.6,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly no weekly trend, daily RSI 51 mid-range",
      "fundamentals_note": "mixed \u2014 \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -2727,7 +2787,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": 12.6,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -2797,6 +2859,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -8.8,
+     "earnings_next": "2026-12-02",
+     "earnings_in_days": 5,
      "rationale": "weekly downtrend, daily RSI 40 weak, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.90B; price 53% below fair value",
      "turnaround": null,
@@ -2937,6 +3002,11 @@
        "weekly": false,
        "daily": true,
        "4h": false
+      },
+      "rs20": -8.8,
+      "earnings": {
+       "date": "2026-12-02",
+       "in_days": 5
       }
      },
      "options": {
@@ -3007,6 +3077,9 @@
       "support": false,
       "resistance": true
      },
+     "rs20": 22.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly no weekly trend, daily RSI 62 firm, daily MACD turning up, 4H MACD positive and rising, pressing daily resistance",
      "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -3132,7 +3205,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 22.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -3202,6 +3277,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 1.8,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 37 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; 13F net selling $462M",
      "turnaround": null,
@@ -3351,7 +3429,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 1.8,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -3421,6 +3501,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 9.3,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 42 weak",
      "fundamentals_note": "mixed \u2014 insiders net bought $26M (3mo); \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -3570,7 +3653,9 @@
        "weekly": true,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": 9.3,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -3640,6 +3725,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 6.0,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 50 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 13F net buying $1.04B; insiders net sold $119M (3mo)",
      "turnaround": null,
@@ -3807,7 +3895,9 @@
        "weekly": true,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": 6.0,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -3879,6 +3969,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -42.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 35 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \u2702\ufe0f buyback shrinking share count; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); 13F net selling $781M",
      "turnaround": {
@@ -4040,7 +4133,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -42.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -4110,6 +4205,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -7.3,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 52 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
      "turnaround": null,
@@ -4262,7 +4360,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -7.3,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -4332,6 +4432,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 3.5,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 45 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 13F net buying $154M; price 34% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -4484,7 +4587,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": 3.5,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -4554,6 +4659,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -10.0,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 32 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 13F net buying $141M",
      "turnaround": null,
@@ -4706,7 +4814,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -10.0,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -4776,6 +4886,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -24.2,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 38 weak",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $958M; price 38% below fair value; insiders net sold $964M (3mo)",
      "turnaround": null,
@@ -4933,7 +5046,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -24.2,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -5003,6 +5118,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 10.3,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 55 firm, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "lean positive \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -5164,7 +5282,9 @@
        "weekly": false,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": 10.3,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -5234,6 +5354,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -35.1,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 36 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -5386,7 +5509,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -35.1,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -5458,6 +5583,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -17.9,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 41 weak",
      "fundamentals_note": "confirm \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; 13F net selling $271M",
      "turnaround": null,
@@ -5610,7 +5738,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -17.9,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -5682,6 +5812,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -2.9,
+     "earnings_next": "2026-12-03",
+     "earnings_in_days": 6,
      "rationale": "weekly no weekly trend, daily RSI 49 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; insiders net sold $39M (3mo)",
      "turnaround": null,
@@ -5839,6 +5972,11 @@
        "weekly": false,
        "daily": false,
        "4h": false
+      },
+      "rs20": -2.9,
+      "earnings": {
+       "date": "2026-12-03",
+       "in_days": 6
       }
      },
      "options": {
@@ -5909,6 +6047,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -7.0,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly uptrend intact, daily RSI 52 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 insiders net sold $104M (3mo); \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -6052,7 +6193,9 @@
        "weekly": true,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -7.0,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -6122,6 +6265,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -22.3,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 38 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 insiders net sold $26M (3mo); 13F net selling $231M; \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -6276,7 +6422,9 @@
        "weekly": true,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -22.3,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -6346,6 +6494,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -25.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 38 weak, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 86% below fair value; P/E cheap vs own history/sector; \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -6512,7 +6663,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -25.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -6584,6 +6737,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -18.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 38 weak",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -6741,7 +6897,9 @@
        "weekly": true,
        "daily": true,
        "4h": false
-      }
+      },
+      "rs20": -18.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -6811,6 +6969,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": 6.7,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 46 mid-range",
      "fundamentals_note": "mixed \u2014 insiders net bought $11M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -6951,7 +7112,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 6.7,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -7021,6 +7184,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -7.1,
+     "earnings_next": "2026-12-03",
+     "earnings_in_days": 6,
      "rationale": "weekly uptrend intact, daily RSI 35 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $238M",
      "turnaround": null,
@@ -7185,6 +7351,11 @@
        "weekly": true,
        "daily": false,
        "4h": false
+      },
+      "rs20": -7.1,
+      "earnings": {
+       "date": "2026-12-03",
+       "in_days": 6
       }
      },
      "options": {
@@ -7255,6 +7426,9 @@
       "support": false,
       "resistance": false
      },
+     "rs20": -12.9,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly downtrend, daily RSI 44 weak",
      "fundamentals_note": "confirm \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; insiders net sold $56M (3mo)",
      "turnaround": null,
@@ -7404,7 +7578,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": -12.9,
+      "earnings": null
      },
      "options": {
       "put_wall": {
@@ -7477,6 +7653,9 @@
       "support": false,
       "resistance": true
      },
+     "rs20": 14.2,
+     "earnings_next": null,
+     "earnings_in_days": null,
      "rationale": "weekly uptrend intact, daily RSI 63 firm, daily MACD turning up, 4H MACD positive and rising, pressing daily resistance",
      "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt",
      "turnaround": null,
@@ -7641,7 +7820,9 @@
        "weekly": false,
        "daily": false,
        "4h": false
-      }
+      },
+      "rs20": 14.2,
+      "earnings": null
      },
      "options": {
       "put_wall": {
