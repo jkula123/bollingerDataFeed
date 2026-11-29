@@ -15,8 +15,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 4,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash",
-     "confirm_level": 75.5999984741211,
-     "confirm_note": "A close below $75.60 confirms further downside"
+     "confirm_level": 83.53,
+     "confirm_note": "A close below $83.53 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "ONDS",
@@ -25,8 +25,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over; \ud83e\udea4 TRAP flag",
-     "confirm_level": 3.4800000190734863,
-     "confirm_note": "A close below $3.48 confirms further downside"
+     "confirm_level": 3.48,
+     "confirm_note": "A close below $3.48 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "VG",
@@ -35,8 +35,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over; \u26a0\ufe0f high debt; insiders net sold $56M (3mo)",
-     "confirm_level": 11.220000267028809,
-     "confirm_note": "A close below $11.22 confirms further downside"
+     "confirm_level": 11.94,
+     "confirm_note": "A close below $11.94 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "NVDA",
@@ -45,8 +45,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over; insiders net sold $964M (3mo)",
-     "confirm_level": 124.5,
-     "confirm_note": "A close below $124.50 confirms further downside"
+     "confirm_level": 140.85,
+     "confirm_note": "A close below $140.85 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "ORCL",
@@ -55,8 +55,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 99.33999633789062,
-     "confirm_note": "A close below $99.34 confirms further downside"
+     "confirm_level": 99.34,
+     "confirm_note": "A close below $99.34 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "NEXT",
@@ -65,8 +65,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 4,
      "vote": -3,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
-     "confirm_level": 5.659999847412109,
-     "confirm_note": "A close below $5.66 confirms further downside"
+     "confirm_level": 6.19,
+     "confirm_note": "A close below $6.19 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "ARM",
@@ -75,8 +75,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 143.5500030517578,
-     "confirm_note": "A close below $143.55 confirms further downside"
+     "confirm_level": 163.13,
+     "confirm_note": "A close below $163.13 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "AVGO",
@@ -85,8 +85,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 278.0,
-     "confirm_note": "A close below $278.00 confirms further downside"
+     "confirm_level": 308.51,
+     "confirm_note": "A close below $308.51 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "BE",
@@ -95,8 +95,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 136.8800048828125,
-     "confirm_note": "A close below $136.88 confirms further downside"
+     "confirm_level": 157.33,
+     "confirm_note": "A close below $157.33 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "BMNR",
@@ -105,8 +105,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 11.729999542236328,
-     "confirm_note": "A close below $11.73 confirms further downside"
+     "confirm_level": 12.8,
+     "confirm_note": "A close below $12.80 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "CEG",
@@ -115,8 +115,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 230.52999877929688,
-     "confirm_note": "A close below $230.53 confirms further downside"
+     "confirm_level": 231.3,
+     "confirm_note": "A close below $231.30 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "CRM",
@@ -125,8 +125,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 179.9199981689453,
-     "confirm_note": "A close below $179.92 confirms further downside"
+     "confirm_level": 189.91,
+     "confirm_note": "A close below $189.91 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "GOOG",
@@ -135,8 +135,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 260.6919860839844,
-     "confirm_note": "A close below $260.69 confirms further downside"
+     "confirm_level": 272.0,
+     "confirm_note": "A close below $272.00 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "GRAB",
@@ -145,8 +145,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 2.680000066757202,
-     "confirm_note": "A close below $2.68 confirms further downside"
+     "confirm_level": 2.74,
+     "confirm_note": "A close below $2.74 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "NOW",
@@ -155,8 +155,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 86.8499984741211,
-     "confirm_note": "A close below $86.85 confirms further downside"
+     "confirm_level": 91.53,
+     "confirm_note": "A close below $91.53 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "SMCI",
@@ -165,8 +165,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 21.020000457763672,
-     "confirm_note": "A close below $21.02 confirms further downside"
+     "confirm_level": 23.38,
+     "confirm_note": "A close below $23.38 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "SOFI",
@@ -175,8 +175,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 11.949999809265137,
-     "confirm_note": "A close below $11.95 confirms further downside"
+     "confirm_level": 12.74,
+     "confirm_note": "A close below $12.74 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "UBER",
@@ -185,8 +185,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; all three timeframes aligned down; daily EMA50 rolling over",
-     "confirm_level": 63.290000915527344,
-     "confirm_note": "A close below $63.29 confirms further downside"
+     "confirm_level": 65.41,
+     "confirm_note": "A close below $65.41 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "BA",
@@ -195,8 +195,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 3,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 155.55999755859375,
-     "confirm_note": "A close below $155.56 confirms further downside"
+     "confirm_level": 165.01,
+     "confirm_note": "A close below $165.01 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "AXP",
@@ -205,8 +205,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
-     "confirm_level": 300.8999938964844,
-     "confirm_note": "A close below $300.90 confirms further downside"
+     "confirm_level": 315.95,
+     "confirm_note": "A close below $315.95 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "RDDT",
@@ -215,8 +215,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $26M (3mo)",
-     "confirm_level": 84.59500122070312,
-     "confirm_note": "A close below $84.60 confirms further downside"
+     "confirm_level": 90.78,
+     "confirm_note": "A close below $90.78 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "META",
@@ -225,8 +225,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -3,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $119M (3mo)",
-     "confirm_level": 558.6799926757812,
-     "confirm_note": "A close below $558.68 confirms further downside"
+     "confirm_level": 628.15,
+     "confirm_note": "A close below $628.15 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "ADBE",
@@ -235,8 +235,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 216.9499969482422,
-     "confirm_note": "A close below $216.95 confirms further downside"
+     "confirm_level": 233.52,
+     "confirm_note": "A close below $233.52 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "NFLX",
@@ -245,8 +245,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 56.560001373291016,
-     "confirm_note": "A close below $56.56 confirms further downside"
+     "confirm_level": 56.56,
+     "confirm_note": "A close below $56.56 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "AMD",
@@ -255,8 +255,8 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -3,
      "why": "daily EMA50 rolling over; insiders net sold $107M (3mo)",
-     "confirm_level": 370.3999938964844,
-     "confirm_note": "A close below $370.40 confirms further downside"
+     "confirm_level": 424.03,
+     "confirm_note": "A close below $424.03 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "PATH",
@@ -265,13 +265,23 @@ window.__BOLLINGER_TA__ = {
      "fund_boost": 1,
      "vote": -2,
      "why": "daily EMA50 rolling over; insiders net sold $39M (3mo)",
-     "confirm_level": 10.880000114440918,
-     "confirm_note": "A close below $10.88 confirms further downside"
+     "confirm_level": 12.62,
+     "confirm_note": "A close below $12.62 (the exit trigger) confirms further downside"
     },
     {
      "ticker": "VEEV",
      "kind": "regime",
      "why": "Weekly MACD just flipped down \u2014 regime change against the call."
+    },
+    {
+     "ticker": "AMD",
+     "kind": "divergence",
+     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+    },
+    {
+     "ticker": "NVDA",
+     "kind": "divergence",
+     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
     }
    ],
    "squeeze_up": [
@@ -295,7 +305,10 @@ window.__BOLLINGER_TA__ = {
       "RSI recovering from <35"
      ],
      "quality": false,
-     "bounce_risk": false
+     "bounce_risk": false,
+     "confirmed": false,
+     "days": 1,
+     "confirm_note": null
     },
     {
      "ticker": "SMCI",
@@ -304,7 +317,10 @@ window.__BOLLINGER_TA__ = {
       "RSI recovering from <35"
      ],
      "quality": true,
-     "bounce_risk": false
+     "bounce_risk": false,
+     "confirmed": false,
+     "days": 1,
+     "confirm_note": null
     },
     {
      "ticker": "BE",
@@ -313,7 +329,10 @@ window.__BOLLINGER_TA__ = {
       "MACD flipped up (4H)"
      ],
      "quality": false,
-     "bounce_risk": false
+     "bounce_risk": false,
+     "confirmed": false,
+     "days": 1,
+     "confirm_note": null
     },
     {
      "ticker": "NBIS",
@@ -322,7 +341,10 @@ window.__BOLLINGER_TA__ = {
       "MACD flipped up (4H)"
      ],
      "quality": false,
-     "bounce_risk": true
+     "bounce_risk": true,
+     "confirmed": false,
+     "days": 1,
+     "confirm_note": null
     },
     {
      "ticker": "ONDS",
@@ -331,7 +353,10 @@ window.__BOLLINGER_TA__ = {
       "RSI recovering from <35"
      ],
      "quality": false,
-     "bounce_risk": true
+     "bounce_risk": true,
+     "confirmed": false,
+     "days": 1,
+     "confirm_note": null
     }
    ],
    "buy_areas": [
@@ -377,6 +402,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -0.0,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 47 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 price 56% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -481,11 +508,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -604,8 +633,10 @@ window.__BOLLINGER_TA__ = {
      "rs20": -19.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly no weekly trend, daily RSI 41 weak",
-     "fundamentals_note": "confirm \u2014 insiders net sold $107M (3mo); 13F net selling $1.07B; price 146% above fair value",
+     "fundamentals_note": "confirm \u2014 insiders net sold $107M (3mo); 13F net selling $1.07B; price 157% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -719,11 +750,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -848,8 +881,10 @@ window.__BOLLINGER_TA__ = {
      "rs20": 9.6,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly uptrend intact, daily RSI 49 mid-range",
-     "fundamentals_note": "lean positive \u2014 13F net buying $691M; price 24% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "lean positive \u2014 13F net buying $691M; price 21% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -946,11 +981,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -1053,6 +1090,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": null,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": null,
      "turnaround": null,
      "area": null,
      "sell_zone": null,
@@ -1077,7 +1116,7 @@ window.__BOLLINGER_TA__ = {
       "daily": "Bearish",
       "4h": "Bearish"
      },
-     "rsi_w": 40.358237201951795,
+     "rsi_w": 40.36185707642476,
      "rsi_d": 42.214698258279405,
      "rsi_4h": 44.68910979457709,
      "macd_sign": {
@@ -1094,8 +1133,10 @@ window.__BOLLINGER_TA__ = {
      "rs20": -19.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 42 weak, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 price 375% above fair value; P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm \u2014 price 404% above fair value; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -1112,7 +1153,7 @@ window.__BOLLINGER_TA__ = {
      "kdj": {
       "weekly": {
        "k": 12.1,
-       "d": 16.1,
+       "d": 16.2,
        "j": 4.1
       },
       "daily": {
@@ -1170,7 +1211,7 @@ window.__BOLLINGER_TA__ = {
        "4h": null
       },
       "trigger_proximity_pct": 5.2,
-      "trigger_danger": false,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -1203,7 +1244,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "4h": null
       },
@@ -1316,6 +1358,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -4.1,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 45 weak",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1419,11 +1463,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -1536,6 +1582,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 3.1,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 51 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 insiders net sold $38M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1628,11 +1676,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -1739,6 +1789,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 2.2,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 44 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 13F net buying $352M; P/E cheap vs own history/sector; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -1848,11 +1900,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -1971,6 +2025,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -21.3,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 42 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": {
@@ -1979,7 +2035,10 @@ window.__BOLLINGER_TA__ = {
        "MACD flipped up (4H)"
       ],
       "quality": false,
-      "bounce_risk": false
+      "bounce_risk": false,
+      "confirmed": false,
+      "days": 1,
+      "confirm_note": null
      },
      "area": {
       "buy": false,
@@ -2048,7 +2107,7 @@ window.__BOLLINGER_TA__ = {
        "4h": null
       },
       "trigger_proximity_pct": 3.6,
-      "trigger_danger": false,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -2081,7 +2140,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -2190,6 +2250,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -30.6,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 33 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -2199,7 +2261,10 @@ window.__BOLLINGER_TA__ = {
        "RSI recovering from <35"
       ],
       "quality": false,
-      "bounce_risk": false
+      "bounce_risk": false,
+      "confirmed": false,
+      "days": 1,
+      "confirm_note": null
      },
      "area": {
       "buy": false,
@@ -2302,7 +2367,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -2415,6 +2481,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -4.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 40 weak, daily MACD deteriorating",
      "fundamentals_note": "mixed \u2014 no strong fundamental signals",
      "turnaround": null,
@@ -2513,11 +2581,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -2630,6 +2700,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 12.6,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly no weekly trend, daily RSI 51 mid-range",
      "fundamentals_note": "mixed \u2014 \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -2739,11 +2811,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -2862,6 +2936,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -8.8,
      "earnings_next": "2026-12-02",
      "earnings_in_days": 5,
+     "earn_suffix": " \u00b7 \ud83d\udcc5 earnings Wed Dec 2 (in 5d)",
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 40 weak, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.90B; price 53% below fair value",
      "turnaround": null,
@@ -2960,11 +3036,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "4h": null
       },
@@ -3080,6 +3158,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 22.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": true,
      "rationale": "weekly no weekly trend, daily RSI 62 firm, daily MACD turning up, 4H MACD positive and rising, pressing daily resistance",
      "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -3173,7 +3253,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "4h": null
       },
@@ -3280,6 +3361,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 1.8,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 37 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; 13F net selling $462M",
      "turnaround": null,
@@ -3385,7 +3468,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -3504,6 +3588,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 9.3,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 42 weak",
      "fundamentals_note": "mixed \u2014 insiders net bought $26M (3mo); \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -3609,7 +3695,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -3728,6 +3815,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 6.0,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 50 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 13F net buying $1.04B; insiders net sold $119M (3mo)",
      "turnaround": null,
@@ -3838,11 +3927,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -3850,7 +3941,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "dir": "up",
-        "held": true
+        "held": true,
+        "scored": false
        },
        "4h": null
       },
@@ -3972,6 +4064,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -42.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 35 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \u2702\ufe0f buyback shrinking share count; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); 13F net selling $781M",
      "turnaround": {
@@ -3980,7 +4074,10 @@ window.__BOLLINGER_TA__ = {
        "MACD flipped up (4H)"
       ],
       "quality": false,
-      "bounce_risk": true
+      "bounce_risk": true,
+      "confirmed": false,
+      "days": 1,
+      "confirm_note": null
      },
      "area": {
       "buy": false,
@@ -4061,7 +4158,7 @@ window.__BOLLINGER_TA__ = {
        "4h": null
       },
       "trigger_proximity_pct": 7.1,
-      "trigger_danger": false,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": true,
       "macd_flip": {
@@ -4089,7 +4186,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "4h": null
       },
@@ -4208,6 +4306,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -7.3,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 52 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
      "turnaround": null,
@@ -4290,7 +4390,7 @@ window.__BOLLINGER_TA__ = {
        "4h": null
       },
       "trigger_proximity_pct": 2.4,
-      "trigger_danger": false,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -4312,11 +4412,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -4435,8 +4537,10 @@ window.__BOLLINGER_TA__ = {
      "rs20": 3.5,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 45 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 13F net buying $154M; price 34% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "conflict \u2014 13F net buying $154M; price 32% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -4539,11 +4643,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -4662,6 +4768,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -10.0,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 32 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 13F net buying $141M",
      "turnaround": null,
@@ -4766,11 +4874,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -4889,6 +4999,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -24.2,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 38 weak",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $958M; price 38% below fair value; insiders net sold $964M (3mo)",
      "turnaround": null,
@@ -4998,11 +5110,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -5121,6 +5235,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 10.3,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 55 firm, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "lean positive \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -5232,7 +5348,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -5357,6 +5474,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -35.1,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 36 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -5365,7 +5484,10 @@ window.__BOLLINGER_TA__ = {
        "RSI recovering from <35"
       ],
       "quality": false,
-      "bounce_risk": true
+      "bounce_risk": true,
+      "confirmed": false,
+      "days": 1,
+      "confirm_note": null
      },
      "area": {
       "buy": false,
@@ -5467,11 +5589,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -5586,6 +5710,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -17.9,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 41 weak",
      "fundamentals_note": "confirm \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; 13F net selling $271M",
      "turnaround": null,
@@ -5690,11 +5816,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -5815,6 +5943,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -2.9,
      "earnings_next": "2026-12-03",
      "earnings_in_days": 6,
+     "earn_suffix": " \u00b7 \ud83d\udcc5 earnings Thu Dec 3 (in 6d)",
+     "regime_conflict": false,
      "rationale": "weekly no weekly trend, daily RSI 49 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; insiders net sold $39M (3mo)",
      "turnaround": null,
@@ -5924,11 +6054,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -6050,6 +6182,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -7.0,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": true,
      "rationale": "weekly uptrend intact, daily RSI 52 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 insiders net sold $104M (3mo); \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -6148,11 +6282,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_top",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "4h": null
       },
@@ -6160,7 +6296,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "dir": "up",
-        "held": true
+        "held": true,
+        "scored": false
        },
        "4h": null
       },
@@ -6268,6 +6405,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -22.3,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 38 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 insiders net sold $26M (3mo); 13F net selling $231M; \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -6350,7 +6489,7 @@ window.__BOLLINGER_TA__ = {
        "4h": null
       },
       "trigger_proximity_pct": 3.4,
-      "trigger_danger": false,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -6378,7 +6517,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -6497,15 +6637,20 @@ window.__BOLLINGER_TA__ = {
      "rs20": -25.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 38 weak, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 86% below fair value; P/E cheap vs own history/sector; \ud83d\udca7 diluting shareholders",
+     "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 85% below fair value; P/E cheap vs own history/sector; \ud83d\udca7 diluting shareholders",
      "turnaround": {
       "signs": [
        "KDJ washed out, K crossed up (4H)",
        "RSI recovering from <35"
       ],
       "quality": true,
-      "bounce_risk": false
+      "bounce_risk": false,
+      "confirmed": false,
+      "days": 1,
+      "confirm_note": null
      },
      "area": {
       "buy": true,
@@ -6615,11 +6760,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -6740,6 +6887,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -18.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 38 weak",
      "fundamentals_note": "confirm \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -6849,11 +6998,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -6972,6 +7123,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": 6.7,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 46 mid-range",
      "fundamentals_note": "mixed \u2014 insiders net bought $11M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -7048,7 +7201,7 @@ window.__BOLLINGER_TA__ = {
        "4h": null
       },
       "trigger_proximity_pct": 1.9,
-      "trigger_danger": true,
+      "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -7070,11 +7223,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -7187,6 +7342,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -7.1,
      "earnings_next": "2026-12-03",
      "earnings_in_days": 6,
+     "earn_suffix": " \u00b7 \ud83d\udcc5 earnings Thu Dec 3 (in 6d)",
+     "regime_conflict": true,
      "rationale": "weekly uptrend intact, daily RSI 35 weak, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $238M",
      "turnaround": null,
@@ -7297,11 +7454,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": true
+        "fresh_break": true,
+        "scored": false
        },
        "4h": null
       },
@@ -7429,6 +7588,8 @@ window.__BOLLINGER_TA__ = {
      "rs20": -12.9,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": false,
      "rationale": "weekly downtrend, daily RSI 44 weak",
      "fundamentals_note": "confirm \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; insiders net sold $56M (3mo)",
      "turnaround": null,
@@ -7534,7 +7695,8 @@ window.__BOLLINGER_TA__ = {
        "weekly": null,
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
@@ -7656,8 +7818,10 @@ window.__BOLLINGER_TA__ = {
      "rs20": 14.2,
      "earnings_next": null,
      "earnings_in_days": null,
+     "earn_suffix": null,
+     "regime_conflict": true,
      "rationale": "weekly uptrend intact, daily RSI 63 firm, daily MACD turning up, 4H MACD positive and rising, pressing daily resistance",
-     "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -7772,11 +7936,13 @@ window.__BOLLINGER_TA__ = {
       "chart_pattern": {
        "weekly": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "daily": {
         "kind": "double_bottom",
-        "fresh_break": false
+        "fresh_break": false,
+        "scored": false
        },
        "4h": null
       },
