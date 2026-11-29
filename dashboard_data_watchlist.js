@@ -2853,7 +2853,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "oversold": false,
    "vol_ratio": 0.48,
    "market_cap": 163126837248,
-   "pe": 18.1,
+   "pe": 18.0,
    "forward_pe": 12.4,
    "ps": 3.71,
    "fcf_yield": 10.9,
@@ -3066,7 +3066,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "ttm_high": 269.11,
    "ttm_high_date": "2025-12-01",
    "vs_ttm_high": -26,
-   "pe_ttm_high": 24.6,
+   "pe_ttm_high": 24.4,
    "put_call": 0.92,
    "put_call_expiry": "2026-12-24..2027-01-15",
    "spark": [
@@ -3096,7 +3096,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 18.1 is below its usual 131.8 over the last 10 years, and forward P/E is only 12.4.",
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 18 is below its usual 131.8 over the last 10 years, and forward P/E is only 12.4.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -3104,7 +3104,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": -86.3,
-   "pe_vs_sector_pct": -35.4,
+   "pe_vs_sector_pct": -35.7,
    "pe_highlight": "green",
    "score": 5,
    "score_v": 1,
@@ -3113,7 +3113,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 2,
    "score_tier": "Mixed",
-   "score_tip": "CRM scores 5/10 \u2014 Mixed.\nValue (1/2): P/E 18.1 is below its usual 131.8 over the last 10 years.\nHealth (1/2): growing fast with strong cash margins (score 51; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 46).\nBacking (1/2): insider buying and selling roughly balanced ($0.2M net); big funds added $1.90B last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.69 from 53 analysts); their average target is $282.37, 42% above the price; options trading leaned bullish (put/call 0.92).\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 18.1 is below its usual 131.8 over the last 10 years, and forward P/E is only 12.4.",
+   "score_tip": "CRM scores 5/10 \u2014 Mixed.\nValue (1/2): P/E 18.0 is below its usual 131.8 over the last 10 years.\nHealth (1/2): growing fast with strong cash margins (score 51; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 46).\nBacking (1/2): insider buying and selling roughly balanced ($0.2M net); big funds added $1.90B last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.69 from 53 analysts); their average target is $282.37, 42% above the price; options trading leaned bullish (put/call 0.92).\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 18 is below its usual 131.8 over the last 10 years, and forward P/E is only 12.4.",
    "news": [
     {
      "title": "Is Erste Group Wrong to Give Up on Salesforce? Wall Street Still Sees $282",
@@ -4364,7 +4364,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "earn_surprise": [
     -29.3,
     -14.4,
-    56.8
+    7.2
    ],
    "int_coverage": 74.8,
    "shares_3y": -4.7,
@@ -4836,7 +4836,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "oversold": false,
    "vol_ratio": 0.49,
    "market_cap": 7569305600,
-   "pe": 33.9,
+   "pe": 32.5,
    "forward_pe": 18.1,
    "ps": 2.39,
    "fcf_yield": 4.2,
@@ -4886,7 +4886,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "pe15y_years": 6,
    "pe10y": 126.9,
    "pe10y_years": 6,
-   "pe15y_vs": -73,
+   "pe15y_vs": -74,
    "fv_growth": 94.9,
    "fv_window": 5,
    "fair_pe": 25.0,
@@ -5008,7 +5008,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "ttm_high": 59.31,
    "ttm_high_date": "2026-02-01",
    "vs_ttm_high": -49,
-   "pe_ttm_high": 66.6,
+   "pe_ttm_high": 63.8,
    "put_call": 0.31,
    "put_call_expiry": "2026-12-24..2027-01-15",
    "spark": [
@@ -5046,8 +5046,8 @@ window.__BOLLINGER_WATCHLIST__ = {
    "diluting": true,
    "buyback": false,
    "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.",
-   "pe_vs_own_pct": -73.3,
-   "pe_vs_sector_pct": 50.7,
+   "pe_vs_own_pct": -74.4,
+   "pe_vs_sector_pct": 44.4,
    "pe_highlight": null,
    "score": 4,
    "score_v": 1,
@@ -5056,8 +5056,292 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 2,
    "score_tier": "Mixed",
-   "score_tip": "CELH scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 33.9 is below its usual 126.9 over the last 6 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 48).\nBacking (0/2): insider buying and selling roughly balanced ($1.8M net); no big-fund moves last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.72 from 22 analysts); their average target is $41.59, 38% above the price; options trading leaned bullish (put/call 0.31).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.",
+   "score_tip": "CELH scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 32.5 is below its usual 126.9 over the last 6 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 48).\nBacking (0/2): insider buying and selling roughly balanced ($1.8M net); no big-fund moves last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.72 from 22 analysts); their average target is $41.59, 38% above the price; options trading leaned bullish (put/call 0.31).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.",
    "news": []
+  },
+  {
+   "ticker": "ASML",
+   "status": "watch",
+   "close": 1325.82,
+   "week_of": "2026-11-23",
+   "partial_week_dropped": false,
+   "mid": 1647.73,
+   "lower": 1322.26,
+   "dist_to_lower_pct": 0.3,
+   "weeks_touching": 0,
+   "rsi": 38.3,
+   "rsi_prev": 35.0,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.89,
+   "market_cap": 510994513920,
+   "pe": 32.6,
+   "forward_pe": 20.9,
+   "ps": 12.95,
+   "fcf_yield": 2.0,
+   "revenue_growth": 55.2,
+   "rule40": 96.2,
+   "rule40_fcf": 81.5,
+   "ebitda_margin": 41.0,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.09,
+   "cash": 12735099904,
+   "debt": 1963000064,
+   "net_cash": 10772099840,
+   "sector": "Technology",
+   "name": "ASML Holding N.V.",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.37,
+   "analyst_count": 16,
+   "analyst_target": 2128.93,
+   "beta": 1.33,
+   "logo": "https://assets.parqet.com/logos/symbol/ASML",
+   "short_pct": 0.4,
+   "days_to_cover": 1.0,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_net_dollars_3m": 0,
+   "fcf_ttm": 20999400000,
+   "fcf_qoq": 112.3,
+   "fcf_yoy": 4557.5,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "TRIM",
+     "shares": -302249,
+     "dollars": -564392598,
+     "pct": -54.5,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Coatue",
+     "action": "TRIM",
+     "shares": -155537,
+     "dollars": -290435805,
+     "pct": -52.7,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Lone Pine",
+     "action": "TRIM",
+     "shares": -142263,
+     "dollars": -265649131,
+     "pct": -25.0,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Third Point",
+     "action": "EXIT",
+     "shares": -30000,
+     "dollars": -56019302,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Tepper",
+     "action": "ADD",
+     "shares": 15000,
+     "dollars": 28009651,
+     "pct": 30.0,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": -1148487185,
+   "pe15y": 38.1,
+   "pe15y_years": 15,
+   "pe10y": 38.4,
+   "pe10y_years": 10,
+   "pe15y_vs": -14,
+   "fv_growth": 24.3,
+   "fv_window": 10,
+   "fair_pe": 24.3,
+   "fair_value": 1005.55,
+   "fv_pct": 31.9,
+   "fv_eps": 41.38,
+   "fv_eps_src": "est",
+   "sankey": {
+    "ccy": "USD",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 15.409
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 17.258
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 4.699
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.258
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 11.301
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 11.301
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.013
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 9.393
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 32.667,
+      "yoy": 15.6
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 15.409,
+      "yoy": 11.9
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 17.258,
+      "yoy": 19.1
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 4.699,
+      "yoy": 9.2
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 1.258,
+      "yoy": 7.9
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 11.301,
+      "yoy": 25.3
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 11.406,
+      "yoy": 26.1
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 2.013,
+      "yoy": 19.8
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 9.393,
+      "yoy": 27.6
+     }
+    ]
+   },
+   "sma4h": "down",
+   "ttm_high": 1999.96,
+   "ttm_high_date": "2026-06-01",
+   "vs_ttm_high": -34,
+   "pe_ttm_high": 49.2,
+   "put_call": 0.68,
+   "put_call_expiry": "2026-12-24..2027-01-15",
+   "spark": [
+    1696.06,
+    1677.71,
+    1741.64,
+    1864.85,
+    1777.99,
+    1639.36,
+    1569.73,
+    1565.9,
+    1424.75,
+    1495.16,
+    1266.22,
+    1325.82
+   ],
+   "earn_surprise": [
+    9.9,
+    9.1,
+    8.0
+   ],
+   "int_coverage": 97.4,
+   "shares_3y": -2.3,
+   "margin_trend": 10.1,
+   "day_change_pct": -2.47,
+   "trap_count": 1,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": -14.4,
+   "pe_vs_sector_pct": 16.4,
+   "pe_highlight": null,
+   "score": 5,
+   "score_v": 1,
+   "score_h": 2,
+   "score_t": 0,
+   "score_b": 0,
+   "score_s": 2,
+   "score_tier": "Mixed",
+   "score_tip": "ASML scores 5/10 \u2014 Mixed.\nValue (1/2): P/E 32.6 is below its usual 38.1 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 82; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); big funds sold $1.15B last quarter.\nSentiment (2/2): analysts rate it a Strong Buy on average (1.37 from 16 analysts); their average target is $2,128.93, 61% above the price; options trading leaned bullish (put/call 0.68).",
+   "news": [
+    {
+     "title": "ASML Can\u2019t Build Enough Machines for 2028. Is a 20% China Risk a Reason to Sell, or Buy More?",
+     "summary": "Key TakeawaysDutch lawmakers urged their government to resist the MATCH Act, which Congress may attach to its annual defense bill before\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-11-26T09:54:20+00:00",
+     "url": "https://www.tikr.com/blog/asml-cant-build-enough-machines-for-2028-is-a-20-china-risk-a-reason-to-sell-or-buy-more?ref=yahoofinance&tlnk=yf-261126-c9rcg432"
+    }
+   ]
   },
   {
    "ticker": "UBER",
@@ -5559,9 +5843,9 @@ window.__BOLLINGER_WATCHLIST__ = {
     312.34
    ],
    "earn_surprise": [
+    2.5,
     1.7,
-    1.3,
-    4.4
+    1.3
    ],
    "int_coverage": 8.1,
    "shares_3y": 14.7,
@@ -5851,6 +6135,251 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_s": 2,
    "score_tier": "Mixed",
    "score_tip": "VEEV scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 44.6 is below its usual 74.2 over the last 13 years.\nHealth (2/2): growing fast with strong cash margins (score 54; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 55).\nBacking (1/2): insider buying and selling roughly balanced ($1.8M net); big funds added $237.5M last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.97 from 28 analysts); their average target is $325.51, 20% above the price; options trading leaned bullish (put/call 0.27).\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $237.5M last quarter.",
+   "news": []
+  },
+  {
+   "ticker": "MRVL",
+   "status": "watch",
+   "close": 140.54,
+   "latest": 140.54,
+   "week_of": "2026-11-23",
+   "mid": 209.59,
+   "lower": 122.52,
+   "upper": 296.66,
+   "dist_to_lower_pct": 14.7,
+   "weeks_touching": 0,
+   "rsi": 39.6,
+   "rsi_prev": 35.3,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 1.08,
+   "market_cap": 126453088256,
+   "pe": 46.2,
+   "forward_pe": 19.0,
+   "ps": 13.38,
+   "fcf_yield": 1.9,
+   "revenue_growth": 36.5,
+   "rule40": 66.7,
+   "rule40_fcf": 62.0,
+   "ebitda_margin": 30.2,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.29,
+   "cash": 3932800000,
+   "debt": 5286099968,
+   "net_cash": -1353299968,
+   "sector": "Technology",
+   "name": "Marvell Technology, Inc.",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.4,
+   "analyst_count": 39,
+   "analyst_target": 292.58,
+   "beta": 2.33,
+   "logo": "https://assets.parqet.com/logos/symbol/MRVL",
+   "short_pct": 4.4,
+   "days_to_cover": 1.3,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 109750,
+   "insider_buy_trans_6m": 17,
+   "insider_sell_shares_6m": 90994,
+   "insider_sell_trans_6m": 12,
+   "insider_net_shares_6m": 18756,
+   "insider_pct_buy_6m": 2.4,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 6676875,
+   "insider_net_dollars_3m": -6676875,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 4,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 1722800000,
+   "fcf_qoq": 3.7,
+   "fcf_yoy": 14.8,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "ADD",
+     "shares": 562553,
+     "dollars": 153177561,
+     "pct": 4167.1,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 153177561,
+   "pe15y": 18.0,
+   "pe15y_years": 2,
+   "pe10y": 18.0,
+   "pe10y_years": 2,
+   "pe15y_vs": 157,
+   "sankey": {
+    "ccy": "USD",
+    "fy_end": "2026-01-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 4.014
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 4.181
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 2.075
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.767
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.339
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.339
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 1.708
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.376
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 2.671
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 8.195
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 4.014
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 4.181
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 2.075
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 0.767
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 1.339
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "value": 1.708
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 3.047
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.376
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 2.671
+     }
+    ]
+   },
+   "sma4h": "down",
+   "ttm_high": 329.88,
+   "ttm_high_date": "2026-06-01",
+   "vs_ttm_high": -57,
+   "pe_ttm_high": 108.4,
+   "put_call": 1.28,
+   "put_call_expiry": "2026-12-24..2027-01-15",
+   "spark": [
+    236.05,
+    244.2,
+    261.88,
+    272.23,
+    275.28,
+    227.83,
+    228.51,
+    196.4,
+    141.2,
+    156.76,
+    122.28,
+    140.54
+   ],
+   "earn_surprise": [
+    1.0,
+    0.6,
+    1.1
+   ],
+   "int_coverage": 16.0,
+   "shares_3y": 2.1,
+   "margin_trend": -2.8,
+   "day_change_pct": 7.34,
+   "trap_count": 0,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": 65.0,
+   "pe_highlight": "red",
+   "score": 3,
+   "score_v": 0,
+   "score_h": 1,
+   "score_t": 0,
+   "score_b": 1,
+   "score_s": 1,
+   "score_tier": "Weak",
+   "score_tip": "MRVL scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 62; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 40).\nBacking (1/2): insider buying and selling roughly balanced ($6.7M net); big funds added $153.2M last quarter.\nSentiment (1/2): analysts rate it a Strong Buy on average (1.40 from 39 analysts); their average target is $292.58, 108% above the price; options trading leaned bearish (put/call 1.28).",
    "news": []
   },
   {
@@ -6366,6 +6895,298 @@ window.__BOLLINGER_WATCHLIST__ = {
      "url": "https://finance.yahoo.com/markets/stocks/articles/baron-fund-reestablishes-position-servicenow-164101736.html"
     }
    ]
+  },
+  {
+   "ticker": "SHOP",
+   "status": "watch",
+   "close": 141.78,
+   "latest": 141.78,
+   "week_of": "2026-11-23",
+   "mid": 144.33,
+   "lower": 110.41,
+   "upper": 178.25,
+   "dist_to_lower_pct": 28.4,
+   "weeks_touching": 0,
+   "rsi": 50.4,
+   "rsi_prev": 42.7,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.75,
+   "market_cap": 182403088384,
+   "pe": 82.0,
+   "forward_pe": 57.6,
+   "ps": 12.88,
+   "fcf_yield": 0.9,
+   "revenue_growth": 31.6,
+   "rule40": 49.9,
+   "rule40_fcf": 43.2,
+   "ebitda_margin": 18.3,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.01,
+   "cash": 4727000064,
+   "debt": 188000000,
+   "net_cash": 4539000064,
+   "sector": "Technology",
+   "name": "Shopify Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.67,
+   "analyst_count": 49,
+   "analyst_target": 177.18,
+   "beta": 2.66,
+   "logo": "https://assets.parqet.com/logos/symbol/SHOP",
+   "short_pct": 1.5,
+   "days_to_cover": 2.0,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 2562000000,
+   "fcf_qoq": 8.9,
+   "fcf_yoy": 41.4,
+   "f13_moves": [
+    {
+     "mgr": "Coatue",
+     "action": "NEW",
+     "shares": 7796372,
+     "dollars": 1180292752,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Viking",
+     "action": "NEW",
+     "shares": 892355,
+     "dollars": 135093623,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "D1",
+     "action": "TRIM",
+     "shares": -615036,
+     "dollars": -93110300,
+     "pct": -74.0,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Cohen",
+     "action": "NEW",
+     "shares": 247000,
+     "dollars": 37393330,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Soros",
+     "action": "NEW",
+     "shares": 222745,
+     "dollars": 33721365,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 1293390770,
+   "pe15y": 171.2,
+   "pe15y_years": 5,
+   "pe10y": 171.2,
+   "pe10y_years": 5,
+   "pe15y_vs": -52,
+   "fv_growth": -11.5,
+   "fv_window": 5,
+   "fair_pe": 8.5,
+   "fair_value": 16.2,
+   "fv_pct": 775.3,
+   "fv_eps": 1.91,
+   "fv_eps_src": "est",
+   "sankey": {
+    "ccy": "USD",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 6.001
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 5.555
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.536
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.134
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.885
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.509
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.376
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.278
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.231
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 11.556,
+      "yoy": 30.1
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 6.001,
+      "yoy": 36.1
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 5.555,
+      "yoy": 24.2
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 1.536,
+      "yoy": 12.4
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 2.134,
+      "yoy": 18.4
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 1.885,
+      "yoy": 44.8
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.376
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 1.509,
+      "yoy": -32.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.278,
+      "yoy": 33.0
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 1.231,
+      "yoy": -39.0
+     }
+    ]
+   },
+   "sma4h": "down",
+   "ttm_high": 180.88,
+   "ttm_high_date": "2026-10-01",
+   "vs_ttm_high": -22,
+   "pe_ttm_high": 104.6,
+   "put_call": 1.59,
+   "put_call_expiry": "2026-12-24..2027-01-15",
+   "spark": [
+    128.79,
+    128.5,
+    142.25,
+    151.39,
+    170.85,
+    169.52,
+    168.68,
+    157.49,
+    148.91,
+    147.09,
+    123.72,
+    141.78
+   ],
+   "earn_surprise": [
+    6.6,
+    5.0,
+    8.6
+   ],
+   "shares_3y": 3.0,
+   "margin_trend": 1.0,
+   "day_change_pct": 6.28,
+   "trap_count": 0,
+   "opp_count": 4,
+   "trap_flag": false,
+   "opp_flag": true,
+   "trap_tip": null,
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.",
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": -52.1,
+   "pe_vs_sector_pct": 192.9,
+   "pe_highlight": null,
+   "score": 5,
+   "score_v": 1,
+   "score_h": 2,
+   "score_t": 0,
+   "score_b": 1,
+   "score_s": 1,
+   "score_tier": "Mixed",
+   "score_tip": "SHOP scores 5/10 \u2014 Mixed.\nValue (1/2): P/E 82.0 is below its usual 171.2 over the last 5 years.\nHealth (2/2): growing fast with strong cash margins (score 43; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 50).\nBacking (1/2): no insider trades in the last 3 months; big funds added $1.29B last quarter.\nSentiment (1/2): analysts rate it a Buy on average (1.67 from 49 analysts); their average target is $177.18, 25% above the price; options trading leaned bearish (put/call 1.59).\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.",
+   "news": []
   },
   {
    "ticker": "AMD",
@@ -7084,6 +7905,145 @@ window.__BOLLINGER_WATCHLIST__ = {
    ]
   },
   {
+   "ticker": "ZETA",
+   "status": "watch",
+   "close": 33.41,
+   "latest": 33.41,
+   "week_of": "2026-11-23",
+   "mid": 29.61,
+   "lower": 20.85,
+   "upper": 38.37,
+   "dist_to_lower_pct": 60.2,
+   "weeks_touching": 0,
+   "rsi": 58.9,
+   "rsi_prev": 53.2,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.53,
+   "market_cap": 8534884352,
+   "pe": 196.5,
+   "forward_pe": 24.8,
+   "ps": 4.94,
+   "fcf_yield": 3.3,
+   "revenue_growth": 46.1,
+   "rule40": 55.1,
+   "rule40_fcf": 62.2,
+   "ebitda_margin": 9.0,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.27,
+   "cash": 340084992,
+   "debt": 264551008,
+   "net_cash": 75533984,
+   "sector": "Technology",
+   "name": "Zeta Global Holdings Corp.",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.4,
+   "analyst_count": 14,
+   "analyst_target": 40.14,
+   "beta": 1.25,
+   "logo": "https://assets.parqet.com/logos/symbol/ZETA",
+   "short_pct": 7.2,
+   "days_to_cover": 2.8,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 153421,
+   "insider_buy_trans_6m": 11,
+   "insider_sell_shares_6m": 7500,
+   "insider_sell_trans_6m": 1,
+   "insider_net_shares_6m": 145921,
+   "insider_pct_buy_6m": 3.4,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 235936000,
+   "fcf_qoq": 16.8,
+   "fcf_yoy": 71.8,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "TRIM",
+     "shares": -458688,
+     "dollars": -14966990,
+     "pct": -73.6,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Soros",
+     "action": "TRIM",
+     "shares": -35993,
+     "dollars": -1174452,
+     "pct": -77.1,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": -16141442,
+   "pe15y": null,
+   "pe15y_years": 0,
+   "pe10y": null,
+   "pe10y_years": 0,
+   "sma4h": "down",
+   "ttm_high": 38.8,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -14,
+   "pe_ttm_high": 228.2,
+   "put_call": 0.78,
+   "put_call_expiry": "2026-12-24..2027-01-15",
+   "spark": [
+    30.18,
+    30.23,
+    29.45,
+    32.63,
+    33.09,
+    31.81,
+    33.98,
+    31.17,
+    31.03,
+    36.65,
+    29.51,
+    33.41
+   ],
+   "earn_surprise": [
+    39.2,
+    39.8,
+    39.2
+   ],
+   "int_coverage": -88.2,
+   "shares_3y": 76.1,
+   "margin_trend": 4.8,
+   "day_change_pct": 4.5,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": true,
+   "buyback": false,
+   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 76.1% over 3 years, so each share owns a smaller slice of the company.",
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": 601.8,
+   "pe_highlight": "red",
+   "score": 4,
+   "score_v": 0,
+   "score_h": 2,
+   "score_t": 0,
+   "score_b": 0,
+   "score_s": 2,
+   "score_tier": "Mixed",
+   "score_tip": "ZETA scores 4/10 \u2014 Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 62; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 59).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($16.1M net).\nSentiment (2/2): analysts rate it a Strong Buy on average (1.40 from 14 analysts); their average target is $40.14, 20% above the price; options trading leaned bullish (put/call 0.78).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 76.1% over 3 years, so each share owns a smaller slice of the company.",
+   "news": []
+  },
+  {
    "ticker": "ARM",
    "status": "watch",
    "close": 171.57,
@@ -7339,6 +8299,180 @@ window.__BOLLINGER_WATCHLIST__ = {
      "url": "https://www.tikr.com/blog/softbanks-worst-sell-off-since-08-is-bad-news-for-arm-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261127-3ggwv4gr"
     }
    ]
+  },
+  {
+   "ticker": "SPCX",
+   "status": "watch",
+   "close": 133.59,
+   "latest": 133.59,
+   "week_of": "2026-11-23",
+   "mid": 139.2,
+   "lower": 111.82,
+   "upper": 166.59,
+   "dist_to_lower_pct": 19.5,
+   "weeks_touching": 0,
+   "rsi": 64.7,
+   "rsi_prev": 63.3,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.94,
+   "market_cap": 1814294298624,
+   "pe": 580.8,
+   "forward_pe": 48.7,
+   "ps": 56.62,
+   "revenue_growth": 161.4,
+   "rule40": 198.0,
+   "ebitda_margin": 36.6,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.22,
+   "cash": 89855000576,
+   "debt": 39217999872,
+   "net_cash": 50637000704,
+   "sector": "Industrials",
+   "name": "Space Exploration Technologies Corp.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.68,
+   "analyst_count": 38,
+   "analyst_target": 256.25,
+   "logo": "https://assets.parqet.com/logos/symbol/SPCX",
+   "short_pct": 2.0,
+   "days_to_cover": 1.4,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 827850330,
+   "insider_buy_trans_6m": 4,
+   "insider_sell_shares_6m": 353560,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 827496770,
+   "insider_pct_buy_6m": 93.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 52546493,
+   "insider_net_dollars_3m": -52546493,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
+   "insider_dollars_partial": false,
+   "fcf_ttm": -40157000000,
+   "fcf_qoq": -20.3,
+   "fcf_yoy": -213.0,
+   "f13_moves": [
+    {
+     "mgr": "D1",
+     "action": "TRIM",
+     "shares": -9292170,
+     "dollars": -1477083406,
+     "pct": -7.4,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Tepper",
+     "action": "ADD",
+     "shares": 3658329,
+     "dollars": 581528002,
+     "pct": 1625.9,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Viking",
+     "action": "EXIT",
+     "shares": -1200000,
+     "dollars": -190752008,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Coatue",
+     "action": "ADD",
+     "shares": 894566,
+     "dollars": 142200217,
+     "pct": 4.8,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Third Point",
+     "action": "ADD",
+     "shares": 800000,
+     "dollars": 127168005,
+     "pct": 443.4,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Cohen",
+     "action": "NEW",
+     "shares": 365000,
+     "dollars": 58020402,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Druckenmiller",
+     "action": "NEW",
+     "shares": 202125,
+     "dollars": 32129791,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": -726788997,
+   "pe15y": null,
+   "pe15y_years": 0,
+   "pe10y": null,
+   "pe10y_years": 0,
+   "sma4h": "down",
+   "ttm_high": 225.64,
+   "ttm_high_date": "2026-06-01",
+   "vs_ttm_high": -41,
+   "pe_ttm_high": 981.0,
+   "put_call": 0.48,
+   "put_call_expiry": "2026-12-24..2027-01-15",
+   "spark": [
+    151.21,
+    152.71,
+    148.68,
+    158.96,
+    162.57,
+    146.03,
+    147.49,
+    134.72,
+    134.27,
+    139.11,
+    127.79,
+    133.59
+   ],
+   "earn_surprise": [
+    112.5,
+    68.9
+   ],
+   "int_coverage": -1.2,
+   "margin_trend": 24.2,
+   "day_change_pct": 4.83,
+   "trap_count": 3,
+   "opp_count": 1,
+   "trap_flag": true,
+   "opp_flag": false,
+   "trap_tip": "Potential trap \u2014 3 warning signs: burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -1.2\u00d7); insiders sold $52.5M of shares in the last 3 months and big funds sold $726.8M last quarter.",
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": 2043.2,
+   "pe_highlight": "red",
+   "score": 3,
+   "score_v": 0,
+   "score_h": 1,
+   "score_t": 0,
+   "score_b": 0,
+   "score_s": 2,
+   "score_tier": "Weak",
+   "score_tip": "SPCX scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 198; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 65).\nBacking (0/2): insiders sold $52.5M of shares in the last 3 months; big funds sold $726.8M last quarter.\nSentiment (2/2): analysts rate it a Buy on average (1.68 from 38 analysts); their average target is $256.25, 92% above the price; options trading leaned bullish (put/call 0.48).\n\ud83e\udea4 Potential trap \u2014 3 warning signs: burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -1.2\u00d7); insiders sold $52.5M of shares in the last 3 months and big funds sold $726.8M last quarter.",
+   "news": []
   },
   {
    "ticker": "BMNR",
@@ -7698,7 +8832,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "ttm_high": 9.24,
    "ttm_high_date": "2026-05-01",
    "vs_ttm_high": -31,
-   "put_call": 0.25,
+   "put_call": 0.24,
    "put_call_expiry": "2027-01-15",
    "spark": [
     7.64,
@@ -7745,7 +8879,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "NEXT scores 2/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (0/2): not generating cash and carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 47).\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.20 from 5 analysts); their average target is $8.80, 39% above the price; options trading leaned bullish (put/call 0.25).\n\ud83e\udea4 Potential trap \u2014 3 warning signs: missed earnings last quarter (-275.5% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -3.8\u00d7).\n\ud83d\udcb8 Burning cash \u2014 losing money at the operating level, so earnings don't cover interest at all, and at the current burn rate ($5.37B a year) the $129.9M cash pile lasts about 1 month.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 101.5% over 3 years, so each share owns a smaller slice of the company.",
+   "score_tip": "NEXT scores 2/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (0/2): not generating cash and carries more debt than cash.\nTiming (1/2): short-term trend has flattened; not oversold yet (RSI 47).\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (1/2): analysts rate it a Buy on average (2.20 from 5 analysts); their average target is $8.80, 39% above the price; options trading leaned bullish (put/call 0.24).\n\ud83e\udea4 Potential trap \u2014 3 warning signs: missed earnings last quarter (-275.5% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -3.8\u00d7).\n\ud83d\udcb8 Burning cash \u2014 losing money at the operating level, so earnings don't cover interest at all, and at the current burn rate ($5.37B a year) the $129.9M cash pile lasts about 1 month.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 101.5% over 3 years, so each share owns a smaller slice of the company.",
    "news": []
   },
   {
