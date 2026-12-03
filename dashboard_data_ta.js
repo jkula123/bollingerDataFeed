@@ -17,14 +17,14 @@ window.__BOLLINGER_TA__ = {
     "curve": "flattening",
     "dollar": "Up",
     "vix": "Up",
-    "vix_level": 21.2,
+    "vix_level": 21.6,
     "vix_band": "elevated",
     "credit": "Soft",
     "oil": "Down",
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: 10Y Mixed 5.08% \u00b7 3M Rising 4.22% \u00b7 curve +86bp, flattening -7bp/20d \u00b7 DXY Up \u00b7 VIX Up 21.2 elevated \u00b7 credit Soft \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: 10Y Mixed 5.08% \u00b7 3M Rising 4.22% \u00b7 curve +86bp, flattening -7bp/20d \u00b7 DXY Up \u00b7 VIX Up 21.6 elevated \u00b7 credit Soft \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
    },
    "warnings": [
     {
@@ -417,7 +417,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 42.660489781585184,
      "rsi_d": 38.92747748932793,
-     "rsi_4h": 40.0677846938753,
+     "rsi_4h": 40.06841680371541,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -651,6 +651,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.7654110667010984,
      "atr_pct": 3.6496053742223857,
      "atr_pct_rank": 35.45816733067729,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -666,7 +669,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 48.14918842327171,
      "rsi_d": 46.002893062969115,
-     "rsi_4h": 48.893932280337744,
+     "rsi_4h": 48.893191636841934,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -900,6 +903,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.492415843126914,
      "atr_pct": 8.932061382952273,
      "atr_pct_rank": 97.21115537848605,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -915,7 +921,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 54.31513766411092,
      "rsi_d": 53.74753777089319,
-     "rsi_4h": 55.49706710454135,
+     "rsi_4h": 55.498115023044626,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1153,6 +1159,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 1.1493198853915503,
      "atr_pct": 3.8270164605789074,
      "atr_pct_rank": 97.21115537848605,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -1193,6 +1202,9 @@ window.__BOLLINGER_TA__ = {
      "atr_pct": null,
      "atr_pct_rank": null,
      "fundamentals_note": "no usable history on Yahoo yet (too few bars)",
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -1208,7 +1220,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 40.79737313279165,
      "rsi_d": 43.60809970955135,
-     "rsi_4h": 48.00117313018603,
+     "rsi_4h": 48.00097726332046,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1428,6 +1440,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6697825459216118,
      "atr_pct": 8.91088994609622,
      "atr_pct_rank": 80.47808764940238,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -1443,7 +1458,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 37.811026303967985,
      "rsi_d": 38.09700216127553,
-     "rsi_4h": 41.296609385351275,
+     "rsi_4h": 41.29772686041212,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1680,7 +1695,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6746526760220026,
      "atr_pct": 5.094333219998485,
      "atr_pct_rank": 91.63346613545816,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $1,311 \u00b7 exit above $1,621 \u00b7 target $1,235 \u00b7 RR 0.2\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "AVGO",
@@ -1695,7 +1715,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 48.36476706847527,
      "rsi_d": 53.2555800061575,
-     "rsi_4h": 56.0033496853128,
+     "rsi_4h": 55.84719296770951,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1744,9 +1764,9 @@ window.__BOLLINGER_TA__ = {
        "j": 74.7
       },
       "4h": {
-       "k": 87.8,
+       "k": 87.6,
        "d": 76.4,
-       "j": 110.4
+       "j": 110.1
       }
      },
      "structure": {
@@ -1897,7 +1917,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5379530367988102,
      "atr_pct": 5.496409441797996,
      "atr_pct_rank": 94.02390438247012,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $340 \u00b7 exit above $393 \u00b7 target $278 \u00b7 RR 1.2\u00d7 \u00b7 \ud83d\udcc5 earnings Wed Dec 9 (in 7d)",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "AXP",
@@ -1912,7 +1937,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 49.54844976954298,
      "rsi_d": 54.703489214054315,
-     "rsi_4h": 58.38722310463216,
+     "rsi_4h": 58.39031842332601,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -1977,7 +2002,7 @@ window.__BOLLINGER_TA__ = {
       "4h": {
        "k": 88.4,
        "d": 82.0,
-       "j": 101.3
+       "j": 101.2
       }
      },
      "structure": {
@@ -2127,7 +2152,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.8272075481755911,
      "atr_pct": 2.179186825157467,
      "atr_pct_rank": 37.84860557768924,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $320 \u00b7 exit above $334 \u00b7 target $301 \u00b7 RR 1.4\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "BA",
@@ -2142,7 +2172,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 38.12144959088789,
      "rsi_d": 51.528258336553854,
-     "rsi_4h": 61.21553492110675,
+     "rsi_4h": 61.212438394621984,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -2395,7 +2425,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.7476162715740735,
      "atr_pct": 3.0832657518850706,
      "atr_pct_rank": 58.56573705179283,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $173 \u00b7 exit above $180 \u00b7 target $156 \u00b7 RR 2.3\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "BE",
@@ -2410,7 +2445,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 51.63923226781725,
      "rsi_d": 58.47686895038734,
-     "rsi_4h": 65.55232423804517,
+     "rsi_4h": 65.55106557556682,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -2636,7 +2671,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.8321935998210022,
      "atr_pct": 9.872665654176945,
      "atr_pct_rank": 54.581673306772906,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $226 \u00b7 exit above $328 \u00b7 target $137 \u00b7 RR 0.9\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "BMNR",
@@ -2651,7 +2691,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 35.8415426543844,
      "rsi_d": 35.752846075995336,
-     "rsi_4h": 41.0022360628052,
+     "rsi_4h": 41.003685110171965,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -2891,6 +2931,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.8122189356901983,
      "atr_pct": 9.65963006618588,
      "atr_pct_rank": 84.86055776892431,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -2906,7 +2949,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 48.410379234603475,
      "rsi_d": 51.870471349731986,
-     "rsi_4h": 56.504986024620955,
+     "rsi_4h": 56.50716201872334,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -3143,7 +3186,12 @@ window.__BOLLINGER_TA__ = {
      "macro_notes": [
       "Oil falling (WTI down)"
      ],
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $261 \u00b7 exit above $304 \u00b7 target $231 \u00b7 RR 0.7\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "CELH",
@@ -3158,7 +3206,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 49.64627965059524,
      "rsi_d": 52.028354089884914,
-     "rsi_4h": 49.41624374131983,
+     "rsi_4h": 49.41700002401078,
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -3400,6 +3448,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 2.77928871132077,
      "atr_pct": 5.90591748125773,
      "atr_pct_rank": 78.08764940239044,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -3415,7 +3466,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 44.207646986620574,
      "rsi_d": 36.30118824245509,
-     "rsi_4h": 39.44920008845717,
+     "rsi_4h": 39.44920159501504,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -3642,7 +3693,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 2.0910405468065743,
      "atr_pct": 4.190342869191784,
      "atr_pct_rank": 55.77689243027888,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $192 \u00b7 exit above $203 \u00b7 target $180 \u00b7 RR 1.2\u00d7 \u00b7 \ud83d\udcc5 earnings Wed Dec 2 (in 0d)",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "FOUR",
@@ -3657,7 +3713,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 49.90103529642572,
      "rsi_d": 56.094152551967746,
-     "rsi_4h": 56.19894823839256,
+     "rsi_4h": 56.19894981177119,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -3858,6 +3914,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.4569352441692867,
      "atr_pct": 5.877526114016585,
      "atr_pct_rank": 48.20717131474104,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -3873,7 +3932,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 41.39424017268591,
      "rsi_d": 48.59376498077507,
-     "rsi_4h": 53.39476838484349,
+     "rsi_4h": 53.392736749077336,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4120,6 +4179,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.7960367143357144,
      "atr_pct": 3.9478440634308094,
      "atr_pct_rank": 97.60956175298804,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -4135,7 +4197,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 42.37725748764584,
      "rsi_d": 41.936747862385324,
-     "rsi_4h": 41.39007019359003,
+     "rsi_4h": 41.47461740252678,
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -4202,8 +4264,8 @@ window.__BOLLINGER_TA__ = {
        "j": 39.3
       },
       "4h": {
-       "k": 49.3,
-       "d": 46.9,
+       "k": 49.4,
+       "d": 47.1,
        "j": 54.1
       }
      },
@@ -4385,6 +4447,9 @@ window.__BOLLINGER_TA__ = {
      "macro_notes": [
       "Dollar headwind (DXY up)"
      ],
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -4400,7 +4465,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 51.36855279936937,
      "rsi_d": 54.27275842398108,
-     "rsi_4h": 61.76443743966381,
+     "rsi_4h": 61.76413310651158,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4645,7 +4710,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.7192028012908844,
      "atr_pct": 3.756705088975201,
      "atr_pct_rank": 79.6812749003984,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $646 \u00b7 exit above $714 \u00b7 target $559 \u00b7 RR 1.3\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "MRVL",
@@ -4660,7 +4730,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 42.498373044088474,
      "rsi_d": 45.28308776592329,
-     "rsi_4h": 53.68698770131122,
+     "rsi_4h": 53.686369641075366,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4892,7 +4962,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 1.4895410793259272,
      "atr_pct": 9.731136548854016,
      "atr_pct_rank": 80.47808764940238,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $154 \u00b7 exit above $319 \u00b7 target $118 \u00b7 RR 0.2\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "NBIS",
@@ -4907,7 +4982,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 37.03432337367374,
      "rsi_d": 41.298693327575975,
-     "rsi_4h": 47.87927722645962,
+     "rsi_4h": 47.87094946671787,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -4969,7 +5044,7 @@ window.__BOLLINGER_TA__ = {
        "j": 82.8
       },
       "4h": {
-       "k": 77.9,
+       "k": 78.0,
        "d": 66.2,
        "j": 101.4
       }
@@ -5141,6 +5216,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5968168184021323,
      "atr_pct": 14.598779894829244,
      "atr_pct_rank": 94.82071713147411,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -5156,7 +5234,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 48.75857362806828,
      "rsi_d": 57.22853336620849,
-     "rsi_4h": 63.50697143682051,
+     "rsi_4h": 63.49479968223059,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5393,6 +5471,9 @@ window.__BOLLINGER_TA__ = {
      "macro_notes": [
       "Oil falling (WTI down)"
      ],
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -5408,7 +5489,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 34.84242538986935,
      "rsi_d": 42.6378851699988,
-     "rsi_4h": 47.46966783779653,
+     "rsi_4h": 47.46891683787065,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5644,6 +5725,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.8622770813503191,
      "atr_pct": 3.1772778317489823,
      "atr_pct_rank": 61.75298804780876,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -5659,7 +5743,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 38.378853136830315,
      "rsi_d": 29.847019981304072,
-     "rsi_4h": 37.05313157011011,
+     "rsi_4h": 37.05314087375512,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5890,7 +5974,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.9835040860974731,
      "atr_pct": 5.574584678603562,
      "atr_pct_rank": 60.1593625498008,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $90 \u00b7 exit above $106 \u00b7 target $87 \u00b7 RR 0.2\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "NVDA",
@@ -5905,7 +5994,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 36.196435914555174,
      "rsi_d": 39.69638014590602,
-     "rsi_4h": 44.9384974214393,
+     "rsi_4h": 44.93726215171719,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -6141,6 +6230,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5556162919695153,
      "atr_pct": 7.749494982262939,
      "atr_pct_rank": 97.60956175298804,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -6156,7 +6248,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 46.645469940872864,
      "rsi_d": 55.44357712880774,
-     "rsi_4h": 57.31901590959744,
+     "rsi_4h": 57.31890993238914,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -6398,6 +6490,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5682458908607708,
      "atr_pct": 2.63162910710746,
      "atr_pct_rank": 16.334661354581673,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -6637,6 +6732,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6481717462923957,
      "atr_pct": 9.812491427317664,
      "atr_pct_rank": 52.589641434262944,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -6652,7 +6750,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 36.98980402910409,
      "rsi_d": 41.24807280228142,
-     "rsi_4h": 42.2777258136642,
+     "rsi_4h": 42.277337198855825,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -6890,6 +6988,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6466413781171783,
      "atr_pct": 6.982624535539071,
      "atr_pct_rank": 91.63346613545816,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -6905,7 +7006,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 46.031007210831646,
      "rsi_d": 42.00601073127276,
-     "rsi_4h": 43.27392659121958,
+     "rsi_4h": 43.28462396385078,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -7145,7 +7246,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 1.9911219802916182,
      "atr_pct": 5.184024265548567,
      "atr_pct_rank": 20.717131474103585,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $12 \u00b7 exit above $14 \u00b7 target $11 \u00b7 RR 0.5\u00d7 \u00b7 \ud83d\udcc5 earnings Thu Dec 3 (in 1d)",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "PLTR",
@@ -7160,7 +7266,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 54.730642401532236,
      "rsi_d": 58.572987062478894,
-     "rsi_4h": 66.49001339282366,
+     "rsi_4h": 66.48982573391925,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -7412,7 +7518,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.7187040406563043,
      "atr_pct": 5.098529353936859,
      "atr_pct_rank": 66.53386454183267,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $184 \u00b7 exit above $200 \u00b7 target $142 \u00b7 RR 2.6\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "RDDT",
@@ -7427,7 +7538,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 36.56274970388451,
      "rsi_d": 42.34442400229217,
-     "rsi_4h": 51.8656503525754,
+     "rsi_4h": 51.86563890726269,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -7667,7 +7778,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6127443690895468,
      "atr_pct": 6.440597818724411,
      "atr_pct_rank": 59.36254980079681,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $97 \u00b7 exit above $217 \u00b7 target $85 \u00b7 RR 0.1\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "SHOP",
@@ -7682,7 +7798,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 50.75082515233178,
      "rsi_d": 48.20953230830782,
-     "rsi_4h": 53.20440335647731,
+     "rsi_4h": 53.20456061308221,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -7881,6 +7997,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6714059985557025,
      "atr_pct": 5.910822858835161,
      "atr_pct_rank": 77.68924302788844,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -7896,7 +8015,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 41.68844433862085,
      "rsi_d": 44.16361328242832,
-     "rsi_4h": 51.5332757320908,
+     "rsi_4h": 51.53396271925908,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -8127,7 +8246,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5582193454386568,
      "atr_pct": 8.759277070371034,
      "atr_pct_rank": 78.48605577689243,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $26 \u00b7 exit above $35 \u00b7 target $21 \u00b7 RR 0.5\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "SOFI",
@@ -8142,7 +8266,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 39.546130623774296,
      "rsi_d": 42.382197158552664,
-     "rsi_4h": 46.49654441547104,
+     "rsi_4h": 46.48362300876609,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -8204,7 +8328,7 @@ window.__BOLLINGER_TA__ = {
        "j": 91.9
       },
       "4h": {
-       "k": 85.2,
+       "k": 85.3,
        "d": 77.7,
        "j": 100.4
       }
@@ -8371,7 +8495,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.8056139225929643,
      "atr_pct": 5.489831157005218,
      "atr_pct_rank": 64.14342629482071,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $14 \u00b7 exit above $19 \u00b7 target $12 \u00b7 RR 0.3\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "SPCX",
@@ -8385,7 +8514,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": null,
      "rsi_d": 51.22899895803927,
-     "rsi_4h": 55.02522166074625,
+     "rsi_4h": 55.016973945391904,
      "macd_sign": {
       "daily": 1,
       "4h": 1
@@ -8585,6 +8714,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5586507377718657,
      "atr_pct": 5.901297047633235,
      "atr_pct_rank": 46.21848739495798,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -8600,7 +8732,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 43.04251873354263,
      "rsi_d": 45.09215725326292,
-     "rsi_4h": 47.03588337288319,
+     "rsi_4h": 47.03586770346572,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -8824,7 +8956,12 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 1.1153548490067346,
      "atr_pct": 3.348210971175062,
      "atr_pct_rank": 50.99601593625498,
-     "changes": []
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $66 \u00b7 exit above $78 \u00b7 target $63 \u00b7 RR 0.2\u00d7",
+     "trader_lt": false,
+     "changes": [
+      "Trader flag set: SELL"
+     ]
     },
     {
      "ticker": "VEEV",
@@ -8839,7 +8976,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 54.832169932242536,
      "rsi_d": 39.084669239101245,
-     "rsi_4h": 42.92166897145555,
+     "rsi_4h": 42.92586903856309,
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -9092,6 +9229,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.8773119008424518,
      "atr_pct": 3.4394253519279405,
      "atr_pct_rank": 33.067729083665334,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -9107,7 +9247,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 50.12760978804141,
      "rsi_d": 55.78285832000791,
-     "rsi_4h": 62.52275729893542,
+     "rsi_4h": 62.522771620152874,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -9354,6 +9494,9 @@ window.__BOLLINGER_TA__ = {
      "macro_notes": [
       "Oil falling (WTI down)"
      ],
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -9369,7 +9512,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 54.60129222445205,
      "rsi_d": 62.248422232214,
-     "rsi_4h": 59.659360234910956,
+     "rsi_4h": 59.658788783724006,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -9613,6 +9756,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.7682960333313923,
      "atr_pct": 2.182224937515543,
      "atr_pct_rank": 48.20717131474104,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -9628,7 +9774,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 63.33916969285805,
      "rsi_d": 61.01687443862398,
-     "rsi_4h": 63.6231193867062,
+     "rsi_4h": 63.623129869380776,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -9866,6 +10012,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5628607087542045,
      "atr_pct": 5.985001400029542,
      "atr_pct_rank": 61.354581673306775,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -9881,7 +10030,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 46.283494570494014,
      "rsi_d": 48.55806364633367,
-     "rsi_4h": 53.50940707223431,
+     "rsi_4h": 53.50505146035182,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -10117,6 +10266,9 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.6031825089975004,
      "atr_pct": 2.8663218686939893,
      "atr_pct_rank": 97.21115537848605,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     },
     {
@@ -10132,7 +10284,7 @@ window.__BOLLINGER_TA__ = {
      },
      "rsi_w": 49.15329416253103,
      "rsi_d": 49.49583924516756,
-     "rsi_4h": 54.29161040527238,
+     "rsi_4h": 54.29106523608377,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -10373,10 +10525,272 @@ window.__BOLLINGER_TA__ = {
      "vol_ratio": 0.5388589886995477,
      "atr_pct": 1.8353383195196897,
      "atr_pct_rank": 97.21115537848605,
+     "trader_flag": null,
+     "trader_note": null,
+     "trader_lt": false,
      "changes": []
     }
    ],
-   "major_changes": [],
+   "trader_flags": [
+    {
+     "ticker": "ASML",
+     "side": "sell",
+     "lt": false,
+     "entry": 1311.449951171875,
+     "trigger": 1621.2,
+     "target": 1235.0999755859375,
+     "rr": 0.25,
+     "note": "SELL \u2014 entry $1,311 \u00b7 exit above $1,621 \u00b7 target $1,235 \u00b7 RR 0.2\u00d7"
+    },
+    {
+     "ticker": "AVGO",
+     "side": "sell",
+     "lt": false,
+     "entry": 340.3599853515625,
+     "trigger": 393.48,
+     "target": 278.0,
+     "rr": 1.17,
+     "note": "SELL \u2014 entry $340 \u00b7 exit above $393 \u00b7 target $278 \u00b7 RR 1.2\u00d7 \u00b7 \ud83d\udcc5 earnings Wed Dec 9 (in 7d)"
+    },
+    {
+     "ticker": "AXP",
+     "side": "sell",
+     "lt": false,
+     "entry": 320.42999267578125,
+     "trigger": 334.1,
+     "target": 300.8999938964844,
+     "rr": 1.43,
+     "note": "SELL \u2014 entry $320 \u00b7 exit above $334 \u00b7 target $301 \u00b7 RR 1.4\u00d7"
+    },
+    {
+     "ticker": "BA",
+     "side": "sell",
+     "lt": false,
+     "entry": 172.89999389648438,
+     "trigger": 180.44,
+     "target": 155.55999755859375,
+     "rr": 2.3,
+     "note": "SELL \u2014 entry $173 \u00b7 exit above $180 \u00b7 target $156 \u00b7 RR 2.3\u00d7"
+    },
+    {
+     "ticker": "BE",
+     "side": "sell",
+     "lt": false,
+     "entry": 225.7899932861328,
+     "trigger": 327.52,
+     "target": 136.8800048828125,
+     "rr": 0.87,
+     "note": "SELL \u2014 entry $226 \u00b7 exit above $328 \u00b7 target $137 \u00b7 RR 0.9\u00d7"
+    },
+    {
+     "ticker": "CEG",
+     "side": "sell",
+     "lt": false,
+     "entry": 261.1400146484375,
+     "trigger": 303.52,
+     "target": 230.52999877929688,
+     "rr": 0.72,
+     "note": "SELL \u2014 entry $261 \u00b7 exit above $304 \u00b7 target $231 \u00b7 RR 0.7\u00d7"
+    },
+    {
+     "ticker": "CRM",
+     "side": "sell",
+     "lt": false,
+     "entry": 192.3699951171875,
+     "trigger": 202.77,
+     "target": 179.9199981689453,
+     "rr": 1.2,
+     "note": "SELL \u2014 entry $192 \u00b7 exit above $203 \u00b7 target $180 \u00b7 RR 1.2\u00d7 \u00b7 \ud83d\udcc5 earnings Wed Dec 2 (in 0d)"
+    },
+    {
+     "ticker": "META",
+     "side": "sell",
+     "lt": false,
+     "entry": 646.2999877929688,
+     "trigger": 714.42,
+     "target": 558.6799926757812,
+     "rr": 1.29,
+     "note": "SELL \u2014 entry $646 \u00b7 exit above $714 \u00b7 target $559 \u00b7 RR 1.3\u00d7"
+    },
+    {
+     "ticker": "MRVL",
+     "side": "sell",
+     "lt": false,
+     "entry": 153.9199981689453,
+     "trigger": 319.1,
+     "target": 117.80000305175781,
+     "rr": 0.22,
+     "note": "SELL \u2014 entry $154 \u00b7 exit above $319 \u00b7 target $118 \u00b7 RR 0.2\u00d7"
+    },
+    {
+     "ticker": "NOW",
+     "side": "sell",
+     "lt": false,
+     "entry": 90.04000091552734,
+     "trigger": 106.24,
+     "target": 86.8499984741211,
+     "rr": 0.2,
+     "note": "SELL \u2014 entry $90 \u00b7 exit above $106 \u00b7 target $87 \u00b7 RR 0.2\u00d7"
+    },
+    {
+     "ticker": "PATH",
+     "side": "sell",
+     "lt": false,
+     "entry": 11.899999618530273,
+     "trigger": 14.0,
+     "target": 10.880000114440918,
+     "rr": 0.49,
+     "note": "SELL \u2014 entry $12 \u00b7 exit above $14 \u00b7 target $11 \u00b7 RR 0.5\u00d7 \u00b7 \ud83d\udcc5 earnings Thu Dec 3 (in 1d)"
+    },
+    {
+     "ticker": "PLTR",
+     "side": "sell",
+     "lt": false,
+     "entry": 183.83999633789062,
+     "trigger": 200.04,
+     "target": 142.27999877929688,
+     "rr": 2.57,
+     "note": "SELL \u2014 entry $184 \u00b7 exit above $200 \u00b7 target $142 \u00b7 RR 2.6\u00d7"
+    },
+    {
+     "ticker": "RDDT",
+     "side": "sell",
+     "lt": false,
+     "entry": 97.18000030517578,
+     "trigger": 217.18,
+     "target": 84.59500122070312,
+     "rr": 0.1,
+     "note": "SELL \u2014 entry $97 \u00b7 exit above $217 \u00b7 target $85 \u00b7 RR 0.1\u00d7"
+    },
+    {
+     "ticker": "SMCI",
+     "side": "sell",
+     "lt": false,
+     "entry": 25.579999923706055,
+     "trigger": 34.64,
+     "target": 21.020000457763672,
+     "rr": 0.5,
+     "note": "SELL \u2014 entry $26 \u00b7 exit above $35 \u00b7 target $21 \u00b7 RR 0.5\u00d7"
+    },
+    {
+     "ticker": "SOFI",
+     "side": "sell",
+     "lt": false,
+     "entry": 13.779999732971191,
+     "trigger": 19.37,
+     "target": 11.949999809265137,
+     "rr": 0.33,
+     "note": "SELL \u2014 entry $14 \u00b7 exit above $19 \u00b7 target $12 \u00b7 RR 0.3\u00d7"
+    },
+    {
+     "ticker": "UBER",
+     "side": "sell",
+     "lt": false,
+     "entry": 66.12999725341797,
+     "trigger": 77.79,
+     "target": 63.290000915527344,
+     "rr": 0.24,
+     "note": "SELL \u2014 entry $66 \u00b7 exit above $78 \u00b7 target $63 \u00b7 RR 0.2\u00d7"
+    }
+   ],
+   "major_changes": [
+    {
+     "ticker": "ASML",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "AVGO",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "AXP",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "BA",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "BE",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "CEG",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "CRM",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "META",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "MRVL",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "NOW",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "PATH",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "PLTR",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "RDDT",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "SMCI",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "SOFI",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    },
+    {
+     "ticker": "UBER",
+     "changes": [
+      "Trader flag set: SELL"
+     ]
+    }
+   ],
    "changes_vs": "2026-12-02"
   },
   {
