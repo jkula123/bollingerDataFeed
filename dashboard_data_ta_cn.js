@@ -374,14 +374,13 @@ window.__BOLLINGER_TA_CN__ = {
      "vol_ratio": 1.8422186790355246,
      "atr_pct": 3.7158990053872647,
      "atr_pct_rank": 65.33864541832669,
-     "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $54 \u00b7 exit above $63 \u00b7 target $45 \u00b7 RR 1.0\u00d7",
+     "trader_flag": null,
+     "trader_note": null,
      "trader_lt": false,
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
       "Left turnaround watch",
-      "Now in a \ud83d\udd34 sell area",
-      "Trader flag set: SELL"
+      "Now in a \ud83d\udd34 sell area"
      ]
     },
     {
@@ -1121,10 +1120,12 @@ window.__BOLLINGER_TA_CN__ = {
      "vol_ratio": 0.6228413864880448,
      "atr_pct": 5.985669539658401,
      "atr_pct_rank": 9.195402298850574,
-     "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $39 \u00b7 target $32",
+     "trader_flag": null,
+     "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [
+      "Trader flag cleared"
+     ]
     },
     {
      "ticker": "000001.SS",
@@ -1636,28 +1637,7 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": []
     }
    ],
-   "trader_flags": [
-    {
-     "ticker": "002049.SZ",
-     "side": "sell",
-     "lt": false,
-     "entry": 53.9900016784668,
-     "trigger": 62.61,
-     "target": 45.380001068115234,
-     "rr": 1.0,
-     "note": "SELL \u2014 entry $54 \u00b7 exit above $63 \u00b7 target $45 \u00b7 RR 1.0\u00d7"
-    },
-    {
-     "ticker": "688825.SS",
-     "side": "sell",
-     "lt": false,
-     "entry": 39.099998474121094,
-     "trigger": null,
-     "target": 32.16999816894531,
-     "rr": null,
-     "note": "SELL \u2014 entry $39 \u00b7 target $32"
-    }
-   ],
+   "trader_flags": [],
    "major_changes": [
     {
      "ticker": "000158.SZ",
@@ -1671,14 +1651,19 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
       "Left turnaround watch",
-      "Now in a \ud83d\udd34 sell area",
-      "Trader flag set: SELL"
+      "Now in a \ud83d\udd34 sell area"
      ]
     },
     {
      "ticker": "002122.SZ",
      "changes": [
       "Top warning cleared"
+     ]
+    },
+    {
+     "ticker": "688825.SS",
+     "changes": [
+      "Trader flag cleared"
      ]
     }
    ],
