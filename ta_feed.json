@@ -8,23 +8,23 @@
     "QQQ": "Down"
    },
    "macro": {
-    "y10": "Mixed",
-    "y10_value": 5.08,
+    "y10": "Rising",
+    "y10_value": 5.02,
     "y3m": "Rising",
-    "y3m_value": 4.22,
-    "curve_bp": 86.1,
-    "curve_change_bp": -6.6,
+    "y3m_value": 4.2,
+    "curve_bp": 82.4,
+    "curve_change_bp": -4.5,
     "curve": "flattening",
     "dollar": "Up",
-    "vix": "Up",
-    "vix_level": 21.6,
+    "vix": "Mixed",
+    "vix_level": 20.9,
     "vix_band": "elevated",
     "credit": "Soft",
     "oil": "Down",
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: 10Y Mixed 5.08% \u00b7 3M Rising 4.22% \u00b7 curve +86bp, flattening -7bp/20d \u00b7 DXY Up \u00b7 VIX Up 21.6 elevated \u00b7 credit Soft \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: 10Y Rising 5.02% \u00b7 3M Rising 4.20% \u00b7 curve +82bp, flattening -4bp/20d \u00b7 DXY Up \u00b7 VIX Mixed 20.9 elevated \u00b7 credit Soft \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
    },
    "warnings": [
     {
@@ -447,6 +447,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 296.7806,
+       "kind": "resistance",
+       "swing_high": 362.7099914550781,
+       "swing_low": 190.1199951171875,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 230.0046,
+       "kind": "support",
+       "swing_high": 294.5299987792969,
+       "swing_low": 190.1199951171875,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.20272257080499514,
+     "cmf_weekly": -0.008604144899154228,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 39 weak, daily MACD deteriorating, 4H MACD negative and falling",
      "fundamentals_note": "conflict \u2014 price 58% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -697,6 +725,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 367.8746,
+       "kind": "support",
+       "swing_high": 658.52001953125,
+       "swing_low": 188.22000122070312,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "support"
+      },
+      "daily": {
+       "level": 548.4582,
+       "kind": "resistance",
+       "swing_high": 658.52001953125,
+       "swing_low": 370.3999938964844,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.04145863653186436,
+     "cmf_weekly": -0.07683109978042467,
+     "cmf_state": "neutral",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 46 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "lean negative \u2014 insiders net sold $107M (3mo); 13F net selling $1.07B; price 181% above fair value",
      "turnaround": null,
@@ -903,6 +959,9 @@
      "vol_ratio": 0.492415843126914,
      "atr_pct": 8.932061382952273,
      "atr_pct_rank": 97.21115537848605,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
@@ -956,6 +1015,34 @@
      },
      "align_breadth_up": 1,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 230.8384,
+       "kind": "support",
+       "swing_high": 287.20001220703125,
+       "swing_low": 196.0,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 249.1003,
+       "kind": "support",
+       "swing_high": 287.20001220703125,
+       "swing_low": 225.5500030517578,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "put wall"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.22435875991912296,
+     "cmf_weekly": -0.05061240229922907,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 54 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 13F net buying $691M; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -1189,6 +1276,15 @@
      "align_detail": null,
      "align_breadth_up": null,
      "align_breadth_down": null,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": null,
+     "fib_near": null,
+     "fib_confluent": null,
+     "cmf_daily": null,
+     "cmf_weekly": null,
+     "cmf_state": null,
+     "cmf_accumulating": null,
      "turnaround": null,
      "area": null,
      "sell_zone": null,
@@ -1250,6 +1346,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": {
+      "weekly": {
+       "level": 234.7438,
+       "kind": "support",
+       "swing_high": 452.70001220703125,
+       "swing_low": 100.0199966430664,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 334.6047,
+       "kind": "resistance",
+       "swing_high": 452.70001220703125,
+       "swing_low": 143.5500030517578,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.11402632478223164,
+     "cmf_weekly": -0.23765479090580036,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 44 weak, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 price 428% above fair value; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1440,6 +1564,9 @@
      "vol_ratio": 0.6697825459216118,
      "atr_pct": 8.91088994609622,
      "atr_pct_rank": 80.47808764940238,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
@@ -1498,6 +1625,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 1388.1709,
+       "kind": "support",
+       "swing_high": 1999.9599609375,
+       "swing_low": 1010.010009765625,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 1707.7834,
+       "kind": "resistance",
+       "swing_high": 1999.9599609375,
+       "swing_low": 1235.0999755859375,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.21182528269502765,
+     "cmf_weekly": -0.14183674927522136,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 38 weak, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 13F net selling $1.15B; price 32% above fair value",
      "turnaround": null,
@@ -1737,6 +1892,34 @@
      "align_detail": {},
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 412.106,
+       "kind": "resistance",
+       "swing_high": 495.0,
+       "swing_low": 278.0,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 373.6231,
+       "kind": "resistance",
+       "swing_high": 432.7300109863281,
+       "swing_low": 278.0,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "sell zone"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.0695626277384316,
+     "cmf_weekly": -0.1727162022633144,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 53 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 price 32% above fair value; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -1971,6 +2154,34 @@
      },
      "align_breadth_up": 1,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 350.6194,
+       "kind": "resistance",
+       "swing_high": 387.489990234375,
+       "swing_low": 290.9700012207031,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 337.9509,
+       "kind": "resistance",
+       "swing_high": 363.1400146484375,
+       "swing_low": 297.20001220703125,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.16151149977124432,
+     "cmf_weekly": -0.19932534012985142,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 55 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 insiders net sold $38M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -2205,6 +2416,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 216.6122,
+       "kind": "resistance",
+       "swing_high": 254.35000610351562,
+       "swing_low": 155.55999755859375,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 208.4175,
+       "kind": "resistance",
+       "swing_high": 241.08999633789062,
+       "swing_low": 155.55999755859375,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.03240011367689794,
+     "cmf_weekly": -0.08174189481551175,
+     "cmf_state": "neutral",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 52 mid-range, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 13F net buying $352M; P/E cheap vs own history/sector; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -2425,6 +2664,9 @@
      "vol_ratio": 0.7476162715740735,
      "atr_pct": 3.0832657518850706,
      "atr_pct_rank": 58.56573705179283,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": "sell",
      "trader_note": "SELL \u2014 entry $173 \u00b7 exit above $180 \u00b7 target $156 \u00b7 RR 2.3\u00d7",
      "trader_lt": false,
@@ -2484,6 +2726,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 180.9716,
+       "kind": "support",
+       "swing_high": 351.2799987792969,
+       "swing_low": 75.69999694824219,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 269.3792,
+       "kind": "resistance",
+       "swing_high": 351.2799987792969,
+       "swing_low": 136.8800048828125,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.018097605173842173,
+     "cmf_weekly": -0.09358415418249906,
+     "cmf_state": "neutral",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 58 firm, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 P/E expensive vs own history/sector",
      "turnaround": null,
@@ -2671,6 +2941,9 @@
      "vol_ratio": 0.8321935998210022,
      "atr_pct": 9.872665654176945,
      "atr_pct_rank": 54.581673306772906,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": "sell",
      "trader_note": "SELL \u2014 entry $226 \u00b7 exit above $328 \u00b7 target $137 \u00b7 RR 0.9\u00d7",
      "trader_lt": false,
@@ -2731,6 +3004,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": {
+      "weekly": {
+       "level": 30.4894,
+       "kind": "resistance",
+       "swing_high": 42.084999084472656,
+       "swing_low": 11.729999542236328,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 22.3163,
+       "kind": "resistance",
+       "swing_high": 28.860000610351562,
+       "swing_low": 11.729999542236328,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "resistance"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.26883858693650625,
+     "cmf_weekly": -0.18627660393503154,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 36 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 no strong fundamental signals",
      "turnaround": {
@@ -2982,6 +3283,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 322.6587,
+       "kind": "resistance",
+       "swing_high": 380.7799987792969,
+       "swing_low": 228.6300048828125,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 259.6369,
+       "kind": "support",
+       "swing_high": 309.79998779296875,
+       "swing_low": 228.6300048828125,
+       "near": true,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": true,
+     "fib_confluent": false,
+     "cmf_daily": 0.10710745943538932,
+     "cmf_weekly": -0.0008147617402939747,
+     "cmf_state": "acc",
+     "cmf_accumulating": true,
      "rationale": "weekly downtrend, daily RSI 52 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 no strong fundamental signals",
      "turnaround": null,
@@ -3242,6 +3571,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 45.6535,
+       "kind": "resistance",
+       "swing_high": 59.310001373291016,
+       "swing_low": 23.559999465942383,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 28.3694,
+       "kind": "support",
+       "swing_high": 36.150001525878906,
+       "swing_low": 23.559999465942383,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.35013164412624453,
+     "cmf_weekly": -0.023815868784997966,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly no weekly trend, daily RSI 52 mid-range, daily MACD deteriorating",
      "fundamentals_note": "conflict \u2014 \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -3501,6 +3858,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 222.2042,
+       "kind": "resistance",
+       "swing_high": 269.1099853515625,
+       "swing_low": 146.32000732421875,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 192.9049,
+       "kind": "support",
+       "swing_high": 268.2699890136719,
+       "swing_low": 146.32000732421875,
+       "near": true,
+       "confluent": true,
+       "confluent_with": "sell zone"
+      }
+     },
+     "fib_near": true,
+     "fib_confluent": true,
+     "cmf_daily": -0.19436197472522884,
+     "cmf_weekly": 0.05801260647817523,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 36 weak, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.90B; price 54% below fair value",
      "turnaround": null,
@@ -3741,6 +4126,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 56.9192,
+       "kind": "resistance",
+       "swing_high": 70.73999786376953,
+       "swing_low": 34.560001373291016,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 43.2792,
+       "kind": "support",
+       "swing_high": 57.3849983215332,
+       "swing_low": 34.560001373291016,
+       "near": true,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": true,
+     "fib_confluent": false,
+     "cmf_daily": 0.1665926443487,
+     "cmf_weekly": 0.0680480073384287,
+     "cmf_state": "acc",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 56 firm",
      "fundamentals_note": "lean negative \u2014 \u26a0\ufe0f high debt; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -3968,6 +4381,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 349.5468,
+       "kind": "resistance",
+       "swing_high": 404.4700012207031,
+       "swing_low": 260.6919860839844,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 335.5429,
+       "kind": "resistance",
+       "swing_high": 381.80999755859375,
+       "swing_low": 260.6919860839844,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.1603175442823392,
+     "cmf_weekly": -0.2737870617422122,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; 13F net selling $462M",
      "turnaround": null,
@@ -4237,6 +4678,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 4.3324,
+       "kind": "resistance",
+       "swing_high": 5.360000133514404,
+       "swing_low": 2.6700000762939453,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 3.529,
+       "kind": "resistance",
+       "swing_high": 4.059999942779541,
+       "swing_low": 2.6700000762939453,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "resistance"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.11868141064799964,
+     "cmf_weekly": -0.18289821339307627,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 42 weak, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 insiders net bought $26M (3mo)",
      "turnaround": null,
@@ -4493,6 +4962,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 619.4119,
+       "kind": "support",
+       "swing_high": 779.8200073242188,
+       "swing_low": 520.260009765625,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "FVG"
+      },
+      "daily": {
+       "level": 622.0261,
+       "kind": "support",
+       "swing_high": 779.8200073242188,
+       "swing_low": 524.489990234375,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "FVG"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.09963595501747535,
+     "cmf_weekly": -0.12511917891602842,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 54 mid-range, daily MACD turning up, pressing daily resistance",
      "fundamentals_note": "mixed \u2014 13F net buying $1.04B; insiders net sold $119M (3mo)",
      "turnaround": null,
@@ -4765,6 +5262,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 169.7006,
+       "kind": "support",
+       "swing_high": 329.8800048828125,
+       "swing_low": 70.69000244140625,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 248.8654,
+       "kind": "resistance",
+       "swing_high": 329.8800048828125,
+       "swing_low": 117.80000305175781,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": 0.004559290127998624,
+     "cmf_weekly": -0.07174414803592777,
+     "cmf_state": "neutral",
+     "cmf_accumulating": true,
      "rationale": "weekly downtrend, daily RSI 45 mid-range, daily MACD turning up",
      "fundamentals_note": "mixed \u2014 13F net buying $153M; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -5017,6 +5542,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": {
+      "weekly": {
+       "level": 159.9819,
+       "kind": "support",
+       "swing_high": 299.8599853515625,
+       "swing_low": 73.5199966430664,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "resistance"
+      },
+      "daily": {
+       "level": 214.1927,
+       "kind": "resistance",
+       "swing_high": 299.8599853515625,
+       "swing_low": 75.5999984741211,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.12427556739087414,
+     "cmf_weekly": -0.2900868350785769,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 41 weak, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 \u2702\ufe0f buyback shrinking share count; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); 13F net selling $781M",
      "turnaround": null,
@@ -5262,6 +5815,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 6.4652,
+       "kind": "support",
+       "swing_high": 9.239999771118164,
+       "swing_low": 4.75,
+       "near": true,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 7.6531,
+       "kind": "resistance",
+       "swing_high": 8.885000228881836,
+       "swing_low": 5.659999847412109,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": true,
+     "fib_confluent": false,
+     "cmf_daily": -0.13397783295980545,
+     "cmf_weekly": 0.008141867749101344,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 57 firm, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
      "turnaround": null,
@@ -5524,6 +6105,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 88.937,
+       "kind": "resistance",
+       "swing_high": 108.94999694824219,
+       "swing_low": 56.560001373291016,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 73.3325,
+       "kind": "resistance",
+       "swing_high": 83.69999694824219,
+       "swing_low": 56.560001373291016,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.10794239486932365,
+     "cmf_weekly": -0.20595857610980162,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 43 weak",
      "fundamentals_note": "conflict \u2014 13F net buying $154M; price 32% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -5773,6 +6382,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "down",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 139.1837,
+       "kind": "resistance",
+       "swing_high": 175.0,
+       "swing_low": 81.23999786376953,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 131.7477,
+       "kind": "resistance",
+       "swing_high": 159.5,
+       "swing_low": 86.8499984741211,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.2557165852347329,
+     "cmf_weekly": -0.08955831005105366,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 30 oversold, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 13F net buying $141M",
      "turnaround": null,
@@ -6029,6 +6666,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 197.9617,
+       "kind": "resistance",
+       "swing_high": 243.3699951171875,
+       "swing_low": 124.5,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 197.9617,
+       "kind": "resistance",
+       "swing_high": 243.3699951171875,
+       "swing_low": 124.5,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.06637443785176068,
+     "cmf_weekly": -0.2606324083812865,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 40 weak, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $958M; price 35% below fair value; insiders net sold $958M (3mo)",
      "turnaround": null,
@@ -6276,6 +6941,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "down",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 53.0667,
+       "kind": "resistance",
+       "swing_high": 64.16000366210938,
+       "swing_low": 35.119998931884766,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 46.2869,
+       "kind": "resistance",
+       "swing_high": 52.119998931884766,
+       "swing_low": 36.849998474121094,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "FVG"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.050164070432182524,
+     "cmf_weekly": -0.08391945381966096,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 55 firm, daily MACD turning up",
      "fundamentals_note": "lean positive \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector",
      "turnaround": null,
@@ -6543,6 +7236,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 10.7724,
+       "kind": "resistance",
+       "swing_high": 15.279999732971191,
+       "swing_low": 3.4800000190734863,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 9.0049,
+       "kind": "resistance",
+       "swing_high": 12.420000076293945,
+       "swing_low": 3.4800000190734863,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.3019533140647547,
+     "cmf_weekly": -0.1012385076806213,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 41 weak, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -6785,6 +7506,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 192.6024,
+       "kind": "resistance",
+       "swing_high": 250.25,
+       "swing_low": 99.33999633789062,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 185.619,
+       "kind": "resistance",
+       "swing_high": 238.9499969482422,
+       "swing_low": 99.33999633789062,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.16660883711453336,
+     "cmf_weekly": -0.13041289556828406,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 41 weak",
      "fundamentals_note": "confirm \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; 13F net selling $271M",
      "turnaround": null,
@@ -7049,6 +7798,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "down",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 15.7755,
+       "kind": "resistance",
+       "swing_high": 19.84000015258789,
+       "swing_low": 9.199999809265137,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 13.2927,
+       "kind": "support",
+       "swing_high": 18.829999923706055,
+       "swing_low": 9.869999885559082,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "sell zone"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.13181066651301573,
+     "cmf_weekly": 0.023754583829930193,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 42 weak",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; insiders net sold $39M (3mo)",
      "turnaround": null,
@@ -7301,6 +8078,34 @@
      },
      "align_breadth_up": 1,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 147.0797,
+       "kind": "support",
+       "swing_high": 212.94000244140625,
+       "swing_low": 106.37000274658203,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 147.0797,
+       "kind": "support",
+       "swing_high": 212.94000244140625,
+       "swing_low": 106.37000274658203,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.02654879770598237,
+     "cmf_weekly": 0.17631890977447046,
+     "cmf_state": "neutral",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 59 firm, daily MACD turning up, daily above upper Bollinger band (extended), pressing daily resistance",
      "fundamentals_note": "conflict \u2014 insiders net sold $103M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -7518,6 +8323,9 @@
      "vol_ratio": 0.7187040406563043,
      "atr_pct": 5.098529353936859,
      "atr_pct_rank": 66.53386454183267,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": "sell",
      "trader_note": "SELL \u2014 entry $184 \u00b7 exit above $200 \u00b7 target $142 \u00b7 RR 2.6\u00d7",
      "trader_lt": false,
@@ -7571,6 +8379,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": {
+      "weekly": {
+       "level": 195.1583,
+       "kind": "resistance",
+       "swing_high": 263.5,
+       "swing_low": 84.59500122070312,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 160.8902,
+       "kind": "resistance",
+       "swing_high": 208.0500030517578,
+       "swing_low": 84.59500122070312,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.10587937149557167,
+     "cmf_weekly": -0.2754337437938114,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 42 weak, daily MACD turning up",
      "fundamentals_note": "confirm \u2014 13F net selling $231M; \ud83d\udca7 diluting shareholders",
      "turnaround": {
@@ -7820,6 +8656,34 @@
      "align_detail": {},
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 127.1882,
+       "kind": "support",
+       "swing_high": 180.8800048828125,
+       "swing_low": 94.0,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 133.4361,
+       "kind": "support",
+       "swing_high": 180.8800048828125,
+       "swing_low": 104.11000061035156,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": 0.12023458463164263,
+     "cmf_weekly": 0.04987619783015153,
+     "cmf_state": "acc",
+     "cmf_accumulating": true,
      "rationale": "weekly no weekly trend, daily RSI 48 mid-range, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.29B; price 770% above fair value",
      "turnaround": null,
@@ -7997,6 +8861,9 @@
      "vol_ratio": 0.6714059985557025,
      "atr_pct": 5.910822858835161,
      "atr_pct_rank": 77.68924302788844,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
@@ -8045,6 +8912,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 31.6734,
+       "kind": "support",
+       "swing_high": 51.400001525878906,
+       "swing_low": 19.479999542236328,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "sell zone"
+      },
+      "daily": {
+       "level": 37.5948,
+       "kind": "resistance",
+       "swing_high": 47.84000015258789,
+       "swing_low": 21.020000457763672,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "FVG"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.1928219982542844,
+     "cmf_weekly": 0.06741074837259396,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 44 weak, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 84% below fair value; P/E cheap vs own history/sector; \ud83d\udca7 diluting shareholders",
      "turnaround": null,
@@ -8301,6 +9196,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 23.0184,
+       "kind": "resistance",
+       "swing_high": 29.860000610351562,
+       "swing_low": 11.949999809265137,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 16.7642,
+       "kind": "resistance",
+       "swing_high": 19.739999771118164,
+       "swing_low": 11.949999809265137,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.2744455218187095,
+     "cmf_weekly": -0.11181763473309676,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 42 weak",
      "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
      "turnaround": null,
@@ -8541,6 +9464,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": {
+      "weekly": {
+       "level": 179.4906,
+       "kind": "resistance",
+       "swing_high": 225.63999938964844,
+       "swing_low": 104.83000183105469,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 179.4906,
+       "kind": "resistance",
+       "swing_high": 225.63999938964844,
+       "swing_low": 104.83000183105469,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.021655212714971228,
+     "cmf_weekly": -0.030430165784037976,
+     "cmf_state": "neutral",
+     "cmf_accumulating": false,
      "rationale": "daily RSI 51 mid-range, daily MACD turning up, 4H MACD positive and rising \u26a0 FUNDAMENTALS CONFLICT: \ud83e\udea4 TRAP flag against the TA call",
      "fundamentals_note": "conflict \u2014 \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo); 13F net selling $727M (sharp conflict: \ud83e\udea4 TRAP flag)",
      "turnaround": null,
@@ -8714,6 +9665,9 @@
      "vol_ratio": 0.5586507377718657,
      "atr_pct": 5.901297047633235,
      "atr_pct_rank": 46.21848739495798,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
@@ -8767,6 +9721,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "mixed",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 81.5148,
+       "kind": "resistance",
+       "swing_high": 92.77999877929688,
+       "swing_low": 63.290000915527344,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 75.0783,
+       "kind": "resistance",
+       "swing_high": 82.36499786376953,
+       "swing_low": 63.290000915527344,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "sell zone"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.18975388913561178,
+     "cmf_weekly": -0.11381828529266393,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 45 mid-range, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 insiders net bought $11M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
@@ -9010,6 +9992,34 @@
      },
      "align_breadth_up": 1,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 216.0231,
+       "kind": "support",
+       "swing_high": 325.989990234375,
+       "swing_low": 148.0500030517578,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 217.4692,
+       "kind": "support",
+       "swing_high": 325.989990234375,
+       "swing_low": 150.38999938964844,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.13755320900463325,
+     "cmf_weekly": 0.07308908243012155,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 39 weak, 4H MACD positive and rising",
      "fundamentals_note": "lean positive \u2014 \ud83c\udfaf opportunity flag; 13F net buying $238M",
      "turnaround": null,
@@ -9229,6 +10239,9 @@
      "vol_ratio": 0.8773119008424518,
      "atr_pct": 3.4394253519279405,
      "atr_pct_rank": 33.067729083665334,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
@@ -9280,6 +10293,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": null,
+     "monthly_macd_up": null,
+     "fib": {
+      "weekly": {
+       "level": 10.2658,
+       "kind": "support",
+       "swing_high": 17.6200008392334,
+       "swing_low": 5.71999979019165,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 12.5673,
+       "kind": "support",
+       "swing_high": 16.299999237060547,
+       "swing_low": 10.260000228881836,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": -0.1198786887589469,
+     "cmf_weekly": 0.033230871834268705,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly no weekly trend, daily RSI 56 firm, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; insiders net sold $56M (3mo)",
      "turnaround": null,
@@ -9552,6 +10593,34 @@
      },
      "align_breadth_up": 2,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 43.646,
+       "kind": "support",
+       "swing_high": 51.68000030517578,
+       "swing_low": 38.68000030517578,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "FVG"
+      },
+      "daily": {
+       "level": 44.9276,
+       "kind": "support",
+       "swing_high": 51.66999816894531,
+       "swing_low": 40.7599983215332,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "support"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": 0.04032919770437601,
+     "cmf_weekly": 0.19142680713781438,
+     "cmf_state": "neutral",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 62 firm, daily MACD turning up, 4H MACD positive and rising, daily above upper Bollinger band (extended), pressing daily resistance",
      "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
      "turnaround": null,
@@ -9809,6 +10878,34 @@
      },
      "align_breadth_up": 1,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": true,
+     "fib": {
+      "weekly": {
+       "level": 23.6992,
+       "kind": "support",
+       "swing_high": 38.79999923706055,
+       "swing_low": 14.364999771118164,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 25.8035,
+       "kind": "support",
+       "swing_high": 38.79999923706055,
+       "swing_low": 17.770000457763672,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": false,
+     "cmf_daily": 0.07888809187105006,
+     "cmf_weekly": 0.11386526050147525,
+     "cmf_state": "acc",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 61 firm, daily MACD turning up, 4H MACD positive and rising",
      "fundamentals_note": "conflict \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
@@ -10012,6 +11109,9 @@
      "vol_ratio": 0.5628607087542045,
      "atr_pct": 5.985001400029542,
      "atr_pct_rank": 61.354581673306775,
+     "macro_notes": [
+      "Rates headwind (10Y rising)"
+     ],
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
@@ -10065,6 +11165,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 1,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 634.7733,
+       "kind": "support",
+       "swing_high": 762.8599853515625,
+       "swing_low": 555.5999755859375,
+       "near": false,
+       "confluent": false,
+       "confluent_with": null
+      },
+      "daily": {
+       "level": 703.0273,
+       "kind": "resistance",
+       "swing_high": 762.8599853515625,
+       "swing_low": 606.22998046875,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "resistance"
+      }
+     },
+     "fib_near": false,
+     "fib_confluent": true,
+     "cmf_daily": -0.14050485028166967,
+     "cmf_weekly": -0.033203956927767765,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up",
      "fundamentals_note": null,
      "turnaround": null,
@@ -10322,6 +11450,34 @@
      },
      "align_breadth_up": 0,
      "align_breadth_down": 0,
+     "monthly_trend": "up",
+     "monthly_macd_up": false,
+     "fib": {
+      "weekly": {
+       "level": 687.4739,
+       "kind": "support",
+       "swing_high": 781.6199951171875,
+       "swing_low": 629.280029296875,
+       "near": false,
+       "confluent": true,
+       "confluent_with": "support"
+      },
+      "daily": {
+       "level": 745.3797,
+       "kind": "resistance",
+       "swing_high": 781.6199951171875,
+       "swing_low": 686.75,
+       "near": true,
+       "confluent": true,
+       "confluent_with": "FVG"
+      }
+     },
+     "fib_near": true,
+     "fib_confluent": true,
+     "cmf_daily": -0.17566968764097793,
+     "cmf_weekly": 0.04766036072629154,
+     "cmf_state": "dist",
+     "cmf_accumulating": false,
      "rationale": "weekly uptrend intact, daily RSI 49 mid-range, daily MACD turning up",
      "fundamentals_note": null,
      "turnaround": null,
