@@ -329,6 +329,326 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 3
   },
   {
+   "ticker": "603881.SS",
+   "status": "watch",
+   "close": 18.95,
+   "latest": 20.6,
+   "week_of": "2026-11-23",
+   "mid": 22.94,
+   "lower": 17.07,
+   "upper": 28.82,
+   "dist_to_lower_pct": 20.7,
+   "weeks_touching": 0,
+   "rsi": 38.1,
+   "rsi_prev": 33.2,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.72,
+   "market_cap": 17758279680,
+   "pe": 137.3,
+   "forward_pe": 51.4,
+   "ps": 10.49,
+   "fcf_yield": 0.5,
+   "revenue_growth": 0.0,
+   "rule40": 64.6,
+   "rule40_fcf": 5.5,
+   "ebitda_margin": 64.6,
+   "r40_driver": "margin",
+   "de_raw": 99.67,
+   "debt_to_equity": 1.0,
+   "cash": 2470875392,
+   "debt": 3391468544,
+   "net_cash": -920593152,
+   "sector": "Technology",
+   "name": "Shanghai @hub Co.,Ltd.",
+   "analyst_rec": "none",
+   "analyst_count": 5,
+   "analyst_target": 26.05,
+   "beta": 0.56,
+   "logo": "https://assets.parqet.com/logos/symbol/603881.SS",
+   "high_debt": false,
+   "undervalued": false,
+   "ccy": "CNY",
+   "fcf_ttm": 638855952,
+   "fcf_qoq": 38.2,
+   "fcf_yoy": 477.3,
+   "ttm_high": 37.6,
+   "ttm_high_date": "2026-02-01",
+   "vs_ttm_high": -45,
+   "pe_ttm_high": 250.6,
+   "spark": [
+    24.16,
+    23.93,
+    22.9,
+    22.64,
+    20.25,
+    21.58,
+    18.93,
+    20.61,
+    20.01,
+    17.43,
+    18.95,
+    20.6
+   ],
+   "earn_surprise": [
+    -13.5,
+    -25.0,
+    -89.5
+   ],
+   "int_coverage": 3.3,
+   "margin_trend": -4.2,
+   "day_change_pct": -1.25,
+   "cn_holders": [
+    {
+     "name": "上海市北高新(集团)有限公司",
+     "type": "其它",
+     "pct_float": 32.98,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "宁波锐鑫创业投资合伙企业(有限合伙)",
+     "type": "投资公司",
+     "pct_float": 8.67,
+     "change_shares": -10398400,
+     "change_pct": -12.2,
+     "status": "减仓"
+    },
+    {
+     "name": "香港中央结算有限公司",
+     "type": "其它",
+     "pct_float": 0.69,
+     "change_shares": -2002795,
+     "change_pct": -25.2,
+     "status": "减仓"
+    },
+    {
+     "name": "中国工商银行股份有限公司-中证上海国企交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.3,
+     "change_shares": -96043,
+     "change_pct": -3.6,
+     "status": "减仓"
+    },
+    {
+     "name": "中国银行股份有限公司-华夏中证5G通信主题交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.27,
+     "change_shares": -25585,
+     "change_pct": -1.1,
+     "status": "减仓"
+    },
+    {
+     "name": "陈超",
+     "type": "个人",
+     "pct_float": 0.17,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "招商银行股份有限公司-易方达中证云计算与大数据主题交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.17,
+     "change_shares": 1475918,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "招商银行股份有限公司-南方中证1000交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.14,
+     "change_shares": 1227356,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "姜方策",
+     "type": "个人",
+     "pct_float": 0.14,
+     "change_shares": 1181384,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "于福波",
+     "type": "个人",
+     "pct_float": 0.13,
+     "change_shares": 1132000,
+     "change_pct": null,
+     "status": "新进"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 0.69,
+    "change_shares": -2002795,
+    "change_pct": -25.2
+   },
+   "cn_inst_net_value": -202282709,
+   "trap_count": 2,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": 312.3,
+   "pe_highlight": "red",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "CNY",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "营业收入",
+      "value": 1.721,
+      "yoy": 0.0
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "营业成本",
+      "value": 1.075,
+      "yoy": -9.5
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "毛利润",
+      "value": 0.646,
+      "yoy": 21.2
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "研发",
+      "value": 0.095,
+      "yoy": 8.0
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "销售及管理",
+      "value": 0.021,
+      "yoy": 10.5
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "其他运营成本",
+      "value": 0.05,
+      "yoy": -3.8
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "营业利润",
+      "value": 0.48,
+      "yoy": 28.3
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "利息及其他支出",
+      "value": 0.255,
+      "yoy": 40.1
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "税前利润",
+      "value": 0.225,
+      "yoy": 17.2
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "所得税",
+      "value": 0.087,
+      "yoy": 45.0
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "净利润",
+      "value": 0.138,
+      "yoy": 4.5
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.075
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 0.646
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.095
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.021
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.05
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.48
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.225
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.255
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.087
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.138
+     }
+    ]
+   },
+   "score": 0,
+   "score_v": 0,
+   "score_h": 0,
+   "score_t": 0,
+   "score_b": 0,
+   "score_s": 0,
+   "score_tier": "Weak",
+   "score_tip": "603881.SS scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥202.3M last quarter (bar: >¥17.8M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
+   "score_raw": 0,
+   "name_cn": "数据港"
+  },
+  {
    "ticker": "603728.SS",
    "status": "watch",
    "close": 51.12,
@@ -1109,6 +1429,630 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_tip": "002122.SZ scores 0/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 76).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥0 net last quarter) (bar: >¥6.8M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
    "score_raw": 0,
    "name_cn": "汇洲智能"
+  },
+  {
+   "ticker": "300229.SZ",
+   "status": "watch",
+   "close": 12.05,
+   "latest": 12.97,
+   "week_of": "2026-11-23",
+   "mid": 12.97,
+   "lower": 10.88,
+   "upper": 15.07,
+   "dist_to_lower_pct": 19.2,
+   "weeks_touching": 0,
+   "rsi": 42.6,
+   "rsi_prev": 36.2,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.91,
+   "market_cap": 11330864128,
+   "forward_pe": 36.0,
+   "ps": 29.83,
+   "fcf_yield": 0.3,
+   "revenue_growth": -14.2,
+   "rule40_fcf": -6.5,
+   "de_raw": 0.37,
+   "debt_to_equity": 0.0,
+   "cash": 1287964928,
+   "debt": 13511848,
+   "net_cash": 1274453080,
+   "sector": "Technology",
+   "name": "TRS Information Technology Co., Ltd.",
+   "analyst_rec": "none",
+   "beta": 0.62,
+   "logo": "https://assets.parqet.com/logos/symbol/300229.SZ",
+   "high_debt": false,
+   "undervalued": false,
+   "ccy": "CNY",
+   "fcf_ttm": -862762,
+   "fcf_qoq": 97.9,
+   "fcf_yoy": 96.4,
+   "ttm_high": 31.0,
+   "ttm_high_date": "2026-01-01",
+   "vs_ttm_high": -58,
+   "spark": [
+    13.02,
+    12.87,
+    12.77,
+    12.91,
+    12.43,
+    13.81,
+    11.63,
+    13.04,
+    12.62,
+    10.7,
+    12.05,
+    12.97
+   ],
+   "earn_surprise": [
+    5.5,
+    -23.5,
+    -65.1
+   ],
+   "int_coverage": -429.7,
+   "margin_trend": -40.7,
+   "day_change_pct": 3.02,
+   "cn_holders": [
+    {
+     "name": "信科互动科技发展有限公司",
+     "type": "其它",
+     "pct_float": 23.32,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "北京北信科大资产管理有限公司",
+     "type": "其它",
+     "pct_float": 4.0,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "中国建设银行股份有限公司-华宝中证金融科技主题交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.01,
+     "change_shares": 163313,
+     "change_pct": 1.9,
+     "status": "加仓"
+    },
+    {
+     "name": "靳松",
+     "type": "个人",
+     "pct_float": 0.69,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "香港中央结算有限公司",
+     "type": "其它",
+     "pct_float": 0.68,
+     "change_shares": 1024336,
+     "change_pct": 21.0,
+     "status": "加仓"
+    },
+    {
+     "name": "平安银行股份有限公司-国泰中证全指软件交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.57,
+     "change_shares": 638400,
+     "change_pct": 14.7,
+     "status": "加仓"
+    },
+    {
+     "name": "广发证券股份有限公司-华宝创业板人工智能交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.36,
+     "change_shares": 413484,
+     "change_pct": 15.0,
+     "status": "加仓"
+    },
+    {
+     "name": "徐谨",
+     "type": "个人",
+     "pct_float": 0.29,
+     "change_shares": 2526400,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "汪治辛",
+     "type": "个人",
+     "pct_float": 0.28,
+     "change_shares": 2464900,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "张申俊",
+     "type": "个人",
+     "pct_float": 0.27,
+     "change_shares": 2318200,
+     "change_pct": null,
+     "status": "新进"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 0.68,
+    "change_shares": 1024336,
+    "change_pct": 21.0
+   },
+   "cn_inst_net_value": 29046743,
+   "trap_count": 2,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": null,
+   "pe_highlight": null,
+   "sankey": {
+    "fy_end": "2023-12-31",
+    "ccy": "CNY",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "营业收入",
+      "value": 0.782,
+      "yoy": -13.8
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "营业成本",
+      "value": 0.248,
+      "yoy": -24.6
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "毛利润",
+      "value": 0.534,
+      "yoy": -7.6
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "研发",
+      "value": 0.147,
+      "yoy": 15.7
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "销售及管理",
+      "value": 0.063,
+      "yoy": 6.8
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "其他运营成本",
+      "value": 0.298,
+      "yoy": 38.0
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "营业利润",
+      "value": 0.026,
+      "yoy": -85.2
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "利息及其他收入",
+      "value": 0.01
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "税前利润",
+      "value": 0.036,
+      "yoy": -74.1
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "所得税",
+      "value": 0.002,
+      "yoy": -87.5
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "净利润",
+      "value": 0.034,
+      "yoy": -72.4
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.248
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 0.534
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.147
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.063
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.298
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.026
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.026
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.01
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.002
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.034
+     }
+    ]
+   },
+   "score": 1,
+   "score_v": 0,
+   "score_h": 0,
+   "score_t": 0,
+   "score_b": 1,
+   "score_s": 0,
+   "score_tier": "Weak",
+   "score_tip": "300229.SZ scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 43).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥29.0M last quarter (bar: >¥11.3M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_raw": 1,
+   "name_cn": "拓尔思"
+  },
+  {
+   "ticker": "603477.SS",
+   "status": "watch",
+   "close": 14.64,
+   "latest": 14.94,
+   "week_of": "2026-11-23",
+   "mid": 14.66,
+   "lower": 13.14,
+   "upper": 16.18,
+   "dist_to_lower_pct": 13.7,
+   "weeks_touching": 0,
+   "rsi": 47.6,
+   "rsi_prev": 48.4,
+   "rsi_dir": "flat",
+   "oversold": false,
+   "vol_ratio": 1.09,
+   "market_cap": 7813309952,
+   "forward_pe": 19.2,
+   "ps": 1.03,
+   "fcf_yield": 1.6,
+   "revenue_growth": -13.2,
+   "rule40": -19.0,
+   "rule40_fcf": -11.5,
+   "ebitda_margin": -5.8,
+   "de_raw": 161.68,
+   "debt_to_equity": 1.62,
+   "cash": 763439744,
+   "debt": 3965460736,
+   "net_cash": -3202020992,
+   "sector": "Consumer Defensive",
+   "name": "Leshan Giantstar Farming&Husbandry Corporation Limited",
+   "analyst_rec": "none",
+   "analyst_count": 3,
+   "analyst_target": 19.63,
+   "beta": 0.65,
+   "logo": "https://assets.parqet.com/logos/symbol/603477.SS",
+   "high_debt": false,
+   "undervalued": false,
+   "ccy": "CNY",
+   "fcf_ttm": -204632287,
+   "fcf_qoq": 16.9,
+   "fcf_yoy": 32.4,
+   "ttm_high": 19.62,
+   "ttm_high_date": "2026-05-01",
+   "vs_ttm_high": -24,
+   "spark": [
+    14.5,
+    13.89,
+    14.38,
+    13.92,
+    13.33,
+    14.01,
+    13.41,
+    15.23,
+    15.92,
+    14.79,
+    14.64,
+    14.94
+   ],
+   "int_coverage": 1.3,
+   "margin_trend": -18.5,
+   "day_change_pct": -0.93,
+   "cn_holders": [
+    {
+     "name": "四川巨星企业集团有限公司",
+     "type": "其它",
+     "pct_float": 29.86,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "四川和邦投资集团有限公司",
+     "type": "投资公司",
+     "pct_float": 9.27,
+     "change_shares": -12754200,
+     "change_pct": -21.3,
+     "status": "减仓"
+    },
+    {
+     "name": "乐山巨星农牧股份有限公司-第一期员工持股计划",
+     "type": "员工持股计划",
+     "pct_float": 4.38,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "贺正刚",
+     "type": "个人",
+     "pct_float": 4.16,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "中国农业银行股份有限公司-银华农业产业股票型发起式证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 2.18,
+     "change_shares": 555900,
+     "change_pct": 5.3,
+     "status": "加仓"
+    },
+    {
+     "name": "浙商银行股份有限公司-国泰中证畜牧养殖交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.54,
+     "change_shares": 1188500,
+     "change_pct": 17.8,
+     "status": "加仓"
+    },
+    {
+     "name": "中国建设银行股份有限公司-嘉实农业产业股票型证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.06,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "杨联明",
+     "type": "个人",
+     "pct_float": 1.0,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "香港中央结算有限公司",
+     "type": "其它",
+     "pct_float": 0.98,
+     "change_shares": 5001077,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "广发证券股份有限公司",
+     "type": "证券公司",
+     "pct_float": 0.49,
+     "change_shares": 2507031,
+     "change_pct": null,
+     "status": "新进"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 0.98,
+    "change_shares": 5001077,
+    "change_pct": null
+   },
+   "cn_inst_net_value": -89770322,
+   "trap_count": 3,
+   "opp_count": 0,
+   "trap_flag": true,
+   "opp_flag": false,
+   "trap_tip": "Potential trap — 3 warning signs: burning cash (free cash flow is negative) and growth plus profit margins are negative; earnings barely cover interest (1.3×); big holders net sold ¥89.8M last quarter.",
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": null,
+   "pe_highlight": null,
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "CNY",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "营业收入",
+      "value": 8.0,
+      "yoy": 31.6
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "营业成本",
+      "value": 7.418,
+      "yoy": 51.0
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "毛利润",
+      "value": 0.582,
+      "yoy": -50.0
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "研发",
+      "value": 0.048,
+      "yoy": 14.3
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "销售及管理",
+      "value": 0.145,
+      "yoy": 33.0
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "其他运营成本",
+      "value": 0.162,
+      "yoy": -28.0
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "营业利润",
+      "value": 0.227,
+      "yoy": -71.2
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "利息及其他支出",
+      "value": 0.184,
+      "yoy": -29.5
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "税前利润",
+      "value": 0.043,
+      "yoy": -91.9
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "所得税",
+      "value": 0.008,
+      "yoy": 300.0
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "净利润",
+      "value": 0.035,
+      "yoy": -93.3
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 7.418
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 0.582
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.048
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.145
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.162
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.227
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.043
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.184
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.008
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.035
+     }
+    ]
+   },
+   "score": 0,
+   "score_v": 0,
+   "score_h": 0,
+   "score_t": 0,
+   "score_b": 0,
+   "score_s": 0,
+   "score_tier": "Weak",
+   "score_tip": "603477.SS scores 0/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -12; strong is over 40); not generating cash and carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 48).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥89.8M last quarter (bar: >¥7.8M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\n🪤 Potential trap — 3 warning signs: burning cash (free cash flow is negative) and growth plus profit margins are negative; earnings barely cover interest (1.3×); big holders net sold ¥89.8M last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
+   "score_raw": 0,
+   "name_cn": "巨星农牧"
   }
  ],
  "indices": [
