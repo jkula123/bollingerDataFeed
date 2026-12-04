@@ -12,7 +12,7 @@ window.__BOLLINGER_TA_CN__ = {
     "cn10y": "Falling",
     "cn10y_value": 1.56,
     "usdcny": "Down",
-    "usdcny_value": 6.66,
+    "usdcny_value": 6.67,
     "dollar": "Up",
     "vix": "Down",
     "vix_level": 18.5,
@@ -21,7 +21,7 @@ window.__BOLLINGER_TA_CN__ = {
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: CN 10Y Falling 1.56% \u00b7 USD/CNY Down 6.66 \u00b7 DXY Up \u00b7 VIX Down 18.5 calm \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: CN 10Y Falling 1.56% \u00b7 USD/CNY Down 6.67 \u00b7 DXY Up \u00b7 VIX Down 18.5 calm \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
    },
    "warnings": [
     {
@@ -61,29 +61,38 @@ window.__BOLLINGER_TA_CN__ = {
      "confirm_level": 7.56
     },
     {
-     "ticker": "002537.SZ",
+     "ticker": "603728.SS",
+     "kind": "downside",
+     "risk_score": 5,
+     "fund_boost": 0,
+     "vote": -6,
+     "why": "weekly bearish",
+     "confirm_level": 48.68
+    },
+    {
+     "ticker": "300458.SZ",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
-     "vote": -4,
+     "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 5.39
+     "confirm_level": 25.33
     },
     {
      "ticker": "603918.SS",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
-     "vote": -4,
+     "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 9.04
+     "confirm_level": 8.85
     },
     {
      "ticker": "000001.SS",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
-     "vote": -4,
+     "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 3580.38
     },
@@ -92,36 +101,45 @@ window.__BOLLINGER_TA_CN__ = {
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
-     "vote": -4,
+     "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 10810.42
+     "confirm_level": 10677.84
     },
     {
      "ticker": "603881.SS",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
-     "vote": -2,
+     "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 20.27
+     "confirm_level": 19.82
     },
     {
-     "ticker": "300458.SZ",
+     "ticker": "002537.SZ",
+     "kind": "downside",
+     "risk_score": 3,
+     "fund_boost": 0,
+     "vote": -4,
+     "why": "weekly bearish; daily EMA50 rolling over",
+     "confirm_level": 5.27
+    },
+    {
+     "ticker": "002049.SZ",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 27.18
+     "confirm_level": 51.69
     },
     {
-     "ticker": "603728.SS",
+     "ticker": "300229.SZ",
      "kind": "downside",
      "risk_score": 2,
      "fund_boost": 0,
-     "vote": -5,
+     "vote": -2,
      "why": "weekly bearish",
-     "confirm_level": 48.68
+     "confirm_level": 12.65
     },
     {
      "ticker": "000725.SZ",
@@ -130,23 +148,11 @@ window.__BOLLINGER_TA_CN__ = {
      "fund_boost": 0,
      "vote": -3,
      "why": "daily EMA50 rolling over",
-     "confirm_level": 4.38
+     "confirm_level": 4.28
     }
    ],
    "squeeze_up": [],
    "turnarounds": [
-    {
-     "ticker": "000001.SS",
-     "signs": [
-      "RSI recovering from <35",
-      "2H bullish, daily still bearish"
-     ],
-     "quality": false,
-     "bounce_risk": false,
-     "confirmed": false,
-     "days": 1,
-     "confirm_note": null
-    },
     {
      "ticker": "002537.SZ",
      "signs": [
@@ -160,19 +166,7 @@ window.__BOLLINGER_TA_CN__ = {
      "confirm_note": null
     },
     {
-     "ticker": "399001.SZ",
-     "signs": [
-      "RSI recovering from <35",
-      "2H bullish, daily still bearish"
-     ],
-     "quality": false,
-     "bounce_risk": false,
-     "confirmed": false,
-     "days": 2,
-     "confirm_note": null
-    },
-    {
-     "ticker": "603918.SS",
+     "ticker": "603881.SS",
      "signs": [
       "RSI recovering from <35",
       "2H bullish, daily still bearish"
@@ -186,7 +180,7 @@ window.__BOLLINGER_TA_CN__ = {
    ],
    "buy_areas": [
     {
-     "ticker": "000001.SS",
+     "ticker": "603881.SS",
      "reasons": [
       "at unfilled bullish FVG + turnaround signs"
      ]
@@ -196,19 +190,19 @@ window.__BOLLINGER_TA_CN__ = {
     {
      "ticker": "002049.SZ",
      "reasons": [
-      "KDJ stretched (J 99 D)"
+      "KDJ stretched (J 94 D)"
+     ]
+    },
+    {
+     "ticker": "603918.SS",
+     "reasons": [
+      "KDJ stretched (J 92 D)"
      ]
     },
     {
      "ticker": "000001.SS",
      "reasons": [
-      "KDJ stretched (J 102 D)"
-     ]
-    },
-    {
-     "ticker": "399001.SZ",
-     "reasons": [
-      "KDJ stretched (J 98 D)"
+      "KDJ stretched (J 94 D)"
      ]
     }
    ],
@@ -217,16 +211,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "002049.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 54.5,
-     "call": "Sideways",
+     "price": 53.650001525878906,
+     "call": "Down",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Bullish",
+      "daily": "Neutral",
       "4h": "Bullish"
      },
-     "rsi_w": 42.885936916745635,
-     "rsi_d": 61.48960720752502,
-     "rsi_4h": 73.70483435667752,
+     "rsi_w": 41.75667765391702,
+     "rsi_d": 58.87941932226801,
+     "rsi_4h": 66.88002416232835,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -238,13 +232,13 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": true
      },
-     "rs20": 8.4,
+     "rs20": 7.3,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 1,
+     "align_down": 2,
      "align_detail": {
       "momentum_turn": {
        "up": [
@@ -254,6 +248,9 @@ window.__BOLLINGER_TA_CN__ = {
       "rsi_state": {
        "up": [
         "W"
+       ],
+       "down": [
+        "2H"
        ]
       },
       "price_action": {
@@ -288,19 +285,19 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.07279755955256925,
-     "cmf_weekly": 0.017356668579075606,
+     "cmf_daily": -0.096785053357279,
+     "cmf_weekly": 0.0041447257720687095,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 61 firm, daily MACD turning up, 2H MACD positive and rising, pressing daily resistance",
-     "fundamentals_note": "lean positive \u2014 top-10 holders net buying $463M; P/E cheap vs own history/sector",
+     "rationale": "weekly downtrend, daily RSI 59 firm, daily MACD turning up, pressing daily resistance",
+     "fundamentals_note": "conflict \u2014 top-10 holders net buying $456M; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
       "sell": true,
       "buy_reasons": [],
       "sell_reasons": [
-       "KDJ stretched (J 99 D)"
+       "KDJ stretched (J 94 D)"
       ]
      },
      "sell_zone": {
@@ -311,19 +308,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 51.69,
      "kdj": {
       "weekly": {
-       "k": 36.8,
-       "d": 24.5,
-       "j": 61.4
+       "k": 34.6,
+       "d": 23.7,
+       "j": 56.3
       },
       "daily": {
-       "k": 78.1,
-       "d": 67.7,
-       "j": 99.0
+       "k": 75.8,
+       "d": 66.9,
+       "j": 93.7
       },
       "4h": {
-       "k": 67.7,
-       "d": 76.5,
-       "j": 50.2
+       "k": 57.0,
+       "d": 69.5,
+       "j": 32.0
       }
      },
      "structure": {
@@ -344,11 +341,11 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "daily": {
        "below": {
-        "low": 52.39,
-        "high": 54.05,
+        "low": 46.75,
+        "high": 48.85,
         "partial": false,
         "filled_pct": 0,
-        "bars_ago": 0
+        "bars_ago": 4
        },
        "above": {
         "low": 58.88,
@@ -367,7 +364,7 @@ window.__BOLLINGER_TA_CN__ = {
       "rsi_extreme": {
        "weekly": null,
        "daily": null,
-       "4h": "ob"
+       "4h": null
       },
       "j_extreme": {
        "weekly": null,
@@ -381,7 +378,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 5.4,
+      "trigger_proximity_pct": 3.8,
       "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -441,11 +438,11 @@ window.__BOLLINGER_TA_CN__ = {
        },
        "daily": {
         "below": {
-         "low": 52.39,
-         "high": 54.05,
+         "low": 46.75,
+         "high": 48.85,
          "partial": false,
          "filled_pct": 0,
-         "bars_ago": 0
+         "bars_ago": 4
         },
         "above": {
          "low": 58.88,
@@ -462,43 +459,41 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "fvg_near": {
        "weekly": false,
-       "daily": true,
+       "daily": false,
        "4h": false
       },
-      "rs20": 8.4,
+      "rs20": 7.3,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 2.7516358320038043,
-     "atr_pct": 3.9280184206516036,
-     "atr_pct_rank": 73.30677290836654,
+     "vol_ratio": 3.526650775724957,
+     "atr_pct": 4.11007604812191,
+     "atr_pct_rank": 74.9003984063745,
      "name": "Unigroup Guoxin Microelectronics Co., Ltd.",
      "name_cn": "\u7d2b\u5149\u56fd\u5fae",
-     "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $54 \u00b7 exit above $63 \u00b7 target $45 \u00b7 RR 1.1\u00d7",
+     "trader_flag": null,
+     "trader_note": null,
      "trader_lt": false,
      "changes": [
-      "Call Down \u2192 Sideways",
-      "Daily bias Bearish \u2192 Bullish",
-      "Downside warning cleared",
+      "Daily bias Bearish \u2192 Neutral",
+      "\u25bc alignments 0\u21922",
       "Left turnaround watch",
-      "Now in a \ud83d\udd34 sell area",
-      "Trader flag set: SELL"
+      "Now in a \ud83d\udd34 sell area"
      ]
     },
     {
      "ticker": "688825.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 40.18000030517578,
+     "price": 39.29999923706055,
      "call": "Up",
      "biases": {
       "daily": "Neutral",
       "4h": "Bullish"
      },
      "rsi_w": null,
-     "rsi_d": 51.47156278793021,
-     "rsi_4h": 63.02857963110236,
+     "rsi_d": 49.22277543313035,
+     "rsi_4h": 56.93115032205496,
      "macd_sign": {
       "daily": 1,
       "4h": 1
@@ -509,20 +504,14 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -0.3,
+     "rs20": -1.9,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": true,
-     "align_up": 1,
+     "align_up": 0,
      "align_down": 0,
-     "align_detail": {
-      "rsi_state": {
-       "up": [
-        "D"
-       ]
-      }
-     },
+     "align_detail": {},
      "align_breadth_up": 0,
      "align_breadth_down": 0,
      "monthly_trend": null,
@@ -549,11 +538,11 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.1778138222250349,
+     "cmf_daily": -0.2006839302558428,
      "cmf_weekly": null,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "daily RSI 51 mid-range, daily MACD turning up",
+     "rationale": "daily RSI 49 mid-range, daily MACD turning up",
      "fundamentals_note": null,
      "turnaround": null,
      "area": {
@@ -566,14 +555,14 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 38.8,
      "kdj": {
       "daily": {
-       "k": 77.6,
-       "d": 65.4,
-       "j": 102.2
+       "k": 74.5,
+       "d": 64.3,
+       "j": 94.8
       },
       "4h": {
-       "k": 46.2,
-       "d": 50.2,
-       "j": 38.2
+       "k": 31.3,
+       "d": 41.6,
+       "j": 10.8
       }
      },
      "structure": {
@@ -610,18 +599,18 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "j_extreme": {
        "weekly": null,
-       "daily": "ob",
+       "daily": null,
        "4h": null
       },
       "aligned": null,
-      "vol_tier": 0,
+      "vol_tier": 1,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 3.6,
-      "trigger_danger": false,
+      "trigger_proximity_pct": 1.3,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -684,16 +673,16 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "fvg_near": {
        "weekly": false,
-       "daily": false,
+       "daily": true,
        "4h": false
       },
-      "rs20": -0.3,
+      "rs20": -1.9,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 1.090433226220231,
-     "atr_pct": 5.835376228277305,
-     "atr_pct_rank": 6.8181818181818175,
+     "vol_ratio": 1.519485499033554,
+     "atr_pct": 6.002391166482442,
+     "atr_pct_rank": 11.363636363636363,
      "name": "ChangXin Memory Technologies",
      "name_cn": "\u957f\u946b\u79d1\u6280",
      "trader_flag": null,
@@ -703,7 +692,6 @@ window.__BOLLINGER_TA_CN__ = {
       "Call Down \u2192 Up",
       "Daily bias Bearish \u2192 Neutral",
       "Downside warning cleared",
-      "No longer near the exit trigger",
       "Trader flag cleared"
      ]
     },
@@ -711,16 +699,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "603728.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 52.5,
+     "price": 51.04999923706055,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Neutral"
+      "4h": "Bearish"
      },
-     "rsi_w": 48.53903610711612,
-     "rsi_d": 49.28152935006857,
-     "rsi_4h": 49.68868981231466,
+     "rsi_w": 47.276333520264565,
+     "rsi_d": 47.02502603440826,
+     "rsi_4h": 43.557151981317126,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -732,27 +720,24 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -10.6,
+     "rs20": -12.4,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 0,
-     "align_down": 2,
+     "align_down": 1,
      "align_detail": {
-      "momentum_turn": {
+      "tf_align": {
        "down": [
-        "2H"
-       ]
-      },
-      "rsi_state": {
-       "down": [
+        "W",
+        "D",
         "2H"
        ]
       }
      },
      "align_breadth_up": 0,
-     "align_breadth_down": 0,
+     "align_breadth_down": 1,
      "monthly_trend": "up",
      "monthly_macd_up": false,
      "fib": {
@@ -777,12 +762,12 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.22658067663626685,
-     "cmf_weekly": -0.02980934714529319,
+     "cmf_daily": -0.25075748557238214,
+     "cmf_weekly": -0.057245334496825534,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 49 mid-range, 2H MACD negative and falling",
-     "fundamentals_note": "mixed \u2014 top-10 holders net buying $361M; P/E expensive vs own history/sector",
+     "rationale": "weekly downtrend, daily RSI 47 mid-range, 2H MACD negative and falling",
+     "fundamentals_note": "mixed \u2014 top-10 holders net buying $351M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -798,19 +783,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 48.68,
      "kdj": {
       "weekly": {
-       "k": 48.1,
-       "d": 52.6,
-       "j": 39.3
+       "k": 45.5,
+       "d": 51.7,
+       "j": 33.1
       },
       "daily": {
-       "k": 70.7,
-       "d": 65.9,
-       "j": 80.4
+       "k": 66.0,
+       "d": 64.3,
+       "j": 69.5
       },
       "4h": {
-       "k": 23.4,
-       "d": 38.3,
-       "j": -6.4
+       "k": 11.0,
+       "d": 24.3,
+       "j": -15.5
       }
      },
      "structure": {
@@ -824,13 +809,7 @@ window.__BOLLINGER_TA_CN__ = {
        "above": null
       },
       "daily": {
-       "below": {
-        "low": 51.24,
-        "high": 53.68,
-        "partial": true,
-        "filled_pct": 85,
-        "bars_ago": 3
-       },
+       "below": null,
        "above": null
       },
       "4h": {
@@ -849,21 +828,21 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "aligned": null,
+      "aligned": "down",
       "vol_tier": 0,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 7.8,
+      "trigger_proximity_pct": 4.9,
       "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": true,
       "macd_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "fund_conflict": false,
       "structure_flip": {
@@ -905,13 +884,7 @@ window.__BOLLINGER_TA_CN__ = {
         "above": null
        },
        "daily": {
-        "below": {
-         "low": 51.24,
-         "high": 53.68,
-         "partial": true,
-         "filled_pct": 85,
-         "bars_ago": 3
-        },
+        "below": null,
         "above": null
        },
        "4h": {
@@ -921,16 +894,16 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "fvg_near": {
        "weekly": false,
-       "daily": true,
+       "daily": false,
        "4h": false
       },
-      "rs20": -10.6,
+      "rs20": -12.4,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.5109845511975111,
-     "atr_pct": 6.504840230537018,
-     "atr_pct_rank": 90.0398406374502,
+     "vol_ratio": 0.818709034915637,
+     "atr_pct": 6.784745588962066,
+     "atr_pct_rank": 93.22709163346613,
      "macro_notes": [
       "Rates tailwind (China 10Y falling)"
      ],
@@ -945,16 +918,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "300229.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 12.9399995803833,
-     "call": "Sideways",
+     "price": 12.699999809265137,
+     "call": "Down",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Bullish",
+      "daily": "Neutral",
       "4h": "Bullish"
      },
-     "rsi_w": 46.454128034815774,
-     "rsi_d": 55.94256387711676,
-     "rsi_4h": 64.44928450654612,
+     "rsi_w": 45.48035042088228,
+     "rsi_d": 53.81026012439022,
+     "rsi_4h": 59.227592944487554,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -966,7 +939,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -0.5,
+     "rs20": -1.8,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -1006,12 +979,12 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.1105267976080587,
-     "cmf_weekly": -0.12255141536497721,
+     "cmf_daily": -0.18042860056952953,
+     "cmf_weekly": -0.1434707944758966,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 56 firm, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 top-10 holders net buying $29M",
+     "rationale": "weekly downtrend, daily RSI 54 mid-range, daily MACD turning up",
+     "fundamentals_note": "conflict \u2014 top-10 holders net buying $28M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -1027,19 +1000,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 12.65,
      "kdj": {
       "weekly": {
-       "k": 45.1,
-       "d": 36.0,
-       "j": 63.5
+       "k": 42.9,
+       "d": 35.2,
+       "j": 58.3
       },
       "daily": {
-       "k": 81.6,
-       "d": 68.8,
-       "j": 107.2
+       "k": 78.9,
+       "d": 67.9,
+       "j": 101.0
       },
       "4h": {
-       "k": 77.3,
-       "d": 82.0,
-       "j": 68.1
+       "k": 67.2,
+       "d": 77.0,
+       "j": 47.7
       }
      },
      "structure": {
@@ -1079,13 +1052,13 @@ window.__BOLLINGER_TA_CN__ = {
        "4h": null
       },
       "aligned": null,
-      "vol_tier": 0,
+      "vol_tier": 1,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 2.3,
+      "trigger_proximity_pct": 0.4,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -1157,20 +1130,20 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -0.5,
+      "rs20": -1.8,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 1.2761206536635241,
-     "atr_pct": 5.43193739753056,
-     "atr_pct_rank": 64.14342629482071,
+     "vol_ratio": 1.9642482960621686,
+     "atr_pct": 5.5514608275990565,
+     "atr_pct_rank": 70.5179282868526,
      "macro_notes": [
       "Rates tailwind (China 10Y falling)"
      ],
      "name": "TRS Information Technology Co., Ltd.",
      "name_cn": "\u62d3\u5c14\u601d",
-     "trader_flag": null,
-     "trader_note": null,
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $13 \u00b7 exit above $15 \u00b7 target $10 \u00b7 RR 1.1\u00d7",
      "trader_lt": false,
      "changes": []
     },
@@ -1178,16 +1151,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "603881.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 20.729999542236328,
+     "price": 20.209999084472656,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Neutral",
+      "daily": "Bearish",
       "4h": "Bullish"
      },
-     "rsi_w": 43.36955450187357,
-     "rsi_d": 55.52452127252967,
-     "rsi_4h": 66.25107201990625,
+     "rsi_w": 41.9339575050092,
+     "rsi_d": 52.57049902809723,
+     "rsi_4h": 57.71135093130922,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1199,13 +1172,13 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 0.8,
+     "rs20": -1.1,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 1,
+     "align_down": 2,
      "align_detail": {
       "momentum_turn": {
        "up": [
@@ -1215,6 +1188,9 @@ window.__BOLLINGER_TA_CN__ = {
       "rsi_state": {
        "up": [
         "W"
+       ],
+       "down": [
+        "2H"
        ]
       },
       "price_action": {
@@ -1249,17 +1225,29 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": true,
-     "cmf_daily": -0.1228899718312968,
-     "cmf_weekly": -0.13238754663418578,
+     "cmf_daily": -0.20684944848088702,
+     "cmf_weekly": -0.15831043932349498,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 56 firm, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 top-10 holders net selling $204M; P/E expensive vs own history/sector",
-     "turnaround": null,
+     "rationale": "weekly downtrend, daily RSI 53 mid-range, daily MACD turning up",
+     "fundamentals_note": "confirm \u2014 top-10 holders net selling $198M; P/E expensive vs own history/sector",
+     "turnaround": {
+      "signs": [
+       "RSI recovering from <35",
+       "2H bullish, daily still bearish"
+      ],
+      "quality": false,
+      "bounce_risk": false,
+      "confirmed": false,
+      "days": 1,
+      "confirm_note": null
+     },
      "area": {
-      "buy": false,
+      "buy": true,
       "sell": false,
-      "buy_reasons": [],
+      "buy_reasons": [
+       "at unfilled bullish FVG + turnaround signs"
+      ],
       "sell_reasons": []
      },
      "sell_zone": {
@@ -1267,28 +1255,28 @@ window.__BOLLINGER_TA_CN__ = {
       "high": 25.99,
       "extension": false
      },
-     "sell_trigger": 20.27,
+     "sell_trigger": 19.82,
      "kdj": {
       "weekly": {
-       "k": 32.7,
-       "d": 20.8,
-       "j": 56.5
+       "k": 29.9,
+       "d": 19.8,
+       "j": 50.1
       },
       "daily": {
-       "k": 79.1,
-       "d": 64.9,
-       "j": 107.5
+       "k": 75.2,
+       "d": 63.6,
+       "j": 98.3
       },
       "4h": {
-       "k": 79.8,
-       "d": 83.1,
-       "j": 73.2
+       "k": 66.5,
+       "d": 76.2,
+       "j": 47.2
       }
      },
      "structure": {
       "weekly": "LH/LL",
       "daily": "LH/LL",
-      "4h": "mixed"
+      "4h": "HH/HL"
      },
      "fvg": {
       "weekly": {
@@ -1306,7 +1294,7 @@ window.__BOLLINGER_TA_CN__ = {
         "low": 19.58,
         "high": 20.45,
         "partial": true,
-        "filled_pct": 11,
+        "filled_pct": 34,
         "bars_ago": 1
        },
        "above": null
@@ -1324,17 +1312,17 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "j_extreme": {
        "weekly": null,
-       "daily": "ob",
+       "daily": null,
        "4h": null
       },
       "aligned": null,
-      "vol_tier": 1,
+      "vol_tier": 2,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 2.3,
+      "trigger_proximity_pct": 2.0,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -1347,7 +1335,7 @@ window.__BOLLINGER_TA_CN__ = {
       "structure_flip": {
        "weekly": false,
        "daily": false,
-       "4h": false
+       "4h": true
       },
       "candle_pattern": {
        "weekly": null,
@@ -1393,7 +1381,7 @@ window.__BOLLINGER_TA_CN__ = {
          "low": 19.58,
          "high": 20.45,
          "partial": true,
-         "filled_pct": 11,
+         "filled_pct": 34,
          "bars_ago": 1
         },
         "above": null
@@ -1408,13 +1396,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": true,
        "4h": false
       },
-      "rs20": 0.8,
+      "rs20": -1.1,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 1.707584725716059,
-     "atr_pct": 4.826294750887333,
-     "atr_pct_rank": 31.07569721115538,
+     "vol_ratio": 2.325071998322337,
+     "atr_pct": 5.021161279155932,
+     "atr_pct_rank": 36.65338645418327,
      "macro_notes": [
       "Rates tailwind (China 10Y falling)"
      ],
@@ -1429,20 +1417,20 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "300458.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 27.43000030517578,
+     "price": 26.649999618530273,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Neutral",
-      "4h": "Bullish"
+      "daily": "Bearish",
+      "4h": "Neutral"
      },
-     "rsi_w": 45.134617286093736,
-     "rsi_d": 51.14084998136338,
-     "rsi_4h": 55.422999129185904,
+     "rsi_w": 43.93118538854362,
+     "rsi_d": 48.300421487864234,
+     "rsi_4h": 47.66406905430265,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
-      "4h": 1
+      "4h": -1
      },
      "support": 23.079999923706055,
      "resistance": 30.700000762939453,
@@ -1450,22 +1438,31 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 2.0,
+     "rs20": -0.3,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 1,
-     "align_down": 0,
+     "align_down": 2,
      "align_detail": {
       "momentum_turn": {
+       "down": [
+        "2H"
+       ],
        "up": [
         "W"
+       ]
+      },
+      "rsi_state": {
+       "down": [
+        "D",
+        "2H"
        ]
       }
      },
      "align_breadth_up": 0,
-     "align_breadth_down": 0,
+     "align_breadth_down": 1,
      "monthly_trend": "up",
      "monthly_macd_up": false,
      "fib": {
@@ -1490,12 +1487,12 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.2262587559183638,
-     "cmf_weekly": -0.06945309451974718,
+     "cmf_daily": -0.2659007547335101,
+     "cmf_weekly": -0.1004589179653999,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 51 mid-range, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 top-10 holders net buying $424M",
+     "rationale": "weekly downtrend, daily RSI 48 mid-range, 2H MACD negative and falling",
+     "fundamentals_note": "conflict \u2014 top-10 holders net buying $412M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -1508,22 +1505,22 @@ window.__BOLLINGER_TA_CN__ = {
       "high": 31.95,
       "extension": false
      },
-     "sell_trigger": 27.18,
+     "sell_trigger": 25.33,
      "kdj": {
       "weekly": {
-       "k": 32.0,
-       "d": 26.3,
-       "j": 43.6
+       "k": 29.2,
+       "d": 25.3,
+       "j": 37.1
       },
       "daily": {
-       "k": 72.7,
-       "d": 63.6,
-       "j": 91.0
+       "k": 68.2,
+       "d": 62.1,
+       "j": 80.4
       },
       "4h": {
-       "k": 30.0,
-       "d": 37.5,
-       "j": 15.1
+       "k": 15.4,
+       "d": 28.3,
+       "j": -10.3
       }
      },
      "structure": {
@@ -1569,14 +1566,14 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 0.9,
-      "trigger_danger": true,
+      "trigger_proximity_pct": 5.2,
+      "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
        "weekly": false,
        "daily": false,
-       "4h": false
+       "4h": true
       },
       "fund_conflict": false,
       "structure_flip": {
@@ -1634,16 +1631,16 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "fvg_near": {
        "weekly": false,
-       "daily": false,
+       "daily": true,
        "4h": false
       },
-      "rs20": 2.0,
+      "rs20": -0.3,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.84704431720687,
-     "atr_pct": 5.932823078623136,
-     "atr_pct_rank": 72.90836653386454,
+     "vol_ratio": 1.249300586882183,
+     "atr_pct": 6.184193722448781,
+     "atr_pct_rank": 80.47808764940238,
      "macro_notes": [
       "Rates tailwind (China 10Y falling)"
      ],
@@ -1658,16 +1655,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "600958.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 7.929999828338623,
+     "price": 7.889999866485596,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
       "4h": "Bearish"
      },
-     "rsi_w": 32.005791509302895,
-     "rsi_d": 39.416318815365166,
-     "rsi_4h": 40.21208491036139,
+     "rsi_w": 31.49408822507509,
+     "rsi_d": 38.17015903074832,
+     "rsi_4h": 33.3206295414882,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1679,18 +1676,23 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -5.2,
+     "rs20": -5.0,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 1,
-     "align_down": 2,
+     "align_down": 3,
      "align_detail": {
       "momentum_turn": {
        "up": [
         "W"
        ],
+       "down": [
+        "D"
+       ]
+      },
+      "price_action": {
        "down": [
         "D"
        ]
@@ -1729,11 +1731,11 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.09290531688646791,
-     "cmf_weekly": -0.14393222497723254,
+     "cmf_daily": 0.08584588468094405,
+     "cmf_weekly": -0.13387530041871876,
      "cmf_state": "acc",
      "cmf_accumulating": true,
-     "rationale": "weekly downtrend, daily RSI 39 weak, 2H MACD negative and falling",
+     "rationale": "weekly downtrend, daily RSI 38 weak, 2H MACD negative and falling, sitting on daily support",
      "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; top-10 holders net buying $1.02B; \u26a0\ufe0f high debt",
      "turnaround": null,
      "area": {
@@ -1750,19 +1752,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 7.77,
      "kdj": {
       "weekly": {
-       "k": 19.8,
-       "d": 18.1,
-       "j": 23.1
+       "k": 18.5,
+       "d": 17.7,
+       "j": 20.2
       },
       "daily": {
-       "k": 46.0,
-       "d": 48.9,
-       "j": 40.2
+       "k": 43.2,
+       "d": 48.0,
+       "j": 33.8
       },
       "4h": {
-       "k": 15.6,
-       "d": 22.5,
-       "j": 1.7
+       "k": 11.4,
+       "d": 18.3,
+       "j": -2.6
       }
      },
      "structure": {
@@ -1814,7 +1816,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 2.1,
+      "trigger_proximity_pct": 1.5,
       "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -1834,8 +1836,8 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "kind": "bearish_engulfing",
         "dir": -1,
-        "vol_ratio": 0.69,
-        "scored": false
+        "vol_ratio": 1.43,
+        "scored": true
        },
        "4h": null
       },
@@ -1893,13 +1895,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -5.2,
+      "rs20": -5.0,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.6917821179704161,
-     "atr_pct": 2.068625835238389,
-     "atr_pct_rank": 54.18326693227091,
+     "vol_ratio": 1.4339146352767889,
+     "atr_pct": 2.1696435793543354,
+     "atr_pct_rank": 65.73705179282868,
      "name": "Orient Securities Company Limited",
      "name_cn": "\u4e1c\u65b9\u8bc1\u5238",
      "trader_flag": null,
@@ -1911,16 +1913,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000686.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 6.630000114440918,
+     "price": 6.579999923706055,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
       "4h": "Bearish"
      },
-     "rsi_w": 30.93953879696268,
-     "rsi_d": 37.96314666021803,
-     "rsi_4h": 38.52299304662441,
+     "rsi_w": 30.363348558889157,
+     "rsi_d": 36.62094375556935,
+     "rsi_4h": 35.41781115567102,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -1932,18 +1934,15 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -7.4,
+     "rs20": -7.5,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 2,
+     "align_down": 1,
      "align_detail": {
       "momentum_turn": {
-       "down": [
-        "2H"
-       ],
        "up": [
         "W"
        ]
@@ -1987,11 +1986,11 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": true,
-     "cmf_daily": -0.22676784968731992,
-     "cmf_weekly": -0.25324449044687,
+     "cmf_daily": -0.25085860128115567,
+     "cmf_weekly": -0.2644928997630155,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 38 weak, 2H MACD negative and falling",
+     "rationale": "weekly downtrend, daily RSI 37 weak, 2H MACD negative and falling",
      "fundamentals_note": "mixed \u2014 top-10 holders net buying $106M; \u26a0\ufe0f high debt",
      "turnaround": null,
      "area": {
@@ -2008,19 +2007,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 6.41,
      "kdj": {
       "weekly": {
-       "k": 18.7,
-       "d": 16.4,
-       "j": 23.3
+       "k": 17.3,
+       "d": 15.9,
+       "j": 20.2
       },
       "daily": {
-       "k": 51.3,
-       "d": 44.4,
-       "j": 65.2
+       "k": 47.9,
+       "d": 43.2,
+       "j": 57.3
       },
       "4h": {
-       "k": 23.9,
-       "d": 34.5,
-       "j": 2.6
+       "k": 13.7,
+       "d": 26.8,
+       "j": -12.6
       }
      },
      "structure": {
@@ -2072,14 +2071,14 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 3.4,
+      "trigger_proximity_pct": 2.7,
       "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "fund_conflict": false,
       "structure_flip": {
@@ -2091,7 +2090,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly": {
         "kind": "bearish_engulfing",
         "dir": -1,
-        "vol_ratio": 0.78,
+        "vol_ratio": 0.86,
         "scored": false
        },
        "daily": null,
@@ -2155,13 +2154,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -7.4,
+      "rs20": -7.5,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.566655882841893,
-     "atr_pct": 2.649500171026218,
-     "atr_pct_rank": 66.53386454183267,
+     "vol_ratio": 0.9924304539916299,
+     "atr_pct": 2.691344019614933,
+     "atr_pct_rank": 67.33067729083665,
      "name": "Northeast Securities Co., Ltd.",
      "name_cn": "\u4e1c\u5317\u8bc1\u5238",
      "trader_flag": null,
@@ -2173,20 +2172,20 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "601600.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 7.659999847412109,
+     "price": 7.590000152587891,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
       "4h": "Bearish"
      },
-     "rsi_w": 31.292814142488652,
-     "rsi_d": 35.81503213241861,
-     "rsi_4h": 42.00255013631869,
+     "rsi_w": 30.768913015206508,
+     "rsi_d": 34.12501806427987,
+     "rsi_4h": 39.43467817505083,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
-      "4h": 1
+      "4h": -1
      },
      "support": 7.389999866485596,
      "resistance": 8.720000267028809,
@@ -2194,7 +2193,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -10.6,
+     "rs20": -10.8,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -2236,11 +2235,11 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.09863888951190707,
-     "cmf_weekly": -5.1730458591597965e-05,
+     "cmf_daily": 0.06863358304228222,
+     "cmf_weekly": -0.010815678855220731,
      "cmf_state": "acc",
      "cmf_accumulating": true,
-     "rationale": "weekly downtrend, daily RSI 36 weak",
+     "rationale": "weekly downtrend, daily RSI 34 weak, 2H MACD negative and falling",
      "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
@@ -2257,19 +2256,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 7.56,
      "kdj": {
       "weekly": {
-       "k": 16.4,
-       "d": 17.8,
-       "j": 13.6
+       "k": 15.1,
+       "d": 17.4,
+       "j": 10.5
       },
       "daily": {
-       "k": 68.5,
-       "d": 61.4,
-       "j": 82.8
+       "k": 63.7,
+       "d": 59.8,
+       "j": 71.7
       },
       "4h": {
-       "k": 38.1,
-       "d": 56.9,
-       "j": 0.6
+       "k": 29.2,
+       "d": 47.3,
+       "j": -6.9
       }
      },
      "structure": {
@@ -2321,7 +2320,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 1.3,
+      "trigger_proximity_pct": 0.4,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -2341,7 +2340,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "kind": "bearish_engulfing",
         "dir": -1,
-        "vol_ratio": 0.71,
+        "vol_ratio": 1.17,
         "scored": false
        },
        "4h": null
@@ -2396,17 +2395,17 @@ window.__BOLLINGER_TA_CN__ = {
        }
       },
       "fvg_near": {
-       "weekly": true,
+       "weekly": false,
        "daily": false,
        "4h": false
       },
-      "rs20": -10.6,
+      "rs20": -10.8,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.7098585046482927,
-     "atr_pct": 2.918175178336113,
-     "atr_pct_rank": 0.398406374501992,
+     "vol_ratio": 1.165577917489964,
+     "atr_pct": 2.9921429754606566,
+     "atr_pct_rank": 1.593625498007968,
      "name": "Aluminum Corporation of China Limited",
      "name_cn": "\u4e2d\u56fd\u94dd\u4e1a",
      "trader_flag": null,
@@ -2418,16 +2417,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000725.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 4.420000076293945,
+     "price": 4.300000190734863,
      "call": "Down",
      "biases": {
       "weekly": "Neutral",
       "daily": "Bearish",
       "4h": "Bearish"
      },
-     "rsi_w": 41.32318418371574,
-     "rsi_d": 42.74473257853203,
-     "rsi_4h": 40.365545899348746,
+     "rsi_w": 40.23913962807163,
+     "rsi_d": 39.14952596032822,
+     "rsi_4h": 34.340168992185525,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -2439,17 +2438,22 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -0.7,
+     "rs20": -2.8,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
-     "align_up": 1,
+     "align_up": 2,
      "align_down": 0,
      "align_detail": {
       "momentum_turn": {
        "up": [
         "W"
+       ]
+      },
+      "band": {
+       "up": [
+        "2H"
        ]
       }
      },
@@ -2479,12 +2483,12 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.002940834658209811,
-     "cmf_weekly": -0.1688149903024477,
+     "cmf_daily": -0.03772336783646152,
+     "cmf_weekly": -0.18142943355506208,
      "cmf_state": "neutral",
-     "cmf_accumulating": true,
-     "rationale": "weekly no weekly trend, daily RSI 43 weak, 2H MACD negative and falling",
-     "fundamentals_note": "conflict \u2014 top-10 holders net buying $868M",
+     "cmf_accumulating": false,
+     "rationale": "weekly no weekly trend, daily RSI 39 weak, 2H MACD negative and falling",
+     "fundamentals_note": "conflict \u2014 top-10 holders net buying $845M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -2493,26 +2497,26 @@ window.__BOLLINGER_TA_CN__ = {
       "sell_reasons": []
      },
      "sell_zone": {
-      "low": 4.43,
-      "high": 4.71,
+      "low": 4.32,
+      "high": 4.6,
       "extension": false
      },
-     "sell_trigger": 4.38,
+     "sell_trigger": 4.28,
      "kdj": {
       "weekly": {
-       "k": 18.3,
-       "d": 16.5,
-       "j": 21.8
+       "k": 15.9,
+       "d": 15.7,
+       "j": 16.2
       },
       "daily": {
-       "k": 41.4,
-       "d": 56.4,
-       "j": 11.2
+       "k": 37.9,
+       "d": 55.3,
+       "j": 3.1
       },
       "4h": {
-       "k": 19.5,
-       "d": 22.9,
-       "j": 12.9
+       "k": 10.7,
+       "d": 17.3,
+       "j": -2.6
       }
      },
      "structure": {
@@ -2564,7 +2568,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 0.9,
+      "trigger_proximity_pct": 0.5,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -2638,17 +2642,17 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -0.7,
+      "rs20": -2.8,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.7281335956008956,
-     "atr_pct": 4.05996603802253,
-     "atr_pct_rank": 58.56573705179283,
+     "vol_ratio": 1.1707341413032102,
+     "atr_pct": 4.289545860422664,
+     "atr_pct_rank": 68.12749003984064,
      "name": "BOE Technology Group Company Limited",
      "name_cn": "\u4eac\u4e1c\u65b9A",
-     "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $4 \u00b7 exit above $5 \u00b7 target $4 \u00b7 RR 1.0\u00d7",
+     "trader_flag": null,
+     "trader_note": null,
      "trader_lt": false,
      "changes": []
     },
@@ -2656,16 +2660,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000767.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 2.7200000286102295,
+     "price": 2.6700000762939453,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
       "4h": "Bearish"
      },
-     "rsi_w": 35.93547857339,
-     "rsi_d": 34.756873659481414,
-     "rsi_4h": 38.12380428829115,
+     "rsi_w": 35.16721881992868,
+     "rsi_d": 31.80345316091784,
+     "rsi_4h": 32.37388081014882,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -2674,10 +2678,10 @@ window.__BOLLINGER_TA_CN__ = {
      "support": 2.630000114440918,
      "resistance": 3.0899999141693115,
      "sr_near": {
-      "support": false,
+      "support": true,
       "resistance": false
      },
-     "rs20": -10.0,
+     "rs20": -11.0,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -2686,10 +2690,10 @@ window.__BOLLINGER_TA_CN__ = {
      "align_down": 2,
      "align_detail": {
       "momentum_turn": {
-       "down": [
-        "2H"
-       ],
        "up": [
+        "W"
+       ],
+       "down": [
         "W"
        ]
       },
@@ -2727,12 +2731,12 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.2245891671959148,
-     "cmf_weekly": -0.21509175569157607,
+     "cmf_daily": -0.26387457485427807,
+     "cmf_weekly": -0.22590693835135836,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 35 weak, 2H MACD negative and falling",
-     "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; top-10 holders net selling $77M",
+     "rationale": "weekly downtrend, daily RSI 32 weak, 2H MACD negative and falling, sitting on daily support",
+     "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; top-10 holders net selling $76M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -2748,19 +2752,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 2.64,
      "kdj": {
       "weekly": {
-       "k": 12.5,
-       "d": 11.7,
-       "j": 14.2
+       "k": 10.3,
+       "d": 10.9,
+       "j": 8.9
       },
       "daily": {
-       "k": 52.7,
-       "d": 46.0,
-       "j": 66.0
+       "k": 44.4,
+       "d": 43.3,
+       "j": 46.5
       },
       "4h": {
-       "k": 29.5,
-       "d": 36.5,
-       "j": 15.5
+       "k": 18.3,
+       "d": 29.2,
+       "j": -3.4
       }
      },
      "structure": {
@@ -2812,14 +2816,14 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 3.0,
-      "trigger_danger": false,
+      "trigger_proximity_pct": 1.1,
+      "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "fund_conflict": false,
       "structure_flip": {
@@ -2831,7 +2835,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly": {
         "kind": "bearish_engulfing",
         "dir": -1,
-        "vol_ratio": 0.4,
+        "vol_ratio": 0.44,
         "scored": false
        },
        "daily": null,
@@ -2895,13 +2899,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -10.0,
+      "rs20": -11.0,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.6874201824561539,
-     "atr_pct": 3.128295402561586,
-     "atr_pct_rank": 31.872509960159363,
+     "vol_ratio": 1.1490432311096872,
+     "atr_pct": 3.2403821512603668,
+     "atr_pct_rank": 35.85657370517929,
      "name": "Jinneng Holding Shanxi Electric Power Co.,LTD.",
      "name_cn": "\u664b\u63a7\u7535\u529b",
      "trader_flag": null,
@@ -2913,16 +2917,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "002537.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 5.460000038146973,
+     "price": 5.349999904632568,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
       "4h": "Bullish"
      },
-     "rsi_w": 42.78814601795163,
-     "rsi_d": 51.96527426519825,
-     "rsi_4h": 62.25639049820828,
+     "rsi_w": 40.93136476929562,
+     "rsi_d": 48.79098985311577,
+     "rsi_4h": 54.31714248945769,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -2934,13 +2938,13 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -4.5,
+     "rs20": -5.8,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 0,
+     "align_down": 1,
      "align_detail": {
       "momentum_turn": {
        "up": [
@@ -2950,6 +2954,9 @@ window.__BOLLINGER_TA_CN__ = {
       "rsi_state": {
        "up": [
         "W"
+       ],
+       "down": [
+        "D"
        ]
       }
      },
@@ -2979,11 +2986,11 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.023979824300666207,
-     "cmf_weekly": -0.10613949948461471,
-     "cmf_state": "neutral",
+     "cmf_daily": -0.07723436521306089,
+     "cmf_weekly": -0.12798037256896835,
+     "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 52 mid-range, daily MACD turning up",
+     "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 top-10 holders net buying $24M",
      "turnaround": {
       "signs": [
@@ -3007,22 +3014,22 @@ window.__BOLLINGER_TA_CN__ = {
       "high": 6.42,
       "extension": false
      },
-     "sell_trigger": 5.39,
+     "sell_trigger": 5.27,
      "kdj": {
       "weekly": {
-       "k": 37.4,
-       "d": 28.4,
-       "j": 55.6
+       "k": 34.0,
+       "d": 27.2,
+       "j": 47.7
       },
       "daily": {
-       "k": 76.6,
-       "d": 60.7,
-       "j": 108.4
+       "k": 72.0,
+       "d": 59.2,
+       "j": 97.7
       },
       "4h": {
-       "k": 75.3,
-       "d": 78.0,
-       "j": 69.8
+       "k": 55.7,
+       "d": 69.1,
+       "j": 29.1
       }
      },
      "structure": {
@@ -3070,17 +3077,17 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "j_extreme": {
        "weekly": null,
-       "daily": "ob",
+       "daily": null,
        "4h": null
       },
       "aligned": null,
-      "vol_tier": 0,
+      "vol_tier": 1,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 1.3,
+      "trigger_proximity_pct": 1.5,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -3160,13 +3167,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -4.5,
+      "rs20": -5.8,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 1.1513972571200088,
-     "atr_pct": 3.6920790233435183,
-     "atr_pct_rank": 57.76892430278885,
+     "vol_ratio": 1.7170963599508375,
+     "atr_pct": 3.8480977560998704,
+     "atr_pct_rank": 68.52589641434263,
      "name": "HyUnion Holding Co.,Ltd",
      "name_cn": "\u6d77\u8054\u91d1\u6c47",
      "trader_flag": null,
@@ -3178,16 +3185,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "603918.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 9.1899995803833,
+     "price": 9.010000228881836,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Bullish"
+      "4h": "Neutral"
      },
-     "rsi_w": 40.852807152229836,
-     "rsi_d": 49.15986483546951,
-     "rsi_4h": 56.76490308442684,
+     "rsi_w": 39.53006138418868,
+     "rsi_d": 46.914628827051075,
+     "rsi_4h": 50.89454981576821,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -3199,13 +3206,13 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -5.5,
+     "rs20": -6.8,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 1,
+     "align_down": 2,
      "align_detail": {
       "momentum_turn": {
        "up": [
@@ -3216,6 +3223,11 @@ window.__BOLLINGER_TA_CN__ = {
        "up": [
         "W"
        ],
+       "down": [
+        "D"
+       ]
+      },
+      "price_action": {
        "down": [
         "D"
        ]
@@ -3247,50 +3259,42 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.05773448210958222,
-     "cmf_weekly": -0.11704118363568151,
+     "cmf_daily": -0.09218795013923885,
+     "cmf_weekly": -0.13396626438680823,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up",
+     "rationale": "weekly downtrend, daily RSI 47 mid-range",
      "fundamentals_note": "conflict \u2014 top-10 holders net buying $6M",
-     "turnaround": {
-      "signs": [
-       "RSI recovering from <35",
-       "2H bullish, daily still bearish"
-      ],
-      "quality": false,
-      "bounce_risk": false,
-      "confirmed": false,
-      "days": 1,
-      "confirm_note": null
-     },
+     "turnaround": null,
      "area": {
       "buy": false,
-      "sell": false,
+      "sell": true,
       "buy_reasons": [],
-      "sell_reasons": []
+      "sell_reasons": [
+       "KDJ stretched (J 92 D)"
+      ]
      },
      "sell_zone": {
-      "low": 10.92,
-      "high": 11.46,
+      "low": 9.19,
+      "high": 9.73,
       "extension": false
      },
-     "sell_trigger": 9.04,
+     "sell_trigger": 8.85,
      "kdj": {
       "weekly": {
-       "k": 29.2,
-       "d": 26.9,
-       "j": 33.8
+       "k": 27.3,
+       "d": 26.3,
+       "j": 29.3
       },
       "daily": {
-       "k": 75.6,
-       "d": 63.0,
-       "j": 100.7
+       "k": 72.0,
+       "d": 61.8,
+       "j": 92.3
       },
       "4h": {
-       "k": 67.5,
-       "d": 76.9,
-       "j": 48.8
+       "k": 45.7,
+       "d": 65.3,
+       "j": 6.6
       }
      },
      "structure": {
@@ -3326,7 +3330,7 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "j_extreme": {
        "weekly": null,
-       "daily": "ob",
+       "daily": null,
        "4h": null
       },
       "aligned": null,
@@ -3336,7 +3340,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 1.7,
+      "trigger_proximity_pct": 1.8,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -3353,7 +3357,12 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "candle_pattern": {
        "weekly": null,
-       "daily": null,
+       "daily": {
+        "kind": "bearish_engulfing",
+        "dir": -1,
+        "vol_ratio": 1.24,
+        "scored": true
+       },
        "4h": null
       },
       "chart_pattern": {
@@ -3401,20 +3410,20 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "fvg_near": {
        "weekly": false,
-       "daily": false,
+       "daily": true,
        "4h": false
       },
-      "rs20": -5.5,
+      "rs20": -6.8,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 0.7514635396429049,
-     "atr_pct": 4.863784979394416,
-     "atr_pct_rank": 76.89243027888446,
+     "vol_ratio": 1.2381254581036472,
+     "atr_pct": 5.032301775879852,
+     "atr_pct_rank": 82.47011952191235,
      "name": "Shanghai Golden Bridge InfoTech Co., Ltd.",
      "name_cn": "\u91d1\u6865\u4fe1\u606f",
-     "trader_flag": null,
-     "trader_note": null,
+     "trader_flag": "sell",
+     "trader_note": "SELL \u2014 entry $9 \u00b7 exit above $10 \u00b7 target $8 \u00b7 RR 1.5\u00d7",
      "trader_lt": false,
      "changes": []
     },
@@ -3422,20 +3431,20 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000001.SS",
      "index": true,
      "tf_short": "2H",
-     "price": 3641.17236328125,
+     "price": 3618.68896484375,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Bullish"
+      "4h": "Neutral"
      },
-     "rsi_w": 38.44152405082141,
-     "rsi_d": 50.90359287027913,
-     "rsi_4h": 56.11014522823722,
+     "rsi_w": 36.471439551861586,
+     "rsi_d": 48.27860491030206,
+     "rsi_4h": 51.04413692936944,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
-      "4h": 1
+      "4h": -1
      },
      "support": 3455.035888671875,
      "resistance": 3699.58203125,
@@ -3449,7 +3458,7 @@ window.__BOLLINGER_TA_CN__ = {
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 1,
+     "align_down": 2,
      "align_detail": {
       "momentum_turn": {
        "up": [
@@ -3459,16 +3468,20 @@ window.__BOLLINGER_TA_CN__ = {
       "rsi_state": {
        "up": [
         "W"
+       ],
+       "down": [
+        "D"
        ]
       },
       "price_action": {
        "down": [
+        "W",
         "D"
        ]
       }
      },
      "align_breadth_up": 0,
-     "align_breadth_down": 0,
+     "align_breadth_down": 1,
      "monthly_trend": "up",
      "monthly_macd_up": false,
      "fib": {
@@ -3493,31 +3506,19 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": true,
-     "cmf_daily": -0.30323675852482446,
-     "cmf_weekly": 0.044274507725097396,
+     "cmf_daily": -0.7129372279671528,
+     "cmf_weekly": -0.4299765545975882,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 51 mid-range, pressing daily resistance",
+     "rationale": "weekly downtrend, daily RSI 48 mid-range, 2H MACD negative and falling",
      "fundamentals_note": null,
-     "turnaround": {
-      "signs": [
-       "RSI recovering from <35",
-       "2H bullish, daily still bearish"
-      ],
-      "quality": false,
-      "bounce_risk": false,
-      "confirmed": false,
-      "days": 1,
-      "confirm_note": null
-     },
+     "turnaround": null,
      "area": {
-      "buy": true,
+      "buy": false,
       "sell": true,
-      "buy_reasons": [
-       "at unfilled bullish FVG + turnaround signs"
-      ],
+      "buy_reasons": [],
       "sell_reasons": [
-       "KDJ stretched (J 102 D)"
+       "KDJ stretched (J 94 D)"
       ]
      },
      "sell_zone": {
@@ -3528,19 +3529,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 3580.38,
      "kdj": {
       "weekly": {
-       "k": 29.7,
-       "d": 24.2,
-       "j": 40.7
+       "k": 27.9,
+       "d": 23.6,
+       "j": 36.4
       },
       "daily": {
-       "k": 82.5,
-       "d": 72.9,
-       "j": 101.6
+       "k": 79.2,
+       "d": 71.8,
+       "j": 94.0
       },
       "4h": {
-       "k": 46.0,
-       "d": 59.6,
-       "j": 18.8
+       "k": 29.9,
+       "d": 47.6,
+       "j": -5.6
       }
      },
      "structure": {
@@ -3555,11 +3556,11 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "daily": {
        "below": {
-        "low": 3610.72,
-        "high": 3640.42,
-        "partial": true,
-        "filled_pct": 77,
-        "bars_ago": 3
+        "low": 3497.81,
+        "high": 3592.51,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 4
        },
        "above": {
         "low": 3843.84,
@@ -3582,7 +3583,7 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "j_extreme": {
        "weekly": null,
-       "daily": "ob",
+       "daily": null,
        "4h": null
       },
       "aligned": null,
@@ -3592,10 +3593,10 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 1.7,
+      "trigger_proximity_pct": 1.1,
       "trigger_danger": false,
       "in_sell_zone": false,
-      "atr_extreme": false,
+      "atr_extreme": true,
       "macd_flip": {
        "weekly": false,
        "daily": false,
@@ -3608,11 +3609,16 @@ window.__BOLLINGER_TA_CN__ = {
        "4h": false
       },
       "candle_pattern": {
-       "weekly": null,
+       "weekly": {
+        "kind": "shooting_star",
+        "dir": -1,
+        "vol_ratio": 987.06,
+        "scored": true
+       },
        "daily": {
         "kind": "bearish_engulfing",
         "dir": -1,
-        "vol_ratio": 6584.35,
+        "vol_ratio": 4877.86,
         "scored": true
        },
        "4h": null
@@ -3647,11 +3653,11 @@ window.__BOLLINGER_TA_CN__ = {
        },
        "daily": {
         "below": {
-         "low": 3610.72,
-         "high": 3640.42,
-         "partial": true,
-         "filled_pct": 77,
-         "bars_ago": 3
+         "low": 3497.81,
+         "high": 3592.51,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 4
         },
         "above": {
          "low": 3843.84,
@@ -3675,9 +3681,9 @@ window.__BOLLINGER_TA_CN__ = {
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 6584.351260225055,
-     "atr_pct": 1.5356200146242622,
-     "atr_pct_rank": 88.84462151394422,
+     "vol_ratio": 4877.856678985177,
+     "atr_pct": 1.5646073094952824,
+     "atr_pct_rank": 90.43824701195219,
      "name": "SSE Composite Index",
      "name_cn": "\u4e0a\u8bc1\u7efc\u6307",
      "trader_flag": null,
@@ -3685,24 +3691,24 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "Daily bias Neutral \u2192 Bearish",
-      "Entered turnaround watch",
-      "Now in a \ud83d\udfe2 buy area"
+      "2H bias Bullish \u2192 Neutral",
+      "\u25bc alignments 0\u21922"
      ]
     },
     {
      "ticker": "399001.SZ",
      "index": true,
      "tf_short": "2H",
-     "price": 10895.0791015625,
+     "price": 10701.0595703125,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Bullish"
+      "4h": "Neutral"
      },
-     "rsi_w": 32.11674035711252,
-     "rsi_d": 47.361717542317194,
-     "rsi_4h": 53.01232059855574,
+     "rsi_w": 30.39069941835112,
+     "rsi_d": 44.07639267811482,
+     "rsi_4h": 45.07706075154824,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -3714,26 +3720,20 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -2.3,
+     "rs20": -3.4,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
-     "align_up": 2,
-     "align_down": 3,
+     "align_up": 1,
+     "align_down": 2,
      "align_detail": {
       "momentum_turn": {
-       "down": [
-        "2H"
-       ],
        "up": [
         "W"
        ]
       },
       "rsi_state": {
-       "up": [
-        "W"
-       ],
        "down": [
         "D"
        ]
@@ -3770,52 +3770,40 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.43732221896274215,
-     "cmf_weekly": -0.19556130192098306,
+     "cmf_daily": -0.96945354631045,
+     "cmf_weekly": -0.8598275072665211,
      "cmf_state": "dist",
      "cmf_accumulating": false,
-     "rationale": "weekly downtrend, daily RSI 47 mid-range, 2H MACD negative and falling",
+     "rationale": "weekly downtrend, daily RSI 44 weak, 2H MACD negative and falling",
      "fundamentals_note": null,
-     "turnaround": {
-      "signs": [
-       "RSI recovering from <35",
-       "2H bullish, daily still bearish"
-      ],
-      "quality": false,
-      "bounce_risk": false,
-      "confirmed": false,
-      "days": 2,
-      "confirm_note": null
-     },
+     "turnaround": null,
      "area": {
       "buy": false,
-      "sell": true,
+      "sell": false,
       "buy_reasons": [],
-      "sell_reasons": [
-       "KDJ stretched (J 98 D)"
-      ]
+      "sell_reasons": []
      },
      "sell_zone": {
       "low": 11045.96,
-      "high": 11404.09,
+      "high": 11404.34,
       "extension": false
      },
-     "sell_trigger": 10810.42,
+     "sell_trigger": 10677.84,
      "kdj": {
       "weekly": {
-       "k": 18.4,
-       "d": 13.2,
-       "j": 28.8
+       "k": 16.2,
+       "d": 12.5,
+       "j": 23.7
       },
       "daily": {
-       "k": 78.7,
-       "d": 69.0,
-       "j": 98.1
+       "k": 73.3,
+       "d": 67.2,
+       "j": 85.5
       },
       "4h": {
-       "k": 41.0,
-       "d": 55.2,
-       "j": 12.5
+       "k": 22.2,
+       "d": 42.3,
+       "j": -18.0
       }
      },
      "structure": {
@@ -3838,16 +3826,16 @@ window.__BOLLINGER_TA_CN__ = {
        "below": {
         "low": 10235.5,
         "high": 10708.0,
-        "partial": false,
-        "filled_pct": 0,
+        "partial": true,
+        "filled_pct": 1,
         "bars_ago": 4
        },
        "above": {
-        "low": 10881.91,
-        "high": 11193.26,
-        "partial": true,
-        "filled_pct": 95,
-        "bars_ago": 14
+        "low": 12679.63,
+        "high": 12854.78,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 40
        }
       },
       "4h": {
@@ -3873,14 +3861,14 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 0.8,
+      "trigger_proximity_pct": 0.2,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "fund_conflict": false,
       "structure_flip": {
@@ -3893,7 +3881,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "kind": "bearish_engulfing",
         "dir": -1,
-        "vol_ratio": 515.14,
+        "vol_ratio": 490.23,
         "scored": true
        },
        "4h": null
@@ -3936,16 +3924,16 @@ window.__BOLLINGER_TA_CN__ = {
         "below": {
          "low": 10235.5,
          "high": 10708.0,
-         "partial": false,
-         "filled_pct": 0,
+         "partial": true,
+         "filled_pct": 1,
          "bars_ago": 4
         },
         "above": {
-         "low": 10881.91,
-         "high": 11193.26,
-         "partial": true,
-         "filled_pct": 95,
-         "bars_ago": 14
+         "low": 12679.63,
+         "high": 12854.78,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 40
         }
        },
        "4h": {
@@ -3958,64 +3946,55 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": true,
        "4h": false
       },
-      "rs20": -2.3,
+      "rs20": -3.4,
       "earnings": null
      },
      "options": null,
-     "vol_ratio": 515.1401818267778,
-     "atr_pct": 2.8608296845752528,
-     "atr_pct_rank": 82.07171314741036,
+     "vol_ratio": 490.2320507935802,
+     "atr_pct": 2.9777578455542937,
+     "atr_pct_rank": 88.84462151394422,
      "name": "Shenzhen Component Index",
      "name_cn": "\u6df1\u8bc1\u6210\u6307",
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
      "changes": [
-      "\u25bc alignments 0\u21923"
+      "2H bias Bullish \u2192 Neutral",
+      "\u25bc alignments 0\u21922",
+      "Left turnaround watch",
+      "Sell area tag cleared"
      ]
     }
    ],
    "trader_flags": [
     {
-     "ticker": "000725.SZ",
+     "ticker": "300229.SZ",
      "side": "sell",
      "lt": false,
-     "entry": 4.420000076293945,
-     "trigger": 4.71,
-     "target": 4.119999885559082,
-     "rr": 1.03,
-     "note": "SELL \u2014 entry $4 \u00b7 exit above $5 \u00b7 target $4 \u00b7 RR 1.0\u00d7"
+     "entry": 12.699999809265137,
+     "trigger": 14.79,
+     "target": 10.390000343322754,
+     "rr": 1.11,
+     "note": "SELL \u2014 entry $13 \u00b7 exit above $15 \u00b7 target $10 \u00b7 RR 1.1\u00d7"
     },
     {
-     "ticker": "002049.SZ",
+     "ticker": "603918.SS",
      "side": "sell",
      "lt": false,
-     "entry": 54.5,
-     "trigger": 62.74,
-     "target": 45.380001068115234,
-     "rr": 1.11,
-     "note": "SELL \u2014 entry $54 \u00b7 exit above $63 \u00b7 target $45 \u00b7 RR 1.1\u00d7"
+     "entry": 9.010000228881836,
+     "trigger": 9.73,
+     "target": 7.900000095367432,
+     "rr": 1.54,
+     "note": "SELL \u2014 entry $9 \u00b7 exit above $10 \u00b7 target $8 \u00b7 RR 1.5\u00d7"
     }
    ],
    "major_changes": [
-    {
-     "ticker": "002049.SZ",
-     "changes": [
-      "Call Down \u2192 Sideways",
-      "Daily bias Bearish \u2192 Bullish",
-      "Downside warning cleared",
-      "Left turnaround watch",
-      "Now in a \ud83d\udd34 sell area",
-      "Trader flag set: SELL"
-     ]
-    },
     {
      "ticker": "688825.SS",
      "changes": [
       "Call Down \u2192 Up",
       "Daily bias Bearish \u2192 Neutral",
       "Downside warning cleared",
-      "No longer near the exit trigger",
       "Trader flag cleared"
      ]
     },
@@ -4023,14 +4002,26 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000001.SS",
      "changes": [
       "Daily bias Neutral \u2192 Bearish",
-      "Entered turnaround watch",
-      "Now in a \ud83d\udfe2 buy area"
+      "2H bias Bullish \u2192 Neutral",
+      "\u25bc alignments 0\u21922"
+     ]
+    },
+    {
+     "ticker": "002049.SZ",
+     "changes": [
+      "Daily bias Bearish \u2192 Neutral",
+      "\u25bc alignments 0\u21922",
+      "Left turnaround watch",
+      "Now in a \ud83d\udd34 sell area"
      ]
     },
     {
      "ticker": "399001.SZ",
      "changes": [
-      "\u25bc alignments 0\u21923"
+      "2H bias Bullish \u2192 Neutral",
+      "\u25bc alignments 0\u21922",
+      "Left turnaround watch",
+      "Sell area tag cleared"
      ]
     }
    ],
