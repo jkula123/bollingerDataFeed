@@ -9,23 +9,23 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "601600.SS",
    "status": "watch",
    "close": 7.8,
-   "latest": 7.66,
+   "latest": 7.59,
    "week_of": "2026-11-23",
    "mid": 8.96,
    "lower": 7.67,
    "upper": 10.25,
-   "dist_to_lower_pct": -0.2,
+   "dist_to_lower_pct": -1.1,
    "weeks_touching": 1,
    "rsi": 32.4,
    "rsi_prev": 31.6,
    "rsi_dir": "flat",
    "oversold": false,
    "vol_ratio": 0.86,
-   "market_cap": 137447604224,
-   "pe": 6.7,
+   "market_cap": 136191565824,
+   "pe": 6.6,
    "forward_pe": 6.0,
-   "ps": 0.55,
-   "fcf_yield": 24.9,
+   "ps": 0.54,
+   "fcf_yield": 25.1,
    "revenue_growth": 1.7,
    "rule40": 24.6,
    "rule40_fcf": 15.3,
@@ -59,7 +59,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 15.85,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -52,
-   "pe_ttm_high": 13.9,
+   "pe_ttm_high": 13.8,
    "spark": [
     9.05,
     8.6,
@@ -72,7 +72,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     7.96,
     7.75,
     7.8,
-    7.66
+    7.59
    ],
    "earn_surprise": [
     4.6,
@@ -81,7 +81,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 12.0,
    "margin_trend": null,
-   "day_change_pct": -2.17,
+   "day_change_pct": -3.07,
    "cn_holders": [
     {
      "name": "中国铝业集团有限公司",
@@ -170,7 +170,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -18447996,
     "change_pct": -2.4
    },
-   "cn_inst_net_value": -23017074,
+   "cn_inst_net_value": -22806736,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -183,8 +183,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -92.1,
-   "pe_vs_sector_pct": -40.2,
+   "pe_vs_own_pct": -92.2,
+   "pe_vs_sector_pct": -41.1,
    "pe_highlight": "green",
    "sankey": {
     "ccy": "CNY",
@@ -328,29 +328,29 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "601600.SS scores 4/10 — Mixed.\nValue (2/2): P/E 6.7 is below its usual 84.5 over the last 13 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 15; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 32).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥23.0M net last quarter) (bar: >¥137.4M = 0.1% of market cap).\nSentiment (1/2): analysts rate it a Buy on average (1.79 from 11 analysts); their average target is ¥11.69, 53% above the price; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
+   "score_tip": "601600.SS scores 4/10 — Mixed.\nValue (2/2): P/E 6.6 is below its usual 84.5 over the last 13 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 15; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 32).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥22.8M net last quarter) (bar: >¥136.2M = 0.1% of market cap).\nSentiment (1/2): analysts rate it a Buy on average (1.79 from 11 analysts); their average target is ¥11.69, 54% above the price; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
    "score_raw": 3
   },
   {
    "ticker": "000686.SZ",
    "status": "watch",
    "close": 6.89,
-   "latest": 6.63,
+   "latest": 6.58,
    "week_of": "2026-11-23",
    "mid": 7.59,
    "lower": 6.69,
    "upper": 8.49,
-   "dist_to_lower_pct": -0.9,
+   "dist_to_lower_pct": -1.6,
    "weeks_touching": 1,
    "rsi": 34.3,
    "rsi_prev": 31.3,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 1.04,
-   "market_cap": 15517202432,
-   "pe": 10.5,
-   "forward_pe": 9.9,
-   "ps": 3.05,
+   "market_cap": 15400179712,
+   "pe": 10.4,
+   "forward_pe": 9.8,
+   "ps": 3.02,
    "revenue_growth": -29.6,
    "de_raw": 203.61,
    "debt_to_equity": 2.04,
@@ -372,7 +372,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": -771.1,
    "ttm_high": 10.07,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -34,
+   "vs_ttm_high": -35,
    "pe_ttm_high": 15.9,
    "spark": [
     7.62,
@@ -386,13 +386,13 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     6.96,
     6.78,
     6.89,
-    6.63
+    6.58
    ],
    "earn_surprise": [
     13.2
    ],
    "margin_trend": null,
-   "day_change_pct": -2.07,
+   "day_change_pct": -2.81,
    "cn_holders": [
     {
      "name": "吉林亚泰(集团)股份有限公司",
@@ -481,7 +481,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 11832933,
     "change_pct": 33.3
    },
-   "cn_inst_net_value": 106342104,
+   "cn_inst_net_value": 105540127,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -495,11 +495,33 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 20.7,
+   "pe_vs_sector_pct": 19.5,
    "pe_highlight": null,
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "opex",
+      "value": 3.197
+     },
+     {
+      "from": "rev",
+      "to": "pre",
+      "value": 1.764
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.273
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.491
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -536,28 +558,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "value": 1.491,
       "yoy": 60.7
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 3.197
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 1.764
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.273
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.491
-     }
     ]
    },
    "score": 1,
@@ -567,7 +567,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "000686.SZ scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 34).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥106.3M last quarter (bar: >¥15.5M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_tip": "000686.SZ scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 34).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥105.5M last quarter (bar: >¥15.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
    "score_raw": 1,
    "name_cn": "东北证券"
   },
@@ -575,22 +575,22 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "600958.SS",
    "status": "watch",
    "close": 8.22,
-   "latest": 7.93,
+   "latest": 7.89,
    "week_of": "2026-11-23",
    "mid": 8.72,
    "lower": 7.95,
    "upper": 9.5,
-   "dist_to_lower_pct": -0.2,
+   "dist_to_lower_pct": -0.7,
    "weeks_touching": 1,
    "rsi": 36.2,
    "rsi_prev": 33.1,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 1.23,
-   "market_cap": 85527224320,
+   "market_cap": 85095817216,
    "pe": 11.8,
    "forward_pe": 9.5,
-   "ps": 5.75,
+   "ps": 5.72,
    "revenue_growth": -39.6,
    "de_raw": 267.2,
    "debt_to_equity": 2.67,
@@ -619,7 +619,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 11.45,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -31,
-   "pe_ttm_high": 17.0,
+   "pe_ttm_high": 17.1,
    "spark": [
     8.83,
     8.71,
@@ -632,7 +632,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     8.12,
     8.11,
     8.22,
-    7.93
+    7.89
    ],
    "earn_surprise": [
     40.0,
@@ -640,7 +640,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     100.0
    ],
    "margin_trend": null,
-   "day_change_pct": -0.88,
+   "day_change_pct": -1.38,
    "cn_holders": [
     {
      "name": "申能(集团)有限公司",
@@ -729,7 +729,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 536279,
     "change_pct": 0.4
    },
-   "cn_inst_net_value": 1022201329,
+   "cn_inst_net_value": 1017045207,
    "trap_count": 0,
    "opp_count": 4,
    "trap_flag": false,
@@ -815,30 +815,30 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Mixed",
-   "score_tip": "600958.SS scores 4/10 — Mixed.\nValue (1/2): P/E 11.8 is below its usual 28.5 over the last 11 years.\nHealth (1/2): generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 36).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.02B last quarter (bar: >¥85.5M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.8 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.5; big holders net added ¥1.02B last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
+   "score_tip": "600958.SS scores 4/10 — Mixed.\nValue (1/2): P/E 11.8 is below its usual 28.5 over the last 11 years.\nHealth (1/2): generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 36).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.02B last quarter (bar: >¥85.1M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.8 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.5; big holders net added ¥1.02B last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
    "score_raw": 3
   },
   {
    "ticker": "002537.SZ",
    "status": "watch",
    "close": 5.25,
-   "latest": 5.46,
+   "latest": 5.35,
    "week_of": "2026-11-23",
    "mid": 5.67,
    "lower": 4.96,
    "upper": 6.39,
-   "dist_to_lower_pct": 10.1,
+   "dist_to_lower_pct": 7.8,
    "weeks_touching": 0,
    "rsi": 39.1,
    "rsi_prev": 34.1,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.83,
-   "market_cap": 6025375232,
-   "pe": 17.1,
-   "forward_pe": 16.5,
-   "ps": 0.97,
-   "fcf_yield": 8.2,
+   "market_cap": 5903984640,
+   "pe": 16.7,
+   "forward_pe": 16.2,
+   "ps": 0.95,
+   "fcf_yield": 8.4,
    "revenue_growth": -6.8,
    "rule40": 1.2,
    "rule40_fcf": 1.2,
@@ -862,8 +862,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 66.8,
    "ttm_high": 9.76,
    "ttm_high_date": "2026-02-01",
-   "vs_ttm_high": -44,
-   "pe_ttm_high": 30.6,
+   "vs_ttm_high": -45,
+   "pe_ttm_high": 30.5,
    "spark": [
     5.75,
     5.62,
@@ -876,11 +876,11 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     5.59,
     4.98,
     5.25,
-    5.46
+    5.35
    ],
    "int_coverage": 9.2,
    "margin_trend": 2.2,
-   "day_change_pct": -0.91,
+   "day_change_pct": -2.9,
    "cn_holders": [
     {
      "name": "青岛海立控股有限公司",
@@ -969,7 +969,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 2169547,
     "change_pct": 19.9
    },
-   "cn_inst_net_value": 24201379,
+   "cn_inst_net_value": 23713805,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -983,11 +983,63 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 4.9,
+   "pe_vs_sector_pct": 2.5,
    "pe_highlight": null,
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 5.804
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.081
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.237
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.166
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.25
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.428
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.357
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.071
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.059
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.298
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -1065,58 +1117,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "value": 0.298,
       "yoy": 861.3
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 5.804
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.081
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.237
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.166
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.25
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.428
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.357
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.071
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.059
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.298
-     }
     ]
    },
    "score": 3,
@@ -1126,7 +1126,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "002537.SZ scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growth and cash margins are weak (score 1; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 39).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥24.2M last quarter (bar: >¥6.0M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
+   "score_tip": "002537.SZ scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growth and cash margins are weak (score 1; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 39).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥23.7M last quarter (bar: >¥5.9M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
    "score_raw": 2,
    "name_cn": "海联金汇"
   },
@@ -1134,23 +1134,23 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "000725.SZ",
    "status": "watch",
    "close": 4.8,
-   "latest": 4.42,
+   "latest": 4.3,
    "week_of": "2026-11-23",
    "mid": 5.38,
    "lower": 4.15,
    "upper": 6.6,
-   "dist_to_lower_pct": 6.4,
+   "dist_to_lower_pct": 3.5,
    "weeks_touching": 0,
    "rsi": 45.2,
    "rsi_prev": 39.5,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.82,
-   "market_cap": 162892447744,
-   "pe": 31.6,
-   "forward_pe": 19.2,
-   "ps": 0.81,
-   "fcf_yield": 6.5,
+   "market_cap": 158470029312,
+   "pe": 30.7,
+   "forward_pe": 18.7,
+   "ps": 0.79,
+   "fcf_yield": 6.7,
    "revenue_growth": -8.6,
    "rule40": 12.8,
    "rule40_fcf": -3.4,
@@ -1176,14 +1176,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 28.9,
    "pe10y_years": 10,
-   "pe15y_vs": -18,
+   "pe15y_vs": -20,
    "fcf_ttm": 12834133123,
    "fcf_qoq": 86.7,
    "fcf_yoy": 181.1,
    "ttm_high": 9.5,
    "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -53,
-   "pe_ttm_high": 67.9,
+   "vs_ttm_high": -55,
+   "pe_ttm_high": 67.8,
    "spark": [
     5.92,
     5.85,
@@ -1196,7 +1196,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     4.3,
     4.39,
     4.8,
-    4.42
+    4.3
    ],
    "earn_surprise": [
     74.8,
@@ -1205,7 +1205,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 3.1,
    "margin_trend": -7.3,
-   "day_change_pct": -2.43,
+   "day_change_pct": -5.08,
    "cn_holders": [
     {
      "name": "北京国有资本运营管理有限公司",
@@ -1294,7 +1294,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -349449803,
     "change_pct": -15.1
    },
-   "cn_inst_net_value": 868106798,
+   "cn_inst_net_value": 844538288,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -1307,12 +1307,59 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -18.1,
-   "pe_vs_sector_pct": -5.1,
+   "pe_vs_own_pct": -20.5,
+   "pe_vs_sector_pct": -7.8,
    "pe_highlight": null,
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 172.602
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 31.988
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 13.837
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 5.226
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 12.925
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 7.034
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 5.891
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.007
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 5.027
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -1384,53 +1431,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "value": 5.027,
       "yoy": 21.2
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 172.602
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 31.988
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 13.837
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 5.226
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 12.925
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 7.034
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 5.891
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.007
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 5.027
-     }
     ]
    },
    "score": 3,
@@ -1440,29 +1440,29 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "000725.SZ scores 3/10 — Weak.\nValue (1/2): P/E 31.6 is below its usual 38.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -3; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 45).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥868.1M last quarter (bar: >¥162.9M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
+   "score_tip": "000725.SZ scores 3/10 — Weak.\nValue (1/2): P/E 30.7 is below its usual 38.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -3; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 45).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥844.5M last quarter (bar: >¥158.5M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
    "score_raw": 2
   },
   {
    "ticker": "002049.SZ",
    "status": "watch",
    "close": 49.3,
-   "latest": 54.5,
+   "latest": 53.65,
    "week_of": "2026-11-23",
    "mid": 58.35,
    "lower": 45.24,
    "upper": 71.46,
-   "dist_to_lower_pct": 20.5,
+   "dist_to_lower_pct": 18.6,
    "weeks_touching": 0,
    "rsi": 35.2,
    "rsi_prev": 32.9,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.66,
-   "market_cap": 45956243456,
-   "pe": 35.9,
-   "forward_pe": 19.2,
-   "ps": 7.54,
+   "market_cap": 45239492608,
+   "pe": 35.3,
+   "forward_pe": 18.9,
+   "ps": 7.42,
    "fcf_yield": 0.1,
    "revenue_growth": -23.9,
    "rule40": -2.1,
@@ -1488,14 +1488,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 55.0,
    "pe10y_years": 10,
-   "pe15y_vs": -29,
+   "pe15y_vs": -30,
    "fcf_ttm": 1047744181,
    "fcf_qoq": 7.9,
    "fcf_yoy": 25.8,
    "ttm_high": 91.99,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -41,
-   "pe_ttm_high": 60.6,
+   "vs_ttm_high": -42,
+   "pe_ttm_high": 60.5,
    "spark": [
     61.28,
     60.6,
@@ -1508,7 +1508,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     50.85,
     47.88,
     49.3,
-    54.5
+    53.65
    ],
    "earn_surprise": [
     -59.1,
@@ -1517,7 +1517,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 20.8,
    "margin_trend": 6.2,
-   "day_change_pct": 0.94,
+   "day_change_pct": -0.63,
    "cn_holders": [
     {
      "name": "西藏紫光春华科技有限公司",
@@ -1606,7 +1606,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -363698,
     "change_pct": -2.0
    },
-   "cn_inst_net_value": 463385051,
+   "cn_inst_net_value": 456157945,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -1619,8 +1619,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -28.8,
-   "pe_vs_sector_pct": 7.8,
+   "pe_vs_own_pct": -30.0,
+   "pe_vs_sector_pct": 6.0,
    "pe_highlight": "green",
    "sankey": {
     "ccy": "CNY",
@@ -1763,30 +1763,30 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Mixed",
-   "score_tip": "002049.SZ scores 4/10 — Mixed.\nValue (1/2): P/E 35.9 is below its usual 50.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -23; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 35).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥463.4M last quarter (bar: >¥46.0M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
+   "score_tip": "002049.SZ scores 4/10 — Mixed.\nValue (1/2): P/E 35.3 is below its usual 50.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -23; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 35).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥456.2M last quarter (bar: >¥45.2M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
    "score_raw": 3
   },
   {
    "ticker": "300458.SZ",
    "status": "watch",
    "close": 26.83,
-   "latest": 27.43,
+   "latest": 26.65,
    "week_of": "2026-11-23",
    "mid": 30.84,
    "lower": 22.83,
    "upper": 38.85,
-   "dist_to_lower_pct": 20.1,
+   "dist_to_lower_pct": 16.7,
    "weeks_touching": 0,
    "rsi": 44.2,
    "rsi_prev": 40.2,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.82,
-   "market_cap": 27261171712,
-   "pe": 37.6,
-   "forward_pe": 38.1,
-   "ps": 7.84,
-   "fcf_yield": -2.0,
+   "market_cap": 26485972992,
+   "pe": 36.5,
+   "forward_pe": 37.0,
+   "ps": 7.62,
+   "fcf_yield": -2.1,
    "revenue_growth": 10.4,
    "rule40": 28.9,
    "rule40_fcf": -5.6,
@@ -1810,7 +1810,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": -456.5,
    "ttm_high": 43.13,
    "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -36,
+   "vs_ttm_high": -38,
    "pe_ttm_high": 59.1,
    "spark": [
     31.27,
@@ -1824,11 +1824,11 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     28.35,
     24.39,
     26.83,
-    27.43
+    26.65
    ],
    "int_coverage": 51.7,
    "margin_trend": null,
-   "day_change_pct": 0.66,
+   "day_change_pct": -2.2,
    "cn_holders": [
     {
      "name": "龚晖",
@@ -1917,7 +1917,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -2675921,
     "change_pct": -11.2
    },
-   "cn_inst_net_value": 423545807,
+   "cn_inst_net_value": 411501850,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -1931,11 +1931,63 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 12.9,
+   "pe_vs_sector_pct": 9.6,
    "pe_highlight": null,
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.905
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 0.933
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.597
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.046
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.063
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.227
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.227
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.044
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.009
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.262
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -2012,58 +2064,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "value": 0.262,
       "yoy": 58.8
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.905
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 0.933
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.597
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.046
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.063
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.227
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.227
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.044
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.009
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.262
-     }
     ]
    },
    "score": 1,
@@ -2073,7 +2073,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "300458.SZ scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 44).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥423.5M last quarter (bar: >¥27.3M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_tip": "300458.SZ scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 44).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥411.5M last quarter (bar: >¥26.5M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
    "score_raw": 1,
    "name_cn": "全志科技"
   },
@@ -2081,22 +2081,22 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "603881.SS",
    "status": "watch",
    "close": 18.95,
-   "latest": 20.73,
+   "latest": 20.21,
    "week_of": "2026-11-23",
    "mid": 22.94,
    "lower": 17.07,
    "upper": 28.82,
-   "dist_to_lower_pct": 21.4,
+   "dist_to_lower_pct": 18.4,
    "weeks_touching": 0,
    "rsi": 38.1,
    "rsi_prev": 33.2,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.72,
-   "market_cap": 17870346240,
-   "pe": 138.2,
-   "forward_pe": 51.7,
-   "ps": 10.56,
+   "market_cap": 17422077952,
+   "pe": 134.7,
+   "forward_pe": 50.4,
+   "ps": 10.3,
    "fcf_yield": 0.5,
    "revenue_growth": 0.0,
    "rule40": 64.6,
@@ -2123,8 +2123,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 477.3,
    "ttm_high": 37.6,
    "ttm_high_date": "2026-02-01",
-   "vs_ttm_high": -45,
-   "pe_ttm_high": 250.7,
+   "vs_ttm_high": -46,
+   "pe_ttm_high": 250.6,
    "spark": [
     24.16,
     23.93,
@@ -2137,7 +2137,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     20.01,
     17.43,
     18.95,
-    20.73
+    20.21
    ],
    "earn_surprise": [
     -13.5,
@@ -2146,7 +2146,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 3.3,
    "margin_trend": -4.2,
-   "day_change_pct": 0.63,
+   "day_change_pct": -1.89,
    "cn_holders": [
     {
      "name": "上海市北高新(集团)有限公司",
@@ -2235,7 +2235,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -2002795,
     "change_pct": -25.2
    },
-   "cn_inst_net_value": -203559251,
+   "cn_inst_net_value": -198453085,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -2249,7 +2249,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 315.0,
+   "pe_vs_sector_pct": 304.5,
    "pe_highlight": "red",
    "sankey": {
     "ccy": "CNY",
@@ -2393,7 +2393,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "603881.SS scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥203.6M last quarter (bar: >¥17.9M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
+   "score_tip": "603881.SS scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥198.5M last quarter (bar: >¥17.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
    "score_raw": 0,
    "name_cn": "数据港"
   },
@@ -2401,22 +2401,22 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "603728.SS",
    "status": "watch",
    "close": 51.12,
-   "latest": 52.5,
+   "latest": 51.05,
    "week_of": "2026-11-23",
    "mid": 50.94,
    "lower": 42.04,
    "upper": 59.85,
-   "dist_to_lower_pct": 24.9,
+   "dist_to_lower_pct": 21.4,
    "weeks_touching": 0,
    "rsi": 47.3,
    "rsi_prev": 41.2,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 1.32,
-   "market_cap": 21991331840,
-   "pe": 194.4,
-   "forward_pe": 102.9,
-   "ps": 6.87,
+   "market_cap": 21383950336,
+   "pe": 189.1,
+   "forward_pe": 100.1,
+   "ps": 6.68,
    "fcf_yield": -0.4,
    "revenue_growth": 25.3,
    "rule40": 33.4,
@@ -2443,8 +2443,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 197.8,
    "ttm_high": 77.9,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -33,
-   "pe_ttm_high": 288.5,
+   "vs_ttm_high": -34,
+   "pe_ttm_high": 288.6,
    "spark": [
     50.05,
     51.07,
@@ -2457,7 +2457,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     56.7,
     44.52,
     51.12,
-    52.5
+    51.05
    ],
    "earn_surprise": [
     50.4,
@@ -2466,7 +2466,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 4.9,
    "margin_trend": 5.6,
-   "day_change_pct": -0.64,
+   "day_change_pct": -3.39,
    "cn_holders": [
     {
      "name": "上海鸣志投资管理有限公司",
@@ -2555,7 +2555,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -10981,
     "change_pct": -0.2
    },
-   "cn_inst_net_value": 360768292,
+   "cn_inst_net_value": 350804216,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -2569,7 +2569,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 962.3,
+   "pe_vs_sector_pct": 933.3,
    "pe_highlight": "red",
    "sankey": {
     "ccy": "CNY",
@@ -2700,7 +2700,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "603728.SS scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 47).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥360.8M last quarter (bar: >¥22.0M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_tip": "603728.SS scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 47).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥350.8M last quarter (bar: >¥21.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
    "score_raw": 1,
    "name_cn": "鸣志电器"
   },
@@ -2708,21 +2708,21 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "300229.SZ",
    "status": "watch",
    "close": 12.05,
-   "latest": 12.94,
+   "latest": 12.7,
    "week_of": "2026-11-23",
    "mid": 12.97,
    "lower": 10.88,
    "upper": 15.07,
-   "dist_to_lower_pct": 19.0,
+   "dist_to_lower_pct": 16.8,
    "weeks_touching": 0,
    "rsi": 42.6,
    "rsi_prev": 36.2,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.91,
-   "market_cap": 11304654848,
-   "forward_pe": 35.9,
-   "ps": 29.76,
+   "market_cap": 11094985728,
+   "forward_pe": 35.3,
+   "ps": 29.21,
    "fcf_yield": 0.3,
    "revenue_growth": -14.2,
    "rule40_fcf": -6.5,
@@ -2744,7 +2744,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 96.4,
    "ttm_high": 31.0,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -58,
+   "vs_ttm_high": -59,
    "spark": [
     13.02,
     12.87,
@@ -2757,7 +2757,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     12.62,
     10.7,
     12.05,
-    12.94
+    12.7
    ],
    "earn_surprise": [
     5.5,
@@ -2766,7 +2766,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": -429.7,
    "margin_trend": -40.7,
-   "day_change_pct": -0.23,
+   "day_change_pct": -2.08,
    "cn_holders": [
     {
      "name": "信科互动科技发展有限公司",
@@ -2855,7 +2855,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 1024336,
     "change_pct": 21.0
    },
-   "cn_inst_net_value": 28979557,
+   "cn_inst_net_value": 28442069,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -3012,7 +3012,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "300229.SZ scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 43).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥29.0M last quarter (bar: >¥11.3M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_tip": "300229.SZ scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 43).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥28.4M last quarter (bar: >¥11.1M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
    "score_raw": 1,
    "name_cn": "拓尔思"
   },
@@ -3020,21 +3020,21 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "000767.SZ",
    "status": "watch",
    "close": 2.79,
-   "latest": 2.72,
+   "latest": 2.67,
    "week_of": "2026-11-23",
    "mid": 3.31,
    "lower": 2.66,
    "upper": 3.96,
-   "dist_to_lower_pct": 2.1,
+   "dist_to_lower_pct": 0.2,
    "weeks_touching": 0,
    "rsi": 37.1,
    "rsi_prev": 36.0,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.51,
-   "market_cap": 8369283072,
-   "ps": 0.56,
-   "fcf_yield": -10.0,
+   "market_cap": 8215436288,
+   "ps": 0.55,
+   "fcf_yield": -10.2,
    "revenue_growth": -7.3,
    "rule40": 14.0,
    "rule40_fcf": -12.9,
@@ -3058,7 +3058,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 5077.3,
    "ttm_high": 6.6,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -59,
+   "vs_ttm_high": -60,
    "spark": [
     3.45,
     3.29,
@@ -3071,7 +3071,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     2.91,
     2.75,
     2.79,
-    2.72
+    2.67
    ],
    "earn_surprise": [
     -95.0,
@@ -3079,7 +3079,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 1.2,
    "margin_trend": -7.2,
-   "day_change_pct": -1.81,
+   "day_change_pct": -3.61,
    "cn_holders": [
     {
      "name": "晋能控股煤业集团有限公司",
@@ -3168,12 +3168,12 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -29391726,
     "change_pct": -52.0
    },
-   "cn_inst_net_value": -77053591,
+   "cn_inst_net_value": -75637164,
    "trap_count": 4,
    "opp_count": 0,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥77.1M last quarter.",
+   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥75.6M last quarter.",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
@@ -3185,8 +3185,60 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe_vs_sector_pct": null,
    "pe_highlight": null,
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 13.544
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.919
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.226
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.021
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.322
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.35
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.288
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 1.062
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.167
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.121
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -3254,58 +3306,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "label_zh": "净利润",
       "value": 0.121
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 13.544
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.919
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.226
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.021
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.322
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.35
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.288
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 1.062
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.167
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.121
-     }
     ]
    },
    "score": 0,
@@ -3315,7 +3315,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "000767.SZ scores 0/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -13; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 37).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥77.1M last quarter (bar: >¥8.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥77.1M last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
+   "score_tip": "000767.SZ scores 0/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -13; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 37).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥75.6M last quarter (bar: >¥8.2M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥75.6M last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 0/8).",
    "score_raw": 0,
    "name_cn": "晋控电力"
   },
@@ -3323,20 +3323,20 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "603918.SS",
    "status": "watch",
    "close": 8.83,
-   "latest": 9.19,
+   "latest": 9.01,
    "week_of": "2026-11-23",
    "mid": 10.23,
    "lower": 8.37,
    "upper": 12.09,
-   "dist_to_lower_pct": 9.8,
+   "dist_to_lower_pct": 7.7,
    "weeks_touching": 0,
    "rsi": 38.1,
    "rsi_prev": 33.8,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.65,
-   "market_cap": 3355337984,
-   "ps": 5.12,
+   "market_cap": 3289618944,
+   "ps": 5.02,
    "fcf_yield": 0.2,
    "revenue_growth": -24.0,
    "rule40": -34.3,
@@ -3373,11 +3373,11 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     9.59,
     8.28,
     8.83,
-    9.19
+    9.01
    ],
    "int_coverage": -55.2,
    "margin_trend": -4.9,
-   "day_change_pct": -2.23,
+   "day_change_pct": -4.15,
    "cn_holders": [
     {
      "name": "金国培",
@@ -3466,7 +3466,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 706682,
     "change_pct": 38.3
    },
-   "cn_inst_net_value": 6494408,
+   "cn_inst_net_value": 6367205,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -3483,8 +3483,60 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe_vs_sector_pct": null,
    "pe_highlight": null,
    "sankey": {
-    "fy_end": "2023-12-31",
     "ccy": "CNY",
+    "fy_end": "2023-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.645
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 0.287
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.036
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.058
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.142
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.051
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.028
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.023
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.003
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.025
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -3552,58 +3604,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "label_zh": "净利润",
       "value": 0.025
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.645
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 0.287
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.036
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.058
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.142
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.051
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.028
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.023
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.003
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.025
-     }
     ]
    },
    "score": 1,
@@ -3613,7 +3613,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "603918.SS scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -23; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥6.5M last quarter (bar: >¥3.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_tip": "603918.SS scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -23; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥6.4M last quarter (bar: >¥3.3M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
    "score_raw": 1,
    "name_cn": "金桥信息"
   }
@@ -3621,20 +3621,20 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3641.17,
-   "change_pct": -0.62,
-   "week_change_pct": 0.96
+   "value": 3618.69,
+   "change_pct": -1.24,
+   "week_change_pct": 0.34
   },
   {
    "name": "CSI 300",
-   "value": 4032.16,
-   "change_pct": -0.55
+   "value": 4005.79,
+   "change_pct": -1.2
   },
   {
    "name": "Shenzhen Component",
-   "value": 10895.08,
-   "change_pct": -1.27,
-   "week_change_pct": 0.75
+   "value": 10701.06,
+   "change_pct": -3.03,
+   "week_change_pct": -1.04
   }
  ],
  "indices_date": "2026-12-04",
