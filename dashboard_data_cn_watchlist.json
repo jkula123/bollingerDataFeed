@@ -345,7 +345,7 @@
    "oversold": false,
    "vol_ratio": 1.32,
    "market_cap": 22133751808,
-   "pe": 203.2,
+   "pe": 195.7,
    "forward_pe": 103.6,
    "ps": 6.92,
    "fcf_yield": -0.3,
@@ -375,7 +375,7 @@
    "ttm_high": 77.9,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -32,
-   "pe_ttm_high": 299.6,
+   "pe_ttm_high": 288.5,
    "spark": [
     50.05,
     51.07,
@@ -500,11 +500,58 @@
    "buyback": false,
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 1010.4,
+   "pe_vs_sector_pct": 969.4,
    "pe_highlight": "red",
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.757
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.005
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.269
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.142
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.531
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.063
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.047
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.016
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.047
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -575,53 +622,6 @@
       "value": 0.047,
       "yoy": -37.3
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.757
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.005
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.269
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.142
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.531
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.063
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.047
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.016
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.047
-     }
     ]
    },
    "score": 1,
@@ -632,7 +632,8 @@
    "score_s": 0,
    "score_tier": "Weak",
    "score_tip": "603728.SS scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 47).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥363.1M last quarter (bar: >¥22.1M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
-   "score_raw": 1
+   "score_raw": 1,
+   "name_cn": "鸣志电器"
   },
   {
    "ticker": "000158.SZ",
