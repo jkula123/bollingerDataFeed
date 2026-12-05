@@ -328,7 +328,9 @@
         "partial": true,
         "filled_pct": 10,
         "bars_ago": 19
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": {
@@ -344,11 +346,15 @@
         "partial": true,
         "filled_pct": 1,
         "bars_ago": 43
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -425,7 +431,9 @@
          "partial": true,
          "filled_pct": 10,
          "bars_ago": 19
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": {
@@ -441,11 +449,15 @@
          "partial": true,
          "filled_pct": 1,
          "bars_ago": 43
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -571,11 +583,15 @@
         "partial": false,
         "filled_pct": 0,
         "bars_ago": 40
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -651,11 +667,15 @@
          "partial": false,
          "filled_pct": 0,
          "bars_ago": 40
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -811,14 +831,28 @@
      },
      "fvg": {
       "weekly": {
-       "below": null,
+       "below": {
+        "low": 16.47,
+        "high": 23.09,
+        "partial": true,
+        "filled_pct": 96,
+        "bars_ago": 93
+       },
        "above": {
         "low": 25.62,
         "high": 27.07,
         "partial": false,
         "filled_pct": 0,
         "bars_ago": 13
-       }
+       },
+       "below_virgin": {
+        "low": 14.44,
+        "high": 16.1,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 94
+       },
+       "above_virgin": null
       },
       "daily": {
        "below": {
@@ -828,11 +862,15 @@
         "filled_pct": 34,
         "bars_ago": 1
        },
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -898,14 +936,28 @@
       },
       "fvg": {
        "weekly": {
-        "below": null,
+        "below": {
+         "low": 16.47,
+         "high": 23.09,
+         "partial": true,
+         "filled_pct": 96,
+         "bars_ago": 93
+        },
         "above": {
          "low": 25.62,
          "high": 27.07,
          "partial": false,
          "filled_pct": 0,
          "bars_ago": 13
-        }
+        },
+        "below_virgin": {
+         "low": 14.44,
+         "high": 16.1,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 94
+        },
+        "above_virgin": null
        },
        "daily": {
         "below": {
@@ -915,15 +967,19 @@
          "filled_pct": 34,
          "bars_ago": 1
         },
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
-       "weekly": false,
+       "weekly": true,
        "daily": true,
        "4h": false
       },
@@ -1062,8 +1118,16 @@
      },
      "fvg": {
       "weekly": {
-       "below": null,
-       "above": null
+       "below": {
+        "low": 18.21,
+        "high": 20.52,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 111
+       },
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": {
@@ -1073,11 +1137,15 @@
         "filled_pct": 0,
         "bars_ago": 4
        },
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -1139,8 +1207,16 @@
       },
       "fvg": {
        "weekly": {
-        "below": null,
-        "above": null
+        "below": {
+         "low": 18.21,
+         "high": 20.52,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 111
+        },
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": {
@@ -1150,11 +1226,15 @@
          "filled_pct": 0,
          "bars_ago": 4
         },
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -1310,7 +1390,9 @@
         "partial": true,
         "filled_pct": 20,
         "bars_ago": 45
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": null,
@@ -1320,11 +1402,15 @@
         "partial": true,
         "filled_pct": 64,
         "bars_ago": 26
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -1402,7 +1488,9 @@
          "partial": true,
          "filled_pct": 20,
          "bars_ago": 45
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": null,
@@ -1412,11 +1500,15 @@
          "partial": true,
          "filled_pct": 64,
          "bars_ago": 26
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -1556,7 +1648,9 @@
         "partial": false,
         "filled_pct": 0,
         "bars_ago": 2
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": null,
@@ -1566,11 +1660,15 @@
         "partial": false,
         "filled_pct": 0,
         "bars_ago": 17
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -1648,7 +1746,9 @@
          "partial": false,
          "filled_pct": 0,
          "bars_ago": 2
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": null,
@@ -1658,11 +1758,15 @@
          "partial": false,
          "filled_pct": 0,
          "bars_ago": 17
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -1805,7 +1909,9 @@
         "partial": true,
         "filled_pct": 11,
         "bars_ago": 19
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": null,
@@ -1815,11 +1921,15 @@
         "partial": false,
         "filled_pct": 0,
         "bars_ago": 30
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -1892,7 +2002,9 @@
          "partial": true,
          "filled_pct": 11,
          "bars_ago": 19
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": null,
@@ -1902,11 +2014,15 @@
          "partial": false,
          "filled_pct": 0,
          "bars_ago": 30
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -2054,7 +2170,9 @@
         "partial": true,
         "filled_pct": 65,
         "bars_ago": 14
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": null,
@@ -2064,11 +2182,15 @@
         "partial": true,
         "filled_pct": 75,
         "bars_ago": 9
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -2146,7 +2268,9 @@
          "partial": true,
          "filled_pct": 65,
          "bars_ago": 14
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": null,
@@ -2156,11 +2280,15 @@
          "partial": true,
          "filled_pct": 75,
          "bars_ago": 9
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -2316,7 +2444,9 @@
         "partial": true,
         "filled_pct": 26,
         "bars_ago": 36
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": {
@@ -2332,11 +2462,15 @@
         "partial": true,
         "filled_pct": 81,
         "bars_ago": 45
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -2405,7 +2539,9 @@
          "partial": true,
          "filled_pct": 26,
          "bars_ago": 36
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": {
@@ -2421,11 +2557,15 @@
          "partial": true,
          "filled_pct": 81,
          "bars_ago": 45
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -2572,7 +2712,9 @@
      "fvg": {
       "weekly": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": {
@@ -2582,11 +2724,15 @@
         "filled_pct": 11,
         "bars_ago": 4
        },
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -2658,7 +2804,9 @@
       "fvg": {
        "weekly": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": {
@@ -2668,11 +2816,15 @@
          "filled_pct": 11,
          "bars_ago": 4
         },
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -2827,7 +2979,9 @@
      "fvg": {
       "weekly": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": null,
@@ -2837,11 +2991,21 @@
         "partial": true,
         "filled_pct": 76,
         "bars_ago": 53
+       },
+       "below_virgin": null,
+       "above_virgin": {
+        "low": 26.89,
+        "high": 27.3,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 54
        }
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -2913,7 +3077,9 @@
       "fvg": {
        "weekly": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": null,
@@ -2923,11 +3089,21 @@
          "partial": true,
          "filled_pct": 76,
          "bars_ago": 53
+        },
+        "below_virgin": null,
+        "above_virgin": {
+         "low": 26.89,
+         "high": 27.3,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 54
         }
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -3090,6 +3266,14 @@
         "partial": true,
         "filled_pct": 33,
         "bars_ago": 28
+       },
+       "below_virgin": null,
+       "above_virgin": {
+        "low": 76.58,
+        "high": 79.85,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 38
        }
       },
       "daily": {
@@ -3100,11 +3284,15 @@
         "partial": true,
         "filled_pct": 24,
         "bars_ago": 16
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -3177,6 +3365,14 @@
          "partial": true,
          "filled_pct": 33,
          "bars_ago": 28
+        },
+        "below_virgin": null,
+        "above_virgin": {
+         "low": 76.58,
+         "high": 79.85,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 38
         }
        },
        "daily": {
@@ -3187,11 +3383,15 @@
          "partial": true,
          "filled_pct": 24,
          "bars_ago": 16
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -3342,8 +3542,16 @@
      },
      "fvg": {
       "weekly": {
-       "below": null,
-       "above": null
+       "below": {
+        "low": 2747.74,
+        "high": 3153.7,
+        "partial": true,
+        "filled_pct": 28,
+        "bars_ago": 112
+       },
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       },
       "daily": {
        "below": {
@@ -3359,11 +3567,15 @@
         "partial": true,
         "filled_pct": 46,
         "bars_ago": 43
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -3439,8 +3651,16 @@
       },
       "fvg": {
        "weekly": {
-        "below": null,
-        "above": null
+        "below": {
+         "low": 2747.74,
+         "high": 3153.7,
+         "partial": true,
+         "filled_pct": 28,
+         "bars_ago": 112
+        },
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        },
        "daily": {
         "below": {
@@ -3456,11 +3676,15 @@
          "partial": true,
          "filled_pct": 46,
          "bars_ago": 43
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
@@ -3601,13 +3825,27 @@
      },
      "fvg": {
       "weekly": {
-       "below": null,
+       "below": {
+        "low": 8161.22,
+        "high": 9829.43,
+        "partial": true,
+        "filled_pct": 43,
+        "bars_ago": 112
+       },
        "above": {
         "low": 14360.37,
         "high": 14781.24,
         "partial": true,
         "filled_pct": 89,
         "bars_ago": 19
+       },
+       "below_virgin": null,
+       "above_virgin": {
+        "low": 15041.33,
+        "high": 15432.89,
+        "partial": false,
+        "filled_pct": 0,
+        "bars_ago": 20
        }
       },
       "daily": {
@@ -3624,11 +3862,15 @@
         "partial": false,
         "filled_pct": 0,
         "bars_ago": 40
-       }
+       },
+       "below_virgin": null,
+       "above_virgin": null
       },
       "4h": {
        "below": null,
-       "above": null
+       "above": null,
+       "below_virgin": null,
+       "above_virgin": null
       }
      },
      "hl": {
@@ -3699,13 +3941,27 @@
       },
       "fvg": {
        "weekly": {
-        "below": null,
+        "below": {
+         "low": 8161.22,
+         "high": 9829.43,
+         "partial": true,
+         "filled_pct": 43,
+         "bars_ago": 112
+        },
         "above": {
          "low": 14360.37,
          "high": 14781.24,
          "partial": true,
          "filled_pct": 89,
          "bars_ago": 19
+        },
+        "below_virgin": null,
+        "above_virgin": {
+         "low": 15041.33,
+         "high": 15432.89,
+         "partial": false,
+         "filled_pct": 0,
+         "bars_ago": 20
         }
        },
        "daily": {
@@ -3722,11 +3978,15 @@
          "partial": false,
          "filled_pct": 0,
          "bars_ago": 40
-        }
+        },
+        "below_virgin": null,
+        "above_virgin": null
        },
        "4h": {
         "below": null,
-        "above": null
+        "above": null,
+        "below_virgin": null,
+        "above_virgin": null
        }
       },
       "fvg_near": {
