@@ -1,24 +1,24 @@
 window.__BOLLINGER_CN_SQUEEZE__ = {
  "read_type": "weekly-squeeze",
  "region": "cn",
- "check_date": "2026-12-04",
+ "check_date": "2026-12-05",
  "stocks": [
   {
    "ticker": "601888.SS",
    "status": "squeeze",
-   "close": 49.53,
+   "close": 49.86,
    "latest": 49.86,
-   "week_of": "2026-11-23",
-   "mid": 52.34,
-   "lower": 47.86,
-   "upper": 56.82,
-   "dist_to_lower_pct": 4.2,
+   "week_of": "2026-11-30",
+   "mid": 52.18,
+   "lower": 47.58,
+   "upper": 56.79,
+   "dist_to_lower_pct": 4.8,
    "weeks_touching": 0,
-   "rsi": 37.4,
-   "rsi_prev": 38.2,
+   "rsi": 38.4,
+   "rsi_prev": 37.4,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.8,
+   "vol_ratio": 0.98,
    "market_cap": 103598940160,
    "pe": 24.0,
    "forward_pe": 19.8,
@@ -314,40 +314,40 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "601888.SS scores 5/10 — Mixed.\nValue (1/2): P/E 24.0 is below its usual 33.6 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -16; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 37).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥359.0M last quarter (bar: >¥103.6M = 0.1% of market cap).\nSentiment (1/2): analysts rate it a Buy on average (1.68 from 15 analysts); their average target is ¥67.13, 35% above the price; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 4/8).",
+   "score_tip": "601888.SS scores 5/10 — Mixed.\nValue (1/2): P/E 24.0 is below its usual 33.6 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -16; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 38).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥359.0M last quarter (bar: >¥103.6M = 0.1% of market cap).\nSentiment (1/2): analysts rate it a Buy on average (1.68 from 15 analysts); their average target is ¥67.13, 35% above the price; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 4/8).",
    "score_raw": 4,
    "squeeze": {
-    "price": 49.53,
+    "price": 49.86,
     "ath": 403.78,
     "pct_below_ath": -87.7,
-    "pct_below_52w": -50.4,
-    "rsi_now": 37.4,
+    "pct_below_52w": -50.0,
+    "rsi_now": 38.4,
     "rsi_min_26w": 28.7,
-    "bandwidth_pct": 17.12,
-    "weeks": 14,
+    "bandwidth_pct": 17.64,
+    "weeks": 15,
     "coil_low": 47.31,
     "coil_high": 55.4,
     "lean": "flat",
-    "pct_b": 0.19,
-    "vol_ratio": 0.64
+    "pct_b": 0.25,
+    "vol_ratio": 0.55
    }
   },
   {
    "ticker": "601601.SS",
    "status": "squeeze",
-   "close": 32.42,
+   "close": 33.03,
    "latest": 33.03,
-   "week_of": "2026-11-23",
-   "mid": 31.38,
-   "lower": 28.73,
-   "upper": 34.04,
-   "dist_to_lower_pct": 15.0,
+   "week_of": "2026-11-30",
+   "mid": 31.55,
+   "lower": 28.91,
+   "upper": 34.18,
+   "dist_to_lower_pct": 14.2,
    "weeks_touching": 0,
-   "rsi": 50.6,
-   "rsi_prev": 52.6,
-   "rsi_dir": "down",
+   "rsi": 52.7,
+   "rsi_prev": 50.6,
+   "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.92,
+   "vol_ratio": 0.98,
    "market_cap": 317759881216,
    "pe": 7.7,
    "forward_pe": 6.1,
@@ -368,7 +368,7 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
    "analyst_mean": 1.87,
    "analyst_count": 13,
    "analyst_target": 41.99,
-   "beta": 0.44,
+   "beta": 0.42,
    "logo": "https://assets.parqet.com/logos/symbol/601601.SS",
    "high_debt": false,
    "undervalued": true,
@@ -581,361 +581,40 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "601601.SS scores 6/10 — Mixed.\nValue (2/2): P/E 7.7 is below its usual 14.6 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score -36; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 51).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥916.0M last quarter (bar: >¥317.8M = 0.1% of market cap).\nSentiment (1/2): analysts rate it a Buy on average (1.87 from 13 analysts); their average target is ¥41.99, 27% above the price; no usable options data.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt; P/E 7.7 is below its usual 14.6 over the last 15 years, and forward P/E is only 6.1; big holders net added ¥916.0M last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 5/8).",
+   "score_tip": "601601.SS scores 6/10 — Mixed.\nValue (2/2): P/E 7.7 is below its usual 14.6 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score -36; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 53).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥916.0M last quarter (bar: >¥317.8M = 0.1% of market cap).\nSentiment (1/2): analysts rate it a Buy on average (1.87 from 13 analysts); their average target is ¥41.99, 27% above the price; no usable options data.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt; P/E 7.7 is below its usual 14.6 over the last 15 years, and forward P/E is only 6.1; big holders net added ¥916.0M last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 5/8).",
    "score_raw": 5,
    "squeeze": {
-    "price": 32.42,
+    "price": 33.03,
     "ath": 51.97,
-    "pct_below_ath": -37.6,
-    "pct_below_52w": -33.0,
-    "rsi_now": 50.7,
+    "pct_below_ath": -36.4,
+    "pct_below_52w": -31.7,
+    "rsi_now": 52.7,
     "rsi_min_26w": 29.3,
-    "bandwidth_pct": 16.91,
-    "weeks": 10,
+    "bandwidth_pct": 16.7,
+    "weeks": 11,
     "coil_low": 27.95,
-    "coil_high": 33.0,
+    "coil_high": 34.18,
     "lean": "up",
-    "pct_b": 0.7,
+    "pct_b": 0.78,
     "vol_ratio": 0.72
-   }
-  },
-  {
-   "ticker": "000617.SZ",
-   "status": "squeeze",
-   "close": 6.18,
-   "latest": 6.13,
-   "week_of": "2026-11-23",
-   "mid": 6.71,
-   "lower": 5.93,
-   "upper": 7.48,
-   "dist_to_lower_pct": 3.3,
-   "weeks_touching": 0,
-   "rsi": 35.1,
-   "rsi_prev": 32.1,
-   "rsi_dir": "up",
-   "oversold": false,
-   "vol_ratio": 0.68,
-   "market_cap": 77495943168,
-   "pe": 15.3,
-   "forward_pe": 12.8,
-   "ps": 2.53,
-   "fcf_yield": -19.9,
-   "revenue_growth": -5.7,
-   "rule40": 69.8,
-   "rule40_fcf": -56.0,
-   "ebitda_margin": 75.5,
-   "r40_driver": "margin",
-   "de_raw": 51.59,
-   "debt_to_equity": 0.52,
-   "cash": 94610178048,
-   "debt": 102027124736,
-   "net_cash": -7416946688,
-   "sector": "Financial Services",
-   "name": "CNPC Capital Company Limited",
-   "analyst_rec": "none",
-   "beta": 0.49,
-   "logo": "https://assets.parqet.com/logos/symbol/000617.SZ",
-   "high_debt": false,
-   "undervalued": false,
-   "name_cn": "中油资本",
-   "ccy": "CNY",
-   "pe15y": 16.5,
-   "pe15y_years": 12,
-   "pe10y": 14.2,
-   "pe10y_years": 10,
-   "pe15y_vs": -7,
-   "fcf_ttm": 40640729014,
-   "fcf_qoq": -28.3,
-   "fcf_yoy": -37.0,
-   "ttm_high": 11.77,
-   "ttm_high_date": "2026-04-01",
-   "vs_ttm_high": -48,
-   "pe_ttm_high": 29.4,
-   "spark": [
-    6.88,
-    6.67,
-    6.56,
-    6.62,
-    6.5,
-    6.45,
-    6.22,
-    6.49,
-    6.23,
-    6.05,
-    6.18,
-    6.13
-   ],
-   "int_coverage": 74.4,
-   "margin_trend": 0.1,
-   "day_change_pct": -1.76,
-   "cn_holders": [
-    {
-     "name": "中国石油天然气集团有限公司",
-     "type": "其它",
-     "pct_float": 74.35,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "国网英大国际控股集团有限公司",
-     "type": "其它",
-     "pct_float": 3.0,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "中国石油集团济柴动力有限公司",
-     "type": "其它",
-     "pct_float": 1.91,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "北京市燃气集团有限责任公司",
-     "type": "其它",
-     "pct_float": 1.43,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "海峡能源产业基金管理(厦门)有限公司",
-     "type": "基金管理公司",
-     "pct_float": 0.76,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "香港中央结算有限公司",
-     "type": "其它",
-     "pct_float": 0.6,
-     "change_shares": -24513413,
-     "change_pct": -24.5,
-     "status": "减仓"
-    },
-    {
-     "name": "中国建设银行股份有限公司-易方达沪深300非银行金融交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 0.12,
-     "change_shares": -654000,
-     "change_pct": -4.1,
-     "status": "减仓"
-    },
-    {
-     "name": "颜尚崇",
-     "type": "个人",
-     "pct_float": 0.12,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "中国工商银行股份有限公司-华泰柏瑞沪深300交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 0.08,
-     "change_shares": 10582807,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "周永革",
-     "type": "个人",
-     "pct_float": 0.08,
-     "change_shares": 10100000,
-     "change_pct": null,
-     "status": "新进"
-    }
-   ],
-   "cn_holders_period": "2026-09-30",
-   "cn_northbound": {
-    "pct_float": 0.6,
-    "change_shares": -24513413,
-    "change_pct": -24.5
-   },
-   "cn_inst_net_value": -89403635,
-   "trap_count": 2,
-   "opp_count": 2,
-   "trap_flag": false,
-   "opp_flag": false,
-   "trap_tip": null,
-   "opp_tip": null,
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": false,
-   "buyback": false,
-   "share_flag_tip": null,
-   "pe_vs_own_pct": -7.3,
-   "pe_vs_sector_pct": 75.9,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.807
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 31.99
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.19
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 2.839
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 27.961
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 10.8
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 17.161
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.683
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 9.117
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "营业收入",
-      "value": 33.797,
-      "yoy": -13.4
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "营业成本",
-      "value": 1.807,
-      "yoy": -11.9
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "毛利润",
-      "value": 31.99,
-      "yoy": -13.5
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "销售及管理",
-      "value": 1.19,
-      "yoy": 2.2
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "其他运营成本",
-      "value": 2.839,
-      "yoy": -4.7
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "营业利润",
-      "value": 27.961,
-      "yoy": -14.8
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "利息及其他支出",
-      "value": 17.161,
-      "yoy": -11.3
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "税前利润",
-      "value": 10.8,
-      "yoy": -19.9
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "所得税",
-      "value": 1.683,
-      "yoy": -53.1
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "净利润",
-      "value": 9.117,
-      "yoy": -7.9
-     }
-    ]
-   },
-   "score": 1,
-   "score_v": 1,
-   "score_h": 0,
-   "score_t": 0,
-   "score_b": 0,
-   "score_s": 0,
-   "score_tier": "Weak",
-   "score_tip": "000617.SZ scores 1/10 — Weak.\nValue (1/2): P/E 15.3 is below its usual 16.5 over the last 12 years.\nHealth (0/2): growth and cash margins are weak (score -56; strong is over 40); carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 35).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥89.4M last quarter (bar: >¥77.5M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
-   "score_raw": 1,
-   "squeeze": {
-    "price": 6.18,
-    "ath": 37.49,
-    "pct_below_ath": -83.5,
-    "pct_below_52w": -47.5,
-    "rsi_now": 35.2,
-    "rsi_min_26w": 27.4,
-    "bandwidth_pct": 23.01,
-    "weeks": 9,
-    "coil_low": 5.87,
-    "coil_high": 6.7,
-    "lean": "flat",
-    "pct_b": 0.16,
-    "vol_ratio": 0.6
    }
   },
   {
    "ticker": "300999.SZ",
    "status": "squeeze",
-   "close": 25.22,
+   "close": 24.42,
    "latest": 24.42,
-   "week_of": "2026-11-23",
-   "mid": 25.54,
-   "lower": 24.06,
-   "upper": 27.02,
-   "dist_to_lower_pct": 1.5,
+   "week_of": "2026-11-30",
+   "mid": 25.5,
+   "lower": 23.94,
+   "upper": 27.06,
+   "dist_to_lower_pct": 2.0,
    "weeks_touching": 0,
-   "rsi": 45.9,
-   "rsi_prev": 46.2,
-   "rsi_dir": "flat",
+   "rsi": 42.0,
+   "rsi_prev": 45.9,
+   "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.67,
+   "vol_ratio": 0.89,
    "market_cap": 132395270144,
    "pe": 40.0,
    "forward_pe": 33.5,
@@ -956,7 +635,7 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
    "analyst_rec": "none",
    "analyst_count": 5,
    "analyst_target": 28.72,
-   "beta": 0.29,
+   "beta": 0.28,
    "logo": "https://assets.parqet.com/logos/symbol/300999.SZ",
    "high_debt": false,
    "undervalued": false,
@@ -1230,454 +909,184 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "300999.SZ scores 3/10 — Weak.\nValue (1/2): P/E 40.0 is below its usual 74.3 over the last 6 years.\nHealth (0/2): growth and cash margins are weak (score -2; strong is over 40); not generating cash and carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 46).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥141.0M last quarter (bar: >¥132.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
+   "score_tip": "300999.SZ scores 3/10 — Weak.\nValue (1/2): P/E 40.0 is below its usual 74.3 over the last 6 years.\nHealth (0/2): growth and cash margins are weak (score -2; strong is over 40); not generating cash and carries more debt than cash.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 42).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥141.0M last quarter (bar: >¥132.4M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
    "score_raw": 2,
    "squeeze": {
-    "price": 25.22,
+    "price": 24.42,
     "ath": 145.62,
-    "pct_below_ath": -82.7,
-    "pct_below_52w": -25.0,
-    "rsi_now": 46.0,
+    "pct_below_ath": -83.2,
+    "pct_below_52w": -27.3,
+    "rsi_now": 42.0,
     "rsi_min_26w": 27.4,
-    "bandwidth_pct": 11.61,
-    "weeks": 7,
+    "bandwidth_pct": 12.23,
+    "weeks": 8,
     "coil_low": 24.11,
     "coil_high": 26.58,
     "lean": "flat",
-    "pct_b": 0.39,
-    "vol_ratio": 0.69
+    "pct_b": 0.15,
+    "vol_ratio": 0.65
    }
   },
   {
-   "ticker": "601628.SS",
+   "ticker": "300059.SZ",
    "status": "squeeze",
-   "close": 35.9,
-   "latest": 35.71,
-   "week_of": "2026-11-23",
-   "mid": 37.01,
-   "lower": 33.42,
-   "upper": 40.6,
-   "dist_to_lower_pct": 6.9,
+   "close": 18.08,
+   "latest": 18.08,
+   "week_of": "2026-11-30",
+   "mid": 18.71,
+   "lower": 17.27,
+   "upper": 20.15,
+   "dist_to_lower_pct": 4.7,
    "weeks_touching": 0,
-   "rsi": 45.7,
-   "rsi_prev": 43.6,
-   "rsi_dir": "up",
-   "oversold": false,
-   "vol_ratio": 0.77,
-   "market_cap": 1009332584448,
-   "pe": 13.6,
-   "forward_pe": 8.6,
-   "ps": 3.99,
-   "fcf_yield": 22.0,
-   "ebitda_margin": 33.3,
-   "de_raw": 34.41,
-   "debt_to_equity": 0.34,
-   "cash": 2127182036992,
-   "debt": 229112004608,
-   "net_cash": 1898070032384,
-   "sector": "Financial Services",
-   "name": "China Life Insurance Company Limited",
-   "analyst_rec": "buy",
-   "analyst_mean": 2.24,
-   "analyst_count": 13,
-   "analyst_target": 43.15,
-   "beta": 0.9,
-   "logo": "https://assets.parqet.com/logos/symbol/601628.SS",
-   "high_debt": false,
-   "undervalued": false,
-   "name_cn": "中国人寿",
-   "ccy": "CNY",
-   "pe15y": 21.7,
-   "pe15y_years": 15,
-   "pe10y": 16.9,
-   "pe10y_years": 10,
-   "pe15y_vs": -37,
-   "fcf_ttm": 449351000000,
-   "fcf_qoq": 0.1,
-   "fcf_yoy": 0.5,
-   "ttm_high": 51.92,
-   "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -31,
-   "pe_ttm_high": 19.8,
-   "spark": [
-    37.41,
-    37.04,
-    36.32,
-    35.77,
-    34.12,
-    34.5,
-    34.6,
-    35.51,
-    34.95,
-    35.44,
-    35.9,
-    35.71
-   ],
-   "earn_surprise": [
-    26.4,
-    325.0,
-    -97.9
-   ],
-   "margin_trend": null,
-   "day_change_pct": -1.0,
-   "cn_holders": [
-    {
-     "name": "中国人寿保险(集团)公司",
-     "type": "保险公司",
-     "pct_float": 68.37,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "HKSCC Nominees Limited",
-     "type": "其它",
-     "pct_float": 26.0,
-     "change_shares": 1599983,
-     "change_pct": 0.0,
-     "status": "加仓"
-    },
-    {
-     "name": "中国证券金融股份有限公司",
-     "type": "证券公司",
-     "pct_float": 1.79,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "中央汇金资产管理有限责任公司",
-     "type": "其它",
-     "pct_float": 0.41,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "香港中央结算有限公司",
-     "type": "其它",
-     "pct_float": 0.34,
-     "change_shares": 21667969,
-     "change_pct": 29.3,
-     "status": "加仓"
-    },
-    {
-     "name": "全国社保基金四零一组合",
-     "type": "全国社保基金",
-     "pct_float": 0.04,
-     "change_shares": 11889326,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "泰康人寿保险有限责任公司-分红-个人分红-019L-FH002沪",
-     "type": "保险产品",
-     "pct_float": 0.04,
-     "change_shares": 10481572,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "国信证券股份有限公司-方正富邦中证保险主题指数型证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 0.04,
-     "change_shares": -243900,
-     "change_pct": -2.4,
-     "status": "减仓"
-    },
-    {
-     "name": "中国国际电视总公司",
-     "type": "其它",
-     "pct_float": 0.04,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "中国建设银行股份有限公司-易方达沪深300非银行金融交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 0.04,
-     "change_shares": -435915,
-     "change_pct": -4.2,
-     "status": "减仓"
-    }
-   ],
-   "cn_holders_period": "2026-09-30",
-   "cn_northbound": {
-    "pct_float": 0.34,
-    "change_shares": 21667969,
-    "change_pct": 29.3
-   },
-   "cn_inst_net_value": 1548351747,
-   "trap_count": 0,
-   "opp_count": 4,
-   "trap_flag": false,
-   "opp_flag": true,
-   "trap_tip": null,
-   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt; P/E 13.6 is below its usual 21.7 over the last 15 years, and forward P/E is only 8.6; big holders net added ¥1.55B last quarter.",
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": false,
-   "buyback": false,
-   "share_flag_tip": null,
-   "pe_vs_own_pct": -37.3,
-   "pe_vs_sector_pct": 56.3,
-   "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 423.485
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 181.629
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 25.077
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 156.552
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "营业收入",
-      "value": 605.114,
-      "yoy": 99.8
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "运营支出",
-      "value": 423.485,
-      "yoy": 125.6
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "税前利润",
-      "value": 181.629,
-      "yoy": 57.6
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "所得税",
-      "value": 25.077,
-      "yoy": 299.8
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "净利润",
-      "value": 156.552,
-      "yoy": 43.7
-     }
-    ]
-   },
-   "score": 4,
-   "score_v": 1,
-   "score_h": 1,
-   "score_t": 0,
-   "score_b": 1,
-   "score_s": 0,
-   "score_tier": "Mixed",
-   "score_tip": "601628.SS scores 4/10 — Mixed.\nValue (1/2): P/E 13.6 is below its usual 21.7 over the last 15 years.\nHealth (1/2): generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 46).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.55B last quarter (bar: >¥1.01B = 0.1% of market cap).\nSentiment (0/2): analysts rate it a Buy on average (2.24 from 13 analysts); their average target is ¥43.15, 21% above the price; no usable options data.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt; P/E 13.6 is below its usual 21.7 over the last 15 years, and forward P/E is only 8.6; big holders net added ¥1.55B last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
-   "score_raw": 3,
-   "squeeze": {
-    "price": 35.9,
-    "ath": 75.98,
-    "pct_below_ath": -52.8,
-    "pct_below_52w": -30.9,
-    "rsi_now": 45.8,
-    "rsi_min_26w": 28.3,
-    "bandwidth_pct": 19.42,
-    "weeks": 7,
-    "coil_low": 33.15,
-    "coil_high": 36.7,
-    "lean": "down",
-    "pct_b": 0.35,
-    "vol_ratio": 0.58
-   }
-  },
-  {
-   "ticker": "600415.SS",
-   "status": "squeeze",
-   "close": 12.0,
-   "latest": 12.18,
-   "week_of": "2026-11-23",
-   "mid": 11.77,
-   "lower": 10.34,
-   "upper": 13.19,
-   "dist_to_lower_pct": 17.7,
-   "weeks_touching": 0,
-   "rsi": 49.3,
-   "rsi_prev": 51.0,
+   "rsi": 43.6,
+   "rsi_prev": 50.3,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.7,
-   "market_cap": 66789756928,
-   "pe": 16.0,
-   "forward_pe": 11.9,
-   "ps": 3.01,
-   "fcf_yield": -6.5,
-   "revenue_growth": -5.8,
-   "rule40": 20.5,
-   "rule40_fcf": -25.4,
-   "ebitda_margin": 26.3,
-   "r40_driver": "margin",
-   "de_raw": 14.23,
-   "debt_to_equity": 0.14,
-   "cash": 4113367808,
-   "debt": 3287771904,
-   "net_cash": 825595904,
-   "sector": "Consumer Cyclical",
-   "name": "Zhejiang China Commodities City Group Co., Ltd.",
+   "vol_ratio": 1.36,
+   "market_cap": 286065360896,
+   "pe": 19.7,
+   "forward_pe": 18.1,
+   "ps": 14.36,
+   "revenue_growth": 8.0,
+   "de_raw": 183.79,
+   "debt_to_equity": 1.84,
+   "cash": 314127679488,
+   "debt": 188203745280,
+   "net_cash": 125923934208,
+   "sector": "Financial Services",
+   "name": "East Money Information Co.,Ltd.",
    "analyst_rec": "none",
-   "analyst_count": 5,
-   "analyst_target": 16.65,
-   "beta": 0.08,
-   "logo": "https://assets.parqet.com/logos/symbol/600415.SS",
+   "analyst_count": 12,
+   "analyst_target": 24.76,
+   "beta": 0.85,
+   "logo": "https://assets.parqet.com/logos/symbol/300059.SZ",
    "high_debt": false,
    "undervalued": false,
-   "name_cn": "小商品城",
+   "name_cn": "东方财富",
    "ccy": "CNY",
-   "pe15y": 23.9,
+   "pe15y": 53.8,
    "pe15y_years": 15,
-   "pe10y": 21.0,
+   "pe10y": 49.3,
    "pe10y_years": 10,
-   "pe15y_vs": -33,
-   "fcf_ttm": -2445635272,
-   "fcf_qoq": -21.5,
-   "fcf_yoy": -34.8,
-   "ttm_high": 19.01,
+   "pe15y_vs": -63,
+   "fcf_ttm": 18268849835,
+   "fcf_qoq": -48.7,
+   "fcf_yoy": -189.0,
+   "ttm_high": 25.71,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -36,
-   "pe_ttm_high": 25.0,
+   "vs_ttm_high": -30,
+   "pe_ttm_high": 28.0,
    "spark": [
-    11.71,
-    10.74,
-    10.98,
-    10.95,
-    10.9,
-    11.3,
-    11.4,
-    12.3,
-    12.18,
-    12.21,
-    12.0,
-    12.18
+    18.37,
+    18.28,
+    17.79,
+    17.95,
+    18.11,
+    18.55,
+    17.6,
+    18.78,
+    18.29,
+    18.41,
+    19.13,
+    18.08
    ],
    "earn_surprise": [
-    -28.6,
-    -29.4,
-    -16.2
+    4.0,
+    19.9
    ],
-   "int_coverage": 71.2,
-   "margin_trend": 10.7,
-   "day_change_pct": 1.92,
+   "int_coverage": 236.4,
+   "margin_trend": -9.4,
+   "day_change_pct": -1.95,
    "cn_holders": [
     {
-     "name": "义乌中国小商品城控股集团有限公司",
-     "type": "其它",
-     "pct_float": 56.37,
+     "name": "其实",
+     "type": "个人",
+     "pct_float": 5.52,
      "change_shares": 0,
      "change_pct": 0.0,
      "status": "不变"
     },
     {
-     "name": "浙江浙财资本管理有限公司",
-     "type": "其它",
-     "pct_float": 2.36,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
+     "name": "中国建设银行股份有限公司-国泰中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 3.11,
+     "change_shares": 31176125,
+     "change_pct": 8.0,
+     "status": "加仓"
+    },
+    {
+     "name": "中国建设银行股份有限公司-华宝中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.88,
+     "change_shares": 4104600,
+     "change_pct": 1.6,
+     "status": "加仓"
     },
     {
      "name": "香港中央结算有限公司",
      "type": "其它",
      "pct_float": 1.82,
-     "change_shares": -6486458,
-     "change_pct": -6.1,
+     "change_shares": -38431049,
+     "change_pct": -13.5,
      "status": "减仓"
     },
     {
-     "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
-     "type": "保险产品",
-     "pct_float": 0.87,
-     "change_shares": 47657124,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "义乌市城市投资建设集团有限公司",
-     "type": "投资公司",
-     "pct_float": 0.77,
+     "name": "陆丽丽",
+     "type": "个人",
+     "pct_float": 1.18,
      "change_shares": 0,
      "change_pct": 0.0,
      "status": "不变"
     },
     {
-     "name": "瑞众人寿保险有限责任公司-自有资金",
-     "type": "保险产品",
-     "pct_float": 0.58,
-     "change_shares": 74700,
-     "change_pct": 0.2,
-     "status": "加仓"
-    },
-    {
-     "name": "浙江浙信控股有限公司",
-     "type": "其它",
-     "pct_float": 0.42,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "全国社保基金一一零组合",
-     "type": "全国社保基金",
-     "pct_float": 0.4,
-     "change_shares": 21833100,
+     "name": "鲍一青",
+     "type": "个人",
+     "pct_float": 1.13,
+     "change_shares": 152779727,
      "change_pct": null,
      "status": "新进"
     },
     {
-     "name": "中国银行股份有限公司-易方达供给改革灵活配置混合型证券投资基金",
+     "name": "中国工商银行股份有限公司-易方达创业板交易型开放式指数证券投资基金",
      "type": "证券投资基金",
-     "pct_float": 0.38,
-     "change_shares": 21041250,
-     "change_pct": null,
-     "status": "新进"
+     "pct_float": 1.13,
+     "change_shares": 73159557,
+     "change_pct": 92.3,
+     "status": "加仓"
     },
     {
-     "name": "澳门金融管理局-自有资金",
-     "type": "QFII",
-     "pct_float": 0.37,
-     "change_shares": 560000,
-     "change_pct": 2.8,
+     "name": "史佳",
+     "type": "个人",
+     "pct_float": 1.05,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "国泰海通证券股份有限公司-天弘中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.61,
+     "change_shares": 8468578,
+     "change_pct": 11.4,
      "status": "加仓"
+    },
+    {
+     "name": "中国建设银行股份有限公司-易方达沪深300非银行金融交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.56,
+     "change_shares": -3268300,
+     "change_pct": -4.1,
+     "status": "减仓"
     }
    ],
    "cn_holders_period": "2026-09-30",
    "cn_northbound": {
     "pct_float": 1.82,
-    "change_shares": -6486458,
-    "change_pct": -6.1
+    "change_shares": -38431049,
+    "change_pct": -13.5
    },
-   "cn_inst_net_value": 1031398941,
-   "trap_count": 2,
+   "cn_inst_net_value": 1359787959,
+   "trap_count": 0,
    "opp_count": 3,
    "trap_flag": false,
    "opp_flag": false,
@@ -1689,9 +1098,9 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -33.1,
-   "pe_vs_sector_pct": -1.8,
-   "pe_highlight": "green",
+   "pe_vs_own_pct": -63.4,
+   "pe_vs_sector_pct": 126.4,
+   "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -1699,52 +1108,52 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
      {
       "from": "rev",
       "to": "cogs",
-      "value": 13.661
+      "value": 0.548
      },
      {
       "from": "rev",
       "to": "gp",
-      "value": 6.266
+      "value": 15.52
      },
      {
       "from": "gp",
       "to": "rnd",
-      "value": 0.041
+      "value": 1.067
      },
      {
       "from": "gp",
       "to": "sga",
-      "value": 0.537
+      "value": 1.094
      },
      {
       "from": "gp",
       "to": "othop",
-      "value": 0.824
+      "value": 1.734
      },
      {
       "from": "gp",
       "to": "opinc",
-      "value": 4.864
+      "value": 11.625
      },
      {
       "from": "opinc",
       "to": "pre",
-      "value": 4.864
+      "value": 11.625
      },
      {
       "from": "oth",
       "to": "pre",
-      "value": 0.544
+      "value": 2.391
      },
      {
       "from": "pre",
       "to": "tax",
-      "value": 1.192
+      "value": 1.932
      },
      {
       "from": "pre",
       "to": "net",
-      "value": 4.216
+      "value": 12.084
      }
     ],
     "nodes": [
@@ -1752,104 +1161,445 @@ window.__BOLLINGER_CN_SQUEEZE__ = {
       "id": "rev",
       "label": "Revenue",
       "label_zh": "营业收入",
-      "value": 19.927,
-      "yoy": 26.6
+      "value": 16.068,
+      "yoy": 38.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
       "label_zh": "营业成本",
-      "value": 13.661,
-      "yoy": 26.5
+      "value": 0.548,
+      "yoy": 10.5
      },
      {
       "id": "gp",
       "label": "Gross profit",
       "label_zh": "毛利润",
-      "value": 6.266,
-      "yoy": 26.9
+      "value": 15.52,
+      "yoy": 39.7
      },
      {
       "id": "rnd",
       "label": "R&D",
       "label_zh": "研发",
-      "value": 0.041,
-      "yoy": 78.3
+      "value": 1.067,
+      "yoy": -6.6
      },
      {
       "id": "sga",
       "label": "SG&A",
       "label_zh": "销售及管理",
-      "value": 0.537,
-      "yoy": 40.9
+      "value": 1.094,
+      "yoy": 21.6
      },
      {
       "id": "othop",
       "label": "Other operating costs",
       "label_zh": "其他运营成本",
-      "value": 0.824,
-      "yoy": 19.6
+      "value": 1.734,
+      "yoy": 18.7
      },
      {
       "id": "opinc",
       "label": "Operating income",
       "label_zh": "营业利润",
-      "value": 4.864,
-      "yoy": 26.5
+      "value": 11.625,
+      "yoy": 52.9
      },
      {
       "id": "oth",
       "label": "Interest & other income",
       "label_zh": "利息及其他收入",
-      "value": 0.544,
-      "yoy": 197.3
+      "value": 2.391,
+      "yoy": -30.4
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
       "label_zh": "税前利润",
-      "value": 5.408,
-      "yoy": 34.2
+      "value": 14.016,
+      "yoy": 27.0
      },
      {
       "id": "tax",
       "label": "Tax",
       "label_zh": "所得税",
-      "value": 1.192,
-      "yoy": 25.5
+      "value": 1.932,
+      "yoy": 35.5
      },
      {
       "id": "net",
       "label": "Net income",
       "label_zh": "净利润",
-      "value": 4.216,
-      "yoy": 36.9
+      "value": 12.084,
+      "yoy": 25.7
      }
     ]
    },
-   "score": 3,
+   "score": 4,
    "score_v": 1,
-   "score_h": 0,
+   "score_h": 1,
    "score_t": 0,
    "score_b": 1,
    "score_s": 0,
-   "score_tier": "Weak",
-   "score_tip": "600415.SS scores 3/10 — Weak.\nValue (1/2): P/E 16.0 is below its usual 23.9 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -25; strong is over 40); not generating free cash right now.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 49).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.03B last quarter (bar: >¥66.8M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 2/8).",
-   "score_raw": 2,
+   "score_tier": "Mixed",
+   "score_tip": "300059.SZ scores 4/10 — Mixed.\nValue (1/2): P/E 19.7 is below its usual 53.8 over the last 15 years.\nHealth (1/2): generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 44).\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.36B last quarter (bar: >¥286.1M = 0.1% of market cap).\nSentiment (0/2): no analyst rating available; no usable options data.\nChina score scaled to /10 from the 8 measurable points (raw 3/8).",
+   "score_raw": 3,
    "squeeze": {
-    "price": 12.0,
-    "ath": 23.4,
-    "pct_below_ath": -48.7,
-    "pct_below_52w": -36.9,
-    "rsi_now": 49.3,
-    "rsi_min_26w": 24.4,
-    "bandwidth_pct": 24.18,
-    "weeks": 5,
-    "coil_low": 10.99,
-    "coil_high": 12.65,
+    "price": 18.08,
+    "ath": 31.0,
+    "pct_below_ath": -41.7,
+    "pct_below_52w": -29.7,
+    "rsi_now": 43.7,
+    "rsi_min_26w": 30.0,
+    "bandwidth_pct": 15.42,
+    "weeks": 3,
+    "coil_low": 17.39,
+    "coil_high": 19.28,
     "lean": "flat",
-    "pct_b": 0.58,
-    "vol_ratio": 0.59
+    "pct_b": 0.28,
+    "vol_ratio": 0.72
+   }
+  },
+  {
+   "ticker": "600436.SS",
+   "status": "squeeze",
+   "close": 130.0,
+   "latest": 130.0,
+   "week_of": "2026-11-30",
+   "mid": 126.77,
+   "lower": 113.48,
+   "upper": 140.05,
+   "dist_to_lower_pct": 14.6,
+   "weeks_touching": 0,
+   "rsi": 49.8,
+   "rsi_prev": 50.0,
+   "rsi_dir": "flat",
+   "oversold": false,
+   "vol_ratio": 0.91,
+   "market_cap": 78431232000,
+   "pe": 59.4,
+   "forward_pe": 26.7,
+   "ps": 9.92,
+   "fcf_yield": -1.1,
+   "revenue_growth": -13.9,
+   "rule40": 6.1,
+   "rule40_fcf": -24.5,
+   "ebitda_margin": 20.0,
+   "r40_driver": "margin",
+   "de_raw": 6.97,
+   "debt_to_equity": 0.07,
+   "cash": 2225751552,
+   "debt": 1021936896,
+   "net_cash": 1203814656,
+   "sector": "Healthcare",
+   "name": "Zhangzhou Pientzehuang Pharmaceutical Co., Ltd.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.5,
+   "analyst_count": 6,
+   "analyst_target": 152.51,
+   "beta": 0.22,
+   "logo": "https://assets.parqet.com/logos/symbol/600436.SS",
+   "high_debt": false,
+   "undervalued": false,
+   "name_cn": "片仔癀",
+   "ccy": "CNY",
+   "pe15y": 48.2,
+   "pe15y_years": 15,
+   "pe10y": 49.8,
+   "pe10y_years": 10,
+   "pe15y_vs": 23,
+   "fcf_ttm": 1320787184,
+   "fcf_qoq": 1162.2,
+   "fcf_yoy": 202.4,
+   "ttm_high": 175.6,
+   "ttm_high_date": "2026-02-01",
+   "vs_ttm_high": -26,
+   "pe_ttm_high": 80.2,
+   "spark": [
+    117.26,
+    116.36,
+    116.96,
+    118.76,
+    120.74,
+    123.15,
+    128.59,
+    136.0,
+    130.4,
+    128.58,
+    130.16,
+    130.0
+   ],
+   "earn_surprise": [
+    -73.8,
+    -36.3,
+    -95.5
+   ],
+   "int_coverage": 80.9,
+   "margin_trend": -14.1,
+   "day_change_pct": 1.49,
+   "cn_holders": [
+    {
+     "name": "漳州市九龙江集团有限公司",
+     "type": "其它",
+     "pct_float": 51.5,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "王富济",
+     "type": "个人",
+     "pct_float": 4.51,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "漳州市国有资本运营集团有限公司",
+     "type": "其它",
+     "pct_float": 3.35,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "香港中央结算有限公司",
+     "type": "其它",
+     "pct_float": 1.7,
+     "change_shares": -841052,
+     "change_pct": -7.6,
+     "status": "减仓"
+    },
+    {
+     "name": "福建漳龙集团有限公司",
+     "type": "其它",
+     "pct_float": 1.17,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "漳州市交通发展集团有限公司",
+     "type": "其它",
+     "pct_float": 1.04,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "福建漳州城投集团有限公司",
+     "type": "其它",
+     "pct_float": 0.8,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "中国建设银行股份有限公司-易方达沪深300医药卫生交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.64,
+     "change_shares": -1043342,
+     "change_pct": -21.3,
+     "status": "减仓"
+    },
+    {
+     "name": "中国建设银行股份有限公司-汇添富中证中药交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.29,
+     "change_shares": -261699,
+     "change_pct": -12.9,
+     "status": "减仓"
+    },
+    {
+     "name": "漳州市国有资产投资经营有限公司",
+     "type": "其它",
+     "pct_float": 0.27,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 1.7,
+    "change_shares": -841052,
+    "change_pct": -7.6
+   },
+   "cn_inst_net_value": -278992090,
+   "trap_count": 3,
+   "opp_count": 1,
+   "trap_flag": true,
+   "opp_flag": false,
+   "trap_tip": "Potential trap — 3 warning signs: missed earnings last quarter (-73.8% vs what analysts expected); growth plus profit margins are negative; big holders net sold ¥279.0M last quarter.",
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": 23.2,
+   "pe_vs_sector_pct": 112.9,
+   "pe_highlight": "red",
+   "sankey": {
+    "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 5.722
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.279
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.252
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.276
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.501
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.25
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.25
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.288
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.395
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 2.143
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "营业收入",
+      "value": 9.001,
+      "yoy": -16.6
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "营业成本",
+      "value": 5.722,
+      "yoy": -7.4
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "毛利润",
+      "value": 3.279,
+      "yoy": -28.9
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "研发",
+      "value": 0.252,
+      "yoy": -6.7
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "销售及管理",
+      "value": 0.276,
+      "yoy": -29.8
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "其他运营成本",
+      "value": 0.501,
+      "yoy": -1.0
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "营业利润",
+      "value": 2.25,
+      "yoy": -34.6
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "利息及其他收入",
+      "value": 0.288,
+      "yoy": 193.9
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "税前利润",
+      "value": 2.538,
+      "yoy": -28.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "所得税",
+      "value": 0.395,
+      "yoy": -27.3
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "净利润",
+      "value": 2.143,
+      "yoy": -28.5
+     }
+    ]
+   },
+   "score": 1,
+   "score_v": 0,
+   "score_h": 1,
+   "score_t": 0,
+   "score_b": 0,
+   "score_s": 0,
+   "score_tier": "Weak",
+   "score_tip": "600436.SS scores 1/10 — Weak.\nValue (0/2): P/E 59.4 is above its usual 48.2 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -24; strong is over 40); generates cash and holds more cash than debt.\nTiming (0/2): short-term trend is still falling; not oversold yet (RSI 50).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥279.0M last quarter (bar: >¥78.4M = 0.1% of market cap).\nSentiment (0/2): analysts rate it a Buy on average (2.50 from 6 analysts); their average target is ¥152.51, 17% above the price; no usable options data.\n🪤 Potential trap — 3 warning signs: missed earnings last quarter (-73.8% vs what analysts expected); growth plus profit margins are negative; big holders net sold ¥279.0M last quarter.\nChina score scaled to /10 from the 8 measurable points (raw 1/8).",
+   "score_raw": 1,
+   "squeeze": {
+    "price": 130.0,
+    "ath": 491.88,
+    "pct_below_ath": -73.6,
+    "pct_below_52w": -26.0,
+    "rsi_now": 49.8,
+    "rsi_min_26w": 15.5,
+    "bandwidth_pct": 20.96,
+    "weeks": 2,
+    "coil_low": 125.04,
+    "coil_high": 131.49,
+    "lean": "flat",
+    "pct_b": 0.62,
+    "vol_ratio": 0.66
    }
   }
  ]
