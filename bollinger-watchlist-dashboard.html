@@ -155,6 +155,9 @@
     --red:#991b1b; --red-bg:#fee2e2;
     --amber-bg:#fef6e3; --amber-line:#d97706; --amber-ink:#92400e;
     --pe-bg:#fdf0a6; --ps-amber:#b45309;
+    /* Wall-break line without an imbalance tag: readable amber-yellow
+       text on no background (the highlight is reserved for tagged lines). */
+    --wallbreak-ink:#a16207;
     --input-bg:#ffffff;
     /* Score badge tiers: Strongest solid green, Solid light green,
        Mixed light neutral, Weak very light warm (the near tint) */
@@ -188,6 +191,7 @@
       --red:#fca5a5; --red-bg:#3f1d1d;
       --amber-bg:#2a2210; --amber-line:#d97706; --amber-ink:#fcd34d;
       --pe-bg:#6b5410; --ps-amber:#fbbf24;
+      --wallbreak-ink:#facc15;
       --input-bg:#161e26;
       --score-top-bg:#166534; --score-top-ink:#ffffff;
       --score-solid-bg:#143527; --score-solid-ink:#7ee2a8;
@@ -410,7 +414,16 @@
     .cn-tip-pop{transition:none}
   }
   body.pop-open{overflow:hidden}
-  .pop-flip{perspective:1400px;width:100%;max-width:660px;transition:height .5s ease}
+  /* Card width: sized for the longest card header — a China
+     front, whose right group seats the Compare and Money flow
+     buttons, the score pill, the bilingual growth pill (at its
+     longest a breadth-count reading, ≈198px, now that the
+     all-fronts state is a " ★" instead of words) and the ×
+     beside a logo + 9-character ticker (≈757px all-in, measured
+     against the live CN feed). 800px holds that with slack and
+     stays well inside a desktop viewport; US cards share the
+     one width. */
+  .pop-flip{perspective:1400px;width:100%;max-width:800px;transition:height .5s ease}
   .pop-flip-inner{position:relative;transform-style:preserve-3d;transition:transform .5s ease}
   .pop-flip-inner.flipped{transform:rotateY(180deg)}
   @media (prefers-reduced-motion: reduce){
@@ -436,6 +449,32 @@
   .pop-score[data-score="7"] .score-main,.pop-score[data-score="8"] .score-main{background:var(--score-solid-bg);color:var(--score-solid-ink)}
   .pop-score[data-score="4"] .score-main,.pop-score[data-score="5"] .score-main,.pop-score[data-score="6"] .score-main{background:var(--score-mixed-bg);color:var(--score-mixed-ink)}
   .pop-score[data-score="0"] .score-main,.pop-score[data-score="1"] .score-main,.pop-score[data-score="2"] .score-main,.pop-score[data-score="3"] .score-main{background:var(--score-weak-bg);color:var(--score-weak-ink)}
+  /* Growth label pill: the revenue-growth summary seated beside
+     the score pill in every card header — green Growing / red
+     Shrinking / muted Flat (±2% band), followed by a breadth
+     count "· k/n" over the growth measures the row carries
+     (revenue, FCF YoY, margin trend, EPS fit). When every
+     measure agrees (all positive for Growing, all negative
+     for Shrinking, n ≥ 3) the count becomes " ★" and the pill
+     fills solid (classes below); Flat never fills. Colors reuse the shared up / red
+     / flat pill variables (the canonical card green and red).
+     Box metrics mirror the score pill's on each surface: the
+     shared card size here, the Compare-button size on the
+     desktop popup and compare cards (override beside the
+     .pop-score one below). */
+  .growth-pill{display:inline-block;font-weight:700;font-size:14px;line-height:1.3;padding:3px 8px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .growth-up{background:var(--up-bg);color:var(--up-ink)}
+  .growth-down{background:var(--red-bg);color:var(--red)}
+  .growth-flat{background:var(--flat-bg);color:var(--flat-ink)}
+  /* All-fronts state: every growth measure the row carries
+     agrees (all positive for Growing, all negative for
+     Shrinking, at least 3 measures) — the pill fills solid.
+     The fills are the canonical pill greens/reds held constant
+     across themes, with white text, exactly how the page's
+     other filled pills (score-top, TA call pills) stay legible
+     in both light and dark mode. */
+  .growth-up-all{background:#166534;color:#ffffff}
+  .growth-down-all{background:#991b1b;color:#ffffff}
   .pop-rsi{font-size:12.5px;font-weight:600;margin-top:8px;font-variant-numeric:tabular-nums}
   .pop-flagsrow{display:flex;flex-wrap:wrap;align-items:center;margin-top:8px}
   /* Card flag pills run a step larger than the table's flags for
@@ -584,6 +623,9 @@
   .ta-title{font-size:19px;margin:0;padding-right:44px;letter-spacing:-.01em;font-family:Georgia,"Times New Roman",Times,serif;color:var(--ink);line-height:1.3}
   .ta-days{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
   .ta-days[hidden]{display:none}
+  .ta-filters{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 10px}
+  .ta-filter-turn[aria-pressed="true"]{background:#0f766e;color:#ffffff;border-color:#0f766e}
+  .ta-filter-buy[aria-pressed="true"]{background:#166534;color:#ffffff;border-color:#166534}
   .ta-body{margin-top:6px}
   .ta-sec-title{font-size:17px;margin:20px 0 6px;letter-spacing:-.01em;font-family:Georgia,"Times New Roman",Times,serif;color:var(--ink)}
   .ta-sec-title:first-child{margin-top:12px}
@@ -685,15 +727,14 @@
   /* Thin-chain note at the end of a wall cell's value in the
      levels grid: small and in the dimmer --faint tone. */
   .ta-thin-note{color:var(--faint);font-size:12px}
-  /* Fib 61.8% annotation (display only): a tag riding on the
-     level cell a retracement lines up with, and lines under
-     the levels grid for levels that are near price or line
-     up only with an FVG edge. Whenever either renders it
-     wears the soft-yellow highlight (--pe-bg with ink text):
-     the tag as a filled yellow pill, the line's text
-     highlighted yellow. */
-  .ta-fib-tag{background:var(--pe-bg);color:var(--ink);font-size:12px;white-space:nowrap;border-radius:999px;padding:0 6px;line-height:1.45;display:inline-block}
-  .ta-fib-line{font-size:12.5px;color:var(--ink);background:var(--pe-bg);border-radius:4px;padding:1px 6px;margin-top:5px;line-height:1.5;width:fit-content;max-width:100%}
+  /* Fib 61.8% annotation (display only): a confluent level's
+     tag rides on the tier-2 line under the level cell it
+     reinforces (.ta-lv-sub below) as plain muted text with
+     its tooltip — no pill; levels that are near price or
+     line up only with an FVG edge render as plain muted
+     lines under the levels grid, in the same style as the
+     wall-expiry lines. */
+  .ta-fib-line{font-size:12.5px;color:var(--muted);padding:1px 6px;margin-top:5px;line-height:1.5}
   .ta-sell-danger{background:var(--red-bg);color:var(--red);border-radius:6px;padding:3px 8px;font-weight:600}
   .ta-sell-zone{background:var(--up-bg);color:var(--up-ink);border-radius:6px;padding:3px 8px;font-weight:600}
   /* Sell line with nothing in play (price not in the sell zone
@@ -721,6 +762,38 @@
   .ta-lv.ta-sell-danger .ta-lv-lab,.ta-lv.ta-sell-zone .ta-lv-lab{flex-basis:calc(var(--ta-lab-w) - 8px);width:calc(var(--ta-lab-w) - 8px)}
   .ta-lv-val{font-variant-numeric:tabular-nums}
   .ta-lv-val>.ta-fvg-near:first-child{margin-left:-4px}
+  /* Tier-2 line under a level value: the cell's annotations
+     (a wall's exp / imbalance / % away / touch segments, or
+     confluent Fib tags) on their own smaller, muted,
+     normal-weight line, so the level figure itself reads
+     alone on tier 1. */
+  .ta-lv-sub{display:block;font-size:11.5px;color:var(--muted);margin-top:1px;font-weight:400;line-height:1.45}
+  /* Annotation sub-line under the biases line: the Monthly
+     trend and CMF segments, a step smaller than .ta-detail's
+     13px on the same muted base. */
+  .ta-bias-sub{font-size:12px}
+  /* Recent wall-break line: one full-width cell per broken
+     wall, directly below the Put wall / Call wall row. Plain
+     muted text at a step below the grid's 13px — the same
+     lifecycle style as the wall-expiry lines below; only a
+     massive-imbalance tag portion wears the bold yellow font
+     (.ta-wall-imb-hl span, added by appendWallCells). */
+  .ta-wallbreak{grid-column:1/-1;font-size:12.5px;color:var(--muted);padding:1px 6px}
+  /* Wall-expiry line: one full-width cell per recently expired
+     massive-imbalance wall, directly below the wall-break lines.
+     Plain muted text — no yellow, no background, no bold. */
+  .ta-wallexpiry{grid-column:1/-1;font-size:12.5px;color:var(--muted);padding:1px 6px}
+  /* Squeeze-coil line: one full-width muted lifecycle line
+     under the levels grid, after the wall-break / wall-expiry
+     / Fib lines, for stocks in the weekly squeeze scan — the
+     same muted style as the wall-expiry line, with the
+     under-grid spacing of the Fib lines it follows. */
+  .ta-squeeze-line{font-size:12.5px;color:var(--muted);padding:1px 6px;margin-top:5px;line-height:1.5}
+  /* Bold yellow font: a live wall's opposite-side segment on
+     a massive imbalance (multiple ≥ 4× either way, or no
+     opposite-side OI), and the imbalance tag portion of a
+     wall-break line. Plain text otherwise. */
+  .ta-wall-imb-hl{color:var(--wallbreak-ink);font-weight:700}
   /* Annotation group: warnings / turnaround / area tags /
      fundamentals as one chunk at the bottom of the block,
      separated from the levels zone by a second hairline (the
@@ -992,9 +1065,15 @@
      SENTIMENT, the 13F block, Analysis, and the same flip back
      with its flag pills — not the stacked mobile layout; the
      .cmp- rules below only give those faces a modal surface, a
-     flip and their own type scale. The pair is widened (up to
-     620px per card) so the two-column layout keeps the single
-     card's room rather than shrinking its type. The backdrop
+     flip and their own type scale. The pair runs up to
+     620px per card, 1260px the pair — back to the pre-growth-
+     pill slot now that the all-fronts state is a " ★" instead
+     of words — so the two-column layout keeps the single
+     card's room rather than shrinking its type, and a China
+     compare header (bilingual growth pill, Change / Money
+     flow buttons, ×) keeps the fit it had; the pair's cap
+     keeps it inside a 1440px viewport with the backdrop's
+     margins. The backdrop
      scrolls as one unit with the pair top-
      aligned; the two cards flip together (a click on either
      flips both); neither face scrolls
@@ -1018,6 +1097,7 @@
      and .pop-head-right centers its items so pill, button and
      × share one baseline axis. */
   .pop-front .pop-score .score-main,.pop-back .pop-score .score-main,.pop-cmp .pop-score .score-main{font-size:12.5px;line-height:1.45;padding:5px 12px;border:1px solid transparent}
+  .pop-front .growth-pill,.pop-back .growth-pill,.pop-cmp .growth-pill{font-size:12.5px;line-height:1.45;padding:5px 12px;border:1px solid transparent}
   /* Compare-card readability (desktop only): the same +1px bump
      the desktop popup got, scoped to the compare container so
      the mobile cards — built by the same builder — are
@@ -1050,7 +1130,7 @@
   .pop-cmp .news-meta{font-size:13px}
   .pop-cmp .pop-none{font-size:15px}
   @media (max-width:760px){.pop-cmp-btn{display:none}}
-  .pop-cmp{display:none;width:100%;max-width:1280px;gap:20px;align-items:flex-start;justify-content:center}
+  .pop-cmp{display:none;width:100%;max-width:1260px;gap:20px;align-items:flex-start;justify-content:center}
   .pop-backdrop.cmp-on .pop-flip{display:none}
   .pop-backdrop.cmp-on .pop-cmp{display:flex}
   .cmp-slot{flex:1 1 620px;max-width:620px;min-width:0}
@@ -1933,6 +2013,14 @@
        two-column stat groups stack full-width — the second group
        gets its own hairline, like the 13F block's. */
     .mcard-cell .pop-head{padding-right:0}
+    /* The card already spans the full phone width; a header
+       that still cannot fit on one line there — a China front,
+       whose right group seats the Money flow button, the score
+       pill and the bilingual growth pill — wraps instead of
+       clipping: the pill group drops to a second, right-aligned
+       line, and the group itself may split across lines. */
+    .mcard-cell .pop-head{flex-wrap:wrap;row-gap:8px}
+    .mcard-cell .pop-head-right{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
     .mcard-cell .pop-cols{flex-direction:column;gap:0}
     .mcard-cell .pop-col{flex:none}
     .mcard-cell .pop-col + .pop-col{margin-top:16px;border-top:1px solid var(--line);padding-top:13px}
@@ -1964,6 +2052,15 @@
   .sec-nav:hover{background:var(--teal);color:var(--bg)}
   .sec-nav:hover{color:var(--ink);border-color:var(--line-strong)}
   .sec-nav:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  /* A header carrying two nav pills (the Weekly Bottoms Near
+     headers, which keep their "↑ Touching" pill and gain the
+     Squeeze down pill, and the Weekly Bottoms Touching headers,
+     which keep their "Close to the band ↓" pill and gain the
+     Squeeze down pill beside it) parks the pair together at the
+     right edge: the first pill's auto margin does the pushing,
+     any later pill sits a fixed gap behind it instead of
+     claiming auto too. */
+  .sec-head .sec-nav ~ .sec-nav{margin-left:8px}
   /* Back-to-top: a small circular accent button fixed at the
      bottom-right corner, ~20px clear of both edges so it floats
      over the page margin rather than table content. It rests at a
@@ -9478,6 +9575,16 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
   // re-added dot pulses or sits static.
   var taOpened = false;
   var selKey = null;
+  var filterTurn = false;
+  var filterBuy = false;
+  var filterBlocks = [];
+  function applyTaFilters(){
+    filterBlocks.forEach(function(b){
+      if (!filterTurn && !filterBuy){ b.el.style.display = ''; return; }
+      var show = (filterTurn && b.turn) || (filterBuy && b.buy);
+      b.el.style.display = show ? '' : 'none';
+    });
+  }
   function el(tag, cls, text){
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -9632,13 +9739,15 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
   // Options walls as the levels grid's second row: the put wall
   // cell sits under Support, the call wall cell under Resistance,
   // built with the grid's own lvCell label/value builder. Each
-  // wall's value is exactly what the old standalone "Options:"
-  // line rendered for that wall — the strike (soft-yellow when
-  // it holds extreme open interest), the OI count, the "% away"
-  // suffix when near, and the touch callouts — and the options
-  // tooltip (with its confluence appendix) rides on both wall
-  // cells, as it did on the old line. A missing wall renders the
-  // grid's empty placeholder cell so the columns stay aligned.
+  // wall's value is two-tier: tier 1 is the strike (soft-yellow
+  // when it holds extreme open interest) and the OI count; the
+  // annotations — the dominant-expiry suffix, the opposite-side
+  // imbalance segment, the "% away" suffix when near, and the
+  // touch callouts — compose on a smaller muted tier-2 line
+  // under it. The options tooltip (with its confluence
+  // appendix) rides on both wall cells. A missing wall renders
+  // the grid's empty placeholder cell so the columns stay
+  // aligned.
   // A thin chain is noted as a small muted note at the end of
   // the put wall cell's value (the call wall cell's when there
   // is no put wall).
@@ -9653,25 +9762,88 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var cwExtreme = !!(opt.call_wall && typeof opt.call_wall === 'object' && opt.call_wall.oi_extreme === true);
     if (pw == null && cw == null) return;
     var conf = Array.isArray(opt.confluence) ? opt.confluence : [];
-    var tip = "Options positioning from open interest (nearest two expiries): the put wall is the strike below with the most put open interest (acts as support), the call wall the strike above with the most call open interest (acts as resistance). A highlighted strike holds 5% or more of the whole chain's open interest — concentrated positioning, where hedging flow is strongest. The '% away' suffix appears when price is within 3% of a wall; in bold amber when within half an ATR — the wall is in play now. Open interest is the prior session's positioning. 'Level touched' counts how many days price traded at the strike in the last 3 months, before the wall was flagged; 'virgin level' means it never did. 'Wall touched' counts touches since the strike became the wall, tracked from 2026-11-28.";
+    var tip = "Options positioning from open interest (expiries within the next 30 days): the put wall is the strike below with the most put open interest (acts as support), the call wall the strike above with the most call open interest (acts as resistance). A highlighted strike holds 5% or more of the whole chain's open interest — concentrated positioning, where hedging flow is strongest. The 'exp' suffix names the expiry holding the largest share of the wall's open interest — the wall's shelf life. The parenthesized segment after the expiry shows the other side's open interest at the strike and the multiple between the two sides; it is highlighted when the multiple reaches 4× or more — a massive imbalance. The '% away' suffix appears when price is within 3% of a wall; in bold amber when within half an ATR — the wall is in play now. Open interest is the prior session's positioning. 'Level touched' counts how many days price traded at the strike in the last 3 months, before the wall was flagged; 'virgin level' means it never did. 'Wall touched' counts touches since the strike became the wall, tracked from 2026-11-28.";
     if (conf.length) tip += " Also lines up with the chart: " + conf.join("; ") + ".";
     // Break-volume annotation: for each wall that carries a
     // recorded broke_vol_ratio (any value), append a sentence
     // naming that wall and its break-day volume ratio.
     if (opt.put_wall && typeof opt.put_wall === 'object' && isNum(opt.put_wall.broke_vol_ratio)) tip += " The put wall's recorded break was on " + opt.put_wall.broke_vol_ratio.toFixed(1) + "× volume.";
     if (opt.call_wall && typeof opt.call_wall === 'object' && isNum(opt.call_wall.broke_vol_ratio)) tip += " The call wall's recorded break was on " + opt.call_wall.broke_vol_ratio.toFixed(1) + "× volume.";
-    var fillWall = function(val, v, oi, highlight, wall){
+    // Dominant-expiry annotation: for each wall that carries a
+    // top_expiry and top_expiry_share, append a sentence naming
+    // the expiry holding the largest share of the wall's open
+    // interest and that share as a whole percent.
+    var fmtExp = function(iso){
+      if (typeof iso !== 'string' || !iso) return null;
+      var p = iso.split('-');
+      if (p.length !== 3) return null;
+      var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
+      if (isNaN(d.getTime())) return null;
+      return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    };
+    if (opt.put_wall && typeof opt.put_wall === 'object' && opt.put_wall.top_expiry && isNum(opt.put_wall.top_expiry_share)){
+      var putExp = fmtExp(opt.put_wall.top_expiry);
+      if (putExp) tip += " The put wall's open interest is concentrated in the " + putExp + " expiry (" + Math.round(opt.put_wall.top_expiry_share * 100) + "%).";
+    }
+    if (opt.call_wall && typeof opt.call_wall === 'object' && opt.call_wall.top_expiry && isNum(opt.call_wall.top_expiry_share)){
+      var callExp = fmtExp(opt.call_wall.top_expiry);
+      if (callExp) tip += " The call wall's open interest is concentrated in the " + callExp + " expiry (" + Math.round(opt.call_wall.top_expiry_share * 100) + "%).";
+    }
+    var fillWall = function(val, v, oi, highlight, wall, oppName){
+      // Tier 1: the level itself — the strike figure (keeping
+      // the soft-yellow extreme-OI highlight span when the wall
+      // holds extreme open interest) followed by the OI count
+      // in parentheses.
       if (highlight) val.appendChild(el('span', 'ta-fvg-near', money(v)));
       else val.appendChild(document.createTextNode(money(v)));
       if (oi != null) val.appendChild(document.createTextNode(' (' + oi.toLocaleString('en-US', { maximumFractionDigits: 0 }) + ')'));
-      // "% away" suffix: only when the feed flags this wall near
+      // Tier 2: every annotation (expiry, imbalance, % away,
+      // touch callouts) composes exactly as before but renders
+      // on a block-level second line under the value — smaller,
+      // muted, normal weight (.ta-lv-sub) — created on the
+      // first annotation, segments joined with ' · ' as before.
+      var sub = null;
+      var subAdd = function(node){
+        if (!sub){ sub = el('span', 'ta-lv-sub'); val.appendChild(sub); }
+        else sub.appendChild(document.createTextNode(' · '));
+        sub.appendChild(node);
+      };
+      var imbHl = false;
+      // Dominant-expiry segment: "exp Dec 18" when the wall
+      // carries a top_expiry (ISO date) — the expiry holding the
+      // largest share of the wall's open interest.
+      if (wall && wall.top_expiry){
+        var expShort = fmtExp(wall.top_expiry);
+        if (expShort) subAdd(document.createTextNode('exp ' + expShort));
+      }
+      // Opposite-side segment: when the wall also carries the
+      // opposite side's open interest at the same strike
+      // (opp_oi), always show the multiple between the two
+      // sides and the opposite side's open interest, in its own
+      // span. The span wears the bold-yellow-font treatment only
+      // on a massive imbalance — either side at least 4× the
+      // other, or no opposite-side open interest at all; below
+      // 4× in both directions it is plain text.
+      if (wall && isNum(wall.oi) && isNum(wall.opp_oi) && wall.oi > 0){
+        var oppFmt = Math.round(wall.opp_oi).toLocaleString('en-US');
+        var massive = wall.opp_oi <= 0 || wall.oi / wall.opp_oi >= 4 || wall.opp_oi / wall.oi >= 4;
+        imbHl = massive;
+        var segTxt;
+        if (wall.opp_oi <= 0) segTxt = '(no ' + oppName + ')';
+        else {
+          var mult = wall.oi / wall.opp_oi;
+          segTxt = '(' + mult.toFixed(1) + '× · ' + oppName + ' (' + oppFmt + '))';
+        }
+        subAdd(el('span', massive ? 'ta-wall-imb-hl' : null, segTxt));
+      }
+      // "% away" segment: only when the feed flags this wall near
       // (price within 3%). Plain muted text normally; bold warm
       // amber (the ATR chip's class) when very near — within half
       // an ATR, the wall is in play now.
       if (wall && wall.near === true && isNum(wall.dist_pct)){
-        var away = ' · ' + Math.round(wall.dist_pct) + '% away';
-        if (wall.very_near === true) val.appendChild(el('span', 'ta-atr-amber', away));
-        else val.appendChild(document.createTextNode(away));
+        var away = Math.round(wall.dist_pct) + '% away';
+        if (wall.very_near === true) subAdd(el('span', 'ta-atr-amber', away));
+        else subAdd(document.createTextNode(away));
       }
       // Wall-touch callouts: the same wording the report and the
       // chat card use (ta_watchlist.wall_touch_segments) — "virgin
@@ -9683,6 +9855,10 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
       // is only shown up to a display cap of 5: past that the
       // strike just sits in the middle of the trading range, so
       // only the closed-through signal (if any) is kept.
+      // One-highlight rule on this tier: "virgin level" keeps
+      // its bold teal only when the imbalance segment above is
+      // NOT lit; when the segment is lit, the callout renders
+      // as plain muted text.
       var LEVEL_TOUCH_CAP = 5;
       if (wall){
         // Break-volume suffix: when the wall's recorded break
@@ -9692,34 +9868,34 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         // the segments render exactly as before.
         var brokeVolSuffix = (isNum(wall.broke_vol_ratio) && wall.broke_vol_ratio >= 1.5) ? ' (on ' + wall.broke_vol_ratio.toFixed(1) + '× vol)' : '';
         if (wall.virgin){
-          val.appendChild(document.createTextNode(' · '));
-          val.appendChild(el('span', 'ta-virgin', 'virgin level'));
+          if (imbHl) subAdd(document.createTextNode('virgin level'));
+          else subAdd(el('span', 'ta-virgin', 'virgin level'));
         } else if (isNum(wall.level_touches) && wall.level_touches){
           if (wall.level_touches > LEVEL_TOUCH_CAP){
-            if (wall.level_broke) val.appendChild(document.createTextNode(' · closed through before' + brokeVolSuffix));
+            if (wall.level_broke) subAdd(document.createTextNode('closed through before' + brokeVolSuffix));
           } else {
-            var lt = ' · level touched ' + Math.round(wall.level_touches) + '×';
+            var lt = 'level touched ' + Math.round(wall.level_touches) + '×';
             if (wall.level_broke && (wall.level_broke_days || 0) <= 1) lt += ' (closed through once)' + brokeVolSuffix;
-            val.appendChild(document.createTextNode(lt));
-            if (wall.level_broke && (wall.level_broke_days || 0) > 1) val.appendChild(document.createTextNode(' · closed through before' + brokeVolSuffix));
+            subAdd(document.createTextNode(lt));
+            if (wall.level_broke && (wall.level_broke_days || 0) > 1) subAdd(document.createTextNode('closed through before' + brokeVolSuffix));
           }
         }
         if (isNum(wall.wall_touches) && wall.wall_touches >= 1 && wall.wall_since){
-          val.appendChild(document.createTextNode(' · wall touched ' + Math.round(wall.wall_touches) + '× since ' + wall.wall_since));
+          subAdd(document.createTextNode('wall touched ' + Math.round(wall.wall_touches) + '× since ' + wall.wall_since));
         }
       }
     };
     var putC = null, callC = null;
     if (pw != null){
       putC = lvCell('Put wall');
-      fillWall(putC.val, pw, pwOi, pwExtreme, opt.put_wall);
+      fillWall(putC.val, pw, pwOi, pwExtreme, opt.put_wall, 'calls');
       if (fibTagFn) fibTagFn(putC.val, 'put wall');
       putC.cell.title = tip;
       grid.appendChild(putC.cell);
     } else grid.appendChild(lvCell(null).cell);
     if (cw != null){
       callC = lvCell('Call wall');
-      fillWall(callC.val, cw, cwOi, cwExtreme, opt.call_wall);
+      fillWall(callC.val, cw, cwOi, cwExtreme, opt.call_wall, 'puts');
       if (fibTagFn) fibTagFn(callC.val, 'call wall');
       callC.cell.title = tip;
       grid.appendChild(callC.cell);
@@ -9730,6 +9906,78 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         thinHost.val.appendChild(document.createTextNode(' · '));
         thinHost.val.appendChild(el('span', 'ta-thin-note', 'thin chain'));
       }
+    }
+    // Recent wall breaks: one full-width line per entry in the
+    // feed's wall_breaks array, directly below the wall row —
+    // which wall broke, when, how much open interest sat on it,
+    // and (only on heavy volume, ratio >= 1.5) the break-day
+    // volume multiple. Empty or absent array renders nothing.
+    var breaks = Array.isArray(opt.wall_breaks) ? opt.wall_breaks : [];
+    for (var bi = 0; bi < breaks.length; bi++){
+      var br = breaks[bi];
+      if (!br || typeof br !== 'object' || !isNum(br.strike)) continue;
+      var txt = (br.side === 'put' ? 'Put' : 'Call') + ' wall ' + money(br.strike) + (isNum(br.broke_oi) ? ' (' + Math.round(br.broke_oi).toLocaleString('en-US') + ')' : '') + ' broke through';
+      if (typeof br.broke_date === 'string' && br.broke_date){
+        var dp = br.broke_date.split('-');
+        if (dp.length === 3){
+          var bd = new Date(Date.UTC(+dp[0], +dp[1] - 1, +dp[2]));
+          if (!isNaN(bd.getTime())) txt += ' ' + bd.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }).replace(',', '');
+        }
+      }
+      if (isNum(br.broke_vol_ratio) && br.broke_vol_ratio >= 1.5) txt += ' · on ' + br.broke_vol_ratio.toFixed(1) + '× vol';
+      // Imbalance tag: when the break entry also records the
+      // opposite side's open interest at the same strike
+      // (broke_opp_oi), tag the line only on a massive imbalance
+      // — the wall's side at least 4× the other ("one-sided"),
+      // the other side at least 4× the wall's ("outweighed"), or
+      // no opposite-side open interest at all. The tag text is
+      // kept separate from the line's main text: the line itself
+      // renders muted like the wall-expiry lines, and only the
+      // tag portion (after its ' · ' separator) wears the bold
+      // yellow font (.ta-wall-imb-hl).
+      var tagTxt = null;
+      if (isNum(br.broke_oi) && isNum(br.broke_opp_oi) && br.broke_oi > 0){
+        var oppName = (br.side === 'put') ? 'calls' : 'puts';
+        var oppFmt = Math.round(br.broke_opp_oi).toLocaleString('en-US');
+        if (br.broke_opp_oi <= 0) tagTxt = 'one-sided (no ' + oppName + ')';
+        else if (br.broke_oi / br.broke_opp_oi >= 4) tagTxt = 'one-sided (' + (br.broke_oi / br.broke_opp_oi).toFixed(1) + '× · ' + oppName + ' (' + oppFmt + '))';
+        else if (br.broke_opp_oi / br.broke_oi >= 4) tagTxt = 'outweighed (' + (br.broke_opp_oi / br.broke_oi).toFixed(1) + '× · ' + oppName + ' (' + oppFmt + '))';
+      }
+      var brEl = el('div', 'ta-wallbreak');
+      brEl.appendChild(document.createTextNode(txt));
+      if (tagTxt){
+        brEl.appendChild(document.createTextNode(' · '));
+        brEl.appendChild(el('span', 'ta-wall-imb-hl', tagTxt));
+      }
+      grid.appendChild(brEl);
+    }
+    // Wall expiries: one full-width plain muted line per entry
+    // in the feed's wall_expiries array, directly below the
+    // break lines — a previous wall with a massive imbalance
+    // whose dominant expiry passed unbroken in the last 7 days.
+    // Entries whose strike equals the current same-side wall's
+    // strike are skipped (the wall is still standing).
+    var expiries = Array.isArray(opt.wall_expiries) ? opt.wall_expiries : [];
+    for (var xi = 0; xi < expiries.length; xi++){
+      var ex = expiries[xi];
+      if (!ex || typeof ex !== 'object' || !isNum(ex.strike)) continue;
+      var isPut = (ex.side === 'put');
+      var curStrike = isPut ? pw : cw;
+      if (curStrike != null && ex.strike === curStrike) continue;
+      var xtxt = (isPut ? 'Put wall' : 'Call wall') + ' ' + money(ex.strike) + (isNum(ex.expired_oi) ? ' (' + Math.round(ex.expired_oi).toLocaleString('en-US') + ')' : '') + ' expired unbroken';
+      if (typeof ex.expired_date === 'string' && ex.expired_date){
+        var xp = ex.expired_date.split('-');
+        if (xp.length === 3){
+          var xd = new Date(Date.UTC(+xp[0], +xp[1] - 1, +xp[2]));
+          if (!isNaN(xd.getTime())) xtxt += ' ' + xd.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }).replace(',', '');
+        }
+      }
+      if (isNum(ex.expired_oi) && isNum(ex.expired_opp_oi) && ex.expired_oi > 0){
+        var xOppName = isPut ? 'calls' : 'puts';
+        if (ex.expired_opp_oi <= 0) xtxt += ' · (no ' + xOppName + ')';
+        else xtxt += ' · (' + (ex.expired_oi / ex.expired_opp_oi).toFixed(1) + '× · ' + xOppName + ' (' + Math.round(ex.expired_opp_oi).toLocaleString('en-US') + '))';
+      }
+      grid.appendChild(el('div', 'ta-wallexpiry', xtxt));
     }
   }
   // Alignment counter chip: "▲ n · ▼ m" from the stock's
@@ -9863,11 +10111,11 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     // structure renders no suffix at all.
     var biasTfs = [['weekly', 'Weekly'], ['daily', 'Daily'], ['4h', '4H']];
     var hasBias = biasTfs.some(function(t){ return !!b[t[0]]; });
-    // Annotation-only segments that ride at the end of this
-    // line: the monthly primary trend and the Chaikin Money
-    // Flow readings. Records without those fields (every
-    // edition from before they existed) render the line
-    // exactly as before.
+    // Annotation-only readings — the monthly primary trend
+    // and the Chaikin Money Flow — render on their own
+    // sub-line under the biases line (see below). Records
+    // without those fields (every edition from before they
+    // existed) render the biases line exactly as before.
     var hasMonthly = (s.monthly_trend === 'up' || s.monthly_trend === 'down' || s.monthly_trend === 'mixed');
     var hasCmf = isNum(s.cmf_daily) || isNum(s.cmf_weekly);
     if (hasBias || hasMonthly || hasCmf){
@@ -9888,21 +10136,27 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         var stf = (s.structure && typeof s.structure === 'object') ? s.structure[t[0]] : null;
         if (stf === 'HH/HL' || stf === 'LH/LL') biasLine.appendChild(document.createTextNode(' (' + stf + ')'));
       });
-      // Monthly primary trend: a muted segment after the
-      // timeframe biases, absent entirely when monthly_trend
-      // is null.
+      // Monthly primary trend and Chaikin Money Flow are
+      // annotation layers, not timeframe biases: they render
+      // on their own quieter sub-line directly under the
+      // biases line (.ta-bias-sub — slightly smaller, muted
+      // base), keeping their internal treatments (the Monthly
+      // conflict highlight, the CMF extreme-value pill).
+      var subLine = (hasMonthly || hasCmf) ? el('div', 'ta-detail ta-bias-sub') : null;
+      var subFirst = true;
+      // Monthly primary trend: a muted segment on the sub-line,
+      // absent entirely when monthly_trend is null.
       if (hasMonthly){
-        if (!biasFirst) biasLine.appendChild(document.createTextNode(' · '));
-        biasFirst = false;
+        subFirst = false;
         var moConflict = (s.call === 'Up' && s.monthly_trend === 'down') ||
           (s.call === 'Down' && s.monthly_trend === 'up');
         var moSeg = el('span', moConflict ? 'ta-mo-conflict' : null, 'Monthly ' +
           (s.monthly_trend === 'up' ? '↑ Up' : s.monthly_trend === 'down' ? '↓ Down' : '→ Mixed'));
         moSeg.title = 'Primary trend from completed monthly bars only: Up when the monthly close is above EMA50 and EMA20 is above EMA50, Down mirrored, else Mixed. Annotation only — it never changes the call.';
-        biasLine.appendChild(moSeg);
+        subLine.appendChild(moSeg);
       }
       // Chaikin Money Flow: daily / weekly readings after the
-      // monthly segment, signed to 2 decimals. The daily value
+      // monthly segment on the sub-line, signed to 2 decimals. The daily value
       // is green when the state is accumulation, red on
       // distribution, plain muted when neutral; "accumulating"
       // follows when the feed flags quiet accumulation. An
@@ -9913,8 +10167,8 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
       if (hasCmf){
         var cmfFmt = function(v){ return (v < 0 ? '−' : '+') + Math.abs(v).toFixed(2); };
         var cmfPillCls = function(v){ return Math.abs(v) >= 0.25 ? 'ta-hl-pill ' + (v > 0 ? 'ta-hl-os' : 'ta-hl-ob') : null; };
-        if (!biasFirst) biasLine.appendChild(document.createTextNode(' · '));
-        biasFirst = false;
+        if (!subFirst) subLine.appendChild(document.createTextNode(' · '));
+        subFirst = false;
         var cmfSeg = el('span', null);
         cmfSeg.title = "Chaikin Money Flow (20 bars): each bar's volume weighted by where the close sits in its range, summed over 20 bars. Positive = money flowing in (accumulation), negative = flowing out (distribution). Green above +0.05, red below −0.05; a pill at |CMF| ≥ 0.25 marks extreme flow. 'Accumulating' = daily CMF positive while the 20-day price return is flat or down — quiet buying before price moves.";
         cmfSeg.appendChild(document.createTextNode('CMF'));
@@ -9934,9 +10188,10 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
           cmfFirst = false;
         }
         if (s.cmf_accumulating === true) cmfSeg.appendChild(document.createTextNode(' · accumulating'));
-        biasLine.appendChild(cmfSeg);
+        subLine.appendChild(cmfSeg);
       }
-      wrap.appendChild(biasLine);
+      if (hasBias) wrap.appendChild(biasLine);
+      if (subLine) wrap.appendChild(subLine);
     }
     // Chip suppression: a highlight chip that a warning line in
     // this same block already states is dropped from the strip —
@@ -10041,8 +10296,12 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         volChip.title = 'Daily volume vs its 20-day average. 1.5× or more = strong participation; 2× or more = exceptional.';
         chips.push(volChip);
       }
+      // Context chips — the ATR extreme and the band-break
+      // notes — render as plain muted text in the strip (no
+      // amber class, no red/green class, no pill); pills are
+      // reserved for the scored extremes around them.
       if (hl.atr_extreme && isNum(s.atr_pct)){
-        var atrChip = el('span', 'ta-atr-amber', 'ATR ' + s.atr_pct.toFixed(1) + '% · top decile');
+        var atrChip = el('span', null, 'ATR ' + s.atr_pct.toFixed(1) + '% · top decile');
         atrChip.title = "The daily range is in the top 10% of this stock's own past year — it is moving unusually violently for itself, so moves travel further and hit levels faster.";
         chips.push(atrChip);
       }
@@ -10050,7 +10309,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         tfLab.forEach(function(t){
           var x = hl.band_break[t[0]];
           if (x === 'up' || x === 'down'){
-            var bbChip = el('span', x === 'up' ? 'ta-bias-up' : 'ta-bias-down',
+            var bbChip = el('span', null,
               (x === 'up' ? 'Closed above upper band (' : 'Closed below lower band (') + t[1] + ')');
             bbChip.title = 'The close is outside the Bollinger band — a genuine break, not just proximity to it.';
             chips.push(bbChip);
@@ -10257,12 +10516,17 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var addFibTags = function(valSpan, key){
       var tags = fibTags[key];
       if (!tags) return;
-      tags.forEach(function(t){
-        valSpan.appendChild(document.createTextNode(' · '));
-        var sp = el('span', 'ta-fib-tag', t.lab);
+      // Confluent Fib tags ride on their own tier-2 line under
+      // the value (.ta-lv-sub) as plain muted text, tooltips
+      // kept — no soft-yellow pill.
+      var sub = el('span', 'ta-lv-sub');
+      tags.forEach(function(t, ti){
+        if (ti) sub.appendChild(document.createTextNode(' · '));
+        var sp = el('span', null, t.lab);
         sp.title = t.tip;
-        valSpan.appendChild(sp);
+        sub.appendChild(sp);
       });
+      valSpan.appendChild(sub);
     };
     if (isNum(s.support) || isNum(s.resistance) || zoneStr || isNum(s.sell_trigger) || hasWalls){
       var grid = el('div', 'ta-levels');
@@ -10338,6 +10602,18 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     fibLines.forEach(function(t){
       wrap.appendChild(el('div', 'ta-fib-line', t));
     });
+    // Squeeze coil (annotation only): when the record carries
+    // a squeeze_coil object — membership in the weekly squeeze
+    // scan — one muted lifecycle line under the grid, after
+    // the wall-break / wall-expiry / Fib lines: the coil range
+    // and how many weeks the stock has been in the squeeze.
+    // Records without squeeze_coil render nothing.
+    var sqCoil = (s.squeeze_coil && typeof s.squeeze_coil === 'object') ? s.squeeze_coil : null;
+    if (sqCoil && isNum(sqCoil.coil_low) && isNum(sqCoil.coil_high)){
+      var sqTxt = 'Squeeze coil ' + money(sqCoil.coil_low) + '–' + money(sqCoil.coil_high);
+      if (isNum(sqCoil.weeks)) sqTxt += ' · ' + sqCoil.weeks + 'w in squeeze';
+      wrap.appendChild(el('div', 'ta-squeeze-line', sqTxt));
+    }
     // Annotation group: the warning lines, the turnaround line,
     // the buy/sell area tags and the fundamentals line form one
     // chunk at the bottom of the block, below a second hairline
@@ -10557,17 +10833,46 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var allStocks = stocksOf(ed);
     var idxStocks = allStocks.filter(function(s){ return s.index === true; });
     var appendStock = function(s){ bodyEl.appendChild(stockBlock(s, warnByTicker[String(s.ticker || '').toUpperCase()])); };
+    filterBlocks = [];
+    var appendFilteredStock = function(s){
+      var blk = stockBlock(s, warnByTicker[String(s.ticker || '').toUpperCase()]);
+      filterBlocks.push({ el: blk, turn: !!(s.turnaround && typeof s.turnaround === 'object'), buy: !!(s.area && typeof s.area === 'object' && s.area.buy === true) });
+      bodyEl.appendChild(blk);
+    };
+    var appendFilterRow = function(list){
+      var turnN = 0, buyN = 0;
+      list.forEach(function(s){
+        if (s.turnaround && typeof s.turnaround === 'object') turnN++;
+        if (s.area && typeof s.area === 'object' && s.area.buy === true) buyN++;
+      });
+      var row = el('div', 'ta-filters');
+      var bTurn = el('button', 'chip ta-filter ta-filter-turn', '🔄 Turnaround · ' + turnN);
+      bTurn.type = 'button';
+      bTurn.setAttribute('aria-pressed', filterTurn ? 'true' : 'false');
+      bTurn.addEventListener('click', function(){ filterTurn = !filterTurn; bTurn.setAttribute('aria-pressed', filterTurn ? 'true' : 'false'); applyTaFilters(); });
+      row.appendChild(bTurn);
+      var bBuy = el('button', 'chip ta-filter ta-filter-buy', '🟢 Buy area · ' + buyN);
+      bBuy.type = 'button';
+      bBuy.setAttribute('aria-pressed', filterBuy ? 'true' : 'false');
+      bBuy.addEventListener('click', function(){ filterBuy = !filterBuy; bBuy.setAttribute('aria-pressed', filterBuy ? 'true' : 'false'); applyTaFilters(); });
+      row.appendChild(bBuy);
+      bodyEl.appendChild(row);
+    };
     if (idxStocks.length){
       var regStocks = allStocks.filter(function(s){ return s.index !== true; });
       bodyEl.appendChild(el('h3', 'ta-sec-title', 'Indices'));
       idxStocks.forEach(appendStock);
       if (regStocks.length){
         bodyEl.appendChild(el('h3', 'ta-sec-title', 'All watchlist stocks'));
-        regStocks.forEach(appendStock);
+        appendFilterRow(regStocks);
+        regStocks.forEach(appendFilteredStock);
+        applyTaFilters();
       }
     } else {
       bodyEl.appendChild(el('h3', 'ta-sec-title', 'All watchlist stocks'));
-      allStocks.forEach(appendStock);
+      appendFilterRow(allStocks);
+      allStocks.forEach(appendFilteredStock);
+      applyTaFilters();
     }
   }
   function build(){
@@ -10599,6 +10904,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     }, true);
   }
   function openTa(){
+    filterTurn = false; filterBuy = false;
     taOpened = true;
     var curBtn = document.getElementById('taOpenBtn');
     if (curBtn) syncTaDot(curBtn);
@@ -10612,6 +10918,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     }
   }
   function closeTa(){
+    filterTurn = false; filterBuy = false;
     if (!backdrop) return;
     backdrop.hidden = true;
     if (lockedByUs){ document.body.classList.remove('pop-open'); lockedByUs = false; }
@@ -10775,6 +11082,16 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
   var backdrop = null, panel = null, daysEl = null, bodyEl = null, lockedByUs = false;
   var taCnOpened = false;
   var selKey = null;
+  var filterTurn = false;
+  var filterBuy = false;
+  var filterBlocks = [];
+  function applyTaFilters(){
+    filterBlocks.forEach(function(b){
+      if (!filterTurn && !filterBuy){ b.el.style.display = ''; return; }
+      var show = (filterTurn && b.turn) || (filterBuy && b.buy);
+      b.el.style.display = show ? '' : 'none';
+    });
+  }
   function el(tag, cls, text){
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -11041,7 +11358,8 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var b = s.biases || {};
     // Bias line: Weekly 周线 / Daily 日线 / the record's own short
     // timeframe label (2H), bias words bilingual; Monthly and CMF
-    // segments ride at the end, exactly as the US block.
+    // are annotation layers and render on their own quieter
+    // sub-line underneath, exactly as the US block.
     var biasTfs = [['weekly', 'Weekly 周线'], ['daily', 'Daily 日线'], ['4h', shortLab]];
     var hasBias = biasTfs.some(function(t){ return !!b[t[0]]; });
     var hasMonthly = (s.monthly_trend === 'up' || s.monthly_trend === 'down' || s.monthly_trend === 'mixed');
@@ -11064,21 +11382,22 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         var stf = (s.structure && typeof s.structure === 'object') ? s.structure[t[0]] : null;
         if (stf === 'HH/HL' || stf === 'LH/LL') biasLine.appendChild(document.createTextNode(' (' + stf + ')'));
       });
+      var subLine = (hasMonthly || hasCmf) ? el('div', 'ta-detail ta-bias-sub') : null;
+      var subFirst = true;
       if (hasMonthly){
-        if (!biasFirst) biasLine.appendChild(document.createTextNode(' · '));
-        biasFirst = false;
+        subFirst = false;
         var moConflict = (s.call === 'Up' && s.monthly_trend === 'down') ||
           (s.call === 'Down' && s.monthly_trend === 'up');
         var moSeg = el('span', moConflict ? 'ta-mo-conflict' : null, 'Monthly 月线 ' +
           (s.monthly_trend === 'up' ? '↑ Up 上涨' : s.monthly_trend === 'down' ? '↓ Down 下跌' : '→ Mixed 混合'));
         moSeg.title = TIP_MONTHLY;
-        biasLine.appendChild(moSeg);
+        subLine.appendChild(moSeg);
       }
       if (hasCmf){
         var cmfFmt = function(v){ return (v < 0 ? '−' : '+') + Math.abs(v).toFixed(2); };
         var cmfPillCls = function(v){ return Math.abs(v) >= 0.25 ? 'ta-hl-pill ' + (v > 0 ? 'ta-hl-os' : 'ta-hl-ob') : null; };
-        if (!biasFirst) biasLine.appendChild(document.createTextNode(' · '));
-        biasFirst = false;
+        if (!subFirst) subLine.appendChild(document.createTextNode(' · '));
+        subFirst = false;
         var cmfSeg = el('span', null);
         cmfSeg.title = TIP_CMF;
         cmfSeg.appendChild(document.createTextNode('CMF'));
@@ -11098,9 +11417,10 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
           cmfFirst = false;
         }
         if (s.cmf_accumulating === true) cmfSeg.appendChild(document.createTextNode(' · accumulating 吸筹中'));
-        biasLine.appendChild(cmfSeg);
+        subLine.appendChild(cmfSeg);
       }
-      wrap.appendChild(biasLine);
+      if (hasBias) wrap.appendChild(biasLine);
+      if (subLine) wrap.appendChild(subLine);
     }
     // Highlights strip: identical rules and order to the US block;
     // chip texts are built in English and run through taZh, chip
@@ -11179,8 +11499,10 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         volChip.title = TIP_VOL;
         chips.push(volChip);
       }
+      // Context chips — ATR extreme and band-break notes —
+      // render as plain muted text, exactly as the US block.
       if (hl.atr_extreme && isNum(s.atr_pct)){
-        var atrChip = el('span', 'ta-atr-amber', taZh('ATR ' + s.atr_pct.toFixed(1) + '% · top decile'));
+        var atrChip = el('span', null, taZh('ATR ' + s.atr_pct.toFixed(1) + '% · top decile'));
         atrChip.title = TIP_ATR;
         chips.push(atrChip);
       }
@@ -11188,7 +11510,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
         tfLab.forEach(function(t){
           var x = hl.band_break[t[0]];
           if (x === 'up' || x === 'down'){
-            var bbChip = el('span', x === 'up' ? 'ta-bias-up' : 'ta-bias-down',
+            var bbChip = el('span', null,
               taZh((x === 'up' ? 'Closed above upper band (' : 'Closed below lower band (') + t[1] + ')'));
             bbChip.title = TIP_BAND;
             chips.push(bbChip);
@@ -11342,12 +11664,16 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var addFibTags = function(valSpan, key){
       var tags = fibTags[key];
       if (!tags) return;
-      tags.forEach(function(t){
-        valSpan.appendChild(document.createTextNode(' · '));
-        var sp = el('span', 'ta-fib-tag', taZh(t.lab));
+      // Tier-2 line under the value, plain muted text with
+      // tooltips — exactly as the US block.
+      var sub = el('span', 'ta-lv-sub');
+      tags.forEach(function(t, ti){
+        if (ti) sub.appendChild(document.createTextNode(' · '));
+        var sp = el('span', null, taZh(t.lab));
         sp.title = taZh(t.tip);
-        valSpan.appendChild(sp);
+        sub.appendChild(sp);
       });
+      valSpan.appendChild(sub);
     };
     if (isNum(s.support) || isNum(s.resistance) || zoneStr || isNum(s.sell_trigger)){
       var grid = el('div', 'ta-levels');
@@ -11402,6 +11728,20 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     fibLines.forEach(function(t){
       wrap.appendChild(el('div', 'ta-fib-line', taZh(t)));
     });
+    // Squeeze coil (annotation only, bilingual — built
+    // directly, not via taZh, so the wording stays exact):
+    // when the record carries a squeeze_coil object —
+    // membership in the weekly squeeze scan — one muted
+    // lifecycle line under the grid, after the Fib lines:
+    // the coil range and how many weeks the stock has been
+    // in the squeeze. Records without squeeze_coil render
+    // nothing.
+    var sqCoilCn = (s.squeeze_coil && typeof s.squeeze_coil === 'object') ? s.squeeze_coil : null;
+    if (sqCoilCn && isNum(sqCoilCn.coil_low) && isNum(sqCoilCn.coil_high)){
+      var sqTxtCn = 'Squeeze coil 挤压区间 ' + money(sqCoilCn.coil_low) + '–' + money(sqCoilCn.coil_high);
+      if (isNum(sqCoilCn.weeks)) sqTxtCn += ' · ' + sqCoilCn.weeks + 'w in squeeze 挤压中';
+      wrap.appendChild(el('div', 'ta-squeeze-line', sqTxtCn));
+    }
     // Annotation group: identical membership and order to the US
     // block; the fundamentals verdict word keeps its color coding
     // (the verdict and the note remainder are translated
@@ -11553,17 +11893,46 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var allStocks = stocksOf(ed);
     var idxStocks = allStocks.filter(function(s){ return s.index === true; });
     var appendStock = function(s){ bodyEl.appendChild(stockBlock(s, warnByTicker[String(s.ticker || '').toUpperCase()])); };
+    filterBlocks = [];
+    var appendFilteredStock = function(s){
+      var blk = stockBlock(s, warnByTicker[String(s.ticker || '').toUpperCase()]);
+      filterBlocks.push({ el: blk, turn: !!(s.turnaround && typeof s.turnaround === 'object'), buy: !!(s.area && typeof s.area === 'object' && s.area.buy === true) });
+      bodyEl.appendChild(blk);
+    };
+    var appendFilterRow = function(list){
+      var turnN = 0, buyN = 0;
+      list.forEach(function(s){
+        if (s.turnaround && typeof s.turnaround === 'object') turnN++;
+        if (s.area && typeof s.area === 'object' && s.area.buy === true) buyN++;
+      });
+      var row = el('div', 'ta-filters');
+      var bTurn = el('button', 'chip ta-filter ta-filter-turn', '🔄 Turnaround 反转观察 · ' + turnN);
+      bTurn.type = 'button';
+      bTurn.setAttribute('aria-pressed', filterTurn ? 'true' : 'false');
+      bTurn.addEventListener('click', function(){ filterTurn = !filterTurn; bTurn.setAttribute('aria-pressed', filterTurn ? 'true' : 'false'); applyTaFilters(); });
+      row.appendChild(bTurn);
+      var bBuy = el('button', 'chip ta-filter ta-filter-buy', '🟢 Buy area 买入区域 · ' + buyN);
+      bBuy.type = 'button';
+      bBuy.setAttribute('aria-pressed', filterBuy ? 'true' : 'false');
+      bBuy.addEventListener('click', function(){ filterBuy = !filterBuy; bBuy.setAttribute('aria-pressed', filterBuy ? 'true' : 'false'); applyTaFilters(); });
+      row.appendChild(bBuy);
+      bodyEl.appendChild(row);
+    };
     if (idxStocks.length){
       var regStocks = allStocks.filter(function(s){ return s.index !== true; });
       bodyEl.appendChild(el('h3', 'ta-sec-title', 'Indices 指数'));
       idxStocks.forEach(appendStock);
       if (regStocks.length){
         bodyEl.appendChild(el('h3', 'ta-sec-title', 'All watchlist stocks 全部自选股'));
-        regStocks.forEach(appendStock);
+        appendFilterRow(regStocks);
+        regStocks.forEach(appendFilteredStock);
+        applyTaFilters();
       }
     } else {
       bodyEl.appendChild(el('h3', 'ta-sec-title', 'All watchlist stocks 全部自选股'));
-      allStocks.forEach(appendStock);
+      appendFilterRow(allStocks);
+      allStocks.forEach(appendFilteredStock);
+      applyTaFilters();
     }
   }
   function build(){
@@ -11595,6 +11964,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     }, true);
   }
   function openTaCn(){
+    filterTurn = false; filterBuy = false;
     taCnOpened = true;
     var curBtn = document.getElementById('taCnOpenBtn');
     if (curBtn) syncTaCnDot(curBtn);
@@ -11608,6 +11978,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     }
   }
   function closeTaCn(){
+    filterTurn = false; filterBuy = false;
     if (!backdrop) return;
     backdrop.hidden = true;
     if (lockedByUs){ document.body.classList.remove('pop-open'); lockedByUs = false; }
@@ -12749,10 +13120,46 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
   };
   var ZH_TIERS = { Strongest: '最强', Solid: '稳健', Mixed: '喜忧参半', Weak: '弱' };
   var ZH_LEGS = { Value: '价值', Health: '健康', Timing: '时机', Backing: '支持', Sentiment: '情绪' };
-  var ZH_RATINGS = { 'Strong Buy': '强力买入', Buy: '买入', Hold: '持有', Sell: '卖出', 'Strong Sell': '强力卖出' };
+  var ZH_RATINGS = { 'Strong Buy': '强力买入', Buy: '买入', Hold: '持有', Underperform: '跑输大盘', Sell: '卖出', 'Strong Sell': '强力卖出' };
   var ZH_RULES = [
     [/^(.+) scores (\d+)\/10 — (Strongest|Solid|Mixed|Weak)\.$/, function(m, n, s, tier){ return n + ' 评分 ' + s + '/10 — ' + (ZH_TIERS[tier] || tier) + '。'; }],
     [/^(Value|Health|Timing|Backing|Sentiment) \((\d+)\/(\d+)\): /, function(m, l, a, b){ return (ZH_LEGS[l] || l) + '（' + a + '/' + b + '）：'; }],
+    // CN score-tip clauses (China wording: executive trades and
+    // top-holder moves instead of insiders / 13F, no options leg,
+    // and the post-2026-12 Health cash clauses). Fallback only —
+    // a tip that already carries the data's Chinese block never
+    // reaches these rules (see splitCnTip).
+    [/^China score scaled to \/10 from the (\d+) measurable points \(raw (\d+)\/(\d+)\)\./, '中国评分按 $1 个可测分项换算为 /10（原始分 $2/$3）。'],
+    [/; counts as undervalued \(cheap on both trailing and forward earnings\)/, '；符合低估标准（滚动与预期市盈率均低）'],
+    [/no P\/E — loss-making, so value can't be judged on earnings/, '无市盈率 — 处于亏损，无法按盈利估值'],
+    [/generates cash and holds more cash than debt/, '产生现金且现金多于债务'],
+    [/generates cash, and its net debt is small next to its size \(([\d.]+)% of market cap\)/, '产生现金，净债务相对规模很小（占市值 $1%）'],
+    [/generates cash but /, '产生现金但'],
+    [/not generating cash and /, '未产生现金且'],
+    [/not generating free cash right now/, '目前未产生自由现金流'],
+    [/no growth or cash-flow figures reported, so this can't be scored/, '无增长或现金流数据，无法评分'],
+    [/no executive trades in the last 3 months/, '近 3 个月无高管交易'],
+    [/executive buying and selling roughly balanced \((¥[\d,.]+[BMK]?) net in the last 3 months\)/, '高管买卖大致平衡（近 3 个月净 $1）'],
+    [/big holders \(funds, insurers, social security and northbound investors\) net bought (¥[\d,.]+[BMK]?) last quarter/, '大股东（基金、保险、社保及北向投资者）上季度净买入 $1'],
+    [/big holders \(funds, insurers, social security and northbound investors\) net sold (¥[\d,.]+[BMK]?) last quarter/, '大股东（基金、保险、社保及北向投资者）上季度净卖出 $1'],
+    [/big holders \(funds, insurers, social security and northbound investors\) roughly balanced \((¥[\d,.]+[BMK]?) net last quarter\)/, '大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 $1）'],
+    [/\(bar: >(¥[\d,.]+[BMK]?) = 0\.1% of market cap\)/, '（门槛：>$1，即市值的 0.1%）'],
+    [/big holders net added (¥[\d,.]+[BMK]?) last quarter/, '大股东上季度净增持 $1'],
+    [/big holders net sold (¥[\d,.]+[BMK]?) last quarter/, '大股东上季度净卖出 $1'],
+    [/no analyst rating available/, '暂无分析师评级'],
+    [/; only (\d+) analysts cover it, so the rating counts for less/, '；仅 $1 位分析师覆盖，评级权重有限'],
+    [/^🪤 Potential trap — (\d+) warning signs: /, '🪤 潜在陷阱 — $1 个警示信号：'],
+    [/^🎯 Potential opportunity — (\d+) positive signs: /, '🎯 潜在机会 — $1 个积极信号：'],
+    [/missed earnings last quarter \((-?[\d.]+)% vs what analysts expected\)/, '上季度业绩不及预期（$1%，低于分析师预期）'],
+    [/burning cash \(free cash flow is negative\)/, '烧钱（自由现金流为负）'],
+    [/growth plus profit margins are negative/, '增长与利润率合计为负'],
+    [/debt is high and interest cover is thin \(([\d.]+)×\)/, '债务高且利息覆盖薄弱（$1 倍）'],
+    [/losing money at the operating level, so earnings don't cover interest at all \(cover (-?[\d.]+)×\)/, '经营层面亏损，盈利完全无法覆盖利息（覆盖 $1 倍）'],
+    [/holds more cash than debt and interest cover is comfortable/, '现金多于债务且利息覆盖充足'],
+    [/holds more cash than debt/, '现金多于债务'],
+    [/growing fast with strong cash margins \(Rule of 40 over 40\) and generating cash/, '增长快、现金利润率强（40 法则超过 40）且产生现金'],
+    [/, and forward P\/E is only ([\d.]+)/, '，预期市盈率仅 $1'],
+    [/^🔺 Overvalued — P\/E ([\d.]+) vs its (\d+)y median of ([\d.]+), forward P\/E ([\d.]+)\./, '🔺 高估 — 市盈率 $1 高于其 $2 年中位数 $3，预期市盈率 $4。'],
     [/P\/E ([\d.]+) is below its usual ([\d.]+) over the last (\d+) years/, '市盈率 $1 低于其过去 $3 年的通常水平 $2'],
     [/P\/E ([\d.]+) is above its usual ([\d.]+) over the last (\d+) years/, '市盈率 $1 高于其过去 $3 年的通常水平 $2'],
     [/not enough P\/E history to compare against; counts as undervalued \(cheap on both trailing and forward earnings\)/, '市盈率历史不足以比较；按低估处理（滚动与前瞻盈利均便宜）'],
@@ -12776,7 +13183,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     [/no big-fund moves last quarter/, '上季度无大型基金动向'],
     [/big funds bought ([¥$][\d.]+[BMK]?) net last quarter/, '大型基金上季度净买入 $1'],
     [/big funds sold ([¥$][\d.]+[BMK]?) net last quarter/, '大型基金上季度净卖出 $1'],
-    [/analysts rate it a (Strong Buy|Buy|Hold|Sell|Strong Sell) on average \(([\d.]+) from (\d+) analysts\)/, function(m, r, avg, n){ return '分析师平均评级为' + (ZH_RATINGS[r] || r) + '（' + n + ' 位分析师，平均 ' + avg + '）'; }],
+    [/analysts rate it a (Strong Buy|Buy|Hold|Underperform|Sell|Strong Sell) on average \(([\d.]+) from (\d+) analysts\)/, function(m, r, avg, n){ return '分析师平均评级为' + (ZH_RATINGS[r] || r) + '（' + n + ' 位分析师，平均 ' + avg + '）'; }],
     [/their average target is ([¥$][\d,.]+), (\d+)% above the price/, '平均目标价为 $1，高于现价 $2%'],
     [/their average target is ([¥$][\d,.]+), (\d+)% below the price/, '平均目标价为 $1，低于现价 $2%'],
     [/options trading leaned bearish \(put\/call ([\d.]+)\)/, '期权交易偏空（看跌/看涨比 $1）'],
@@ -12875,8 +13282,27 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     });
     return out.join('\n');
   }
+  // The CN feed's score_tip carries a full Chinese rendering of
+  // itself under the English block (cn_scan.py add_score_tip_zh):
+  // the first line containing 评分 opens the Chinese block, and
+  // the two blocks are line-parallel. Split them so the card
+  // surfaces pair each English line with the data's own Chinese
+  // line instead of re-translating with the ZH rule table, which
+  // predates the CN Backing / Sentiment / Health wordings and
+  // left those lines in English. A tip with no Chinese block (an
+  // older snapshot) returns zh: null; callers then fall back to
+  // the rule table.
+  function splitCnTip(tip){
+    var lines = String(tip || '').split('\n');
+    for (var i = 0; i < lines.length; i++){
+      if (lines[i].indexOf('\u8bc4\u5206') >= 0 && lines[i].indexOf('/10') >= 0)
+        return { en: lines.slice(0, i), zh: lines.slice(i) };
+    }
+    return { en: lines, zh: null };
+  }
   function cnTipTitle(s){
     var en = String(s.score_tip);
+    if (splitCnTip(en).zh) return en;
     var zb = zhTipBlock(en);
     return zb ? en + '\n' + zb : en;
   }
@@ -12924,6 +13350,64 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     if (s.ccy === 'CNY') pCnTip(wrap, cnTipTitle(s)); else wrap.title = s.score_tip;
     wrap.appendChild(pEl('span', 'score-main', pIsNum(s.score) ? s.score + '/10' : '—'));
     return wrap;
+  }
+  // Growth label pill for the card header, seated immediately
+  // after the score pill: the row's revenue_growth (latest
+  // quarter vs a year ago — the same figure as the Revenue YoY
+  // line in Valuation) as one word — Growing above +2%,
+  // Shrinking below −2%, Flat inside the ±2% band; no pill when
+  // the row carries no revenue_growth. After the percent rides
+  // a breadth count over the growth measures the row carries —
+  // revenue_growth, fcf_yoy, margin_trend and fv_growth when
+  // present: a measure is positive when its value is > 0
+  // (margin_trend > 0 = margin expanding); k counts the
+  // positives, n the measures present, shown as "· k/n" (a
+  // revenue-only row still shows "· 1/1" or "· 0/1"). When
+  // every measure agrees — all positive (k = n) for Growing or
+  // all negative for Shrinking — with n ≥ 3, the count is
+  // replaced by " ★" and the pill fills solid (green for
+  // Growing, red for Shrinking); a Flat pill keeps its muted
+  // style and its "· n/n" count even at full breadth. The
+  // native-title tooltip lists every growth figure the row
+  // carries, one per line; a starred pill's tooltip gains a
+  // final line naming the star's meaning (bilingual on China
+  // rows). China rows read bilingually.
+  function pGrowthPill(s){
+    if (!pIsNum(s.revenue_growth)) return null;
+    var cn = s.ccy === 'CNY';
+    var rg = s.revenue_growth;
+    function gpct(v){ return (v < 0 ? '−' : '+') + Math.abs(v).toFixed(1) + '%'; }
+    var word, cls;
+    if (rg > 2){ word = cn ? 'Growing 增长' : 'Growing'; cls = 'growth-up'; }
+    else if (rg < -2){ word = cn ? 'Shrinking 收缩' : 'Shrinking'; cls = 'growth-down'; }
+    else { word = cn ? 'Flat 持平' : 'Flat'; cls = 'growth-flat'; }
+    var num = cls === 'growth-flat' ? '±' + Math.abs(rg).toFixed(1) + '%' : gpct(rg);
+    var measures = [rg];
+    if (pIsNum(s.fcf_yoy)) measures.push(s.fcf_yoy);
+    if (pIsNum(s.margin_trend)) measures.push(s.margin_trend);
+    if (pIsNum(s.fv_growth)) measures.push(s.fv_growth);
+    var n = measures.length, k = 0, allNeg = true;
+    measures.forEach(function(v){ if (v > 0) k++; if (!(v < 0)) allNeg = false; });
+    var allFronts = n >= 3 && ((cls === 'growth-up' && k === n) || (cls === 'growth-down' && allNeg));
+    var text = word + ' · ' + num;
+    if (allFronts){
+      text += ' ★';
+      cls += cls === 'growth-up' ? ' growth-up-all' : ' growth-down-all';
+    } else {
+      text += ' · ' + k + '/' + n;
+    }
+    var pill = pEl('span', 'growth-pill ' + cls, text);
+    var lines = [(cn ? 'Revenue YoY 营收同比 ' : 'Revenue YoY ') + gpct(rg)];
+    if (pIsNum(s.fcf_yoy)) lines.push((cn ? 'FCF YoY (TTM) 自由现金流同比 ' : 'FCF YoY (TTM) ') + gpct(s.fcf_yoy));
+    if (pIsNum(s.margin_trend)) lines.push((cn ? 'Margin trend 利润率趋势 ' : 'Margin trend ') + (s.margin_trend < 0 ? '−' : '+') + Math.abs(s.margin_trend).toFixed(1) + 'pp');
+    if (pIsNum(s.fv_growth)) lines.push((cn ? 'EPS growth (FV fit) EPS增长（公允价值拟合） ' : 'EPS growth (FV fit) ') + gpct(s.fv_growth));
+    if (allFronts){
+      var starLine = cls.indexOf('growth-down') === 0 ? '★ = shrinking on every measure' : '★ = growing on every measure';
+      if (cn) starLine += cls.indexOf('growth-down') === 0 ? ' 全面收缩' : ' 全面增长';
+      lines.push(starLine);
+    }
+    pill.title = lines.join('\n');
+    return pill;
   }
   function pHeadLeft(s, hit, back){
     var left = document.createElement('div');
@@ -13059,8 +13543,10 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     btn.appendChild(arrow);
     var body = pEl('div', 'pop-why-body');
     body.hidden = true;
-    String(s.score_tip).split('\n').forEach(function(line, i){
-      if (i === 0){ body.appendChild(pEl('span', 'score-desc-line score-desc-head', line)); if (s.ccy === 'CNY'){ var zh0 = zhTranslate(line); if (zh0) body.appendChild(pEl('span', 'score-desc-line zh-line', zh0)); } return; }
+    var tipLines = String(s.score_tip).split('\n'), tipZh = null;
+    if (s.ccy === 'CNY'){ var tipParts = splitCnTip(s.score_tip); tipLines = tipParts.en; tipZh = tipParts.zh; }
+    tipLines.forEach(function(line, i){
+      if (i === 0){ body.appendChild(pEl('span', 'score-desc-line score-desc-head', line)); if (s.ccy === 'CNY'){ var zh0 = tipZh ? tipZh[0] : zhTranslate(line); if (zh0) body.appendChild(pEl('span', 'score-desc-line zh-line', zh0)); } return; }
       var strong, rest;
       var sm = /^(.* — \d+ (?:warning|positive) signs): (.*)$/.exec(line);
       if (sm){ strong = sm[1] + ':'; rest = sm[2]; }
@@ -13074,7 +13560,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
       sp.appendChild(pEl('strong', 'score-desc-leg', strong));
       if (rest) sp.appendChild(document.createTextNode(' ' + rest));
       body.appendChild(sp);
-      if (s.ccy === 'CNY'){ var zhL = zhTranslate(line); if (zhL) body.appendChild(pEl('span', 'score-desc-line zh-line', zhL)); }
+      if (s.ccy === 'CNY'){ var zhL = tipZh ? tipZh[i] : zhTranslate(line); if (zhL) body.appendChild(pEl('span', 'score-desc-line zh-line', zhL)); }
     });
     btn.addEventListener('click', function(e){
       e.stopPropagation();
@@ -13140,6 +13626,8 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     var mfBtn = pMfBtn(s);
     if (mfBtn) headRight.appendChild(mfBtn);
     headRight.appendChild(pScorePill(s));
+    var gPillF = pGrowthPill(s);
+    if (gPillF) headRight.appendChild(gPillF);
     head.appendChild(headRight);
     body.appendChild(head);
     if (pIsNum(s.rsi)){
@@ -13539,7 +14027,7 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     el: pEl, isNum: pIsNum, f1: pF1, f1m: pF1m, trim1: pTrim1, comma1: pComma1,
     trimName: pTrimName, signedPct: pSignedPct, pePctFmt: pPePctFmt, peHlInfo: pPeHlInfo,
     moneyShortCard: pMoneyShort, moneyCD: pMoneyCD, price: pPrice,
-    initials: pInitials, sparkSVG: pSparkSVG, scorePill: pScorePill, ratingWord: pRatingWord,
+    initials: pInitials, sparkSVG: pSparkSVG, scorePill: pScorePill, growthPill: pGrowthPill, ratingWord: pRatingWord,
     nearScreamingBuy: pNearScreamingBuy, newsAge: pNewsAge, avgPe: pAvgPe, r40Stat: pR40Stat,
     stat: pStat, statText: pStatText, col: pCol, cnTip: pCnTip, headLeft: pHeadLeft,
     mfBtn: pMfBtn, analysis: pAnalysis, flagsRow: pFlagsRow, f13Block: pF13Block,
@@ -13664,6 +14152,8 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     // back face.
     var headRight = pEl('div', 'pop-head-right');
     headRight.appendChild(pScorePill(s));
+    var gPillB = pGrowthPill(s);
+    if (gPillB) headRight.appendChild(gPillB);
     var backClose = makePopClose();
     backClose.classList.add('pop-close-flow');
     headRight.appendChild(backClose);
@@ -14409,6 +14899,77 @@ if (window.__POP_BAKED__) window.__POP_BAKED__['view-watchlist'] = {"f13_quarter
     function syncCount(){
       var m = /(\d+)/.exec(countEl ? countEl.textContent : '');
       downCount.textContent = m ? m[1] : '';
+    }
+    syncCount();
+    if (countEl && window.MutationObserver)
+      new MutationObserver(syncCount).observe(countEl, { childList: true, characterData: true, subtree: true });
+  });
+  // ——— Squeeze anchor nav (Weekly Bottoms views: US + China) ———
+  // The Touching / Near chain extended one link, built exactly the
+  // same way: the Near header (the section directly above Squeeze)
+  // gains a "Squeeze ↓ (N)" down pill — "Squeeze 挤压 ↓ (N)" in the
+  // China tier — scrolling to the Squeeze section, and the Squeeze
+  // header gains the matching "↑ Close to the band" back pill. The
+  // Touching header (the top of the view) gains the same Squeeze
+  // down pill beside its existing "Close to the band ↓" pill, so
+  // Squeeze can be jumped to directly from the top; the two pills
+  // sit side by side via the .sec-nav ~ .sec-nav spacing above.
+  // N tracks the Squeeze section's [data-sec-count] badge, which
+  // renderSqueeze rewrites on every feed refresh and the section's
+  // own filter instance rewrites as filters change, kept in sync
+  // with a MutationObserver like the pair above. The squeeze badge
+  // starts empty in the baked markup (the feed fills it), so an
+  // unreadable count falls back to 0 — the same figure the pair
+  // above shows whenever its target section is empty.
+  [['sec-near', 'sec-squeeze', 'Squeeze', 'sec-touch'],
+   ['sec-cn-near', 'sec-cn-squeeze', 'Squeeze 挤压', 'sec-cn-touch']].forEach(function(cfg){
+    var nearSec = document.getElementById(cfg[0]);
+    var sqSec = document.getElementById(cfg[1]);
+    if (!nearSec || !sqSec) return;
+    var nearHead = nearSec.querySelector('.sec-head');
+    var sqHead = sqSec.querySelector('.sec-head');
+    if (!nearHead || !sqHead) return;
+    var down = document.createElement('button');
+    down.type = 'button';
+    down.className = 'sec-nav';
+    var downLabel = document.createTextNode(cfg[2] + ' ↓ (');
+    var downCount = document.createElement('span');
+    var downTail = document.createTextNode(')');
+    down.appendChild(downLabel); down.appendChild(downCount); down.appendChild(downTail);
+    down.setAttribute('aria-label', 'Jump to the ' + cfg[2] + ' section');
+    down.addEventListener('click', function(){ scrollToSection(sqSec); });
+    nearHead.appendChild(down);
+    // The same Squeeze down pill in the Touching header, sharing
+    // the count span sync below (its own span, same figure).
+    var touchSec = document.getElementById(cfg[3]);
+    var touchDownCount = null;
+    if (touchSec){
+      var touchHead = touchSec.querySelector('.sec-head');
+      if (touchHead){
+        var touchDown = document.createElement('button');
+        touchDown.type = 'button';
+        touchDown.className = 'sec-nav';
+        var touchDownLabel = document.createTextNode(cfg[2] + ' ↓ (');
+        touchDownCount = document.createElement('span');
+        var touchDownTail = document.createTextNode(')');
+        touchDown.appendChild(touchDownLabel); touchDown.appendChild(touchDownCount); touchDown.appendChild(touchDownTail);
+        touchDown.setAttribute('aria-label', 'Jump to the ' + cfg[2] + ' section');
+        touchDown.addEventListener('click', function(){ scrollToSection(sqSec); });
+        touchHead.appendChild(touchDown);
+      }
+    }
+    var up = document.createElement('button');
+    up.type = 'button';
+    up.className = 'sec-nav';
+    up.textContent = '↑ Close to the band';
+    up.setAttribute('aria-label', 'Jump back to the Close to the band section');
+    up.addEventListener('click', function(){ scrollToSection(nearSec); });
+    sqHead.appendChild(up);
+    var countEl = sqSec.querySelector('[data-sec-count]');
+    function syncCount(){
+      var m = /(\d+)/.exec(countEl ? countEl.textContent : '');
+      downCount.textContent = m ? m[1] : '0';
+      if (touchDownCount) touchDownCount.textContent = m ? m[1] : '0';
     }
     syncCount();
     if (countEl && window.MutationObserver)
@@ -16783,10 +17344,46 @@ function buildRow(s, cfg){
   };
   var ZH_TIERS = { Strongest: '最强', Solid: '稳健', Mixed: '喜忧参半', Weak: '弱' };
   var ZH_LEGS = { Value: '价值', Health: '健康', Timing: '时机', Backing: '支持', Sentiment: '情绪' };
-  var ZH_RATINGS = { 'Strong Buy': '强力买入', Buy: '买入', Hold: '持有', Sell: '卖出', 'Strong Sell': '强力卖出' };
+  var ZH_RATINGS = { 'Strong Buy': '强力买入', Buy: '买入', Hold: '持有', Underperform: '跑输大盘', Sell: '卖出', 'Strong Sell': '强力卖出' };
   var ZH_RULES = [
     [/^(.+) scores (\d+)\/10 — (Strongest|Solid|Mixed|Weak)\.$/, function(m, n, s, tier){ return n + ' 评分 ' + s + '/10 — ' + (ZH_TIERS[tier] || tier) + '。'; }],
     [/^(Value|Health|Timing|Backing|Sentiment) \((\d+)\/(\d+)\): /, function(m, l, a, b){ return (ZH_LEGS[l] || l) + '（' + a + '/' + b + '）：'; }],
+    // CN score-tip clauses (China wording: executive trades and
+    // top-holder moves instead of insiders / 13F, no options leg,
+    // and the post-2026-12 Health cash clauses). Fallback only —
+    // a tip that already carries the data's Chinese block never
+    // reaches these rules (see splitCnTip).
+    [/^China score scaled to \/10 from the (\d+) measurable points \(raw (\d+)\/(\d+)\)\./, '中国评分按 $1 个可测分项换算为 /10（原始分 $2/$3）。'],
+    [/; counts as undervalued \(cheap on both trailing and forward earnings\)/, '；符合低估标准（滚动与预期市盈率均低）'],
+    [/no P\/E — loss-making, so value can't be judged on earnings/, '无市盈率 — 处于亏损，无法按盈利估值'],
+    [/generates cash and holds more cash than debt/, '产生现金且现金多于债务'],
+    [/generates cash, and its net debt is small next to its size \(([\d.]+)% of market cap\)/, '产生现金，净债务相对规模很小（占市值 $1%）'],
+    [/generates cash but /, '产生现金但'],
+    [/not generating cash and /, '未产生现金且'],
+    [/not generating free cash right now/, '目前未产生自由现金流'],
+    [/no growth or cash-flow figures reported, so this can't be scored/, '无增长或现金流数据，无法评分'],
+    [/no executive trades in the last 3 months/, '近 3 个月无高管交易'],
+    [/executive buying and selling roughly balanced \((¥[\d,.]+[BMK]?) net in the last 3 months\)/, '高管买卖大致平衡（近 3 个月净 $1）'],
+    [/big holders \(funds, insurers, social security and northbound investors\) net bought (¥[\d,.]+[BMK]?) last quarter/, '大股东（基金、保险、社保及北向投资者）上季度净买入 $1'],
+    [/big holders \(funds, insurers, social security and northbound investors\) net sold (¥[\d,.]+[BMK]?) last quarter/, '大股东（基金、保险、社保及北向投资者）上季度净卖出 $1'],
+    [/big holders \(funds, insurers, social security and northbound investors\) roughly balanced \((¥[\d,.]+[BMK]?) net last quarter\)/, '大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 $1）'],
+    [/\(bar: >(¥[\d,.]+[BMK]?) = 0\.1% of market cap\)/, '（门槛：>$1，即市值的 0.1%）'],
+    [/big holders net added (¥[\d,.]+[BMK]?) last quarter/, '大股东上季度净增持 $1'],
+    [/big holders net sold (¥[\d,.]+[BMK]?) last quarter/, '大股东上季度净卖出 $1'],
+    [/no analyst rating available/, '暂无分析师评级'],
+    [/; only (\d+) analysts cover it, so the rating counts for less/, '；仅 $1 位分析师覆盖，评级权重有限'],
+    [/^🪤 Potential trap — (\d+) warning signs: /, '🪤 潜在陷阱 — $1 个警示信号：'],
+    [/^🎯 Potential opportunity — (\d+) positive signs: /, '🎯 潜在机会 — $1 个积极信号：'],
+    [/missed earnings last quarter \((-?[\d.]+)% vs what analysts expected\)/, '上季度业绩不及预期（$1%，低于分析师预期）'],
+    [/burning cash \(free cash flow is negative\)/, '烧钱（自由现金流为负）'],
+    [/growth plus profit margins are negative/, '增长与利润率合计为负'],
+    [/debt is high and interest cover is thin \(([\d.]+)×\)/, '债务高且利息覆盖薄弱（$1 倍）'],
+    [/losing money at the operating level, so earnings don't cover interest at all \(cover (-?[\d.]+)×\)/, '经营层面亏损，盈利完全无法覆盖利息（覆盖 $1 倍）'],
+    [/holds more cash than debt and interest cover is comfortable/, '现金多于债务且利息覆盖充足'],
+    [/holds more cash than debt/, '现金多于债务'],
+    [/growing fast with strong cash margins \(Rule of 40 over 40\) and generating cash/, '增长快、现金利润率强（40 法则超过 40）且产生现金'],
+    [/, and forward P\/E is only ([\d.]+)/, '，预期市盈率仅 $1'],
+    [/^🔺 Overvalued — P\/E ([\d.]+) vs its (\d+)y median of ([\d.]+), forward P\/E ([\d.]+)\./, '🔺 高估 — 市盈率 $1 高于其 $2 年中位数 $3，预期市盈率 $4。'],
     [/P\/E ([\d.]+) is below its usual ([\d.]+) over the last (\d+) years/, '市盈率 $1 低于其过去 $3 年的通常水平 $2'],
     [/P\/E ([\d.]+) is above its usual ([\d.]+) over the last (\d+) years/, '市盈率 $1 高于其过去 $3 年的通常水平 $2'],
     [/not enough P\/E history to compare against; counts as undervalued \(cheap on both trailing and forward earnings\)/, '市盈率历史不足以比较；按低估处理（滚动与前瞻盈利均便宜）'],
@@ -16810,7 +17407,7 @@ function buildRow(s, cfg){
     [/no big-fund moves last quarter/, '上季度无大型基金动向'],
     [/big funds bought ([¥$][\d.]+[BMK]?) net last quarter/, '大型基金上季度净买入 $1'],
     [/big funds sold ([¥$][\d.]+[BMK]?) net last quarter/, '大型基金上季度净卖出 $1'],
-    [/analysts rate it a (Strong Buy|Buy|Hold|Sell|Strong Sell) on average \(([\d.]+) from (\d+) analysts\)/, function(m, r, avg, n){ return '分析师平均评级为' + (ZH_RATINGS[r] || r) + '（' + n + ' 位分析师，平均 ' + avg + '）'; }],
+    [/analysts rate it a (Strong Buy|Buy|Hold|Underperform|Sell|Strong Sell) on average \(([\d.]+) from (\d+) analysts\)/, function(m, r, avg, n){ return '分析师平均评级为' + (ZH_RATINGS[r] || r) + '（' + n + ' 位分析师，平均 ' + avg + '）'; }],
     [/their average target is ([¥$][\d,.]+), (\d+)% above the price/, '平均目标价为 $1，高于现价 $2%'],
     [/their average target is ([¥$][\d,.]+), (\d+)% below the price/, '平均目标价为 $1，低于现价 $2%'],
     [/options trading leaned bearish \(put\/call ([\d.]+)\)/, '期权交易偏空（看跌/看涨比 $1）'],
@@ -16909,8 +17506,27 @@ function buildRow(s, cfg){
     });
     return out.join('\n');
   }
+  // The CN feed's score_tip carries a full Chinese rendering of
+  // itself under the English block (cn_scan.py add_score_tip_zh):
+  // the first line containing 评分 opens the Chinese block, and
+  // the two blocks are line-parallel. Split them so the card
+  // surfaces pair each English line with the data's own Chinese
+  // line instead of re-translating with the ZH rule table, which
+  // predates the CN Backing / Sentiment / Health wordings and
+  // left those lines in English. A tip with no Chinese block (an
+  // older snapshot) returns zh: null; callers then fall back to
+  // the rule table.
+  function splitCnTip(tip){
+    var lines = String(tip || '').split('\n');
+    for (var i = 0; i < lines.length; i++){
+      if (lines[i].indexOf('\u8bc4\u5206') >= 0 && lines[i].indexOf('/10') >= 0)
+        return { en: lines.slice(0, i), zh: lines.slice(i) };
+    }
+    return { en: lines, zh: null };
+  }
   function cnTipTitle(s){
     var en = String(s.score_tip);
+    if (splitCnTip(en).zh) return en;
     var zb = zhTipBlock(en);
     return zb ? en + '\n' + zb : en;
   }
@@ -16966,8 +17582,8 @@ function buildRow(s, cfg){
     out += ' <span class="co-name">' + esc(s.name_cn || s.name || '') + '</span></span><span class="ticker-sector">' + esc(sector) + '</span></td>';
     // Score (tooltip + Analysis carry the score_tip as written)
     var tip = cnTipText(s.score_tip || '');
-    var tipT = tip, _zb = zhTipBlock(tip);
-    if (_zb) tipT = tip + '\n' + _zb;
+    var tipT = tip;
+    if (!splitCnTip(tip).zh){ var _zb = zhTipBlock(tip); if (_zb) tipT = tip + '\n' + _zb; }
     out += '<td data-label="Score" class="num" data-score="' + (isNum(s.score) ? fRawInt(s.score) : '') + '" title="' + escA(tipT) + '"><span class="score-wrap"><span class="score-main">' + (isNum(s.score) ? s.score : '—') + '/10</span>';
     if (isNum(s.rsi)){
       var dir = s.rsi_dir === 'up' ? ['up', '↑'] : s.rsi_dir === 'down' ? ['down', '↓'] : ['flat', '→'];
@@ -17721,10 +18337,46 @@ function buildRow(s, cfg){
   };
   var ZH_TIERS = { Strongest: '最强', Solid: '稳健', Mixed: '喜忧参半', Weak: '弱' };
   var ZH_LEGS = { Value: '价值', Health: '健康', Timing: '时机', Backing: '支持', Sentiment: '情绪' };
-  var ZH_RATINGS = { 'Strong Buy': '强力买入', Buy: '买入', Hold: '持有', Sell: '卖出', 'Strong Sell': '强力卖出' };
+  var ZH_RATINGS = { 'Strong Buy': '强力买入', Buy: '买入', Hold: '持有', Underperform: '跑输大盘', Sell: '卖出', 'Strong Sell': '强力卖出' };
   var ZH_RULES = [
     [/^(.+) scores (\d+)\/10 — (Strongest|Solid|Mixed|Weak)\.$/, function(m, n, s, tier){ return n + ' 评分 ' + s + '/10 — ' + (ZH_TIERS[tier] || tier) + '。'; }],
     [/^(Value|Health|Timing|Backing|Sentiment) \((\d+)\/(\d+)\): /, function(m, l, a, b){ return (ZH_LEGS[l] || l) + '（' + a + '/' + b + '）：'; }],
+    // CN score-tip clauses (China wording: executive trades and
+    // top-holder moves instead of insiders / 13F, no options leg,
+    // and the post-2026-12 Health cash clauses). Fallback only —
+    // a tip that already carries the data's Chinese block never
+    // reaches these rules (see splitCnTip).
+    [/^China score scaled to \/10 from the (\d+) measurable points \(raw (\d+)\/(\d+)\)\./, '中国评分按 $1 个可测分项换算为 /10（原始分 $2/$3）。'],
+    [/; counts as undervalued \(cheap on both trailing and forward earnings\)/, '；符合低估标准（滚动与预期市盈率均低）'],
+    [/no P\/E — loss-making, so value can't be judged on earnings/, '无市盈率 — 处于亏损，无法按盈利估值'],
+    [/generates cash and holds more cash than debt/, '产生现金且现金多于债务'],
+    [/generates cash, and its net debt is small next to its size \(([\d.]+)% of market cap\)/, '产生现金，净债务相对规模很小（占市值 $1%）'],
+    [/generates cash but /, '产生现金但'],
+    [/not generating cash and /, '未产生现金且'],
+    [/not generating free cash right now/, '目前未产生自由现金流'],
+    [/no growth or cash-flow figures reported, so this can't be scored/, '无增长或现金流数据，无法评分'],
+    [/no executive trades in the last 3 months/, '近 3 个月无高管交易'],
+    [/executive buying and selling roughly balanced \((¥[\d,.]+[BMK]?) net in the last 3 months\)/, '高管买卖大致平衡（近 3 个月净 $1）'],
+    [/big holders \(funds, insurers, social security and northbound investors\) net bought (¥[\d,.]+[BMK]?) last quarter/, '大股东（基金、保险、社保及北向投资者）上季度净买入 $1'],
+    [/big holders \(funds, insurers, social security and northbound investors\) net sold (¥[\d,.]+[BMK]?) last quarter/, '大股东（基金、保险、社保及北向投资者）上季度净卖出 $1'],
+    [/big holders \(funds, insurers, social security and northbound investors\) roughly balanced \((¥[\d,.]+[BMK]?) net last quarter\)/, '大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 $1）'],
+    [/\(bar: >(¥[\d,.]+[BMK]?) = 0\.1% of market cap\)/, '（门槛：>$1，即市值的 0.1%）'],
+    [/big holders net added (¥[\d,.]+[BMK]?) last quarter/, '大股东上季度净增持 $1'],
+    [/big holders net sold (¥[\d,.]+[BMK]?) last quarter/, '大股东上季度净卖出 $1'],
+    [/no analyst rating available/, '暂无分析师评级'],
+    [/; only (\d+) analysts cover it, so the rating counts for less/, '；仅 $1 位分析师覆盖，评级权重有限'],
+    [/^🪤 Potential trap — (\d+) warning signs: /, '🪤 潜在陷阱 — $1 个警示信号：'],
+    [/^🎯 Potential opportunity — (\d+) positive signs: /, '🎯 潜在机会 — $1 个积极信号：'],
+    [/missed earnings last quarter \((-?[\d.]+)% vs what analysts expected\)/, '上季度业绩不及预期（$1%，低于分析师预期）'],
+    [/burning cash \(free cash flow is negative\)/, '烧钱（自由现金流为负）'],
+    [/growth plus profit margins are negative/, '增长与利润率合计为负'],
+    [/debt is high and interest cover is thin \(([\d.]+)×\)/, '债务高且利息覆盖薄弱（$1 倍）'],
+    [/losing money at the operating level, so earnings don't cover interest at all \(cover (-?[\d.]+)×\)/, '经营层面亏损，盈利完全无法覆盖利息（覆盖 $1 倍）'],
+    [/holds more cash than debt and interest cover is comfortable/, '现金多于债务且利息覆盖充足'],
+    [/holds more cash than debt/, '现金多于债务'],
+    [/growing fast with strong cash margins \(Rule of 40 over 40\) and generating cash/, '增长快、现金利润率强（40 法则超过 40）且产生现金'],
+    [/, and forward P\/E is only ([\d.]+)/, '，预期市盈率仅 $1'],
+    [/^🔺 Overvalued — P\/E ([\d.]+) vs its (\d+)y median of ([\d.]+), forward P\/E ([\d.]+)\./, '🔺 高估 — 市盈率 $1 高于其 $2 年中位数 $3，预期市盈率 $4。'],
     [/P\/E ([\d.]+) is below its usual ([\d.]+) over the last (\d+) years/, '市盈率 $1 低于其过去 $3 年的通常水平 $2'],
     [/P\/E ([\d.]+) is above its usual ([\d.]+) over the last (\d+) years/, '市盈率 $1 高于其过去 $3 年的通常水平 $2'],
     [/not enough P\/E history to compare against; counts as undervalued \(cheap on both trailing and forward earnings\)/, '市盈率历史不足以比较；按低估处理（滚动与前瞻盈利均便宜）'],
@@ -17748,7 +18400,7 @@ function buildRow(s, cfg){
     [/no big-fund moves last quarter/, '上季度无大型基金动向'],
     [/big funds bought ([¥$][\d.]+[BMK]?) net last quarter/, '大型基金上季度净买入 $1'],
     [/big funds sold ([¥$][\d.]+[BMK]?) net last quarter/, '大型基金上季度净卖出 $1'],
-    [/analysts rate it a (Strong Buy|Buy|Hold|Sell|Strong Sell) on average \(([\d.]+) from (\d+) analysts\)/, function(m, r, avg, n){ return '分析师平均评级为' + (ZH_RATINGS[r] || r) + '（' + n + ' 位分析师，平均 ' + avg + '）'; }],
+    [/analysts rate it a (Strong Buy|Buy|Hold|Underperform|Sell|Strong Sell) on average \(([\d.]+) from (\d+) analysts\)/, function(m, r, avg, n){ return '分析师平均评级为' + (ZH_RATINGS[r] || r) + '（' + n + ' 位分析师，平均 ' + avg + '）'; }],
     [/their average target is ([¥$][\d,.]+), (\d+)% above the price/, '平均目标价为 $1，高于现价 $2%'],
     [/their average target is ([¥$][\d,.]+), (\d+)% below the price/, '平均目标价为 $1，低于现价 $2%'],
     [/options trading leaned bearish \(put\/call ([\d.]+)\)/, '期权交易偏空（看跌/看涨比 $1）'],
@@ -17847,8 +18499,27 @@ function buildRow(s, cfg){
     });
     return out.join('\n');
   }
+  // The CN feed's score_tip carries a full Chinese rendering of
+  // itself under the English block (cn_scan.py add_score_tip_zh):
+  // the first line containing 评分 opens the Chinese block, and
+  // the two blocks are line-parallel. Split them so the card
+  // surfaces pair each English line with the data's own Chinese
+  // line instead of re-translating with the ZH rule table, which
+  // predates the CN Backing / Sentiment / Health wordings and
+  // left those lines in English. A tip with no Chinese block (an
+  // older snapshot) returns zh: null; callers then fall back to
+  // the rule table.
+  function splitCnTip(tip){
+    var lines = String(tip || '').split('\n');
+    for (var i = 0; i < lines.length; i++){
+      if (lines[i].indexOf('\u8bc4\u5206') >= 0 && lines[i].indexOf('/10') >= 0)
+        return { en: lines.slice(0, i), zh: lines.slice(i) };
+    }
+    return { en: lines, zh: null };
+  }
   function cnTipTitle(s){
     var en = String(s.score_tip);
+    if (splitCnTip(en).zh) return en;
     var zb = zhTipBlock(en);
     return zb ? en + '\n' + zb : en;
   }
@@ -17913,6 +18584,8 @@ function buildRow(s, cfg){
     var mfBtn = CF.mfBtn(s);
     if (mfBtn) headRight.appendChild(mfBtn);
     headRight.appendChild(CF.scorePill(s));
+    var mGPillF = CF.growthPill(s);
+    if (mGPillF) headRight.appendChild(mGPillF);
     head.appendChild(headRight);
     body.appendChild(head);
     if (CF.isNum(s.rsi)){
@@ -18244,7 +18917,11 @@ function buildRow(s, cfg){
     mCurSym = s.ccy === 'CNY' ? '¥' : '$';
     var head = CF.el('div', 'pop-head');
     head.appendChild(CF.headLeft(s, hit, true));
-    head.appendChild(CF.scorePill(s));
+    var mHeadRight = CF.el('div', 'pop-head-right');
+    mHeadRight.appendChild(CF.scorePill(s));
+    var mGPillB = CF.growthPill(s);
+    if (mGPillB) mHeadRight.appendChild(mGPillB);
+    head.appendChild(mHeadRight);
     body.appendChild(head);
     // The same flag pills as the front, under the back's header
     // (this builder also backs the compare-mode cards).
