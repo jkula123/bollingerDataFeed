@@ -666,7 +666,16 @@
       ],
       "total_oi": 42264,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 220.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 2144.0,
+        "broke_vol_ratio": 1.04
+       }
+      ]
      },
      "vol_ratio": 1.1821812194345274,
      "atr_pct": 3.7807962853225336,
@@ -948,7 +957,8 @@
       ],
       "total_oi": 214768,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7655036924961675,
      "atr_pct": 9.106408621327496,
@@ -1236,7 +1246,16 @@
       ],
       "total_oi": 244662,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 260.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 6620.0,
+        "broke_vol_ratio": 1.14
+       }
+      ]
      },
      "vol_ratio": 0.7899515897698722,
      "atr_pct": 3.7918442662165286,
@@ -1571,7 +1590,8 @@
       ],
       "total_oi": 46917,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.3546748640340507,
      "atr_pct": 9.655959845982427,
@@ -1863,7 +1883,8 @@
       ],
       "total_oi": 20445,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.0321312992417646,
      "atr_pct": 4.9623014819833715,
@@ -2138,7 +2159,16 @@
       ],
       "total_oi": 129888,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 330.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1978.0,
+        "broke_vol_ratio": 0.78
+       }
+      ]
      },
      "vol_ratio": 0.8403547407597604,
      "atr_pct": 5.9542724758663805,
@@ -2406,7 +2436,8 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.9525632687065633,
      "atr_pct": 2.319324909572977,
@@ -2701,6 +2732,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 170.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 2448.0,
+        "broke_vol_ratio": 1.2
+       }
       ]
      },
      "vol_ratio": 0.8367203659578456,
@@ -2973,7 +3013,16 @@
       ],
       "total_oi": 132910,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 200.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 2672.0,
+        "broke_vol_ratio": 2.23
+       }
+      ]
      },
      "vol_ratio": 0.782490888369197,
      "atr_pct": 9.833157353988254,
@@ -3249,7 +3298,16 @@
       ],
       "total_oi": 145579,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 14.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 9655.0,
+        "broke_vol_ratio": 1.74
+       }
+      ]
      },
      "vol_ratio": 1.2902993131470541,
      "atr_pct": 10.706378244491187,
@@ -3532,7 +3590,8 @@
       ],
       "total_oi": 14200,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7401274410379126,
      "atr_pct": 5.188395658327264,
@@ -3808,7 +3867,16 @@
       ],
       "total_oi": 25083,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 32.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 552.0,
+        "broke_vol_ratio": 1.19
+       }
+      ]
      },
      "vol_ratio": 1.0158613027614947,
      "atr_pct": 5.540342046409819,
@@ -4085,7 +4153,8 @@
       ],
       "total_oi": 109807,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.2645607563897228,
      "atr_pct": 5.1905120438241665,
@@ -4339,7 +4408,8 @@
       ],
       "total_oi": 48170,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.4326523563090282,
      "atr_pct": 5.830172941411462,
@@ -4661,7 +4731,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 resistance"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7778550281874631,
      "atr_pct": 3.8386252081877354,
@@ -4944,7 +5015,8 @@
       ],
       "total_oi": 21526,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8388395099527817,
      "atr_pct": 4.421767400714678,
@@ -5235,7 +5307,16 @@
       ],
       "total_oi": 120708,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 645.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1811.0,
+        "broke_vol_ratio": 0.87
+       }
+      ]
      },
      "vol_ratio": 0.8696953693888394,
      "atr_pct": 3.9008057807266288,
@@ -5510,7 +5591,16 @@
       ],
       "total_oi": 239375,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 150.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 5357.0,
+        "broke_vol_ratio": 1.5
+       }
+      ]
      },
      "vol_ratio": 0.859090951535388,
      "atr_pct": 9.65901013958192,
@@ -5793,6 +5883,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 100.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 4951.0,
+        "broke_vol_ratio": 0.86
+       }
       ]
      },
      "vol_ratio": 0.7974809738850706,
@@ -6077,7 +6176,8 @@
       ],
       "total_oi": 148016,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7823843119717716,
      "atr_pct": 5.121626044078921,
@@ -6373,6 +6473,15 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
+      ],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 60.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 6599.0,
+        "broke_vol_ratio": 0.85
+       }
       ]
      },
      "vol_ratio": 1.0600801339121506,
@@ -6662,7 +6771,16 @@
       ],
       "total_oi": 115354,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 85.0,
+        "broke_date": "2026-12-04",
+        "broke_oi": 2833.0,
+        "broke_vol_ratio": 1.01
+       }
+      ]
      },
      "vol_ratio": 1.0110305553789127,
      "atr_pct": 6.039698322079798,
@@ -6950,7 +7068,8 @@
       ],
       "total_oi": 1348024,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8829768845024122,
      "atr_pct": 8.32459796661228,
@@ -7236,6 +7355,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 resistance"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 41.0,
+        "broke_date": "2026-12-02",
+        "broke_oi": 2808.0,
+        "broke_vol_ratio": 0.57
+       }
       ]
      },
      "vol_ratio": 0.7864716158223326,
@@ -7526,7 +7654,8 @@
       ],
       "total_oi": 69991,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.597250266150973,
      "atr_pct": 9.489015467305002,
@@ -7814,7 +7943,16 @@
       ],
       "total_oi": 226790,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 100.0,
+        "broke_date": "2026-12-04",
+        "broke_oi": 12504.0,
+        "broke_vol_ratio": 1.85
+       }
+      ]
      },
      "vol_ratio": 1.848428211541175,
      "atr_pct": 7.80242980225321,
@@ -8089,7 +8227,16 @@
       ],
       "total_oi": 48047,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 12.0,
+        "broke_date": "2026-12-02",
+        "broke_oi": 2178.0,
+        "broke_vol_ratio": 1.99
+       }
+      ]
      },
      "vol_ratio": 2.8933413633361504,
      "atr_pct": 6.400808865662559,
@@ -8387,6 +8534,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 170.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 17684.0,
+        "broke_vol_ratio": 1.05
+       }
       ]
      },
      "vol_ratio": 0.6493929710330856,
@@ -8681,7 +8837,16 @@
       ],
       "total_oi": 36113,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 95.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 1396.0,
+        "broke_vol_ratio": 0.7
+       }
+      ]
      },
      "vol_ratio": 0.8721673064534162,
      "atr_pct": 6.183157343830054,
@@ -8928,7 +9093,8 @@
       ],
       "total_oi": 35420,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7812526927084552,
      "atr_pct": 5.626230451784373,
@@ -9221,6 +9387,15 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
+      ],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 25.0,
+        "broke_date": "2026-12-04",
+        "broke_oi": 8784.0,
+        "broke_vol_ratio": 0.61
+       }
       ]
      },
      "vol_ratio": 0.6139703278872624,
@@ -9489,7 +9664,16 @@
       ],
       "total_oi": 260097,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 13.5,
+        "broke_date": "2026-12-03",
+        "broke_oi": 8256.0,
+        "broke_vol_ratio": 0.93
+       }
+      ]
      },
      "vol_ratio": 1.25981442033941,
      "atr_pct": 5.629975684760346,
@@ -9736,7 +9920,8 @@
       ],
       "total_oi": 436658,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7060231412721573,
      "atr_pct": 5.980144771926953,
@@ -10014,6 +10199,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 resistance"
+      ],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 65.0,
+        "broke_date": "2026-12-04",
+        "broke_oi": 12682.0,
+        "broke_vol_ratio": 0.91
+       }
       ]
      },
      "vol_ratio": 0.9069942081780732,
@@ -10313,7 +10507,8 @@
       ],
       "total_oi": 18462,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.8527303016807692,
      "atr_pct": 3.9623087673934547,
@@ -10592,7 +10787,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8383605220665941,
      "atr_pct": 4.891816536876881,
@@ -10890,7 +11086,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 1.1566413850979036,
      "atr_pct": 2.2243449862626927,
@@ -11172,7 +11369,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6123304099204094,
      "atr_pct": 6.184435325219511,
@@ -11460,7 +11658,8 @@
       ],
       "total_oi": 1026243,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8597592134098351,
      "atr_pct": 2.857740247735795,
@@ -11744,7 +11943,8 @@
       ],
       "total_oi": 1291091,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8425633597938772,
      "atr_pct": 1.8092233960461945,
@@ -12783,7 +12983,16 @@
       ],
       "total_oi": 42264,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 220.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 2144.0,
+        "broke_vol_ratio": 1.04
+       }
+      ]
      },
      "vol_ratio": 1.0361678467654127,
      "atr_pct": 3.7761257267770527,
@@ -13079,7 +13288,8 @@
       ],
       "total_oi": 214768,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6086029736404065,
      "atr_pct": 8.250262213730517,
@@ -13366,6 +13576,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 260.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 6620.0,
+        "broke_vol_ratio": 1.14
+       }
       ]
      },
      "vol_ratio": 0.6860823955881151,
@@ -13681,7 +13900,8 @@
       ],
       "total_oi": 46917,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.285459940652819,
      "atr_pct": 8.485927670071392,
@@ -13981,7 +14201,8 @@
       ],
       "total_oi": 20445,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.918580258087874,
      "atr_pct": 4.88770713058101,
@@ -14234,7 +14455,16 @@
       ],
       "total_oi": 129888,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 330.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1978.0,
+        "broke_vol_ratio": 0.78
+       }
+      ]
      },
      "vol_ratio": 0.47663806903222056,
      "atr_pct": 5.211795064664038,
@@ -14491,7 +14721,8 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8259060173631109,
      "atr_pct": 2.262824585544495,
@@ -14780,6 +15011,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 resistance"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 170.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 2448.0,
+        "broke_vol_ratio": 1.2
+       }
       ]
      },
      "vol_ratio": 0.8214117255092385,
@@ -15054,7 +15294,16 @@
       ],
       "total_oi": 132910,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 200.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 2672.0,
+        "broke_vol_ratio": 2.23
+       }
+      ]
      },
      "vol_ratio": 0.6478268711182497,
      "atr_pct": 9.423596986314164,
@@ -15325,7 +15574,16 @@
       ],
       "total_oi": 145579,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 14.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 9655.0,
+        "broke_vol_ratio": 1.74
+       }
+      ]
      },
      "vol_ratio": 1.7393855202911037,
      "atr_pct": 10.13166115165223,
@@ -15619,7 +15877,8 @@
       ],
       "total_oi": 14200,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5357878945147131,
      "atr_pct": 4.7844084063672465,
@@ -15905,7 +16164,16 @@
       ],
       "total_oi": 25083,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 32.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 552.0,
+        "broke_vol_ratio": 1.19
+       }
+      ]
      },
      "vol_ratio": 1.2660477203272333,
      "atr_pct": 5.774504395812722,
@@ -16191,7 +16459,8 @@
       ],
       "total_oi": 109807,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 3.2629096977400143,
      "atr_pct": 5.049466380364204,
@@ -16440,7 +16709,8 @@
       ],
       "total_oi": 48188,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.4265311963908292,
      "atr_pct": 6.045991713766555,
@@ -16756,7 +17026,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 resistance"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5577230838019386,
      "atr_pct": 3.758322390898546,
@@ -17044,7 +17315,8 @@
       ],
       "total_oi": 21526,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5917639058950291,
      "atr_pct": 4.4771471698929375,
@@ -17336,7 +17608,16 @@
       ],
       "total_oi": 120708,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 645.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1811.0,
+        "broke_vol_ratio": 0.87
+       }
+      ]
      },
      "vol_ratio": 0.6234310807367774,
      "atr_pct": 3.835278452687871,
@@ -17616,7 +17897,16 @@
       ],
       "total_oi": 239375,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 150.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 5357.0,
+        "broke_vol_ratio": 1.5
+       }
+      ]
      },
      "vol_ratio": 1.0617292249646468,
      "atr_pct": 9.138439490945048,
@@ -17889,7 +18179,16 @@
       ],
       "total_oi": 166797,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 110.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 7612.0,
+        "broke_vol_ratio": 0.87
+       }
+      ]
      },
      "vol_ratio": 0.8693351733184106,
      "atr_pct": 12.98569775932287,
@@ -18169,7 +18468,8 @@
       ],
       "total_oi": 148016,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8341397655511296,
      "atr_pct": 4.862244143198659,
@@ -18460,6 +18760,15 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
+      ],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 60.0,
+        "broke_date": "2026-12-03",
+        "broke_oi": 6599.0,
+        "broke_vol_ratio": 0.85
+       }
       ]
      },
      "vol_ratio": 0.8549588023743594,
@@ -18749,7 +19058,8 @@
       ],
       "total_oi": 115354,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.649795181868263,
      "atr_pct": 5.804365449625169,
@@ -19034,7 +19344,8 @@
       ],
       "total_oi": 1348024,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7040630149711048,
      "atr_pct": 7.546462891080862,
@@ -19309,7 +19620,16 @@
       ],
       "total_oi": 38563,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 41.0,
+        "broke_date": "2026-12-02",
+        "broke_oi": 2808.0,
+        "broke_vol_ratio": 0.57
+       }
+      ]
      },
      "vol_ratio": 0.7300030499726284,
      "atr_pct": 2.5868248339930378,
@@ -19586,7 +19906,8 @@
       ],
       "total_oi": 69991,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.646915645798102,
      "atr_pct": 9.465041095037966,
@@ -19893,7 +20214,8 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7594277765129053,
      "atr_pct": 6.820886782317823,
@@ -20173,7 +20495,16 @@
       ],
       "total_oi": 48047,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 12.0,
+        "broke_date": "2026-12-02",
+        "broke_oi": 2178.0,
+        "broke_vol_ratio": 1.99
+       }
+      ]
      },
      "vol_ratio": 2.3787818352899093,
      "atr_pct": 5.383551596615424,
@@ -20478,6 +20809,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 170.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 17684.0,
+        "broke_vol_ratio": 1.05
+       }
       ]
      },
      "vol_ratio": 0.6500418202328181,
@@ -20769,7 +21109,16 @@
       ],
       "total_oi": 36113,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 95.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 1396.0,
+        "broke_vol_ratio": 0.7
+       }
+      ]
      },
      "vol_ratio": 0.5374279983439116,
      "atr_pct": 6.206609701249229,
@@ -21016,7 +21365,8 @@
       ],
       "total_oi": 35420,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.7692757647203798,
      "atr_pct": 5.807961256437585,
@@ -21307,7 +21657,16 @@
       ],
       "total_oi": 261521,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 25.5,
+        "broke_date": "2026-12-01",
+        "broke_oi": 19388.0,
+        "broke_vol_ratio": 0.62
+       }
+      ]
      },
      "vol_ratio": 0.7700492383862096,
      "atr_pct": 8.39846293164728,
@@ -21584,7 +21943,16 @@
       ],
       "total_oi": 260097,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 13.5,
+        "broke_date": "2026-12-03",
+        "broke_oi": 8256.0,
+        "broke_vol_ratio": 0.93
+       }
+      ]
      },
      "vol_ratio": 0.9346352135614993,
      "atr_pct": 5.454898119871296,
@@ -21820,7 +22188,8 @@
       ],
       "total_oi": 436658,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6572950998855914,
      "atr_pct": 5.6809170039613095,
@@ -22093,7 +22462,8 @@
       ],
       "total_oi": 122378,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.9826693672763581,
      "atr_pct": 3.409007079623157,
@@ -22393,7 +22763,8 @@
       ],
       "total_oi": 18464,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.243833605876203,
      "atr_pct": 3.462141577413786,
@@ -22675,7 +23046,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.9390253273936862,
      "atr_pct": 4.787450229598013,
@@ -22979,7 +23351,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.656787949208268,
      "atr_pct": 2.136384190324482,
@@ -23270,7 +23643,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 1.1003518555287506,
      "atr_pct": 6.17382962127329,
@@ -23554,7 +23928,8 @@
       ],
       "total_oi": 1026243,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6174812460571731,
      "atr_pct": 2.766274089747802,
@@ -23849,7 +24224,8 @@
       ],
       "total_oi": 1291091,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5597612196254542,
      "atr_pct": 1.7784432209651604,
@@ -24958,7 +25334,16 @@
       ],
       "total_oi": 35166,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 225.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1666.0,
+        "broke_vol_ratio": 0.88
+       }
+      ]
      },
      "vol_ratio": 0.7647324542977286,
      "atr_pct": 3.6496024392189748,
@@ -25196,7 +25581,8 @@
       ],
       "total_oi": 253912,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.48773241115145455,
      "atr_pct": 8.932061382952273,
@@ -25431,7 +25817,16 @@
       ],
       "total_oi": 301370,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 260.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 6620.0,
+        "broke_vol_ratio": 1.14
+       }
+      ]
      },
      "vol_ratio": 1.1377815853346023,
      "atr_pct": 3.8269981894645047,
@@ -25688,7 +26083,8 @@
       ],
       "total_oi": 38263,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6685997320680465,
      "atr_pct": 8.91088994609622,
@@ -25920,7 +26316,8 @@
       ],
       "total_oi": 17702,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6741791172511806,
      "atr_pct": 5.094333219998485,
@@ -26132,7 +26529,16 @@
       ],
       "total_oi": 152299,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 330.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1978.0,
+        "broke_vol_ratio": 0.78
+       }
+      ]
      },
      "vol_ratio": 0.5212160395152049,
      "atr_pct": 5.496407520455502,
@@ -26345,6 +26751,15 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 317.5,
+        "broke_date": "2026-12-02",
+        "broke_oi": 1983.0,
+        "broke_vol_ratio": 0.83
+       }
       ]
      },
      "vol_ratio": 0.8268511065504589,
@@ -26601,6 +27016,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 170.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 2448.0,
+        "broke_vol_ratio": 1.2
+       }
       ]
      },
      "vol_ratio": 0.7465924314870765,
@@ -26824,7 +27248,16 @@
       ],
       "total_oi": 125111,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 200.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 2672.0,
+        "broke_vol_ratio": 2.23
+       }
+      ]
      },
      "vol_ratio": 0.8305936558585998,
      "atr_pct": 9.872665654176945,
@@ -27061,7 +27494,8 @@
       ],
       "total_oi": 141779,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8083296250145131,
      "atr_pct": 9.65963006618588,
@@ -27296,7 +27730,8 @@
       ],
       "total_oi": 13869,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6980134628741544,
      "atr_pct": 4.842872981505034,
@@ -27534,7 +27969,16 @@
       ],
       "total_oi": 22247,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 32.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 552.0,
+        "broke_vol_ratio": 1.19
+       }
+      ]
      },
      "vol_ratio": 2.7774361196017554,
      "atr_pct": 5.888597089081977,
@@ -27759,7 +28203,8 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 1.9984042315684625,
      "atr_pct": 4.1899717648805375,
@@ -27966,7 +28411,8 @@
       ],
       "total_oi": 47785,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.4568893153999537,
      "atr_pct": 5.877526114016585,
@@ -28209,7 +28655,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 resistance"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.78873177190807,
      "atr_pct": 3.9478440634308094,
@@ -28452,7 +28899,8 @@
       ],
       "total_oi": 22135,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6165135724931029,
      "atr_pct": 4.555798276800242,
@@ -28701,6 +29149,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 645.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 1811.0,
+        "broke_vol_ratio": 0.87
+       }
       ]
      },
      "vol_ratio": 0.7005019178343683,
@@ -28930,7 +29387,16 @@
       ],
       "total_oi": 245862,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 150.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 5357.0,
+        "broke_vol_ratio": 1.5
+       }
+      ]
      },
      "vol_ratio": 1.4865310082187557,
      "atr_pct": 9.731136548854016,
@@ -29164,6 +29630,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 100.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 4951.0,
+        "broke_vol_ratio": 0.86
+       }
       ]
      },
      "vol_ratio": 0.5951248376749101,
@@ -29402,7 +29877,8 @@
       ],
       "total_oi": 147445,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.9127557073657324,
      "atr_pct": 4.812912255345492,
@@ -29637,7 +30113,8 @@
       ],
       "total_oi": 151396,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8250575778575583,
      "atr_pct": 3.176684897084217,
@@ -29870,7 +30347,8 @@
       ],
       "total_oi": 107663,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.9099393934570402,
      "atr_pct": 5.574632492445176,
@@ -30103,7 +30581,8 @@
       ],
       "total_oi": 1423893,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5480174732726775,
      "atr_pct": 7.749494982262939,
@@ -30349,7 +30828,16 @@
       ],
       "total_oi": 35489,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 41.0,
+        "broke_date": "2026-12-02",
+        "broke_oi": 2808.0,
+        "broke_vol_ratio": 0.57
+       }
+      ]
      },
      "vol_ratio": 0.5651826567706232,
      "atr_pct": 2.6307629419032814,
@@ -30572,7 +31060,8 @@
       ],
       "total_oi": 66708,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.646845475486479,
      "atr_pct": 9.812491427317664,
@@ -30809,7 +31298,8 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6451474260459096,
      "atr_pct": 6.982624535539071,
@@ -31040,7 +31530,16 @@
       ],
       "total_oi": 40664,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "put",
+        "strike": 12.0,
+        "broke_date": "2026-12-02",
+        "broke_oi": 2178.0,
+        "broke_vol_ratio": 1.99
+       }
+      ]
      },
      "vol_ratio": 1.9898109516127376,
      "atr_pct": 5.181022996280138,
@@ -31289,6 +31788,15 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 170.0,
+        "broke_date": "2026-12-01",
+        "broke_oi": 17684.0,
+        "broke_vol_ratio": 1.05
+       }
       ]
      },
      "vol_ratio": 0.712632551206885,
@@ -31531,7 +32039,16 @@
       ],
       "total_oi": 34945,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 95.0,
+        "broke_date": "2026-11-30",
+        "broke_oi": 1396.0,
+        "broke_vol_ratio": 0.7
+       }
+      ]
      },
      "vol_ratio": 0.6124486845299028,
      "atr_pct": 6.434717579492098,
@@ -31742,7 +32259,8 @@
       ],
       "total_oi": 33506,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.6693984366849234,
      "atr_pct": 5.910822858835161,
@@ -31981,6 +32499,15 @@
       "thin": false,
       "confluence": [
        "put wall \u2248 support"
+      ],
+      "wall_breaks": [
+       {
+        "side": "call",
+        "strike": 25.5,
+        "broke_date": "2026-12-01",
+        "broke_oi": 19388.0,
+        "broke_vol_ratio": 0.62
+       }
       ]
      },
      "vol_ratio": 0.5567163437471639,
@@ -32210,7 +32737,8 @@
       ],
       "total_oi": 253116,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8048059243867571,
      "atr_pct": 5.489831157005218,
@@ -32416,7 +32944,8 @@
       ],
       "total_oi": 474269,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5495010910668189,
      "atr_pct": 5.900020663574726,
@@ -32643,7 +33172,8 @@
       ],
       "total_oi": 111644,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 1.0662588809089573,
      "atr_pct": 3.348210971175062,
@@ -32894,7 +33424,8 @@
       ],
       "total_oi": 18051,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8769966909640948,
      "atr_pct": 3.438638147720121,
@@ -33137,7 +33668,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.8729396664970454,
      "atr_pct": 4.693643468107965,
@@ -33378,7 +33910,8 @@
       "confluence": [
        "call wall \u2248 sell zone",
        "put wall \u2248 support"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.768137089195979,
      "atr_pct": 2.181477929666593,
@@ -33616,7 +34149,8 @@
       "thin": false,
       "confluence": [
        "call wall \u2248 sell zone"
-      ]
+      ],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5622418593349493,
      "atr_pct": 5.983073091481937,
@@ -33849,7 +34383,8 @@
       ],
       "total_oi": 482235,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5780238283952538,
      "atr_pct": 2.8663218686939893,
@@ -34091,7 +34626,8 @@
       ],
       "total_oi": 560948,
       "thin": false,
-      "confluence": []
+      "confluence": [],
+      "wall_breaks": []
      },
      "vol_ratio": 0.5297064410633078,
      "atr_pct": 1.835314127410457,
