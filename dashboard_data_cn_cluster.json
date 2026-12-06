@@ -763,9 +763,12 @@
    "score_tier": "Mixed",
    "score_tip": "000651.SZ scores 6/10 — Mixed.\nValue (1/2): P/E 9.2 is above its usual 9.2 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score 17; strong is over 40); generates cash and holds more cash than debt.\nBacking (2/2): company executives net bought ¥6.6M of shares in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥455.5M last quarter (bar: >¥227.4M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.05 from 16 analysts); their average target is ¥41.19, 1% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n000651.SZ 评分 6/10 — 中等。\n估值（1/2）：市盈率 9.2 高于过去 15 年通常的 9.2；符合低估标准（滚动与预期市盈率均低）。\n健康（1/2）：增长与现金利润率弱（得分 17；强为 40 以上）；产生现金且现金多于债务。\n股东动向（2/2）：公司高管近 3 个月净买入 ¥6.6M 股份；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥455.5M（门槛：>¥227.4M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为买入（2.05，共 16 位分析师）；平均目标价 ¥41.19，较现价高 1%。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。",
    "cluster_event": {
-    "buyers": 3,
+    "buyers": 6,
     "names": [
+     "刘华",
      "方祥建",
+     "李绍斌",
+     "舒立志",
      "董明珠",
      "邵丽国"
     ],
@@ -776,7 +779,7 @@
     "completion_date": "2026-10-27",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥6.6M (178,000 sh), Sep 16 – Nov 05\n集中增持：3位高管增持 ¥6.6M（178,000股），Sep 16 – Nov 05 — 方祥建、董明珠、邵丽国"
+   "cluster_tip": "Cluster buying: 6 executives increased holdings by ¥6.6M (178,000 sh), Sep 16 – Nov 05\n集中增持：6位高管增持 ¥6.6M（178,000股），Sep 16 – Nov 05 — 刘华、方祥建、李绍斌、舒立志、董明珠、邵丽国"
   },
   {
    "ticker": "601229.SS",
@@ -1110,11 +1113,18 @@
    "score_tier": "Weak",
    "score_tip": "601229.SS scores 1/10 — Weak.\nValue (0/2): P/E 7.0 is above its usual 6.7 over the last 10 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (1/2): executive buying and selling roughly balanced (¥3.8M net in the last 3 months); big holders (funds, insurers, social security and northbound investors) net bought ¥478.7M last quarter (bar: >¥118.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n601229.SS 评分 1/10 — 弱。\n估值（0/2）：市盈率 7.0 高于过去 10 年通常的 6.7。\n健康（0/2）：产生现金但债务多于现金。\n股东动向（1/2）：高管买卖大致平衡（近 3 个月净 ¥3.8M）；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥478.7M（门槛：>¥118.4M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
    "cluster_event": {
-    "buyers": 3,
+    "buyers": 10,
     "names": [
+     "俞敏华",
      "刘方",
      "施红敏",
-     "胡德斌"
+     "朱守元",
+     "李晓红",
+     "武俊",
+     "牛韧",
+     "胡德斌",
+     "陈雷",
+     "顾建忠"
     ],
     "total_value": 3824790.0,
     "total_shares": 446000,
@@ -1123,7 +1133,7 @@
     "completion_date": "2026-11-02",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥3.8M (446,000 sh), Oct 19 – Nov 04\n集中增持：3位高管增持 ¥3.8M（446,000股），Oct 19 – Nov 04 — 刘方、施红敏、胡德斌"
+   "cluster_tip": "Cluster buying: 10 executives increased holdings by ¥3.8M (446,000 sh), Oct 19 – Nov 04\n集中增持：10位高管增持 ¥3.8M（446,000股），Oct 19 – Nov 04 — 俞敏华、刘方、施红敏、朱守元、李晓红、武俊、牛韧、胡德斌、陈雷、顾建忠"
   },
   {
    "ticker": "600000.SS",
@@ -1421,10 +1431,12 @@
    "score_tier": "Weak",
    "score_tip": "600000.SS scores 0/10 — Weak.\nValue (0/2): P/E 7.4 is above its usual 5.8 over the last 15 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): executive buying and selling roughly balanced (¥3.7M net in the last 3 months); big holders (funds, insurers, social security and northbound investors) net sold ¥651.3M last quarter (bar: >¥346.7M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.20 from 8 analysts); their average target is ¥11.56, 11% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n600000.SS 评分 0/10 — 弱。\n估值（0/2）：市盈率 7.4 高于过去 15 年通常的 5.8。\n健康（0/2）：产生现金但债务多于现金。\n股东动向（0/2）：高管买卖大致平衡（近 3 个月净 ¥3.7M）；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥651.3M（门槛：>¥346.7M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为买入（2.20，共 8 位分析师）；平均目标价 ¥11.56，较现价高 11%。\n中国评分按 7 个可测分项换算为 /10（原始分 0/7）。",
    "cluster_event": {
-    "buyers": 3,
+    "buyers": 5,
     "names": [
      "丁蔚",
+     "崔炳文",
      "康杰",
+     "张健",
      "谢伟"
     ],
     "total_value": 3680835.0,
@@ -1434,7 +1446,7 @@
     "completion_date": "2026-11-02",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥3.7M (366,600 sh), Nov 02–3\n集中增持：3位高管增持 ¥3.7M（366,600股），Nov 02–3 — 丁蔚、康杰、谢伟"
+   "cluster_tip": "Cluster buying: 5 executives increased holdings by ¥3.7M (366,600 sh), Nov 02–3\n集中增持：5位高管增持 ¥3.7M（366,600股），Nov 02–3 — 丁蔚、崔炳文、康杰、张健、谢伟"
   },
   {
    "ticker": "002353.SZ",
@@ -2118,8 +2130,11 @@
    "score_tier": "Weak",
    "score_tip": "601825.SS scores 0/10 — Weak.\nValue (0/2): P/E 7.6 is above its usual 6.2 over the last 5 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): executive buying and selling roughly balanced (¥1.9M net in the last 3 months); big holders (funds, insurers, social security and northbound investors) roughly balanced (¥0 net last quarter) (bar: >¥94.6M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Hold on average (2.60 from 3 analysts); their average target is ¥9.69, 1% below the price; only 3 analysts cover it, so the rating counts for less.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n601825.SS 评分 0/10 — 弱。\n估值（0/2）：市盈率 7.6 高于过去 5 年通常的 6.2。\n健康（0/2）：产生现金但债务多于现金。\n股东动向（0/2）：高管买卖大致平衡（近 3 个月净 ¥1.9M）；大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 ¥0）（门槛：>¥94.6M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为持有（2.60，共 3 位分析师）；平均目标价 ¥9.69，较现价低 1%；仅 3 位分析师覆盖，评级权重有限。\n中国评分按 7 个可测分项换算为 /10（原始分 0/7）。",
    "cluster_event": {
-    "buyers": 3,
+    "buyers": 6,
     "names": [
+     "占玲灵",
+     "张宏彪",
+     "张跃红",
      "汪明",
      "沈栋",
      "顾贤斌"
@@ -2131,7 +2146,7 @@
     "completion_date": "2026-11-05",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥1.9M (214,100 sh), Nov 03–26\n集中增持：3位高管增持 ¥1.9M（214,100股），Nov 03–26 — 汪明、沈栋、顾贤斌"
+   "cluster_tip": "Cluster buying: 6 executives increased holdings by ¥1.9M (214,100 sh), Nov 03–26\n集中增持：6位高管增持 ¥1.9M（214,100股），Nov 03–26 — 占玲灵、张宏彪、张跃红、汪明、沈栋、顾贤斌"
   }
  ]
 }
