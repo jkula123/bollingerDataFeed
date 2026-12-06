@@ -7,11 +7,10 @@
    "ticker": "NVDA",
    "status": "capitulation",
    "close": 138.81,
-   "latest": 138.81,
    "week_of": "2026-11-30",
+   "partial_week_dropped": false,
    "mid": 202.11,
    "lower": 137.68,
-   "upper": 266.55,
    "dist_to_lower_pct": 0.8,
    "weeks_touching": 0,
    "rsi": 33.3,
@@ -291,32 +290,18 @@
    "score_tip": "NVDA scores 6/10 — Mixed.\nValue (1/2): P/E 14.9 is below its usual 43.5 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 131; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $311.5M of shares in the last 3 months; big funds roughly balanced ($957.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 58 analysts); their average target is $239.11, 72% above the price.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
+     "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+     "summary": "Amazon's new open-weight Ergo model is served on its own Trainium chips on AWS Bedrock, not Nvidia's.",
+     "provider": "Motley Fool",
+     "pubDate": "2026-12-05T23:40:01+00:00",
+     "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/"
+    },
+    {
      "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
      "summary": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
      "provider": "Yahoo Finance",
      "pubDate": "2026-12-05T00:26:08+00:00",
      "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
-    },
-    {
-     "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
-     "summary": "Jensen Huang told senators that an heir apparent named ten years ago would be \"precisely the wrong person today.\" Nvidia lost more than $1…",
-     "provider": "24/7 Wall St.",
-     "pubDate": "2026-12-06T03:13:00+00:00",
-     "url": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/"
-    },
-    {
-     "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-     "summary": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet.",
-     "provider": "Yahoo Finance",
-     "pubDate": "2026-12-05T16:27:54+00:00",
-     "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html"
-    },
-    {
-     "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
-     "summary": "Traders see the biggest risk to Huang's job in early 2027, when a new Democratic Congress takes over.",
-     "provider": "Yahoo Finance",
-     "pubDate": "2026-12-05T12:27:45+00:00",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html"
     }
    ],
    "capitulation_event": {
