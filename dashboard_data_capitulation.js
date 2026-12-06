@@ -311,7 +311,7 @@ window.__BOLLINGER_CAPITULATION__ = {
     }
    ],
    "capitulation": true,
-   "capitulation_tip": "Capitulation: washout selling — volume 2.7x average with RSI 25 at the lower band (week of 2026-11-16)",
+   "capitulation_tip": "Capitulation: washout selling — volume 2.7x average with RSI 25 at the lower band (week of 2026-11-16) Fundamentals still growing — the event-washout pattern whose prints have held best.",
    "capitulation_event": {
     "print_week": "2026-11-16",
     "print_close": 125.53,
