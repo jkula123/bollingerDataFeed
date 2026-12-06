@@ -17143,5 +17143,13 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
    "WAT",
    71.3
   ]
- ]
+ ],
+ "regime": {
+  "state": "down",
+  "label": "Downtrend",
+  "basis": "S&P 500 vs 20-week middle band",
+  "price_vs_mid_pct": -3.6,
+  "mid_slope_pct": -0.66,
+  "as_of": "2026-11-30"
+ }
 };
