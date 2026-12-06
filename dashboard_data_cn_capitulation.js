@@ -312,9 +312,12 @@ window.__BOLLINGER_CN_CAPITULATION__ = {
     "print_week": "2026-11-30",
     "print_close": 58.63,
     "print_low": 58.2,
+    "print_high": 72.18,
     "vol_ratio": 20.0,
     "rsi": 0.2,
-    "weeks_ago": 0
+    "weeks_ago": 0,
+    "confirmation": "pending",
+    "confirmation_week": null
    }
   },
   {
@@ -486,7 +489,7 @@ window.__BOLLINGER_CN_CAPITULATION__ = {
    "buyback": false,
    "share_flag_tip": null,
    "capitulation": true,
-   "capitulation_tip": "Capitulation 恐慌抛售: washout selling — volume 2.1x average with RSI 22 at the lower band (week of 2026-11-16) Caution: this decline looks structural (revenue -73%, margins falling, -69% vs its high) — capitulation prints inside secular declines often repeat; the low is less likely to hold. 注意：这轮下跌偏结构性（营收 -73%、利润率下滑、较最高点 -69%）——结构性下跌中的恐慌抛售常会重复出现，低点未必守得住。",
+   "capitulation_tip": "Capitulation 恐慌抛售: washout selling — volume 2.1x average with RSI 22 at the lower band (week of 2026-11-16) Caution: this decline looks structural (revenue -73%, margins falling, -69% vs its high) — capitulation prints inside secular declines often repeat; the low is less likely to hold. 注意：这轮下跌偏结构性（营收 -73%、利润率下滑、较最高点 -69%）——结构性下跌中的恐慌抛售常会重复出现，低点未必守得住。 Print low broke in the week of 2026-11-23 — the washout did not hold. 恐慌周低点已跌破——洗盘未守住。",
    "pe_vs_own_pct": -40.9,
    "pe_vs_sector_pct": 414.8,
    "pe_highlight": null,
@@ -637,9 +640,12 @@ window.__BOLLINGER_CN_CAPITULATION__ = {
     "print_week": "2026-11-16",
     "print_close": 16.2,
     "print_low": 16.13,
+    "print_high": 19.35,
     "vol_ratio": 2.13,
     "rsi": 21.7,
-    "weeks_ago": 2
+    "weeks_ago": 2,
+    "confirmation": "failed",
+    "confirmation_week": "2026-11-23"
    }
   }
  ]
