@@ -3,7 +3,7 @@ window.__BOLLINGER_WATCHLIST__ = {
  "check_date": "2026-12-06",
  "as_of": "2026-12-04 close (Fri)",
  "intraweek": false,
- "note": "Watchlist \u2014 separate display-only list; updated Sun/Wed/Fri with the news refresh.",
+ "note": "Watchlist — separate display-only list; updated Sun/Wed/Fri with the news refresh.",
  "stocks": [
   {
    "ticker": "SMCI",
@@ -129,63 +129,63 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 39.063,
       "yoy": 77.8
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 34.836,
       "yoy": 78.3
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 4.227,
       "yoy": 74.0
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.771,
       "yoy": 21.0
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.686,
       "yoy": 27.0
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 2.77,
       "yoy": 121.1
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 2.789,
       "yoy": 122.6
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.556,
       "yoy": 254.1
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.233,
       "yoy": 111.7
      }
@@ -232,7 +232,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 24.6% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 24.6% over 3 years, so each share owns a smaller slice of the company.",
    "pe_vs_own_pct": -72.8,
    "pe_vs_sector_pct": -81.9,
    "pe_highlight": "green",
@@ -243,25 +243,25 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Mixed",
-   "score_tip": "SMCI scores 4/10 \u2014 Mixed.\nValue (2/2): P/E 5.2 is below its usual 19.1 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growing fast with strong cash margins (score 282; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.94 from 15 analysts); their average target is $43.60, 78% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 24.6% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "SMCI scores 4/10 — Mixed.\nValue (2/2): P/E 5.2 is below its usual 19.1 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growing fast with strong cash margins (score 282; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.94 from 15 analysts); their average target is $43.60, 78% above the price.\n💧 Diluting shareholders — shares outstanding up 24.6% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Supermicro Stock Faces Dense Storage Launch And Compliance Questions",
-     "summary": "Super Micro Computer and VAST Data recently launched a co-designed 1U all-flash DBox server offering about 2.95PB of raw capacity per unit\u2026",
+     "summary": "Super Micro Computer and VAST Data recently launched a co-designed 1U all-flash DBox server offering about 2.95PB of raw capacity per unit…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T13:10:35+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/supermicro-stock-faces-dense-storage-131035232.html"
     },
     {
      "title": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
-     "summary": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond\u2026",
+     "summary": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond…",
      "provider": "Fortune",
      "pubDate": "2026-12-05T00:45:15+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html"
     },
     {
      "title": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers",
-     "summary": "Key TakeawaysSuper Micro fell 6% after a report that OpenAI\u2019s annualized revenue stalled at about $50 billion, nearly 20% below its\u2026",
+     "summary": "Key TakeawaysSuper Micro fell 6% after a report that OpenAI’s annualized revenue stalled at about $50 billion, nearly 20% below its…",
      "provider": "TIKR",
      "pubDate": "2026-12-04T16:17:47+00:00",
      "url": "https://www.tikr.com/blog/super-micro-sinks-6-dell-down-4-as-reported-openai-revenue-shortfall-hits-ai-server-makers?ref=yahoofinance&tlnk=yf-261204-qffgvwpm"
@@ -403,76 +403,76 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 13.769,
       "yoy": 176.9
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 6.861,
       "yoy": 310.1
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 6.908,
       "yoy": 109.4
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.344,
       "yoy": -45.8
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.433,
       "yoy": 38.8
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 0.975,
       "yoy": 65.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 5.156,
       "yoy": 192.5
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 1.793
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 3.363,
       "yoy": 54.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.63,
       "yoy": 44.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.733,
       "yoy": 56.5
      }
@@ -530,7 +530,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "VG scores 1/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score -1; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insiders sold $56.5M of shares in the last 3 months; big funds roughly balanced ($17.2M net).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 19 analysts); their average target is $17.47, 43% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "VG scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score -1; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insiders sold $56.5M of shares in the last 3 months; big funds roughly balanced ($17.2M net).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 19 analysts); their average target is $17.47, 43% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": [
     {
      "title": "Venture Global Benefits From Strong LNG Contracting and Expansion",
@@ -666,69 +666,69 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 309.064,
       "yoy": 6.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 58.788,
       "yoy": 32.0
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 250.276,
       "yoy": 1.8
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 52.039,
       "yoy": 8.3
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 70.279,
       "yoy": 4.3
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 127.958,
       "yoy": -1.9
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 2.582
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 130.54,
       "yoy": 2.6
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 28.106,
       "yoy": 7.3
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 102.434,
       "yoy": 1.4
      }
@@ -785,11 +785,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "NVO scores 1/10 \u2014 Weak.\nValue (1/2): not enough P/E history to compare against; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 15; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); big funds roughly balanced ($10.8M net).\nSentiment (0/1): analysts rate it a Hold on average (2.86 from 13 analysts); their average target is $44.57, 8% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "NVO scores 1/10 — Weak.\nValue (1/2): not enough P/E history to compare against; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 15; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); big funds roughly balanced ($10.8M net).\nSentiment (0/1): analysts rate it a Hold on average (2.86 from 13 analysts); their average target is $44.57, 8% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": [
     {
      "title": "Novo Nordisk (NVO) After The Downgrade Is The Obesity Story Still Mispriced",
-     "summary": "Novo Nordisk downgrade puts recent slump under a harsher spotlight Bank of America\u2019s downgrade of Novo Nordisk (NYSE:NVO) to Underperform\u2026",
+     "summary": "Novo Nordisk downgrade puts recent slump under a harsher spotlight Bank of America’s downgrade of Novo Nordisk (NYSE:NVO) to Underperform…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-03T22:09:46+00:00",
      "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-nvo-downgrade-obesity-220946056.html"
@@ -941,70 +941,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 23.769,
       "yoy": 10.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 2.551,
       "yoy": 8.2
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 21.218,
       "yoy": 10.8
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 4.294,
       "yoy": 8.9
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 8.061,
       "yoy": 10.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 8.863,
       "yoy": 12.0
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.129,
       "yoy": -86.8
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 8.734,
       "yoy": 26.0
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 1.604,
       "yoy": 17.0
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 7.13,
       "yoy": 28.2
      }
@@ -1061,18 +1061,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Mixed",
-   "score_tip": "ADBE scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 12.2 is below its usual 48.2 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 49; strong is over 40); generates cash, and its net debt is small next to its size (1.3% of market cap).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($4.4M net).\nSentiment (0/1): analysts rate it a Hold on average (2.97 from 33 analysts); their average target is $264.64, 21% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "ADBE scores 4/10 — Mixed.\nValue (1/2): P/E 12.2 is below its usual 48.2 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 49; strong is over 40); generates cash, and its net debt is small next to its size (1.3% of market cap).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($4.4M net).\nSentiment (0/1): analysts rate it a Hold on average (2.97 from 33 analysts); their average target is $264.64, 21% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?",
-     "summary": "Adobe (NasdaqGS: ADBE) has been highlighted as a key vendor in a new global retail analytics market forecast. The report cites Adobe's\u2026",
+     "summary": "Adobe (NasdaqGS: ADBE) has been highlighted as a key vendor in a new global retail analytics market forecast. The report cites Adobe's…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-04T23:16:55+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-becoming-bigger-force-231655129.html"
     },
     {
      "title": "Gear Up for Adobe (ADBE) Q4 Earnings: Wall Street Estimates for Key Metrics",
-     "summary": "Beyond analysts' top-and-bottom-line estimates for Adobe (ADBE), evaluate projections for some of its key metrics to gain a better insight\u2026",
+     "summary": "Beyond analysts' top-and-bottom-line estimates for Adobe (ADBE), evaluate projections for some of its key metrics to gain a better insight…",
      "provider": "Zacks",
      "pubDate": "2026-12-04T13:15:03+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/gear-adobe-adbe-q4-earnings-131503277.html"
@@ -1208,70 +1208,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 138.191,
       "yoy": 2.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 56.765,
       "yoy": 4.9
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 81.426,
       "yoy": 0.9
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 33.818,
       "yoy": -0.9
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 18.349,
       "yoy": 2.6
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 29.259,
       "yoy": 2.0
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 6.587,
       "yoy": 15.4
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 22.672,
       "yoy": -1.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 5.064,
       "yoy": 0.7
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 17.608,
       "yoy": -1.9
      }
@@ -1329,11 +1329,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "VZ scores 1/10 \u2014 Weak.\nValue (1/2): P/E 12.3 is below its usual 13.2 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 13; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.6M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.25 from 22 analysts); their average target is $50.23, 4% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "VZ scores 1/10 — Weak.\nValue (1/2): P/E 12.3 is below its usual 13.2 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 13; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.6M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.25 from 22 analysts); their average target is $50.23, 4% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": [
     {
      "title": "Subway 5G Expansion Might Change The Case For Investing In Verizon (VZ)",
-     "summary": "Verizon Communications affirmed a quarterly dividend of US$0.7075 per share and recently turned on 5G service across key New York City\u2026",
+     "summary": "Verizon Communications affirmed a quarterly dividend of US$0.7075 per share and recently turned on 5G service across key New York City…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T00:16:47+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/subway-5g-expansion-might-change-001647467.html"
@@ -1493,70 +1493,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 402.836,
       "yoy": 15.1
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 162.535,
       "yoy": 11.1
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 240.301,
       "yoy": 18.0
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 61.087,
       "yoy": 23.8
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 50.175,
       "yoy": 19.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 129.039,
       "yoy": 14.8
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 29.787,
       "yoy": 301.2
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 158.826,
       "yoy": 32.6
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 26.656,
       "yoy": 35.3
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 132.17,
       "yoy": 32.0
      }
@@ -1613,11 +1613,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "GOOG scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 14.6 is below its usual 26.5 over the last 12 years.\nHealth (1/2): growth and cash margins are weak (score 24; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); big funds roughly balanced ($461.9M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.41 from 15 analysts); their average target is $389.20, 38% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "GOOG scores 4/10 — Mixed.\nValue (1/2): P/E 14.6 is below its usual 26.5 over the last 12 years.\nHealth (1/2): growth and cash margins are weak (score 24; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); big funds roughly balanced ($461.9M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.41 from 15 analysts); their average target is $389.20, 38% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
-     "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here\u2019s What That Means for Alphabet",
-     "summary": "Key TakeawaysWaymo is in talks on an employee share sale that would value it at about $140 billion, according to Bloomberg, up from $126\u2026",
+     "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here’s What That Means for Alphabet",
+     "summary": "Key TakeawaysWaymo is in talks on an employee share sale that would value it at about $140 billion, according to Bloomberg, up from $126…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T11:05:30+00:00",
      "url": "https://www.tikr.com/blog/waymo-shareholders-may-get-to-sell-at-a-140-billion-valuation-heres-what-that-means-for-alphabet?ref=yahoofinance&tlnk=yf-261205-r3v26mwx"
@@ -1785,70 +1785,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 215.938,
       "yoy": 65.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 62.475,
       "yoy": 91.4
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 153.463,
       "yoy": 56.8
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 18.497,
       "yoy": 43.2
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 4.579,
       "yoy": 31.2
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 130.387,
       "yoy": 60.1
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 11.063,
       "yoy": 330.0
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 141.45,
       "yoy": 68.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 21.383,
       "yoy": 91.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 120.067,
       "yoy": 64.7
      }
@@ -1889,15 +1889,15 @@ window.__BOLLINGER_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.",
+   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "capitulation": false,
-   "capitulation_tip": null,
+   "capitulation": true,
+   "capitulation_tip": "Capitulation: washout selling — volume 2.7x average with RSI 25 at the lower band (week of 2026-11-16) Fundamentals still growing — the event-washout pattern whose prints have held best.",
    "pe_vs_own_pct": -65.7,
    "pe_vs_sector_pct": -48.3,
    "pe_highlight": "green",
@@ -1908,7 +1908,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "NVDA scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 14.9 is below its usual 43.5 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 131; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $311.5M of shares in the last 3 months; big funds roughly balanced ($957.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 58 analysts); their average target is $239.11, 72% above the price.\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "NVDA scores 6/10 — Mixed.\nValue (1/2): P/E 14.9 is below its usual 43.5 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 131; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $311.5M of shares in the last 3 months; big funds roughly balanced ($957.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 58 analysts); their average target is $239.11, 72% above the price.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
@@ -2076,77 +2076,77 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 67.357,
       "yoy": 17.3
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 23.021,
       "yoy": 36.0
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 44.336,
       "yoy": 9.5
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 10.272,
       "yoy": 4.2
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 9.949,
       "yoy": -3.0
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 1.671,
       "yoy": -27.6
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 22.444,
       "yoy": 24.3
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 2.89,
       "yoy": -25.7
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 19.554,
       "yoy": 38.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 2.467,
       "yoy": 43.7
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 17.087,
       "yoy": 37.3
      }
@@ -2206,7 +2206,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "ORCL scores 3/10 \u2014 Weak.\nValue (1/2): P/E 15.3 is below its usual 19.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -34; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($1.9M net); big funds roughly balanced ($270.8M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 40 analysts); their average target is $236.18, 142% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "ORCL scores 3/10 — Weak.\nValue (1/2): P/E 15.3 is below its usual 19.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -34; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($1.9M net); big funds roughly balanced ($270.8M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 40 analysts); their average target is $236.18, 142% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Michael Burry sends a strong signal to Oracle stock investors",
@@ -2216,8 +2216,8 @@ window.__BOLLINGER_WATCHLIST__ = {
      "url": "https://www.thestreet.com/investing/stocks/michael-burry-sends-a-strong-signal-to-oracle-stock-investors"
     },
     {
-     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?",
-     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI\u2019s revenue fell\u2026",
+     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
+     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI’s revenue fell…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T19:35:26+00:00",
      "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
@@ -2375,76 +2375,76 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 41.525,
       "yoy": 9.6
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 9.27,
       "yoy": 7.3
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 32.255,
       "yoy": 10.3
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 5.993,
       "yoy": 9.1
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 16.35,
       "yoy": 7.6
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 0.995,
       "yoy": 10.4
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 8.917,
       "yoy": 16.3
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.603
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 9.52,
       "yoy": 28.0
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 2.063,
       "yoy": 66.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 7.457,
       "yoy": 20.3
      }
@@ -2483,7 +2483,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 16.4 is below its usual 131.8 over the last 10 years, and forward P/E is only 11.2.",
+   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 16.4 is below its usual 131.8 over the last 10 years, and forward P/E is only 11.2.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -2500,11 +2500,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "CRM scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 16.4 is below its usual 131.8 over the last 10 years.\nHealth (1/2): growing fast with strong cash margins (score 51; strong is over 40); generates cash but carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($1.0M net); big funds added $1.90B last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.69 from 50 analysts); their average target is $254.55, 41% above the price.\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 16.4 is below its usual 131.8 over the last 10 years, and forward P/E is only 11.2.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "CRM scores 6/10 — Mixed.\nValue (1/2): P/E 16.4 is below its usual 131.8 over the last 10 years.\nHealth (1/2): growing fast with strong cash margins (score 51; strong is over 40); generates cash but carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($1.0M net); big funds added $1.90B last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.69 from 50 analysts); their average target is $254.55, 41% above the price.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 16.4 is below its usual 131.8 over the last 10 years, and forward P/E is only 11.2.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
      "title": "What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story?",
-     "summary": "Salesforce (NYSE:CRM) launched ChatGPTforce, a new integration that embeds its AI CRM tools directly into OpenAI's ChatGPT interface. The\u2026",
+     "summary": "Salesforce (NYSE:CRM) launched ChatGPTforce, a new integration that embeds its AI CRM tools directly into OpenAI's ChatGPT interface. The…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T23:09:58+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/does-salesforce-crm-chatgptforce-mean-230958661.html"
@@ -2657,70 +2657,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 45.183,
       "yoy": 15.9
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 23.275,
       "yoy": 10.6
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 21.908,
       "yoy": 22.0
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 3.391,
       "yoy": 15.9
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 5.19,
       "yoy": 12.3
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 13.327,
       "yoy": 27.9
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.604,
       "yoy": 33.6
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 12.723,
       "yoy": 27.7
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 1.741,
       "yoy": 38.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 10.982,
       "yoy": 26.1
      }
@@ -2777,7 +2777,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "NFLX scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 16.8 is below its usual 78.7 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 63; strong is over 40); generates cash, and its net debt is small next to its size (3.9% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($5.8M net); big funds roughly balanced ($154.0M net).\nSentiment (1/1): analysts rate it a Buy on average (1.92 from 43 analysts); their average target is $84.55, 46% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "NFLX scores 6/10 — Mixed.\nValue (1/2): P/E 16.8 is below its usual 78.7 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 63; strong is over 40); generates cash, and its net debt is small next to its size (3.9% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($5.8M net); big funds roughly balanced ($154.0M net).\nSentiment (1/1): analysts rate it a Buy on average (1.92 from 43 analysts); their average target is $84.55, 46% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
      "title": "Netflix appears to have a movie night problem as YouTube surges",
@@ -2787,7 +2787,7 @@ window.__BOLLINGER_WATCHLIST__ = {
      "url": "https://www.thestreet.com/investing/netflix-movie-night-problem-bofa-warner-bros-hire-youtube"
     },
     {
-     "title": "No, Netflix Is Not a Value Stock: Its \u201cP/E of 18\u201d Includes the $2.8 Billion Break-Up Fee",
+     "title": "No, Netflix Is Not a Value Stock: Its “P/E of 18” Includes the $2.8 Billion Break-Up Fee",
      "summary": "Key TakeawaysNetflix stock closed at $57. 98 on Dec.",
      "provider": "TIKR",
      "pubDate": "2026-12-04T22:11:38+00:00",
@@ -2906,14 +2906,14 @@ window.__BOLLINGER_WATCHLIST__ = {
    "opp_count": 1,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0\u00d7).",
+   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0×).",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.",
    "pe_vs_own_pct": -9.8,
    "pe_vs_sector_pct": -37.1,
    "pe_highlight": "green",
@@ -2924,18 +2924,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "BA scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 17.5 is below its usual 19.4 over the last 9 years.\nHealth (0/2): growth and cash margins are weak (score 9; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($1.5M net); big funds added $351.7M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.39 from 27 analysts); their average target is $233.04, 37% above the price.\n\ud83e\udea4 Potential trap \u2014 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0\u00d7).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "BA scores 4/10 — Mixed.\nValue (1/2): P/E 17.5 is below its usual 19.4 over the last 9 years.\nHealth (0/2): growth and cash margins are weak (score 9; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($1.5M net); big funds added $351.7M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.39 from 27 analysts); their average target is $233.04, 37% above the price.\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0×).\n💧 Diluting shareholders — shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Boeing (BA) Is Getting Fresh Attention, What Is The Market Weighing?",
-     "summary": "Boeing (BA) is back in focus after Malaysia Aviation Group announced plans for its first 787 Dreamliner order, a widebody commitment that\u2026",
+     "summary": "Boeing (BA) is back in focus after Malaysia Aviation Group announced plans for its first 787 Dreamliner order, a widebody commitment that…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-04T19:14:06+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-getting-fresh-attention-191406093.html"
     },
     {
      "title": "Boeing shares fall as manufacturing bottlenecks threaten 737 production ramp-up",
-     "summary": "Investing.com -- Boeing (NYSE: BA) shares fell 1.5% after a Bloomberg report detailed persistent manufacturing problems at the company\u2019s\u2026",
+     "summary": "Investing.com -- Boeing (NYSE: BA) shares fell 1.5% after a Bloomberg report detailed persistent manufacturing problems at the company’s…",
      "provider": "Investing.com",
      "pubDate": "2026-12-04T17:17:20+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-shares-fall-manufacturing-bottlenecks-171720312.html"
@@ -3050,35 +3050,35 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 72.23,
       "yoy": 9.5
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "label_zh": "运营支出",
       "value": 58.435,
       "yoy": 10.1
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 13.795,
       "yoy": 7.0
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 2.962,
       "yoy": 7.1
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 10.833,
       "yoy": 7.0
      }
@@ -3135,18 +3135,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "AXP scores 0/10 \u2014 Weak.\nValue (0/2): P/E 17.8 is above its usual 15.9 over the last 14 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): insiders sold $37.6M of shares in the last 3 months; big funds roughly balanced ($33.2M net).\nSentiment (0/1): analysts rate it a Buy on average (2.14 from 24 analysts); their average target is $364.33, 18% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
+   "score_tip": "AXP scores 0/10 — Weak.\nValue (0/2): P/E 17.8 is above its usual 15.9 over the last 14 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): insiders sold $37.6M of shares in the last 3 months; big funds roughly balanced ($33.2M net).\nSentiment (0/1): analysts rate it a Buy on average (2.14 from 24 analysts); their average target is $364.33, 18% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
    "news": [
     {
-     "title": "American Express Has a $48 Billion Berkshire Problem After Warren Buffett\u2019s Death",
-     "summary": "Key TakeawaysWarren Buffett\u2019s death leaves Greg Abel\u2019s Berkshire Hathaway with 151. 6 million American Express shares, 22.",
+     "title": "American Express Has a $48 Billion Berkshire Problem After Warren Buffett’s Death",
+     "summary": "Key TakeawaysWarren Buffett’s death leaves Greg Abel’s Berkshire Hathaway with 151. 6 million American Express shares, 22.",
      "provider": "TIKR",
      "pubDate": "2026-12-04T12:08:48+00:00",
      "url": "https://www.tikr.com/blog/american-express-has-a-48-billion-berkshire-problem-after-warren-buffetts-death?ref=yahoofinance&tlnk=yf-261204-m48h27ph"
     },
     {
      "title": "American Express (AXP) Dividend Keeps Cash Returns In Focus On An Undervalued Narrative",
-     "summary": "American Express (AXP) reconfirmed its regular cash return rhythm, with the board declaring a quarterly dividend of $0.95 per share. The\u2026",
+     "summary": "American Express (AXP) reconfirmed its regular cash return rhythm, with the board declaring a quarterly dividend of $0.95 per share. The…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-04T22:10:17+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-dividend-keeps-221017282.html"
@@ -3286,63 +3286,63 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 25.533,
       "yoy": 8.3
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 20.84,
       "yoy": 18.6
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 4.693,
       "yoy": -21.7
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 0.495,
       "yoy": -56.7
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 4.198,
       "yoy": -13.4
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.687,
       "yoy": 106.9
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 3.511,
       "yoy": -22.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 1.187,
       "yoy": 53.4
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.324,
       "yoy": -37.9
      }
@@ -3399,7 +3399,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "CEG scores 1/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 30; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($0.6M net).\nSentiment (1/1): analysts rate it a Buy on average (1.72 from 23 analysts); their average target is $337.86, 36% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "CEG scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 30; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($0.6M net).\nSentiment (1/1): analysts rate it a Buy on average (1.72 from 23 analysts); their average target is $337.86, 36% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": []
   },
   {
@@ -3528,55 +3528,55 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 2.203
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 0.195
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 2.008
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.783
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.783
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.442
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.087
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.529
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.529
      }
     ]
@@ -3621,7 +3621,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.",
    "pe_vs_own_pct": null,
    "pe_vs_sector_pct": 22.8,
    "pe_highlight": null,
@@ -3632,11 +3632,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "RDDT scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 79; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($24.0M net); big funds sold $231.5M last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.22 from 29 analysts); their average target is $146.74, 51% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "RDDT scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 79; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($24.0M net); big funds sold $231.5M last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.22 from 29 analysts); their average target is $146.74, 51% above the price.\n💧 Diluting shareholders — shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
-     "title": "Musk Says \u201cData Starvation Will Be the Training Challenge Next Year.\u201d That\u2019s Good News for Reddit",
-     "summary": "Key TakeawaysElon Musk, whose SpaceX builds the Grok AI models, wrote on X on Nov. 22 that \u201cdata starvation will be the training challenge\u2026",
+     "title": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
+     "summary": "Key TakeawaysElon Musk, whose SpaceX builds the Grok AI models, wrote on X on Nov. 22 that “data starvation will be the training challenge…",
      "provider": "TIKR",
      "pubDate": "2026-12-04T14:37:01+00:00",
      "url": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v"
@@ -3829,69 +3829,69 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 716.924,
       "yoy": 12.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 356.414,
       "yoy": 9.2
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 360.51,
       "yoy": 15.7
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 58.301,
       "yoy": 5.5
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 222.234,
       "yoy": 18.3
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 79.975,
       "yoy": 16.6
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 17.336
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 97.311,
       "yoy": 41.8
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 19.641,
       "yoy": 109.7
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 77.67,
       "yoy": 31.1
      }
@@ -3948,7 +3948,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "AMZN scores 3/10 \u2014 Weak.\nValue (1/2): P/E 20.6 is below its usual 79.1 over the last 12 years.\nHealth (0/2): growth and cash margins are weak (score 8; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($18.5M net); big funds roughly balanced ($690.6M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.32 from 60 analysts); their average target is $326.34, 28% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "AMZN scores 3/10 — Weak.\nValue (1/2): P/E 20.6 is below its usual 79.1 over the last 12 years.\nHealth (0/2): growth and cash margins are weak (score 8; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($18.5M net); big funds roughly balanced ($690.6M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.32 from 60 analysts); their average target is $326.34, 28% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
@@ -3959,7 +3959,7 @@ window.__BOLLINGER_WATCHLIST__ = {
     },
     {
      "title": "Amazon makes returns harder for customers",
-     "summary": "Best Buy, Home Depot, and Macy\u2019s have all cracked down, too.",
+     "summary": "Best Buy, Home Depot, and Macy’s have all cracked down, too.",
      "provider": "TheStreet",
      "pubDate": "2026-12-05T17:03:00+00:00",
      "url": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers"
@@ -4168,70 +4168,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 200.966,
       "yoy": 22.2
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 36.175,
       "yoy": 19.9
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 164.791,
       "yoy": 22.7
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 57.372,
       "yoy": 30.8
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 24.143,
       "yoy": 14.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 83.276,
       "yoy": 20.0
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 2.656,
       "yoy": 107.0
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 85.932,
       "yoy": 21.6
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 25.474,
       "yoy": 206.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 60.458,
       "yoy": -3.1
      }
@@ -4288,11 +4288,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "META scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 21.3 is below its usual 30.0 over the last 14 years.\nHealth (1/2): growth and cash margins are weak (score 33; strong is over 40); generates cash, and its net debt is small next to its size (2.0% of market cap).\nBacking (0/2): insiders sold $118.1M of shares in the last 3 months; big funds roughly balanced ($1.04B net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.40 from 58 analysts); their average target is $844.26, 35% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "META scores 4/10 — Mixed.\nValue (1/2): P/E 21.3 is below its usual 30.0 over the last 14 years.\nHealth (1/2): growth and cash margins are weak (score 33; strong is over 40); generates cash, and its net debt is small next to its size (2.0% of market cap).\nBacking (0/2): insiders sold $118.1M of shares in the last 3 months; big funds roughly balanced ($1.04B net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.40 from 58 analysts); their average target is $844.26, 35% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
-     "title": "Meta\u2019s Muse Puts Britain\u2019s Banks on the Offensive Over AI Agents",
-     "summary": "The rollout of Meta Platforms Inc.\u2019s personal artificial intelligence agent in the UK is rankling the country\u2019s financial sector \u2014 and it\u2026",
+     "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+     "summary": "The rollout of Meta Platforms Inc.’s personal artificial intelligence agent in the UK is rankling the country’s financial sector — and it…",
      "provider": "Bloomberg",
      "pubDate": "2026-12-05T12:15:00+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html"
@@ -4417,11 +4417,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "PATH scores 1/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growth and cash margins are weak (score 38; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $39.0M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.85 from 16 analysts); their average target is $12.62, 21% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "PATH scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growth and cash margins are weak (score 38; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $39.0M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.85 from 16 analysts); their average target is $12.62, 21% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": [
     {
      "title": "UiPath Stock Crashes 12% Despite Beating Earnings",
-     "summary": "UiPath delivered a clean quarter, yet investors rushed for the exits within minutes. The real story hides in one forecast number and a pair\u2026",
+     "summary": "UiPath delivered a clean quarter, yet investors rushed for the exits within minutes. The real story hides in one forecast number and a pair…",
      "provider": "24/7 Wall St.",
      "pubDate": "2026-12-04T16:07:17+00:00",
      "url": "https://247wallst.com/investing/2026/12/04/uipath-stock-crashes-12-despite-beating-earnings/"
@@ -4520,31 +4520,31 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 3.613
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "label_zh": "运营支出",
       "value": 3.087
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.526
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.045
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.481
      }
     ]
@@ -4599,7 +4599,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "SOFI scores 0/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.54 from 22 analysts); their average target is $20.51, 59% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
+   "score_tip": "SOFI scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.54 from 22 analysts); their average target is $20.51, 59% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
    "news": []
   },
   {
@@ -4723,61 +4723,61 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 3.37
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 1.914
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 1.456
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.428
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.826
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.202
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.067
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.269
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.069
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.2
      }
     ]
@@ -4833,7 +4833,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "GRAB scores 4/10 \u2014 Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 47; strong is over 40); not generating free cash right now.\nBacking (1/2): insiders bought $26.5M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.22 from 22 analysts); their average target is $5.24, 88% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "GRAB scores 4/10 — Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 47; strong is over 40); not generating free cash right now.\nBacking (1/2): insiders bought $26.5M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.22 from 22 analysts); their average target is $5.24, 88% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": []
   },
   {
@@ -4996,63 +4996,63 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 32.667,
       "yoy": 15.6
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 15.409,
       "yoy": 11.9
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 17.258,
       "yoy": 19.1
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 4.699,
       "yoy": 9.2
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 1.258,
       "yoy": 7.9
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 11.301,
       "yoy": 25.3
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 11.406,
       "yoy": 26.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 2.013,
       "yoy": 19.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 9.393,
       "yoy": 27.6
      }
@@ -5110,18 +5110,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "ASML scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 32.6 is below its usual 38.1 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 82; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); big funds sold $1.15B last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.37 from 16 analysts); their average target is $2,071.86, 57% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "ASML scores 6/10 — Mixed.\nValue (1/2): P/E 32.6 is below its usual 38.1 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 82; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($0.0M net); big funds sold $1.15B last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.37 from 16 analysts); their average target is $2,071.86, 57% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
-     "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer\u2019s AI Chip Ramp",
-     "summary": "ASML Holding (ENXTAM:ASML) is facing scrutiny after a key fabrication machine delivery to Terafab was postponed in late 2026. Terafab, the\u2026",
+     "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
+     "summary": "ASML Holding (ENXTAM:ASML) is facing scrutiny after a key fabrication machine delivery to Terafab was postponed in late 2026. Terafab, the…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T00:19:35+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html"
     },
     {
-     "title": "Musk\u2019s Terafab Could Need 100 EUV Machines. ASML Sees It as \u201cToo Ambitious.\u201d Here\u2019s the Upside if It Isn\u2019t",
-     "summary": "Key TakeawaysASML (ASML) could benefit from up to $40 billion in potential equipment sales after Elon Musk\u2019s Terafab reportedly indicated\u2026",
+     "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
+     "summary": "Key TakeawaysASML (ASML) could benefit from up to $40 billion in potential equipment sales after Elon Musk’s Terafab reportedly indicated…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T05:19:44+00:00",
      "url": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p"
@@ -5251,62 +5251,62 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 2.515,
       "yoy": 85.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 1.248,
       "yoy": 84.6
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 1.267,
       "yoy": 86.3
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.799,
       "yoy": 52.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.468,
       "yoy": 200.0
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.343
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.125,
       "yoy": -35.9
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.017,
       "yoy": -66.0
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.108,
       "yoy": -25.5
      }
@@ -5353,7 +5353,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.",
    "overvalued": false,
    "screaming_sell": false,
    "near_screaming_sell": false,
@@ -5367,25 +5367,25 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "CELH scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 38.0 is below its usual 126.9 over the last 6 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($1.8M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.72 from 22 analysts); their average target is $41.59, 23% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "CELH scores 4/10 — Mixed.\nValue (1/2): P/E 38.0 is below its usual 126.9 over the last 6 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($1.8M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.72 from 22 analysts); their average target is $41.59, 23% above the price.\n💧 Diluting shareholders — shares outstanding up 12.3% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
-     "title": "CELH Stock Retreats As CFO Says Core Brand Won\u2019t Outgrow Category In 2027: \u2018Let\u2019s Start To See Growth\u2026\u2019",
-     "summary": "The stock had been up more than 4% earlier in the session on news of a $300 million increase to the company\u2019s share repurchase\u2026",
+     "title": "CELH Stock Retreats As CFO Says Core Brand Won’t Outgrow Category In 2027: ‘Let’s Start To See Growth…’",
+     "summary": "The stock had been up more than 4% earlier in the session on news of a $300 million increase to the company’s share repurchase…",
      "provider": "Stocktwits",
      "pubDate": "2026-12-02T21:26:50+00:00",
      "url": "https://stocktwits.com/news-articles/markets/equity/celh-stock-retreats-as-cfo-says-core-brand-won-t-outgrow-category-in-2027-let-s-start-to-see-growth/cN5TvnpR9qR"
     },
     {
      "title": "Celsius Bets on New Drinks to Revive Growth in 2027 After Tough Year",
-     "summary": "Celsius (NASDAQ:CELH) executives outlined plans to revive growth in the company\u2019s namesake energy drink brand in 2027, saying a reduction\u2026",
+     "summary": "Celsius (NASDAQ:CELH) executives outlined plans to revive growth in the company’s namesake energy drink brand in 2027, saying a reduction…",
      "provider": "MarketBeat",
      "pubDate": "2026-12-05T20:12:11+00:00",
      "url": "https://www.marketbeat.com/instant-alerts/event-celsius-bets-on-new-drinks-to-revive-growth-in-2027-after-tough-year-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance"
     },
     {
      "title": "Why Celsius Fell Even As It Turned A Profit",
-     "summary": "Celsius kept putting up bigger quarterly revenue and swung from a loss to a profit, yet shareholders saw something very different in their\u2026",
+     "summary": "Celsius kept putting up bigger quarterly revenue and swung from a loss to a profit, yet shareholders saw something very different in their…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-03T23:13:16+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-celsius-fell-even-turned-231316863.html"
@@ -5520,67 +5520,67 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 37.281
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 22.457
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 14.824
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 3.164
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 7.038
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 3.512
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 1.11
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 1.211
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 2.321
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.213
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.108
      }
     ]
@@ -5636,18 +5636,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "UBER scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); generates cash but carries more debt than cash.\nBacking (1/2): insiders bought $5.5M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.58 from 46 analysts); their average target is $98.16, 52% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "UBER scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 23; strong is over 40); generates cash but carries more debt than cash.\nBacking (1/2): insiders bought $5.5M of shares in the last 3 months; no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.58 from 46 analysts); their average target is $98.16, 52% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Could Walmart, Uber and Airlines Be Using Your Personal Data To Charge You More? The FTC Wants Answers",
-     "summary": "The FTC is examining whether companies could use personal data to set individualized prices, raising questions about privacy and what\u2026",
+     "summary": "The FTC is examining whether companies could use personal data to set individualized prices, raising questions about privacy and what…",
      "provider": "MoneyLion",
      "pubDate": "2026-12-05T17:00:43+00:00",
      "url": "https://moneylion.com/trending/money/walmart-uber-airlines-personal-data-charge-more-ftc-answers"
     },
     {
-     "title": "Musk Says Cybercab Could Make \u201cAbout 10 Times the Profit of the Cybertruck.\u201d Uber and Lyft Are on the Other Side",
-     "summary": "Key TakeawaysElon Musk said at Tesla\u2019s Dec. 3 annual meeting that Cybercab could earn about 10 times the Cybertruck\u2019s profit, because\u2026",
+     "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+     "summary": "Key TakeawaysElon Musk said at Tesla’s Dec. 3 annual meeting that Cybercab could earn about 10 times the Cybertruck’s profit, because…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T15:56:48+00:00",
      "url": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4"
@@ -5808,70 +5808,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 63.887,
       "yoy": 23.9
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 20.593,
       "yoy": 8.0
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 43.294,
       "yoy": 33.2
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 10.977,
       "yoy": 17.9
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 4.211,
       "yoy": -15.1
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 2.031,
       "yoy": -37.4
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 26.075,
       "yoy": 73.9
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 3.346,
       "yoy": -34.1
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 22.729,
       "yoy": 129.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 22.729,
       "yoy": 268.5
      }
@@ -5928,11 +5928,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "AVGO scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 40.5 is below its usual 46.1 over the last 9 years.\nHealth (2/2): growing fast with strong cash margins (score 120; strong is over 40); generates cash, and its net debt is small next to its size (2.3% of market cap).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($34.3M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.28 from 47 analysts); their average target is $519.17, 64% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "AVGO scores 6/10 — Mixed.\nValue (1/2): P/E 40.5 is below its usual 46.1 over the last 9 years.\nHealth (2/2): growing fast with strong cash margins (score 120; strong is over 40); generates cash, and its net debt is small next to its size (2.3% of market cap).\nBacking (0/2): no insider trades in the last 3 months; big funds roughly balanced ($34.3M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.28 from 47 analysts); their average target is $519.17, 64% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
-     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?",
-     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI\u2019s revenue fell\u2026",
+     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
+     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI’s revenue fell…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T19:35:26+00:00",
      "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
@@ -6077,70 +6077,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 3.195,
       "yoy": 16.3
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 0.782,
       "yoy": 11.7
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 2.413,
       "yoy": 17.9
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.767,
       "yoy": 10.7
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.73,
       "yoy": 10.3
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.916,
       "yoy": 32.4
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.279,
       "yoy": 22.9
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 1.195,
       "yoy": 30.0
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.286,
       "yoy": 39.5
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.909,
       "yoy": 27.3
      }
@@ -6179,7 +6179,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $237.5M last quarter.",
+   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $237.5M last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -6196,11 +6196,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Solid",
-   "score_tip": "VEEV scores 7/10 \u2014 Solid.\nValue (1/2): P/E 42.4 is below its usual 74.2 over the last 13 years.\nHealth (2/2): growing fast with strong cash margins (score 52; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): insider buying and selling roughly balanced ($1.8M net); big funds added $237.5M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.97 from 28 analysts); their average target is $318.62, 16% above the price.\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $237.5M last quarter.\nScore scaled to /10 from the 7 quality points (raw 5/7).",
+   "score_tip": "VEEV scores 7/10 — Solid.\nValue (1/2): P/E 42.4 is below its usual 74.2 over the last 13 years.\nHealth (2/2): growing fast with strong cash margins (score 52; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): insider buying and selling roughly balanced ($1.8M net); big funds added $237.5M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.97 from 28 analysts); their average target is $318.62, 16% above the price.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $237.5M last quarter.\nScore scaled to /10 from the 7 quality points (raw 5/7).",
    "news": [
     {
      "title": "Veeva Systems earnings analysis: questions answered and next catalysts",
-     "summary": "Investing.com -- Veeva Systems Inc (VEEV) beat estimates on Dec 3, 2026 and then sold off after hours. After-hours it was down about 8.8%\u2026",
+     "summary": "Investing.com -- Veeva Systems Inc (VEEV) beat estimates on Dec 3, 2026 and then sold off after hours. After-hours it was down about 8.8%…",
      "provider": "Investing.com",
      "pubDate": "2026-12-04T20:42:14+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-earnings-analysis-questions-204214955.html"
@@ -6338,61 +6338,61 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 8.195
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 4.014
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 4.181
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 2.075
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.767
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 1.339
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 1.708
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 3.047
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.376
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.671
      }
     ]
@@ -6448,7 +6448,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "MRVL scores 6/10 \u2014 Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 67; strong is over 40); generates cash, and its net debt is small next to its size (1.0% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($6.1M net); big funds added $153.2M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.45 from 38 analysts); their average target is $256.05, 69% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "MRVL scores 6/10 — Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 67; strong is over 40); generates cash, and its net debt is small next to its size (1.0% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($6.1M net); big funds added $153.2M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.45 from 38 analysts); their average target is $256.05, 69% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
      "title": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
@@ -6465,8 +6465,8 @@ window.__BOLLINGER_WATCHLIST__ = {
      "url": "https://www.fool.com/investing/2026/12/05/marvell-stock-has-shed-more-than-usd140-billion-since-june-what-went-wrong/"
     },
     {
-     "title": "Jim Cramer Calls Marvell\u2019s Lumentum Deal \u201cOne of the Worst Deals I\u2019ve Ever Seen.\u201d Marvell\u2019s Own Projections Explain Why",
-     "summary": "Key TakeawaysJim Cramer called Marvell\u2019s deal for Lumentum one of the worst he\u2019s seen. Marvell holders give up about a third of the\u2026",
+     "title": "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
+     "summary": "Key TakeawaysJim Cramer called Marvell’s deal for Lumentum one of the worst he’s seen. Marvell holders give up about a third of the…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T01:16:30+00:00",
      "url": "https://www.tikr.com/blog/jim-cramer-calls-marvells-lumentum-deal-one-of-the-worst-deals-ive-ever-seen-marvells-own-projections-explain-why?ref=yahoofinance&tlnk=yf-261205-85g98qjr"
@@ -6602,61 +6602,61 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 4.18
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 2.752
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 1.428
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.801
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 0.29
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.337
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.142
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.195
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.048
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.147
      }
     ]
@@ -6712,7 +6712,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "FOUR scores 0/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 21; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); big funds sold $15.2M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
+   "score_tip": "FOUR scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 21; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); big funds sold $15.2M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
    "news": []
   },
   {
@@ -6853,70 +6853,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 13.278,
       "yoy": 20.9
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 2.983,
       "yoy": 30.4
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 10.295,
       "yoy": 18.4
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 2.96,
       "yoy": 16.4
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 5.511,
       "yoy": 15.1
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 1.824,
       "yoy": 33.7
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.437,
       "yoy": 16.8
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 2.261,
       "yoy": 30.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.513,
       "yoy": 63.9
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 1.748,
       "yoy": 22.7
      }
@@ -6973,11 +6973,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Solid",
-   "score_tip": "NOW scores 7/10 \u2014 Solid.\nValue (1/2): P/E 60.8 is below its usual 154.8 over the last 7 years.\nHealth (2/2): growing fast with strong cash margins (score 58; strong is over 40); generates cash, and its net debt is small next to its size (4.3% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($0.4M net); big funds added $140.5M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.45 from 46 analysts); their average target is $153.36, 82% above the price.\nScore scaled to /10 from the 7 quality points (raw 5/7).",
+   "score_tip": "NOW scores 7/10 — Solid.\nValue (1/2): P/E 60.8 is below its usual 154.8 over the last 7 years.\nHealth (2/2): growing fast with strong cash margins (score 58; strong is over 40); generates cash, and its net debt is small next to its size (4.3% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($0.4M net); big funds added $140.5M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.45 from 46 analysts); their average target is $153.36, 82% above the price.\nScore scaled to /10 from the 7 quality points (raw 5/7).",
    "news": [
     {
      "title": "What Does ServiceNow (NOW) Gain From Real Time AI Agent Governance?",
-     "summary": "ServiceNow (NYSE:NOW) and Amazon Web Services expanded their AI partnership to real time governance for multi platform AI agents. The move\u2026",
+     "summary": "ServiceNow (NYSE:NOW) and Amazon Web Services expanded their AI partnership to real time governance for multi platform AI agents. The move…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-04T02:14:32+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/does-servicenow-now-gain-real-021432322.html"
@@ -7154,69 +7154,69 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 11.556,
       "yoy": 30.1
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 6.001,
       "yoy": 36.1
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 5.555,
       "yoy": 24.2
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 1.536,
       "yoy": 12.4
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 2.134,
       "yoy": 18.4
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 1.885,
       "yoy": 44.8
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.376
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 1.509,
       "yoy": -32.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.278,
       "yoy": 33.0
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 1.231,
       "yoy": -39.0
      }
@@ -7256,7 +7256,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.",
+   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -7273,10 +7273,10 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Solid",
-   "score_tip": "SHOP scores 7/10 \u2014 Solid.\nValue (1/2): P/E 86.9 is below its usual 171.2 over the last 5 years.\nHealth (2/2): growing fast with strong cash margins (score 43; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no insider trades in the last 3 months; big funds added $1.29B last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.69 from 49 analysts); their average target is $176.78, 25% above the price.\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.\nScore scaled to /10 from the 7 quality points (raw 5/7).",
+   "score_tip": "SHOP scores 7/10 — Solid.\nValue (1/2): P/E 86.9 is below its usual 171.2 over the last 5 years.\nHealth (2/2): growing fast with strong cash margins (score 43; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no insider trades in the last 3 months; big funds added $1.29B last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.69 from 49 analysts); their average target is $176.78, 25% above the price.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.\nScore scaled to /10 from the 7 quality points (raw 5/7).",
    "news": [
     {
-     "title": "Musk Says Grok Bot \u201cIs Great at Finding You the Best Deals.\u201d Shopify Says AI Agents Shaped Black Friday",
+     "title": "Musk Says Grok Bot “Is Great at Finding You the Best Deals.” Shopify Says AI Agents Shaped Black Friday",
      "summary": "Key TakeawaysShopify merchants sold $18. 1 billion over the Black Friday-Cyber Monday weekend, up 24%, and orders from AI channels rose 6.",
      "provider": "TIKR",
      "pubDate": "2026-12-05T14:18:06+00:00",
@@ -7446,69 +7446,69 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 34.639,
       "yoy": 34.3
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 17.487,
       "yoy": 33.9
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 17.152,
       "yoy": 34.8
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 8.091,
       "yoy": 25.3
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 4.144,
       "yoy": 51.5
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 1.223,
       "yoy": -15.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 3.694,
       "yoy": 77.1
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.446
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 4.14,
       "yoy": 98.5
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 4.14,
       "yoy": 157.5
      }
@@ -7565,11 +7565,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "AMD scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 96.4 is above its usual 77.1 over the last 9 years.\nHealth (2/2): growing fast with strong cash margins (score 61; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $106.7M of shares in the last 3 months; big funds sold $1.07B last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.33 from 49 analysts); their average target is $646.82, 43% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "AMD scores 4/10 — Mixed.\nValue (0/2): P/E 96.4 is above its usual 77.1 over the last 9 years.\nHealth (2/2): growing fast with strong cash margins (score 61; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $106.7M of shares in the last 3 months; big funds sold $1.07B last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.33 from 49 analysts); their average target is $646.82, 43% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
-     "summary": "Advanced Micro Devices (NasdaqGS:AMD) shares dropped after reports that OpenAI missed internal revenue targets by about 20% in recent\u2026",
+     "summary": "Advanced Micro Devices (NasdaqGS:AMD) shares dropped after reports that OpenAI missed internal revenue targets by about 20% in recent…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T18:08:52+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html"
@@ -7715,70 +7715,70 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 4.475,
       "yoy": 56.1
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 0.789,
       "yoy": 39.4
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 3.686,
       "yoy": 60.3
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.558,
       "yoy": 9.8
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 1.715,
       "yoy": 15.8
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 1.413,
       "yoy": 354.3
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.244,
       "yoy": 37.1
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 1.657,
       "yoy": 238.9
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.023,
       "yoy": 9.5
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 1.634,
       "yoy": 249.1
      }
@@ -7834,18 +7834,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "PLTR scores 4/10 \u2014 Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 132; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $123.8M of shares in the last 3 months; big funds roughly balanced ($83.9M net).\nSentiment (1/1): analysts rate it a Buy on average (1.72 from 31 analysts); their average target is $223.06, 25% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "PLTR scores 4/10 — Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 132; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $123.8M of shares in the last 3 months; big funds roughly balanced ($83.9M net).\nSentiment (1/1): analysts rate it a Buy on average (1.72 from 31 analysts); their average target is $223.06, 25% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
-     "summary": "Palantir Technologies (NasdaqGS:PLTR) has been targeted by foreign espionage activity linked to its AI and defense work. The New York Times\u2026",
+     "summary": "Palantir Technologies (NasdaqGS:PLTR) has been targeted by foreign espionage activity linked to its AI and defense work. The New York Times…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T05:12:20+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-targeted-foreign-051220640.html"
     },
     {
-     "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
-     "summary": "The latest trading activity involved some familiar names across ARK's portfolios, with the investment manager making changes to its\u2026",
+     "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+     "summary": "The latest trading activity involved some familiar names across ARK's portfolios, with the investment manager making changes to its…",
      "provider": "Stocktwits",
      "pubDate": "2026-12-05T03:59:12+00:00",
      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY"
@@ -7986,7 +7986,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "BE scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 138; strong is over 40); generates cash, and its net debt is small next to its size (0.5% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($4.2M net); big funds sold $79.2M last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.14 from 26 analysts); their average target is $278.73, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "BE scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 138; strong is over 40); generates cash, and its net debt is small next to its size (0.5% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($4.2M net); big funds sold $79.2M last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.14 from 26 analysts); their average target is $278.73, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Elon Musk's SpaceX Just Gave Bloom Energy Investors 4.3 Billion Reasons to Be Optimistic",
@@ -7997,14 +7997,14 @@ window.__BOLLINGER_WATCHLIST__ = {
     },
     {
      "title": "Bloom Energy (BE) Is Under Investigation Over Scandium Supply Chain Disclosures",
-     "summary": "Bloom Energy (NYSE: BE) is facing a new law firm investigation into its officers and directors over scandium supply chain issues. The probe\u2026",
+     "summary": "Bloom Energy (NYSE: BE) is facing a new law firm investigation into its officers and directors over scandium supply chain issues. The probe…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T15:14:00+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-under-investigation-over-151400335.html"
     },
     {
-     "title": "Redburn Sees a \u201cSubstantial Oversupply\u201d of Gas Turbines. Bloom Energy Has a Big Problem",
-     "summary": "Key TakeawaysRothschild & Co Redburn cut a gas turbine maker to Neutral and its price target to $590 from $1,200, saying it expects a\u2026",
+     "title": "Redburn Sees a “Substantial Oversupply” of Gas Turbines. Bloom Energy Has a Big Problem",
+     "summary": "Key TakeawaysRothschild & Co Redburn cut a gas turbine maker to Neutral and its price target to $590 from $1,200, saying it expects a…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T14:51:47+00:00",
      "url": "https://www.tikr.com/blog/redburn-sees-a-substantial-oversupply-of-gas-turbines-bloom-energy-has-a-big-problem?ref=yahoofinance&tlnk=yf-261205-6p3rqw3m"
@@ -8139,61 +8139,61 @@ window.__BOLLINGER_WATCHLIST__ = {
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 4.92
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 0.121
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 4.799
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 2.776
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 1.115
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.908
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.249
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 1.157
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.253
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.904
      }
     ]
@@ -8248,7 +8248,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "ARM scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 48; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($6.1M net); no big-fund moves last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "ARM scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 48; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($6.1M net); no big-fund moves last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Why Arm Holdings Stock Was Falling Today",
@@ -8259,7 +8259,7 @@ window.__BOLLINGER_WATCHLIST__ = {
     },
     {
      "title": "Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss",
-     "summary": "Arm Holdings (NasdaqGS:ARM) came under pressure after OpenAI missed its Q4 revenue targets, raising questions over AI-related demand links.\u2026",
+     "summary": "Arm Holdings (NasdaqGS:ARM) came under pressure after OpenAI missed its Q4 revenue targets, raising questions over AI-related demand links.…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T20:08:33+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-draws-fresh-200833394.html"
@@ -8391,7 +8391,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 76.1% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 76.1% over 3 years, so each share owns a smaller slice of the company.",
    "pe_vs_own_pct": null,
    "pe_vs_sector_pct": 671.2,
    "pe_highlight": "red",
@@ -8402,7 +8402,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "ZETA scores 4/10 \u2014 Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 62; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): no insider trades in the last 3 months; big funds sold $16.1M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.40 from 14 analysts); their average target is $42.57, 20% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 76.1% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "ZETA scores 4/10 — Mixed.\nValue (0/2): not enough P/E history to compare against.\nHealth (2/2): growing fast with strong cash margins (score 62; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): no insider trades in the last 3 months; big funds sold $16.1M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.40 from 14 analysts); their average target is $42.57, 20% above the price.\n💧 Diluting shareholders — shares outstanding up 76.1% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Zeta Global to Acquire Tealium for $525 Million; 2026 Revenue Guidance Raised",
@@ -8413,14 +8413,14 @@ window.__BOLLINGER_WATCHLIST__ = {
     },
     {
      "title": "ZETA's Super-Scaled Customer Count Hits 212: More Growth Ahead?",
-     "summary": "Zeta Global's super-scaled customer count jumps 18% to 212, with growth outpacing its 2028 strategy assumptions. Can AI-powered marketing\u2026",
+     "summary": "Zeta Global's super-scaled customer count jumps 18% to 212, with growth outpacing its 2028 strategy assumptions. Can AI-powered marketing…",
      "provider": "Zacks",
      "pubDate": "2026-12-04T16:21:00+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/zetas-super-scaled-customer-count-162100032.html"
     },
     {
      "title": "Exclusive: Zeta Global CEO on AI, sustaining growth and expanding beyond marketing",
-     "summary": "Investing.com -- It has been another strong year for Zeta Global. The AI-powered marketing technology company is growing rapidly, gaining\u2026",
+     "summary": "Investing.com -- It has been another strong year for Zeta Global. The AI-powered marketing technology company is growing rapidly, gaining…",
      "provider": "Investing.com",
      "pubDate": "2026-12-01T15:28:19+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-zeta-global-ceo-ai-152819023.html"
@@ -8580,7 +8580,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "opp_count": 1,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 3 warning signs: burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -1.2\u00d7); insiders sold $52.5M of shares in the last 3 months.",
+   "trap_tip": "Potential trap — 3 warning signs: burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -1.2×); insiders sold $52.5M of shares in the last 3 months.",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
@@ -8598,7 +8598,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "SPCX scores 3/10 \u2014 Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 198; strong is over 40); not generating free cash right now.\nBacking (0/2): insiders sold $52.5M of shares in the last 3 months; big funds roughly balanced ($726.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.68 from 38 analysts); their average target is $255.19, 93% above the price.\n\ud83e\udea4 Potential trap \u2014 3 warning signs: burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -1.2\u00d7); insiders sold $52.5M of shares in the last 3 months.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "SPCX scores 3/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (1/2): growing fast with strong cash margins (score 198; strong is over 40); not generating free cash right now.\nBacking (0/2): insiders sold $52.5M of shares in the last 3 months; big funds roughly balanced ($726.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.68 from 38 analysts); their average target is $255.19, 93% above the price.\n🪤 Potential trap — 3 warning signs: burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -1.2×); insiders sold $52.5M of shares in the last 3 months.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": []
   },
   {
@@ -8724,11 +8724,11 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "BMNR scores 3/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (1/2): growing fast with strong cash margins (score 4720; strong is over 40); not generating free cash right now.\nBacking (1/2): insider buying and selling roughly balanced ($0.2M net); big funds added $35.4M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "BMNR scores 3/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (1/2): growing fast with strong cash margins (score 4720; strong is over 40); not generating free cash right now.\nBacking (1/2): insider buying and selling roughly balanced ($0.2M net); big funds added $35.4M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "3 Valuation Clues For Bitmine Immersion Technologies (BMNR) Following Its $0.01 Dividend",
-     "summary": "Bitmine Immersion Technologies (BMNR) has attracted fresh attention after its board declared a cash dividend of $0.01 per share, payable on\u2026",
+     "summary": "Bitmine Immersion Technologies (BMNR) has attracted fresh attention after its board declared a cash dividend of $0.01 per share, payable on…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-05T03:13:19+00:00",
      "url": "https://finance.yahoo.com/markets/crypto/articles/3-valuation-clues-bitmine-immersion-031319450.html"
@@ -8859,14 +8859,14 @@ window.__BOLLINGER_WATCHLIST__ = {
    "opp_count": 1,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 3 warning signs: burning cash (free cash flow is negative) and growth plus profit margins are negative; earnings barely cover interest (1.2\u00d7); insiders sold $143.8M of shares in the last 3 months and big funds sold $781.2M last quarter.",
+   "trap_tip": "Potential trap — 3 warning signs: burning cash (free cash flow is negative) and growth plus profit margins are negative; earnings barely cover interest (1.2×); insiders sold $143.8M of shares in the last 3 months and big funds sold $781.2M last quarter.",
    "opp_tip": null,
    "burning_cash": true,
-   "burning_cash_tip": "Burning cash \u2014 earnings barely cover interest (1.2\u00d7), and at the current burn rate ($12.42B a year) the $7.43B cash pile lasts about 7 months.",
+   "burning_cash_tip": "Burning cash — earnings barely cover interest (1.2×), and at the current burn rate ($12.42B a year) the $7.43B cash pile lasts about 7 months.",
    "runway_years": 0.6,
    "diluting": false,
    "buyback": true,
-   "share_flag_tip": "Buying back shares \u2014 shares outstanding down 34.3% over 3 years, so each share owns a bigger slice of the company.",
+   "share_flag_tip": "Buying back shares — shares outstanding down 34.3% over 3 years, so each share owns a bigger slice of the company.",
    "pe_vs_own_pct": null,
    "pe_vs_sector_pct": null,
    "pe_highlight": null,
@@ -8877,18 +8877,18 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "NBIS scores 1/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -360; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insiders sold $143.8M of shares in the last 3 months; big funds sold $781.2M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.78 from 21 analysts); their average target is $226.62, 123% above the price.\n\ud83e\udea4 Potential trap \u2014 3 warning signs: burning cash (free cash flow is negative) and growth plus profit margins are negative; earnings barely cover interest (1.2\u00d7); insiders sold $143.8M of shares in the last 3 months and big funds sold $781.2M last quarter.\n\ud83d\udcb8 Burning cash \u2014 earnings barely cover interest (1.2\u00d7), and at the current burn rate ($12.42B a year) the $7.43B cash pile lasts about 7 months.\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 34.3% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "NBIS scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -360; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insiders sold $143.8M of shares in the last 3 months; big funds sold $781.2M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.78 from 21 analysts); their average target is $226.62, 123% above the price.\n🪤 Potential trap — 3 warning signs: burning cash (free cash flow is negative) and growth plus profit margins are negative; earnings barely cover interest (1.2×); insiders sold $143.8M of shares in the last 3 months and big funds sold $781.2M last quarter.\n💸 Burning cash — earnings barely cover interest (1.2×), and at the current burn rate ($12.42B a year) the $7.43B cash pile lasts about 7 months.\n✂️ Buying back shares — shares outstanding down 34.3% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": [
     {
-     "title": "Vineland Residents Sued Over \u201c62 Gas Generators.\u201d Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-     "summary": "Key TakeawaysVineland, New Jersey residents sued Microsoft, Nebius and DataOne over gas generators at the site behind Nebius\u2019s $17. 4\u2026",
+     "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
+     "summary": "Key TakeawaysVineland, New Jersey residents sued Microsoft, Nebius and DataOne over gas generators at the site behind Nebius’s $17. 4…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T03:24:51+00:00",
      "url": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2"
     },
     {
      "title": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
-     "summary": "Nebius Group (NASDAQ:NBIS) expects customer prepayments and asset-backed financing to fund most of its 2027 capital spending as it expands\u2026",
+     "summary": "Nebius Group (NASDAQ:NBIS) expects customer prepayments and asset-backed financing to fund most of its 2027 capital spending as it expands…",
      "provider": "MarketBeat",
      "pubDate": "2026-12-05T03:12:09+00:00",
      "url": "https://www.marketbeat.com/instant-alerts/event-nebius-group-outlines-funding-plan-for-45-billion-ai-build-out-amid-capacity-delays-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance"
@@ -8993,10 +8993,10 @@ window.__BOLLINGER_WATCHLIST__ = {
    "opp_count": 0,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 3 warning signs: missed earnings last quarter (-275.5% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -3.8\u00d7).",
+   "trap_tip": "Potential trap — 3 warning signs: missed earnings last quarter (-275.5% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -3.8×).",
    "opp_tip": null,
    "burning_cash": true,
-   "burning_cash_tip": "Burning cash \u2014 losing money at the operating level, so earnings don't cover interest at all, and at the current burn rate ($5.37B a year) the $129.9M cash pile lasts about 1 month.",
+   "burning_cash_tip": "Burning cash — losing money at the operating level, so earnings don't cover interest at all, and at the current burn rate ($5.37B a year) the $129.9M cash pile lasts about 1 month.",
    "runway_years": 0.02,
    "diluting": false,
    "buyback": false,
@@ -9011,7 +9011,7 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "NEXT scores 0/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (0/2): not generating cash and carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): no analyst rating available.\n\ud83e\udea4 Potential trap \u2014 3 warning signs: missed earnings last quarter (-275.5% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -3.8\u00d7).\n\ud83d\udcb8 Burning cash \u2014 losing money at the operating level, so earnings don't cover interest at all, and at the current burn rate ($5.37B a year) the $129.9M cash pile lasts about 1 month.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
+   "score_tip": "NEXT scores 0/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): not generating cash and carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): no analyst rating available.\n🪤 Potential trap — 3 warning signs: missed earnings last quarter (-275.5% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -3.8×).\n💸 Burning cash — losing money at the operating level, so earnings don't cover interest at all, and at the current burn rate ($5.37B a year) the $129.9M cash pile lasts about 1 month.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
    "news": [
     {
      "title": "NextDecade: 3 Key Takeaways for Long-Term Investors",
@@ -9121,14 +9121,14 @@ window.__BOLLINGER_WATCHLIST__ = {
    "opp_count": 0,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 3 warning signs: missed earnings last quarter (-6.9% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -19.2\u00d7).",
+   "trap_tip": "Potential trap — 3 warning signs: missed earnings last quarter (-6.9% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -19.2×).",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 425.0% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 425.0% over 3 years, so each share owns a smaller slice of the company.",
    "pe_vs_own_pct": null,
    "pe_vs_sector_pct": null,
    "pe_highlight": null,
@@ -9139,25 +9139,25 @@ window.__BOLLINGER_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "ONDS scores 3/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (1/2): growing fast with strong cash margins (score 1513; strong is over 40); not generating free cash right now.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.30 from 10 analysts); their average target is $16.68, 284% above the price.\n\ud83e\udea4 Potential trap \u2014 3 warning signs: missed earnings last quarter (-6.9% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -19.2\u00d7).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 425.0% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "ONDS scores 3/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (1/2): growing fast with strong cash margins (score 1513; strong is over 40); not generating free cash right now.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.30 from 10 analysts); their average target is $16.68, 284% above the price.\n🪤 Potential trap — 3 warning signs: missed earnings last quarter (-6.9% vs what analysts expected); burning cash (free cash flow is negative); losing money at the operating level, so earnings don't cover interest at all (cover -19.2×).\n💧 Diluting shareholders — shares outstanding up 425.0% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
-     "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
-     "summary": "Key TakeawaysOndas stock fell 18% in a month even though third-quarter revenue grew more than 16x to $167. 5 million and the company raised\u2026",
+     "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won’t Pursue “Growth for Its Own Sake”",
+     "summary": "Key TakeawaysOndas stock fell 18% in a month even though third-quarter revenue grew more than 16x to $167. 5 million and the company raised…",
      "provider": "TIKR",
      "pubDate": "2026-12-05T08:28:55+00:00",
      "url": "https://www.tikr.com/blog/ondas-lost-18-in-a-month-despite-record-revenue-now-its-ceo-wont-pursue-growth-for-its-own-sake?ref=yahoofinance&tlnk=yf-261205-2jc9c4cc"
     },
     {
      "title": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
-     "summary": "ONDS' AI-upgraded BRO platform and Regna AI initiative expand its defense technology capabilities, unlocking potential software and\u2026",
+     "summary": "ONDS' AI-upgraded BRO platform and Regna AI initiative expand its defense technology capabilities, unlocking potential software and…",
      "provider": "Zacks",
      "pubDate": "2026-12-04T13:13:00+00:00",
      "url": "https://finance.yahoo.com/technology/ai/articles/ondas-integrates-ai-bro-platform-131300032.html"
     },
     {
      "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-     "summary": "Ondas just wired Palantir's platforms into a battlefield AI planner, yet the stock still sits far below where the year began. Can software\u2026",
+     "summary": "Ondas just wired Palantir's platforms into a battlefield AI planner, yet the stock still sits far below where the year began. Can software…",
      "provider": "24/7 Wall St.",
      "pubDate": "2026-12-03T17:51:02+00:00",
      "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/"
