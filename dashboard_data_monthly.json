@@ -118,14 +118,14 @@
    "opp_count": 1,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0\u00d7).",
+   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0×).",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders — shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.",
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": -9.8,
@@ -138,18 +138,18 @@
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "BA scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 17.5 is below its usual 19.4 over the last 9 years.\nHealth (0/2): growth and cash margins are weak (score 9; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($1.5M net); big funds added $351.7M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.39 from 27 analysts); their average target is $233.04, 37% above the price.\n\ud83e\udea4 Potential trap \u2014 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0\u00d7).\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "BA scores 4/10 — Mixed.\nValue (1/2): P/E 17.5 is below its usual 19.4 over the last 9 years.\nHealth (0/2): growth and cash margins are weak (score 9; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($1.5M net); big funds added $351.7M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.39 from 27 analysts); their average target is $233.04, 37% above the price.\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-69.2% vs what analysts expected); earnings are expected to fall sharply (forward P/E 81.9 vs trailing P/E 17.5); burning cash (free cash flow is negative); debt is high and interest cover is thin (2.0×).\n💧 Diluting shareholders — shares outstanding up 28.1% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": [
     {
      "title": "Boeing (BA) Is Getting Fresh Attention, What Is The Market Weighing?",
-     "summary": "Boeing (BA) is back in focus after Malaysia Aviation Group announced plans for its first 787 Dreamliner order, a widebody commitment that\u2026",
+     "summary": "Boeing (BA) is back in focus after Malaysia Aviation Group announced plans for its first 787 Dreamliner order, a widebody commitment that…",
      "provider": "Simply Wall St.",
      "pubDate": "2026-12-04T19:14:06+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-getting-fresh-attention-191406093.html"
     },
     {
      "title": "Boeing shares fall as manufacturing bottlenecks threaten 737 production ramp-up",
-     "summary": "Investing.com -- Boeing (NYSE: BA) shares fell 1.5% after a Bloomberg report detailed persistent manufacturing problems at the company\u2019s\u2026",
+     "summary": "Investing.com -- Boeing (NYSE: BA) shares fell 1.5% after a Bloomberg report detailed persistent manufacturing problems at the company’s…",
      "provider": "Investing.com",
      "pubDate": "2026-12-04T17:17:20+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-shares-fall-manufacturing-bottlenecks-171720312.html"
@@ -261,35 +261,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 8.131,
       "yoy": 10.2
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "label_zh": "运营支出",
       "value": 5.443,
       "yoy": 9.4
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 2.688,
       "yoy": 11.9
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.459,
       "yoy": 3.6
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.229,
       "yoy": 13.7
      }
@@ -348,7 +348,7 @@
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "HBAN scores 6/10 \u2014 Mixed.\nValue (2/2): P/E 11.6 is below its usual 13.3 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($0.1M net); big funds added $34.8M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.81 from 19 analysts); their average target is $18.68, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "HBAN scores 6/10 — Mixed.\nValue (2/2): P/E 11.6 is below its usual 13.3 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (1/2): insider buying and selling roughly balanced ($0.1M net); big funds added $34.8M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.81 from 19 analysts); their average target is $18.68, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "is_new": true,
    "news": []
   },
@@ -474,63 +474,63 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 6.905,
       "yoy": -3.1
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 5.88,
       "yoy": 1.2
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 1.025,
       "yoy": -21.9
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.005,
       "yoy": -28.6
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.545,
       "yoy": -4.0
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.475,
       "yoy": -35.6
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 0.215,
       "yoy": -30.9
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.26,
       "yoy": -39.1
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.26,
       "yoy": -34.3
      }
@@ -590,7 +590,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "WY scores 1/10 \u2014 Weak.\nValue (0/2): P/E 32.1 is above its usual 31.0 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 17; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 11 analysts); their average target is $26.64, 32% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "WY scores 1/10 — Weak.\nValue (0/2): P/E 32.1 is above its usual 31.0 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 17; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 11 analysts); their average target is $26.64, 32% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": []
   }
  ],
