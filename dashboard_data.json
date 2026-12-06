@@ -1,6 +1,6 @@
 {
  "read_type": "confirmed",
- "check_date": "2026-12-05",
+ "check_date": "2026-12-06",
  "as_of": "2026-12-04 close (Fri)",
  "intraweek": false,
  "note": "Confirmed weekly scan (closed weeks only).",
@@ -228,18 +228,20 @@
    "diluting": false,
    "buyback": true,
    "share_flag_tip": "Buying back shares \u2014 shares outstanding down 14.0% over 3 years, so each share owns a bigger slice of the company.",
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -10.4,
    "pe_vs_sector_pct": -40.3,
    "pe_highlight": "green",
    "score": 1,
+   "score_raw": 1,
    "score_v": 1,
    "score_h": 0,
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
    "score_tip": "ADM scores 1/10 \u2014 Weak.\nValue (1/2): P/E 12.9 is below its usual 14.4 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 8; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); big funds roughly balanced ($2.9M net).\nSentiment (0/1): no analyst rating available.\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 14.0% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
-   "news": [],
-   "score_raw": 1
+   "news": []
   },
   {
    "ticker": "COF",
@@ -257,7 +259,7 @@
    "oversold": false,
    "vol_ratio": 1.16,
    "market_cap": 106525507584,
-   "pe": 10.9,
+   "pe": 11.1,
    "forward_pe": 7.4,
    "ps": 2.18,
    "revenue_growth": 6.2,
@@ -334,7 +336,7 @@
    "pe15y_years": 15,
    "pe10y": 11.8,
    "pe10y_years": 10,
-   "pe15y_vs": 0,
+   "pe15y_vs": 2,
    "fv_growth": 4.2,
    "fv_window": 10,
    "fair_pe": 15.0,
@@ -409,9 +411,9 @@
    "ttm_high": 259.64,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -32,
-   "pe_ttm_high": 16.0,
-   "put_call": 2.06,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "pe_ttm_high": 16.3,
+   "put_call": 2.1,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     201.6,
     199.38,
@@ -445,19 +447,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": 0.0,
-   "pe_vs_sector_pct": -19.3,
+   "capitulation": false,
+   "capitulation_tip": null,
+   "pe_vs_own_pct": 1.8,
+   "pe_vs_sector_pct": -17.8,
    "pe_highlight": null,
    "score": 4,
+   "score_raw": 3,
    "score_v": 1,
    "score_h": 1,
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "COF scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 10.9 is above its usual 10.9 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): generates cash, and its net debt is small next to its size (2.7% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($22.0M net); big funds sold $336.0M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 22 analysts); their average target is $251.93, 42% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 3
+   "score_tip": "COF scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 11.1 is above its usual 10.9 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): generates cash, and its net debt is small next to its size (2.7% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($22.0M net); big funds sold $336.0M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 22 analysts); their average target is $251.93, 42% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "news": []
   },
   {
    "ticker": "COIN",
@@ -475,7 +478,7 @@
    "oversold": true,
    "vol_ratio": 1.77,
    "market_cap": 24178196480,
-   "forward_pe": 36.8,
+   "forward_pe": 36.1,
    "ps": 4.44,
    "fcf_yield": 15.2,
    "revenue_growth": -34.2,
@@ -491,11 +494,11 @@
    "analyst_rec": "buy",
    "analyst_mean": 1.87,
    "analyst_count": 36,
-   "analyst_target": 187.74,
+   "analyst_target": 185.55,
    "beta": 3.41,
    "logo": "https://assets.parqet.com/logos/symbol/COIN",
    "short_pct": 11.1,
-   "days_to_cover": 2.7,
+   "days_to_cover": 2.6,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -661,8 +664,8 @@
    "ttm_high": 263.07,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -65,
-   "put_call": 1.1,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "put_call": 1.28,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     194.25,
     195.11,
@@ -698,16 +701,19 @@
    "diluting": true,
    "buyback": false,
    "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.",
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": null,
    "pe_vs_sector_pct": null,
    "pe_highlight": null,
    "score": 3,
+   "score_raw": 2,
    "score_v": 0,
    "score_h": 1,
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "COIN scores 3/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (1/2): growth and cash margins are weak (score 34; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($16.0M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.87 from 36 analysts); their average target is $187.74, 106% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "COIN scores 3/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (1/2): growth and cash margins are weak (score 34; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($16.0M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.87 from 36 analysts); their average target is $185.55, 103% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
@@ -716,8 +722,7 @@
      "pubDate": "2026-11-26T14:01:02+00:00",
      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base"
     }
-   ],
-   "score_raw": 2
+   ]
   },
   {
    "ticker": "DXCM",
@@ -751,9 +756,9 @@
    "sector": "Healthcare",
    "name": "DexCom, Inc.",
    "analyst_rec": "strong_buy",
-   "analyst_mean": 1.43,
+   "analyst_mean": 1.5,
    "analyst_count": 26,
-   "analyst_target": 97.73,
+   "analyst_target": 97.15,
    "beta": 1.42,
    "logo": "https://assets.parqet.com/logos/symbol/DXCM",
    "short_pct": 5.3,
@@ -766,9 +771,9 @@
    "insider_selling": true,
    "insider_buy_shares_6m": 9305,
    "insider_buy_trans_6m": 3,
-   "insider_sell_shares_6m": 132390,
-   "insider_sell_trans_6m": 20,
-   "insider_net_shares_6m": -123085,
+   "insider_sell_shares_6m": 122567,
+   "insider_sell_trans_6m": 19,
+   "insider_net_shares_6m": -113262,
    "insider_pct_buy_6m": 0.9,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 2145860,
@@ -803,8 +808,55 @@
    "fv_eps": 2.7,
    "fv_eps_src": "est",
    "sankey": {
-    "fy_end": "2025-12-31",
     "ccy": "USD",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.86
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.802
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.599
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.291
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.912
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.912
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.176
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.252
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.836
+     }
+    ],
     "nodes": [
      {
       "id": "rev",
@@ -876,53 +928,6 @@
       "value": 0.836,
       "yoy": 45.1
      }
-    ],
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.86
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.802
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.599
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.291
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.912
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.912
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.176
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.252
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.836
-     }
     ]
    },
    "sma4h": "down",
@@ -930,8 +935,8 @@
    "ttm_high_date": "2026-08-01",
    "vs_ttm_high": -22,
    "pe_ttm_high": 36.5,
-   "put_call": 1.97,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "put_call": 1.46,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     89.35,
     86.62,
@@ -966,19 +971,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -70.1,
    "pe_vs_sector_pct": -11.5,
    "pe_highlight": "green",
    "score": 4,
+   "score_raw": 3,
    "score_v": 1,
    "score_h": 1,
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "DXCM scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 28.6 is below its usual 95.5 over the last 7 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($2.1M net); big funds roughly balanced ($24.1M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.43 from 26 analysts); their average target is $97.73, 35% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 3
+   "score_tip": "DXCM scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 28.6 is below its usual 95.5 over the last 7 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($2.1M net); big funds roughly balanced ($24.1M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 26 analysts); their average target is $97.15, 34% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "news": []
   },
   {
    "ticker": "JPM",
@@ -1129,12 +1135,8 @@
     ]
    },
    "sma4h": "flat",
-   "ttm_high": 366.5,
-   "ttm_high_date": "2026-08-01",
-   "vs_ttm_high": -13,
-   "pe_ttm_high": 15.3,
-   "put_call": 1.42,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "put_call": 2.03,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     347.93,
     341.36,
@@ -1155,7 +1157,6 @@
     7.8
    ],
    "margin_trend": null,
-   "day_change_pct": -0.95,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -1168,19 +1169,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": 12.7,
    "pe_vs_sector_pct": -1.5,
    "pe_highlight": null,
    "score": 1,
+   "score_raw": 1,
    "score_v": 0,
    "score_h": 0,
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "JPM scores 1/10 \u2014 Weak.\nValue (0/2): P/E 13.3 is above its usual 11.8 over the last 15 years.\nHealth (0/2): not generating free cash right now.\nBacking (0/2): insider buying and selling roughly balanced ($0.9M net); big funds roughly balanced ($98.1M net).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 24 analysts); their average target is $373.12, 17% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 1
+   "news": []
   },
   {
    "ticker": "KEY",
@@ -1223,9 +1225,9 @@
    "insider_selling": false,
    "insider_buy_shares_6m": 168699,
    "insider_buy_trans_6m": 7,
-   "insider_sell_shares_6m": 88076,
-   "insider_sell_trans_6m": 3,
-   "insider_net_shares_6m": 80623,
+   "insider_sell_shares_6m": 64130,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 104569,
    "insider_pct_buy_6m": 5.5,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 829556,
@@ -1313,7 +1315,7 @@
    "ttm_high_date": "2026-07-01",
    "vs_ttm_high": -20,
    "pe_ttm_high": 13.3,
-   "put_call": 3.28,
+   "put_call": 3.22,
    "put_call_expiry": "2027-01-15",
    "spark": [
     20.6,
@@ -1348,19 +1350,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -17.2,
    "pe_vs_sector_pct": -21.5,
    "pe_highlight": null,
    "score": 3,
+   "score_raw": 2,
    "score_v": 1,
    "score_h": 0,
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "KEY scores 3/10 \u2014 Weak.\nValue (1/2): P/E 10.6 is below its usual 12.8 over the last 14 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.95 from 20 analysts); their average target is $25.09, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 2
+   "news": []
   },
   {
    "ticker": "LYB",
@@ -1378,7 +1381,7 @@
    "oversold": false,
    "vol_ratio": 1.8,
    "market_cap": 17901170688,
-   "pe": 13.5,
+   "pe": 13.3,
    "forward_pe": 8.8,
    "ps": 0.56,
    "fcf_yield": 9.9,
@@ -1400,7 +1403,7 @@
    "beta": 0.37,
    "logo": "https://assets.parqet.com/logos/symbol/LYB",
    "short_pct": 4.0,
-   "days_to_cover": 2.7,
+   "days_to_cover": 2.6,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
@@ -1428,7 +1431,7 @@
    "pe15y_years": 14,
    "pe10y": 9.2,
    "pe10y_years": 10,
-   "pe15y_vs": 39,
+   "pe15y_vs": 37,
    "fv_growth": -7.3,
    "fv_window": 10,
    "fair_pe": 8.5,
@@ -1563,7 +1566,7 @@
    "ttm_high": 83.94,
    "ttm_high_date": "2026-03-01",
    "vs_ttm_high": -34,
-   "pe_ttm_high": 20.5,
+   "pe_ttm_high": 20.2,
    "put_call": 0.86,
    "put_call_expiry": "2027-01-15",
    "spark": [
@@ -1600,19 +1603,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": 39.2,
-   "pe_vs_sector_pct": -40.5,
+   "capitulation": false,
+   "capitulation_tip": null,
+   "pe_vs_own_pct": 37.1,
+   "pe_vs_sector_pct": -41.4,
    "pe_highlight": null,
    "score": 0,
+   "score_raw": 0,
    "score_v": 0,
    "score_h": 0,
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "LYB scores 0/10 \u2014 Weak.\nValue (0/2): P/E 13.5 is above its usual 9.7 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.85 from 18 analysts); their average target is $71.61, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 0
+   "score_tip": "LYB scores 0/10 \u2014 Weak.\nValue (0/2): P/E 13.3 is above its usual 9.7 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.85 from 18 analysts); their average target is $71.61, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
+   "news": []
   },
   {
    "ticker": "NVDA",
@@ -1661,9 +1665,9 @@
    "insider_selling": true,
    "insider_buy_shares_6m": 2305743,
    "insider_buy_trans_6m": 17,
-   "insider_sell_shares_6m": 5227700,
-   "insider_sell_trans_6m": 8,
-   "insider_net_shares_6m": -2921957,
+   "insider_sell_shares_6m": 5212200,
+   "insider_sell_trans_6m": 7,
+   "insider_net_shares_6m": -2906457,
    "insider_pct_buy_6m": 0.2,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 311476409,
@@ -1849,8 +1853,8 @@
    "ttm_high_date": "2026-10-01",
    "vs_ttm_high": -43,
    "pe_ttm_high": 26.1,
-   "put_call": 0.48,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "put_call": 0.47,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     221.92,
     224.71,
@@ -1886,10 +1890,13 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -65.7,
    "pe_vs_sector_pct": -48.3,
    "pe_highlight": "green",
    "score": 6,
+   "score_raw": 4,
    "score_v": 1,
    "score_h": 2,
    "score_b": 0,
@@ -1911,8 +1918,7 @@
      "pubDate": "2026-12-05T00:26:08+00:00",
      "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
     }
-   ],
-   "score_raw": 4
+   ]
   },
   {
    "ticker": "NVR",
@@ -2138,19 +2144,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -11.3,
    "pe_vs_sector_pct": -23.0,
    "pe_highlight": null,
    "score": 3,
+   "score_raw": 2,
    "score_v": 1,
    "score_h": 1,
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
    "score_tip": "NVR scores 3/10 \u2014 Weak.\nValue (1/2): P/E 15.7 is below its usual 17.7 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -1; strong is over 40); generates cash, and its net debt is small next to its size (0.1% of market cap).\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (3.43 from 6 analysts); their average target is $6,229.67, 10% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 2
+   "news": []
   },
   {
    "ticker": "ORCL",
@@ -2383,8 +2390,8 @@
    "ttm_high_date": "2026-06-01",
    "vs_ttm_high": -61,
    "pe_ttm_high": 39.3,
-   "put_call": 0.63,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "put_call": 0.65,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     147.07,
     136.59,
@@ -2420,17 +2427,19 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -22.3,
    "pe_vs_sector_pct": -46.9,
    "pe_highlight": "green",
    "score": 3,
+   "score_raw": 2,
    "score_v": 1,
    "score_h": 0,
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
    "score_tip": "ORCL scores 3/10 \u2014 Weak.\nValue (1/2): P/E 15.3 is below its usual 19.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -34; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($1.9M net); big funds roughly balanced ($270.8M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 40 analysts); their average target is $236.18, 142% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
-   "is_new": true,
    "news": [
     {
      "title": "Michael Burry sends a strong signal to Oracle stock investors",
@@ -2446,8 +2455,7 @@
      "pubDate": "2026-12-05T19:35:26+00:00",
      "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
     }
-   ],
-   "score_raw": 2
+   ]
   },
   {
    "ticker": "ROST",
@@ -2464,10 +2472,10 @@
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 1.58,
-   "market_cap": 65497473024,
+   "market_cap": 65769746432,
    "pe": 23.9,
    "forward_pe": 22.8,
-   "ps": 2.6,
+   "ps": 2.61,
    "fcf_yield": 2.9,
    "revenue_growth": 11.7,
    "rule40": 27.8,
@@ -2480,8 +2488,7 @@
    "net_cash": -738256128,
    "sector": "Consumer Cyclical",
    "name": "Ross Stores, Inc.",
-   "analyst_rec": "buy",
-   "analyst_mean": 1.62,
+   "analyst_rec": "none",
    "analyst_count": 19,
    "analyst_target": 265.11,
    "beta": 0.86,
@@ -2648,8 +2655,8 @@
    "ttm_high_date": "2026-08-01",
    "vs_ttm_high": -20,
    "pe_ttm_high": 30.0,
-   "put_call": 2.22,
-   "put_call_expiry": "2026-12-31..2027-01-15",
+   "put_call": 1.44,
+   "put_call_expiry": "2026-12-31..2027-01-22",
    "spark": [
     226.61,
     236.12,
@@ -2684,19 +2691,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": 6.7,
    "pe_vs_sector_pct": 17.2,
    "pe_highlight": null,
-   "score": 4,
+   "score": 3,
+   "score_raw": 2,
    "score_v": 0,
    "score_h": 1,
    "score_b": 1,
-   "score_s": 1,
-   "score_tier": "Mixed",
-   "score_tip": "ROST scores 4/10 \u2014 Mixed.\nValue (0/2): P/E 23.9 is above its usual 22.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 19; strong is over 40); generates cash, and its net debt is small next to its size (1.1% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($13.5M net); big funds added $105.4M last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.62 from 19 analysts); their average target is $265.11, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 3
+   "score_s": 0,
+   "score_tier": "Weak",
+   "score_tip": "ROST scores 3/10 \u2014 Weak.\nValue (0/2): P/E 23.9 is above its usual 22.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 19; strong is over 40); generates cash, and its net debt is small next to its size (1.1% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($13.5M net); big funds added $105.4M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "news": []
   },
   {
    "ticker": "SYF",
@@ -2869,19 +2877,20 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": -16.9,
    "pe_vs_sector_pct": -48.9,
    "pe_highlight": "green",
    "score": 3,
+   "score_raw": 2,
    "score_v": 2,
    "score_h": 0,
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
    "score_tip": "SYF scores 3/10 \u2014 Weak.\nValue (2/2): P/E 6.9 is below its usual 8.3 over the last 12 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.04 from 23 analysts); their average target is $86.26, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
-   "is_new": true,
-   "news": [],
-   "score_raw": 2
+   "news": []
   },
   {
    "ticker": "WSM",
@@ -3097,10 +3106,13 @@
    "diluting": false,
    "buyback": true,
    "share_flag_tip": "Buying back shares \u2014 shares outstanding down 10.9% over 3 years, so each share owns a bigger slice of the company.",
+   "capitulation": false,
+   "capitulation_tip": null,
    "pe_vs_own_pct": 21.8,
    "pe_vs_sector_pct": -6.9,
    "pe_highlight": null,
    "score": 1,
+   "score_raw": 1,
    "score_v": 0,
    "score_h": 1,
    "score_b": 0,
@@ -3115,8 +3127,7 @@
      "pubDate": "2026-11-26T07:12:33+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-williams-sonoma-wsm-getting-071233210.html"
     }
-   ],
-   "score_raw": 1
+   ]
   }
  ],
  "f13_quarter": "Q3 2026",
