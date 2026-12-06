@@ -300,6 +300,26 @@
      "DIGIROLOMO ENRICO",
      "PAGLIUCA STEPHEN G"
     ],
+    "buyers_detail": [
+     {
+      "name": "PAGLIUCA STEPHEN G",
+      "shares": 263160,
+      "value": 52072867.48,
+      "avg_price": 197.88
+     },
+     {
+      "name": "ANDERSON JAMES ROBERT",
+      "shares": 5000,
+      "value": 997400.0,
+      "avg_price": 199.48
+     },
+     {
+      "name": "DIGIROLOMO ENRICO",
+      "shares": 1000,
+      "value": 222885.0,
+      "avg_price": 222.88
+     }
+    ],
     "total_value": 53293152.4844,
     "total_shares": 269160,
     "first_buy": "2026-11-09",
@@ -307,7 +327,7 @@
     "completion_date": "2026-11-20",
     "window_days": 30
    },
-   "cluster_tip": "Cluster buying: 3 insiders bought $53.3M (269,160 sh), Nov 09–25 — Anderson James Robert, Digirolomo Enrico, Pagliuca Stephen G"
+   "cluster_tip": "Cluster buying: 3 insiders bought $53.3M (269,160 sh), Nov 09–25\n· Pagliuca Stephen G — avg $197.88 · 263,160 sh\n· Anderson James Robert — avg $199.48 · 5,000 sh\n· Digirolomo Enrico — avg $222.88 · 1,000 sh"
   },
   {
    "ticker": "ETN",
@@ -628,6 +648,32 @@
      "RUIZ STERNADT PAULO",
      "TRABACCHIN ANDREA"
     ],
+    "buyers_detail": [
+     {
+      "name": "TRABACCHIN ANDREA",
+      "shares": 1650,
+      "value": 504256.5,
+      "avg_price": 305.61
+     },
+     {
+      "name": "FOSTER DAVID B",
+      "shares": 350,
+      "value": 117788.0,
+      "avg_price": 336.54
+     },
+     {
+      "name": "JOHNSON GERALD",
+      "shares": 300,
+      "value": 101645.7,
+      "avg_price": 338.82
+     },
+     {
+      "name": "RUIZ STERNADT PAULO",
+      "shares": 300,
+      "value": 96789.0,
+      "avg_price": 322.63
+     }
+    ],
     "total_value": 820479.2,
     "total_shares": 2600,
     "first_buy": "2026-11-16",
@@ -635,7 +681,7 @@
     "completion_date": "2026-11-20",
     "window_days": 30
    },
-   "cluster_tip": "Cluster buying: 4 insiders bought $820K (2,600 sh), Nov 16–25 — Foster David B, Johnson Gerald, Ruiz Sternadt Paulo, Trabacchin Andrea"
+   "cluster_tip": "Cluster buying: 4 insiders bought $820K (2,600 sh), Nov 16–25\n· Trabacchin Andrea — avg $305.61 · 1,650 sh\n· Foster David B — avg $336.54 · 350 sh\n· Johnson Gerald — avg $338.82 · 300 sh\n· Ruiz Sternadt Paulo — avg $322.63 · 300 sh"
   }
  ]
 }
