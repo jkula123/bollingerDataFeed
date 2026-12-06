@@ -300,7 +300,7 @@ window.__BOLLINGER_CLUSTER__ = {
      "DIGIROLOMO ENRICO",
      "PAGLIUCA STEPHEN G"
     ],
-    "total_value": 53293153.0,
+    "total_value": 53293152.4844,
     "total_shares": 269160,
     "first_buy": "2026-11-09",
     "last_buy": "2026-11-25",
@@ -621,20 +621,21 @@ window.__BOLLINGER_CLUSTER__ = {
     }
    ],
    "cluster_event": {
-    "buyers": 3,
+    "buyers": 4,
     "names": [
      "FOSTER DAVID B",
      "JOHNSON GERALD",
-     "RUIZ STERNADT PAULO"
+     "RUIZ STERNADT PAULO",
+     "TRABACCHIN ANDREA"
     ],
-    "total_value": 820479.0,
+    "total_value": 820479.2,
     "total_shares": 2600,
     "first_buy": "2026-11-16",
     "last_buy": "2026-11-25",
     "completion_date": "2026-11-20",
     "window_days": 30
    },
-   "cluster_tip": "Cluster buying: 3 insiders bought $820K (2,600 sh), Nov 16–25 — Foster David B, Johnson Gerald, Ruiz Sternadt Paulo"
+   "cluster_tip": "Cluster buying: 4 insiders bought $820K (2,600 sh), Nov 16–25 — Foster David B, Johnson Gerald, Ruiz Sternadt Paulo, Trabacchin Andrea"
   }
  ]
 };
