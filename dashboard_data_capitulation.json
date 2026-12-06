@@ -276,6 +276,8 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
+   "capitulation": true,
+   "capitulation_tip": "Capitulation: washout selling — volume 2.7x average with RSI 25 at the lower band (week of 2026-11-16) Fundamentals still growing — the event-washout pattern whose prints have held best.",
    "pe_vs_own_pct": -65.7,
    "pe_vs_sector_pct": -48.3,
    "pe_highlight": "green",
@@ -296,6 +298,13 @@
      "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
     },
     {
+     "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+     "summary": "Jensen Huang told senators that an heir apparent named ten years ago would be \"precisely the wrong person today.\" Nvidia lost more than $1…",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-12-06T03:13:00+00:00",
+     "url": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/"
+    },
+    {
      "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
      "summary": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet.",
      "provider": "Yahoo Finance",
@@ -310,15 +319,16 @@
      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html"
     }
    ],
-   "capitulation": true,
-   "capitulation_tip": "Capitulation: washout selling — volume 2.7x average with RSI 25 at the lower band (week of 2026-11-16) Fundamentals still growing — the event-washout pattern whose prints have held best.",
    "capitulation_event": {
     "print_week": "2026-11-16",
     "print_close": 125.53,
     "print_low": 124.5,
+    "print_high": 163.2,
     "vol_ratio": 2.71,
     "rsi": 25.0,
-    "weeks_ago": 2
+    "weeks_ago": 2,
+    "confirmation": "pending",
+    "confirmation_week": null
    }
   }
  ]
