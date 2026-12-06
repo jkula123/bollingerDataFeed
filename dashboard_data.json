@@ -131,56 +131,56 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 80.269,
       "yoy": -6.2
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 75.236,
       "yoy": -5.7
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 5.033,
       "yoy": -12.9
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 3.609,
       "yoy": -2.6
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 1.424,
       "yoy": -31.3
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 1.424,
       "yoy": -36.9
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.182,
       "yoy": -61.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 1.073,
       "yoy": -39.7
      }
@@ -227,7 +227,7 @@
    "runway_years": null,
    "diluting": false,
    "buyback": true,
-   "share_flag_tip": "Buying back shares — shares outstanding down 14.0% over 3 years, so each share owns a bigger slice of the company.",
+   "share_flag_tip": "Buying back shares \u2014 shares outstanding down 14.0% over 3 years, so each share owns a bigger slice of the company.",
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": -10.4,
@@ -240,7 +240,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "ADM scores 1/10 — Weak.\nValue (1/2): P/E 12.9 is below its usual 14.4 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 8; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); big funds roughly balanced ($2.9M net).\nSentiment (0/1): no analyst rating available.\n✂️ Buying back shares — shares outstanding down 14.0% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "ADM scores 1/10 \u2014 Weak.\nValue (1/2): P/E 12.9 is below its usual 14.4 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 8; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.1M net); big funds roughly balanced ($2.9M net).\nSentiment (0/1): no analyst rating available.\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 14.0% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": []
   },
   {
@@ -373,35 +373,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 53.434,
       "yoy": 36.6
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "运营支出",
+      "label_zh": "\u8fd0\u8425\u652f\u51fa",
       "value": 51.153,
       "yoy": 54.1
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 2.281,
       "yoy": -61.4
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.193,
       "yoy": -83.4
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 2.088,
       "yoy": -56.0
      }
@@ -459,7 +459,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "COF scores 4/10 — Mixed.\nValue (1/2): P/E 11.1 is above its usual 10.9 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): generates cash, and its net debt is small next to its size (2.7% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($22.0M net); big funds sold $336.0M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 22 analysts); their average target is $251.93, 42% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "COF scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 11.1 is above its usual 10.9 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): generates cash, and its net debt is small next to its size (2.7% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($22.0M net); big funds sold $336.0M last quarter.\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 22 analysts); their average target is $251.93, 42% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": []
   },
   {
@@ -585,76 +585,76 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 7.181,
       "yoy": 9.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 1.821,
       "yoy": 10.0
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 5.36,
       "yoy": 9.2
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "研发",
+      "label_zh": "\u7814\u53d1",
       "value": 1.671,
       "yoy": 13.8
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 1.877,
       "yoy": 56.8
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "其他运营成本",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
       "value": 0.356
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 1.456,
       "yoy": -35.1
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "利息及其他收入",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
       "value": 0.066,
       "yoy": -90.6
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 1.522,
       "yoy": -48.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.262,
       "yoy": -28.0
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 1.26,
       "yoy": -51.1
      }
@@ -700,7 +700,7 @@
    "runway_years": null,
    "diluting": true,
    "buyback": false,
-   "share_flag_tip": "Diluting shareholders — shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.",
+   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.",
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": null,
@@ -713,11 +713,11 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "COIN scores 3/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (1/2): growth and cash margins are weak (score 34; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($16.0M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.87 from 36 analysts); their average target is $185.55, 103% above the price.\n💧 Diluting shareholders — shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "COIN scores 3/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (1/2): growth and cash margins are weak (score 34; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($16.0M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.87 from 36 analysts); their average target is $185.55, 103% above the price.\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 29.2% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
-     "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-     "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as…",
+     "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
+     "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as\u2026",
      "provider": "decrypt",
      "pubDate": "2026-11-26T14:01:02+00:00",
      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base"
@@ -861,70 +861,70 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 4.662,
       "yoy": 15.6
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 1.86,
       "yoy": 16.6
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 2.802,
       "yoy": 14.9
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "研发",
+      "label_zh": "\u7814\u53d1",
       "value": 0.599,
       "yoy": 8.5
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 1.291,
       "yoy": 0.4
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 0.912,
       "yoy": 52.0
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "利息及其他收入",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
       "value": 0.176,
       "yoy": 61.5
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 1.088,
       "yoy": 53.5
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.252,
       "yoy": 89.5
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 0.836,
       "yoy": 45.1
      }
@@ -983,7 +983,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "DXCM scores 4/10 — Mixed.\nValue (1/2): P/E 28.6 is below its usual 95.5 over the last 7 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($2.1M net); big funds roughly balanced ($24.1M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 26 analysts); their average target is $97.15, 34% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
+   "score_tip": "DXCM scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 28.6 is below its usual 95.5 over the last 7 years.\nHealth (1/2): growth and cash margins are weak (score 27; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insider buying and selling roughly balanced ($2.1M net); big funds roughly balanced ($24.1M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 26 analysts); their average target is $97.15, 34% above the price.\nScore scaled to /10 from the 7 quality points (raw 3/7).",
    "news": []
   },
   {
@@ -1100,35 +1100,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 181.847,
       "yoy": 7.3
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "运营支出",
+      "label_zh": "\u8fd0\u8425\u652f\u51fa",
       "value": 109.252,
       "yoy": 15.8
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 72.595,
       "yoy": -3.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 15.547,
       "yoy": -6.4
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 57.048,
       "yoy": -2.4
      }
@@ -1181,7 +1181,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "JPM scores 1/10 — Weak.\nValue (0/2): P/E 13.3 is above its usual 11.8 over the last 15 years.\nHealth (0/2): not generating free cash right now.\nBacking (0/2): insider buying and selling roughly balanced ($0.9M net); big funds roughly balanced ($98.1M net).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 24 analysts); their average target is $373.12, 17% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "JPM scores 1/10 \u2014 Weak.\nValue (0/2): P/E 13.3 is above its usual 11.8 over the last 15 years.\nHealth (0/2): not generating free cash right now.\nBacking (0/2): insider buying and selling roughly balanced ($0.9M net); big funds roughly balanced ($98.1M net).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 24 analysts); their average target is $373.12, 17% above the price.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": []
   },
   {
@@ -1281,31 +1281,31 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 7.285
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "运营支出",
+      "label_zh": "\u8fd0\u8425\u652f\u51fa",
       "value": 4.981
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 2.304
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.476
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 1.828
      }
     ]
@@ -1362,7 +1362,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "KEY scores 3/10 — Weak.\nValue (1/2): P/E 10.6 is below its usual 12.8 over the last 14 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.95 from 20 analysts); their average target is $25.09, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "KEY scores 3/10 \u2014 Weak.\nValue (1/2): P/E 10.6 is below its usual 12.8 over the last 14 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($0.8M net); no big-fund moves last quarter.\nSentiment (1/1): analysts rate it a Buy on average (1.95 from 20 analysts); their average target is $25.09, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": []
   },
   {
@@ -1493,70 +1493,70 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 33.394,
       "yoy": 0.2
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 28.75,
       "yoy": 1.1
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 4.644,
       "yoy": -5.2
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "研发",
+      "label_zh": "\u7814\u53d1",
       "value": 0.135,
       "yoy": 3.8
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 1.642,
       "yoy": 6.7
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 2.867,
       "yoy": -11.3
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "利息及其他支出",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
       "value": 1.166,
       "yoy": 25.0
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 1.701,
       "yoy": -26.0
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.259,
       "yoy": -40.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 1.442,
       "yoy": -22.7
      }
@@ -1615,7 +1615,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "LYB scores 0/10 — Weak.\nValue (0/2): P/E 13.3 is above its usual 9.7 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.85 from 18 analysts); their average target is $71.61, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
+   "score_tip": "LYB scores 0/10 \u2014 Weak.\nValue (0/2): P/E 13.3 is above its usual 9.7 over the last 14 years.\nHealth (0/2): growth and cash margins are weak (score 16; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (2.85 from 18 analysts); their average target is $71.61, 29% above the price.\nScore scaled to /10 from the 7 quality points (raw 0/7).",
    "news": []
   },
   {
@@ -1779,70 +1779,70 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 215.938,
       "yoy": 65.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 62.475,
       "yoy": 91.4
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 153.463,
       "yoy": 56.8
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "研发",
+      "label_zh": "\u7814\u53d1",
       "value": 18.497,
       "yoy": 43.2
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 4.579,
       "yoy": 31.2
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 130.387,
       "yoy": 60.1
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "利息及其他收入",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
       "value": 11.063,
       "yoy": 330.0
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 141.45,
       "yoy": 68.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 21.383,
       "yoy": 91.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 120.067,
       "yoy": 64.7
      }
@@ -1883,7 +1883,7 @@
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.",
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -1902,7 +1902,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "NVDA scores 6/10 — Mixed.\nValue (1/2): P/E 14.9 is below its usual 43.5 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 131; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $311.5M of shares in the last 3 months; big funds roughly balanced ($957.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 58 analysts); their average target is $239.11, 72% above the price.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
+   "score_tip": "NVDA scores 6/10 \u2014 Mixed.\nValue (1/2): P/E 14.9 is below its usual 43.5 over the last 15 years.\nHealth (2/2): growing fast with strong cash margins (score 131; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): insiders sold $311.5M of shares in the last 3 months; big funds roughly balanced ($957.8M net).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 58 analysts); their average target is $239.11, 72% above the price.\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 14.9 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.\nScore scaled to /10 from the 7 quality points (raw 4/7).",
    "news": [
     {
      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
@@ -2043,63 +2043,63 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 10.342,
       "yoy": -1.9
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 7.954,
       "yoy": 1.3
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 2.388,
       "yoy": -11.3
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 0.699,
       "yoy": 0.0
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 1.689,
       "yoy": -15.3
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "利息及其他收入",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
       "value": 0.073,
       "yoy": -40.2
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 1.762,
       "yoy": -16.7
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.422,
       "yoy": -2.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 1.34,
       "yoy": -20.3
      }
@@ -2156,7 +2156,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "NVR scores 3/10 — Weak.\nValue (1/2): P/E 15.7 is below its usual 17.7 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -1; strong is over 40); generates cash, and its net debt is small next to its size (0.1% of market cap).\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (3.43 from 6 analysts); their average target is $6,229.67, 10% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "NVR scores 3/10 \u2014 Weak.\nValue (1/2): P/E 15.7 is below its usual 17.7 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -1; strong is over 40); generates cash, and its net debt is small next to its size (0.1% of market cap).\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Hold on average (3.43 from 6 analysts); their average target is $6,229.67, 10% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": []
   },
   {
@@ -2309,77 +2309,77 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 67.357,
       "yoy": 17.3
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 23.021,
       "yoy": 36.0
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 44.336,
       "yoy": 9.5
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "研发",
+      "label_zh": "\u7814\u53d1",
       "value": 10.272,
       "yoy": 4.2
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 9.949,
       "yoy": -3.0
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "其他运营成本",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
       "value": 1.671,
       "yoy": -27.6
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 22.444,
       "yoy": 24.3
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "利息及其他支出",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
       "value": 2.89,
       "yoy": -25.7
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 19.554,
       "yoy": 38.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 2.467,
       "yoy": 43.7
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 17.087,
       "yoy": 37.3
      }
@@ -2439,7 +2439,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Weak",
-   "score_tip": "ORCL scores 3/10 — Weak.\nValue (1/2): P/E 15.3 is below its usual 19.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -34; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($1.9M net); big funds roughly balanced ($270.8M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 40 analysts); their average target is $236.18, 142% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "ORCL scores 3/10 \u2014 Weak.\nValue (1/2): P/E 15.3 is below its usual 19.7 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -34; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): insider buying and selling roughly balanced ($1.9M net); big funds roughly balanced ($270.8M net).\nSentiment (1/1): analysts rate it a Strong Buy on average (1.50 from 40 analysts); their average target is $236.18, 142% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": [
     {
      "title": "Michael Burry sends a strong signal to Oracle stock investors",
@@ -2449,8 +2449,8 @@
      "url": "https://www.thestreet.com/investing/stocks/michael-burry-sends-a-strong-signal-to-oracle-stock-investors"
     },
     {
-     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI’s revenue fell…",
+     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?",
+     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI\u2019s revenue fell\u2026",
      "provider": "TIKR",
      "pubDate": "2026-12-05T19:35:26+00:00",
      "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
@@ -2588,63 +2588,63 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 22.751,
       "yoy": 7.7
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 16.448,
       "yoy": 7.8
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 6.303,
       "yoy": 7.4
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 3.596,
       "yoy": 9.5
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 2.707,
       "yoy": 4.7
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "利息及其他收入",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
       "value": 0.135,
       "yoy": -21.1
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 2.842,
       "yoy": 3.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.697,
       "yoy": 4.7
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 2.145,
       "yoy": 2.6
      }
@@ -2703,7 +2703,7 @@
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "ROST scores 3/10 — Weak.\nValue (0/2): P/E 23.9 is above its usual 22.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 19; strong is over 40); generates cash, and its net debt is small next to its size (1.1% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($13.5M net); big funds added $105.4M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "ROST scores 3/10 \u2014 Weak.\nValue (0/2): P/E 23.9 is above its usual 22.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 19; strong is over 40); generates cash, and its net debt is small next to its size (1.1% of market cap).\nBacking (1/2): insider buying and selling roughly balanced ($13.5M net); big funds added $105.4M last quarter.\nSentiment (0/1): no analyst rating available.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": []
   },
   {
@@ -2803,35 +2803,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 14.981,
       "yoy": -0.5
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "运营支出",
+      "label_zh": "\u8fd0\u8425\u652f\u51fa",
       "value": 10.36,
       "yoy": -1.4
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 4.621,
       "yoy": 1.5
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 1.069,
       "yoy": 1.4
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 3.552,
       "yoy": 1.5
      }
@@ -2889,7 +2889,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "SYF scores 3/10 — Weak.\nValue (2/2): P/E 6.9 is below its usual 8.3 over the last 12 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.04 from 23 analysts); their average target is $86.26, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
+   "score_tip": "SYF scores 3/10 \u2014 Weak.\nValue (2/2): P/E 6.9 is below its usual 8.3 over the last 12 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (0/2): no insider trades in the last 3 months; no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.04 from 23 analysts); their average target is $86.26, 31% above the price.\nScore scaled to /10 from the 7 quality points (raw 2/7).",
    "news": []
   },
   {
@@ -3010,56 +3010,56 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "营业收入",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
       "value": 7.807,
       "yoy": 1.2
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "营业成本",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
       "value": 4.204,
       "yoy": 1.8
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "毛利润",
+      "label_zh": "\u6bdb\u5229\u6da6",
       "value": 3.603,
       "yoy": 0.6
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "销售及管理",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
       "value": 2.187,
       "yoy": 1.6
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "营业利润",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
       "value": 1.416,
       "yoy": -1.0
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "税前利润",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
       "value": 1.453,
       "yoy": -2.2
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "所得税",
+      "label_zh": "\u6240\u5f97\u7a0e",
       "value": 0.364,
       "yoy": 1.1
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "净利润",
+      "label_zh": "\u51c0\u5229\u6da6",
       "value": 1.089,
       "yoy": -3.3
      }
@@ -3105,7 +3105,7 @@
    "runway_years": null,
    "diluting": false,
    "buyback": true,
-   "share_flag_tip": "Buying back shares — shares outstanding down 10.9% over 3 years, so each share owns a bigger slice of the company.",
+   "share_flag_tip": "Buying back shares \u2014 shares outstanding down 10.9% over 3 years, so each share owns a bigger slice of the company.",
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": 21.8,
@@ -3118,11 +3118,11 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "WSM scores 1/10 — Weak.\nValue (0/2): P/E 19.0 is above its usual 15.6 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 18; strong is over 40); generates cash, and its net debt is small next to its size (2.4% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($9.0M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.12 from 21 analysts); their average target is $247.95, 28% above the price.\n✂️ Buying back shares — shares outstanding down 10.9% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
+   "score_tip": "WSM scores 1/10 \u2014 Weak.\nValue (0/2): P/E 19.0 is above its usual 15.6 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score 18; strong is over 40); generates cash, and its net debt is small next to its size (2.4% of market cap).\nBacking (0/2): insider buying and selling roughly balanced ($9.0M net); no big-fund moves last quarter.\nSentiment (0/1): analysts rate it a Buy on average (2.12 from 21 analysts); their average target is $247.95, 28% above the price.\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 10.9% over 3 years, so each share owns a bigger slice of the company.\nScore scaled to /10 from the 7 quality points (raw 1/7).",
    "news": [
     {
      "title": "Why Williams-Sonoma (WSM) Is Getting Attention After Its Latest Update",
-     "summary": "Williams-Sonoma (WSM) landed back on investor watchlists after reporting third quarter results and reaffirming its 2026 revenue outlook…",
+     "summary": "Williams-Sonoma (WSM) landed back on investor watchlists after reporting third quarter results and reaffirming its 2026 revenue outlook\u2026",
      "provider": "Simply Wall St.",
      "pubDate": "2026-11-26T07:12:33+00:00",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-williams-sonoma-wsm-getting-071233210.html"
@@ -3162,5 +3162,13 @@
    "COIN",
    28.4
   ]
- ]
+ ],
+ "regime": {
+  "state": "down",
+  "label": "Downtrend",
+  "basis": "S&P 500 vs 20-week middle band",
+  "price_vs_mid_pct": -3.6,
+  "mid_slope_pct": -0.66,
+  "as_of": "2026-11-30"
+ }
 }
