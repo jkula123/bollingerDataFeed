@@ -353,6 +353,26 @@
      "王志刚",
      "邱文生"
     ],
+    "buyers_detail": [
+     {
+      "name": "邱文生",
+      "shares": 177220,
+      "value": 11273850.3,
+      "avg_price": 63.62
+     },
+     {
+      "name": "张海兵",
+      "shares": 2000,
+      "value": 115960.0,
+      "avg_price": 57.98
+     },
+     {
+      "name": "王志刚",
+      "shares": 1000,
+      "value": 64130.0,
+      "avg_price": 64.13
+     }
+    ],
     "total_value": 11453940.3,
     "total_shares": 180220,
     "first_buy": "2026-10-29",
@@ -360,7 +380,7 @@
     "completion_date": "2026-11-20",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥11.5M (180,220 sh), Oct 29 – Nov 20\n集中增持：3位高管增持 ¥11.5M（180,220股），Oct 29 – Nov 20 — 张海兵、王志刚、邱文生"
+   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥11.5M (180,220 sh), Oct 29 – Nov 20\n· 邱文生 — avg ¥63.62 · 177,220 sh\n· 张海兵 — avg ¥57.98 · 2,000 sh\n· 王志刚 — avg ¥64.13 · 1,000 sh\n集中增持：3位高管增持 ¥11.5M（180,220股），Oct 29 – Nov 20\n· 邱文生 — 均价 ¥63.62 · 177,220股\n· 张海兵 — 均价 ¥57.98 · 2,000股\n· 王志刚 — 均价 ¥64.13 · 1,000股"
   },
   {
    "ticker": "000651.SZ",
@@ -772,6 +792,44 @@
      "董明珠",
      "邵丽国"
     ],
+    "buyers_detail": [
+     {
+      "name": "董明珠",
+      "shares": 115000,
+      "value": 4245350.0,
+      "avg_price": 36.92
+     },
+     {
+      "name": "方祥建",
+      "shares": 20000,
+      "value": 754900.0,
+      "avg_price": 37.74
+     },
+     {
+      "name": "刘华",
+      "shares": 20000,
+      "value": 740700.0,
+      "avg_price": 37.03
+     },
+     {
+      "name": "李绍斌",
+      "shares": 20000,
+      "value": 739400.0,
+      "avg_price": 36.97
+     },
+     {
+      "name": "舒立志",
+      "shares": 2000,
+      "value": 77240.0,
+      "avg_price": 38.62
+     },
+     {
+      "name": "邵丽国",
+      "shares": 1000,
+      "value": 36990.0,
+      "avg_price": 36.99
+     }
+    ],
     "total_value": 6594580.0,
     "total_shares": 178000,
     "first_buy": "2026-09-16",
@@ -779,7 +837,7 @@
     "completion_date": "2026-10-27",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 6 executives increased holdings by ¥6.6M (178,000 sh), Sep 16 – Nov 05\n集中增持：6位高管增持 ¥6.6M（178,000股），Sep 16 – Nov 05 — 刘华、方祥建、李绍斌、舒立志、董明珠、邵丽国"
+   "cluster_tip": "Cluster buying: 6 executives increased holdings by ¥6.6M (178,000 sh), Sep 16 – Nov 05\n· 董明珠 — avg ¥36.92 · 115,000 sh\n· 方祥建 — avg ¥37.74 · 20,000 sh\n· 刘华 — avg ¥37.03 · 20,000 sh\n· 李绍斌 — avg ¥36.97 · 20,000 sh\n· 舒立志 — avg ¥38.62 · 2,000 sh\n· 邵丽国 — avg ¥36.99 · 1,000 sh\n集中增持：6位高管增持 ¥6.6M（178,000股），Sep 16 – Nov 05\n· 董明珠 — 均价 ¥36.92 · 115,000股\n· 方祥建 — 均价 ¥37.74 · 20,000股\n· 刘华 — 均价 ¥37.03 · 20,000股\n· 李绍斌 — 均价 ¥36.97 · 20,000股\n· 舒立志 — 均价 ¥38.62 · 2,000股\n· 邵丽国 — 均价 ¥36.99 · 1,000股"
   },
   {
    "ticker": "601229.SS",
@@ -1126,6 +1184,68 @@
      "陈雷",
      "顾建忠"
     ],
+    "buyers_detail": [
+     {
+      "name": "顾建忠",
+      "shares": 100000,
+      "value": 862000.0,
+      "avg_price": 8.62
+     },
+     {
+      "name": "施红敏",
+      "shares": 66000,
+      "value": 572880.0,
+      "avg_price": 8.68
+     },
+     {
+      "name": "胡德斌",
+      "shares": 60000,
+      "value": 517800.0,
+      "avg_price": 8.63
+     },
+     {
+      "name": "李晓红",
+      "shares": 60000,
+      "value": 516000.0,
+      "avg_price": 8.6
+     },
+     {
+      "name": "俞敏华",
+      "shares": 60000,
+      "value": 501300.0,
+      "avg_price": 8.36
+     },
+     {
+      "name": "朱守元",
+      "shares": 30000,
+      "value": 257010.0,
+      "avg_price": 8.57
+     },
+     {
+      "name": "陈雷",
+      "shares": 30000,
+      "value": 246900.0,
+      "avg_price": 8.23
+     },
+     {
+      "name": "武俊",
+      "shares": 20000,
+      "value": 172000.0,
+      "avg_price": 8.6
+     },
+     {
+      "name": "刘方",
+      "shares": 10000,
+      "value": 96500.0,
+      "avg_price": 9.65
+     },
+     {
+      "name": "牛韧",
+      "shares": 10000,
+      "value": 82400.0,
+      "avg_price": 8.24
+     }
+    ],
     "total_value": 3824790.0,
     "total_shares": 446000,
     "first_buy": "2026-10-19",
@@ -1133,7 +1253,7 @@
     "completion_date": "2026-11-02",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 10 executives increased holdings by ¥3.8M (446,000 sh), Oct 19 – Nov 04\n集中增持：10位高管增持 ¥3.8M（446,000股），Oct 19 – Nov 04 — 俞敏华、刘方、施红敏、朱守元、李晓红、武俊、牛韧、胡德斌、陈雷、顾建忠"
+   "cluster_tip": "Cluster buying: 10 executives increased holdings by ¥3.8M (446,000 sh), Oct 19 – Nov 04\n· 顾建忠 — avg ¥8.62 · 100,000 sh\n· 施红敏 — avg ¥8.68 · 66,000 sh\n· 胡德斌 — avg ¥8.63 · 60,000 sh\n· 李晓红 — avg ¥8.60 · 60,000 sh\n· 俞敏华 — avg ¥8.36 · 60,000 sh\n· 朱守元 — avg ¥8.57 · 30,000 sh\n· 陈雷 — avg ¥8.23 · 30,000 sh\n· 武俊 — avg ¥8.60 · 20,000 sh\n· 刘方 — avg ¥9.65 · 10,000 sh\n· 牛韧 — avg ¥8.24 · 10,000 sh\n集中增持：10位高管增持 ¥3.8M（446,000股），Oct 19 – Nov 04\n· 顾建忠 — 均价 ¥8.62 · 100,000股\n· 施红敏 — 均价 ¥8.68 · 66,000股\n· 胡德斌 — 均价 ¥8.63 · 60,000股\n· 李晓红 — 均价 ¥8.60 · 60,000股\n· 俞敏华 — 均价 ¥8.36 · 60,000股\n· 朱守元 — 均价 ¥8.57 · 30,000股\n· 陈雷 — 均价 ¥8.23 · 30,000股\n· 武俊 — 均价 ¥8.60 · 20,000股\n· 刘方 — 均价 ¥9.65 · 10,000股\n· 牛韧 — 均价 ¥8.24 · 10,000股"
   },
   {
    "ticker": "600000.SS",
@@ -1439,6 +1559,38 @@
      "张健",
      "谢伟"
     ],
+    "buyers_detail": [
+     {
+      "name": "谢伟",
+      "shares": 83000,
+      "value": 825850.0,
+      "avg_price": 9.95
+     },
+     {
+      "name": "康杰",
+      "shares": 74500,
+      "value": 751000.0,
+      "avg_price": 10.08
+     },
+     {
+      "name": "崔炳文",
+      "shares": 72900,
+      "value": 729729.0,
+      "avg_price": 10.01
+     },
+     {
+      "name": "张健",
+      "shares": 68200,
+      "value": 687456.0,
+      "avg_price": 10.08
+     },
+     {
+      "name": "丁蔚",
+      "shares": 68000,
+      "value": 686800.0,
+      "avg_price": 10.1
+     }
+    ],
     "total_value": 3680835.0,
     "total_shares": 366600,
     "first_buy": "2026-11-02",
@@ -1446,7 +1598,7 @@
     "completion_date": "2026-11-02",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 5 executives increased holdings by ¥3.7M (366,600 sh), Nov 02–3\n集中增持：5位高管增持 ¥3.7M（366,600股），Nov 02–3 — 丁蔚、崔炳文、康杰、张健、谢伟"
+   "cluster_tip": "Cluster buying: 5 executives increased holdings by ¥3.7M (366,600 sh), Nov 02–3\n· 谢伟 — avg ¥9.95 · 83,000 sh\n· 康杰 — avg ¥10.08 · 74,500 sh\n· 崔炳文 — avg ¥10.01 · 72,900 sh\n· 张健 — avg ¥10.08 · 68,200 sh\n· 丁蔚 — avg ¥10.10 · 68,000 sh\n集中增持：5位高管增持 ¥3.7M（366,600股），Nov 02–3\n· 谢伟 — 均价 ¥9.95 · 83,000股\n· 康杰 — 均价 ¥10.08 · 74,500股\n· 崔炳文 — 均价 ¥10.01 · 72,900股\n· 张健 — 均价 ¥10.08 · 68,200股\n· 丁蔚 — 均价 ¥10.10 · 68,000股"
   },
   {
    "ticker": "002353.SZ",
@@ -1798,6 +1950,26 @@
      "李慧涛",
      "路伟"
     ],
+    "buyers_detail": [
+     {
+      "name": "路伟",
+      "shares": 13200,
+      "value": 997656.0,
+      "avg_price": 75.58
+     },
+     {
+      "name": "李慧涛",
+      "shares": 13200,
+      "value": 997260.0,
+      "avg_price": 75.55
+     },
+     {
+      "name": "李志勇",
+      "shares": 13200,
+      "value": 997128.0,
+      "avg_price": 75.54
+     }
+    ],
     "total_value": 2992044.0,
     "total_shares": 39600,
     "first_buy": "2026-12-01",
@@ -1805,7 +1977,7 @@
     "completion_date": "2026-12-01",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥3.0M (39,600 sh), Dec 01\n集中增持：3位高管增持 ¥3.0M（39,600股），Dec 01 — 李志勇、李慧涛、路伟"
+   "cluster_tip": "Cluster buying: 3 executives increased holdings by ¥3.0M (39,600 sh), Dec 01\n· 路伟 — avg ¥75.58 · 13,200 sh\n· 李慧涛 — avg ¥75.55 · 13,200 sh\n· 李志勇 — avg ¥75.54 · 13,200 sh\n集中增持：3位高管增持 ¥3.0M（39,600股），Dec 01\n· 路伟 — 均价 ¥75.58 · 13,200股\n· 李慧涛 — 均价 ¥75.55 · 13,200股\n· 李志勇 — 均价 ¥75.54 · 13,200股"
   },
   {
    "ticker": "601825.SS",
@@ -2139,6 +2311,44 @@
      "沈栋",
      "顾贤斌"
     ],
+    "buyers_detail": [
+     {
+      "name": "顾贤斌",
+      "shares": 70100,
+      "value": 620068.5,
+      "avg_price": 8.85
+     },
+     {
+      "name": "沈栋",
+      "shares": 42000,
+      "value": 381900.0,
+      "avg_price": 9.09
+     },
+     {
+      "name": "张宏彪",
+      "shares": 35000,
+      "value": 317200.0,
+      "avg_price": 9.06
+     },
+     {
+      "name": "汪明",
+      "shares": 30000,
+      "value": 260190.0,
+      "avg_price": 8.67
+     },
+     {
+      "name": "张跃红",
+      "shares": 20000,
+      "value": 173200.0,
+      "avg_price": 8.66
+     },
+     {
+      "name": "占玲灵",
+      "shares": 17000,
+      "value": 152740.0,
+      "avg_price": 8.98
+     }
+    ],
     "total_value": 1905298.5,
     "total_shares": 214100,
     "first_buy": "2026-11-03",
@@ -2146,7 +2356,7 @@
     "completion_date": "2026-11-05",
     "window_days": 90
    },
-   "cluster_tip": "Cluster buying: 6 executives increased holdings by ¥1.9M (214,100 sh), Nov 03–26\n集中增持：6位高管增持 ¥1.9M（214,100股），Nov 03–26 — 占玲灵、张宏彪、张跃红、汪明、沈栋、顾贤斌"
+   "cluster_tip": "Cluster buying: 6 executives increased holdings by ¥1.9M (214,100 sh), Nov 03–26\n· 顾贤斌 — avg ¥8.85 · 70,100 sh\n· 沈栋 — avg ¥9.09 · 42,000 sh\n· 张宏彪 — avg ¥9.06 · 35,000 sh\n· 汪明 — avg ¥8.67 · 30,000 sh\n· 张跃红 — avg ¥8.66 · 20,000 sh\n· 占玲灵 — avg ¥8.98 · 17,000 sh\n集中增持：6位高管增持 ¥1.9M（214,100股），Nov 03–26\n· 顾贤斌 — 均价 ¥8.85 · 70,100股\n· 沈栋 — 均价 ¥9.09 · 42,000股\n· 张宏彪 — 均价 ¥9.06 · 35,000股\n· 汪明 — 均价 ¥8.67 · 30,000股\n· 张跃红 — 均价 ¥8.66 · 20,000股\n· 占玲灵 — 均价 ¥8.98 · 17,000股"
   }
  ]
 }
