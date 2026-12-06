@@ -52,7 +52,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/000425.SZ",
    "high_debt": false,
    "undervalued": true,
-   "name_cn": "\u5f90\u5de5\u673a\u68b0",
+   "name_cn": "徐工机械",
    "ccy": "CNY",
    "pe15y": 12.7,
    "pe15y_years": 15,
@@ -90,84 +90,84 @@
    "month_change_pct": -0.3,
    "cn_holders": [
     {
-     "name": "\u5929\u6d25\u8302\u4fe1\u4f01\u4e1a\u7ba1\u7406\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u5176\u5b83",
+     "name": "天津茂信企业管理合伙企业(有限合伙)",
+     "type": "其它",
      "pct_float": 8.1,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 8.0,
      "change_shares": -110310567,
      "change_pct": -13.3,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u6c5f\u82cf\u7701\u56fd\u4fe1\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "江苏省国信集团有限公司",
+     "type": "其它",
      "pct_float": 6.47,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e0a\u6d77\u96a7\u9053\u5de5\u7a0b\u80a1\u4efd\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "上海隧道工程股份有限公司",
+     "type": "其它",
      "pct_float": 5.67,
      "change_shares": 128030614,
      "change_pct": 33.5,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u6e56\u5dde\u76c8\u707f\u6295\u8d44\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "湖州盈灿投资合伙企业(有限合伙)",
+     "type": "投资公司",
      "pct_float": 4.09,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5efa\u4fe1\u91d1\u878d\u8d44\u4ea7\u6295\u8d44\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "建信金融资产投资有限公司",
+     "type": "其它",
      "pct_float": 2.68,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u592a\u5e73\u4eba\u5bff\u4fdd\u9669\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-022L-CT001\u6df1",
-     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "name": "太平人寿保险有限公司-传统-普通保险产品-022L-CT001深",
+     "type": "保险产品",
      "pct_float": 1.37,
      "change_shares": 9520000,
      "change_pct": 8.4,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-005L-CT001\u6caa",
-     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+     "type": "保险产品",
      "pct_float": 1.14,
      "change_shares": -10230939,
      "change_pct": -9.1,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u5f90\u5dde\u5de5\u7a0b\u673a\u68b0\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "徐州工程机械集团有限公司",
+     "type": "其它",
      "pct_float": 1.08,
      "change_shares": 3940500,
      "change_pct": 4.2,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u745e\u4f17\u4eba\u5bff\u4fdd\u9669\u6709\u9650\u8d23\u4efb\u516c\u53f8-\u81ea\u6709\u8d44\u91d1",
-     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "name": "瑞众人寿保险有限责任公司-自有资金",
+     "type": "保险产品",
      "pct_float": 0.89,
      "change_shares": 79976841,
      "change_pct": null,
-     "status": "\u65b0\u8fdb"
+     "status": "新进"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -201,77 +201,77 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 100.823,
       "yoy": 8.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 78.029,
       "yoy": 8.3
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 22.794,
       "yoy": 8.6
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 4.242,
       "yoy": 10.9
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 4.568,
       "yoy": 5.3
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 4.237,
       "yoy": 27.3
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 9.747,
       "yoy": 2.5
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 2.489,
       "yoy": -12.0
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 7.258,
       "yoy": 8.7
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.572,
       "yoy": -4.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 6.686,
       "yoy": 9.9
      }
@@ -336,7 +336,7 @@
    "score_b": 0,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "000425.SZ scores 4/10 \u2014 Mixed.\nValue (2/2): P/E 11.2 is below its usual 12.7 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 11; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold \u00a5187.8M last quarter (bar: >\u00a570.9M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 11 analysts); their average target is \u00a510.03, 66% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n000425.SZ \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\u3002\n\u4f30\u503c\uff082/2\uff09\uff1a\u5e02\u76c8\u7387 11.2 \u4f4e\u4e8e\u8fc7\u53bb 15 \u5e74\u901a\u5e38\u7684 12.7\uff1b\u7b26\u5408\u4f4e\u4f30\u6807\u51c6\uff08\u6eda\u52a8\u4e0e\u9884\u671f\u5e02\u76c8\u7387\u5747\u4f4e\uff09\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 11\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u4ea7\u751f\u73b0\u91d1\u4f46\u503a\u52a1\u591a\u4e8e\u73b0\u91d1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff080/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u5356\u51fa \u00a5187.8M\uff08\u95e8\u69db\uff1a>\u00a570.9M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff081/1\uff09\uff1a\u5206\u6790\u5e08\u5e73\u5747\u8bc4\u7ea7\u4e3a\u4e70\u5165\uff081.67\uff0c\u5171 11 \u4f4d\u5206\u6790\u5e08\uff09\uff1b\u5e73\u5747\u76ee\u6807\u4ef7 \u00a510.03\uff0c\u8f83\u73b0\u4ef7\u9ad8 66%\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 3/7\uff09\u3002",
+   "score_tip": "000425.SZ scores 4/10 — Mixed.\nValue (2/2): P/E 11.2 is below its usual 12.7 over the last 15 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (0/2): growth and cash margins are weak (score 11; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥187.8M last quarter (bar: >¥70.9M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.67 from 11 analysts); their average target is ¥10.03, 66% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n000425.SZ 评分 4/10 — 中等。\n估值（2/2）：市盈率 11.2 低于过去 15 年通常的 12.7；符合低估标准（滚动与预期市盈率均低）。\n健康（0/2）：增长与现金利润率弱（得分 11；强为 40 以上）；产生现金但债务多于现金。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥187.8M（门槛：>¥70.9M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（1.67，共 11 位分析师）；平均目标价 ¥10.03，较现价高 66%。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。",
    "is_new": true
   },
   {
@@ -378,7 +378,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/002594.SZ",
    "high_debt": false,
    "undervalued": false,
-   "name_cn": "\u6bd4\u4e9a\u8fea",
+   "name_cn": "比亚迪",
    "ccy": "CNY",
    "pe15y": 54.8,
    "pe15y_years": 15,
@@ -417,83 +417,83 @@
    "cn_holders": [
     {
      "name": "HKSCC NOMINEES LIMITED",
-     "type": "\u5176\u5b83",
+     "type": "其它",
      "pct_float": 51.34,
      "change_shares": 7363,
      "change_pct": 0.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u878d\u6377\u6295\u8d44\u63a7\u80a1\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "融捷投资控股集团有限公司",
+     "type": "投资公司",
      "pct_float": 6.49,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u738b\u4f20\u798f",
-     "type": "\u4e2a\u4eba",
+     "name": "王传福",
+     "type": "个人",
      "pct_float": 5.37,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 2.53,
      "change_shares": 11585798,
      "change_pct": 6.8,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u5415\u5411\u9633",
-     "type": "\u4e2a\u4eba",
+     "name": "吕向阳",
+     "type": "个人",
      "pct_float": 2.5,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u590f\u4f50\u5168",
-     "type": "\u4e2a\u4eba",
+     "name": "夏佐全",
+     "type": "个人",
      "pct_float": 0.86,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5f20\u709c",
-     "type": "\u4e2a\u4eba",
+     "name": "张炜",
+     "type": "个人",
      "pct_float": 0.84,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u738b\u5ff5\u5f3a",
-     "type": "\u4e2a\u4eba",
+     "name": "王念强",
+     "type": "个人",
      "pct_float": 0.77,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1\u4e00\u4e00\u56db\u7ec4\u5408",
-     "type": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1",
+     "name": "全国社保基金一一四组合",
+     "type": "全国社保基金",
      "pct_float": 0.76,
      "change_shares": 2963488,
      "change_pct": 5.7,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u6bd4\u4e9a\u8fea\u80a1\u4efd\u6709\u9650\u516c\u53f8-2025\u5e74\u5458\u5de5\u6301\u80a1\u8ba1\u5212",
-     "type": "\u5458\u5de5\u6301\u80a1\u8ba1\u5212",
+     "name": "比亚迪股份有限公司-2025年员工持股计划",
+     "type": "员工持股计划",
      "pct_float": 0.45,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -574,70 +574,70 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 803.965,
       "yoy": 3.5
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 661.305,
       "yoy": 5.6
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 142.66,
       "yoy": -5.6
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 57.978,
       "yoy": 9.0
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 15.731,
       "yoy": 17.7
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 30.434,
       "yoy": 1.2
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 38.517,
       "yoy": -29.2
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 39.753,
       "yoy": -20.0
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 5.992,
       "yoy": -26.0
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 33.761,
       "yoy": -18.8
      }
@@ -650,7 +650,7 @@
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "002594.SZ scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 20.8 is below its usual 54.8 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 0; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought \u00a51.05B last quarter (bar: >\u00a5658.3M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.57 from 18 analysts); their average target is \u00a5102.39, 42% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n002594.SZ \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 20.8 \u4f4e\u4e8e\u8fc7\u53bb 15 \u5e74\u901a\u5e38\u7684 54.8\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 0\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u672a\u4ea7\u751f\u73b0\u91d1\u4e14\u503a\u52a1\u591a\u4e8e\u73b0\u91d1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff081/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u4e70\u5165 \u00a51.05B\uff08\u95e8\u69db\uff1a>\u00a5658.3M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff081/1\uff09\uff1a\u5206\u6790\u5e08\u5e73\u5747\u8bc4\u7ea7\u4e3a\u4e70\u5165\uff081.57\uff0c\u5171 18 \u4f4d\u5206\u6790\u5e08\uff09\uff1b\u5e73\u5747\u76ee\u6807\u4ef7 \u00a5102.39\uff0c\u8f83\u73b0\u4ef7\u9ad8 42%\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 3/7\uff09\u3002",
+   "score_tip": "002594.SZ scores 4/10 — Mixed.\nValue (1/2): P/E 20.8 is below its usual 54.8 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score 0; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.05B last quarter (bar: >¥658.3M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.57 from 18 analysts); their average target is ¥102.39, 42% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n002594.SZ 评分 4/10 — 中等。\n估值（1/2）：市盈率 20.8 低于过去 15 年通常的 54.8。\n健康（0/2）：增长与现金利润率弱（得分 0；强为 40 以上）；未产生现金且债务多于现金。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥1.05B（门槛：>¥658.3M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（1.57，共 18 位分析师）；平均目标价 ¥102.39，较现价高 42%。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。",
    "is_new": true
   },
   {
@@ -688,7 +688,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/002625.SZ",
    "high_debt": false,
    "undervalued": false,
-   "name_cn": "\u5149\u542f\u6280\u672f",
+   "name_cn": "光启技术",
    "ccy": "CNY",
    "pe15y": 159.3,
    "pe15y_years": 15,
@@ -720,84 +720,84 @@
    "month_change_pct": 6.05,
    "cn_holders": [
     {
-     "name": "\u897f\u85cf\u6620\u90a6\u5b9e\u4e1a\u53d1\u5c55\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "西藏映邦实业发展有限公司",
+     "type": "其它",
      "pct_float": 23.01,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u682a\u6d32\u8d85\u6750\u6599\u6295\u8d44\u53d1\u5c55\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "株洲超材料投资发展合伙企业(有限合伙)",
+     "type": "投资公司",
      "pct_float": 5.0,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u77f3\u5ead\u6ce2",
-     "type": "\u4e2a\u4eba",
+     "name": "石庭波",
+     "type": "个人",
      "pct_float": 2.95,
      "change_shares": -51000,
      "change_pct": -0.1,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u6df1\u5733\u7a7a\u95f4\u68a6\u60f3\u667a\u80fd\u88c5\u5907\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "深圳空间梦想智能装备有限公司",
+     "type": "其它",
      "pct_float": 1.77,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 1.69,
      "change_shares": -3616101,
      "change_pct": -9.1,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u77f3\u4e3d\u4e91",
-     "type": "\u4e2a\u4eba",
+     "name": "石丽云",
+     "type": "个人",
      "pct_float": 1.22,
      "change_shares": 5000,
      "change_pct": 0.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u7533\u4e07\u5b8f\u6e90\u8bc1\u5238\u6709\u9650\u516c\u53f8",
-     "type": "\u8bc1\u5238\u516c\u53f8",
+     "name": "申万宏源证券有限公司",
+     "type": "证券公司",
      "pct_float": 0.75,
      "change_shares": -4895700,
      "change_pct": -23.2,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u4fde\u65fb\u8d1d",
-     "type": "\u4e2a\u4eba",
+     "name": "俞旻贝",
+     "type": "个人",
      "pct_float": 0.74,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5218\u51ef\u8389",
-     "type": "\u4e2a\u4eba",
+     "name": "刘凯莉",
+     "type": "个人",
      "pct_float": 0.68,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u90d1\u7389\u82f1",
-     "type": "\u4e2a\u4eba",
+     "name": "郑玉英",
+     "type": "个人",
      "pct_float": 0.6,
      "change_shares": 12900000,
      "change_pct": null,
-     "status": "\u65b0\u8fdb"
+     "status": "新进"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -883,77 +883,77 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 2.046,
       "yoy": 31.3
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 1.044,
       "yoy": 37.9
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 1.002,
       "yoy": 25.1
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.135,
       "yoy": 40.6
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.033,
       "yoy": 50.0
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 0.076,
       "yoy": 162.1
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 0.758,
       "yoy": 15.9
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 0.052,
       "yoy": -46.9
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 0.81,
       "yoy": 7.7
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.123,
       "yoy": 23.0
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 0.687,
       "yoy": 5.4
      }
@@ -966,7 +966,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "002625.SZ scores 1/10 \u2014 Weak.\nValue (1/2): P/E 94.2 is below its usual 159.3 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -85; strong is over 40); not generating free cash right now.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold \u00a564.7M last quarter (bar: >\u00a538.6M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n002625.SZ \u8bc4\u5206 1/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 94.2 \u4f4e\u4e8e\u8fc7\u53bb 15 \u5e74\u901a\u5e38\u7684 159.3\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 -85\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u76ee\u524d\u672a\u4ea7\u751f\u81ea\u7531\u73b0\u91d1\u6d41\u3002\n\u80a1\u4e1c\u52a8\u5411\uff080/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u5356\u51fa \u00a564.7M\uff08\u95e8\u69db\uff1a>\u00a538.6M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u6682\u65e0\u5206\u6790\u5e08\u8bc4\u7ea7\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002",
+   "score_tip": "002625.SZ scores 1/10 — Weak.\nValue (1/2): P/E 94.2 is below its usual 159.3 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -85; strong is over 40); not generating free cash right now.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥64.7M last quarter (bar: >¥38.6M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n002625.SZ 评分 1/10 — 弱。\n估值（1/2）：市盈率 94.2 低于过去 15 年通常的 159.3。\n健康（0/2）：增长与现金利润率弱（得分 -85；强为 40 以上）；目前未产生自由现金流。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥64.7M（门槛：>¥38.6M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
    "is_new": true
   },
   {
@@ -1008,7 +1008,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/600196.SS",
    "high_debt": false,
    "undervalued": false,
-   "name_cn": "\u590d\u661f\u533b\u836f",
+   "name_cn": "复星医药",
    "ccy": "CNY",
    "pe15y": 22.9,
    "pe15y_years": 15,
@@ -1045,84 +1045,84 @@
    "month_change_pct": -6.0,
    "cn_holders": [
     {
-     "name": "\u4e0a\u6d77\u590d\u661f\u9ad8\u79d1\u6280(\u96c6\u56e2)\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "上海复星高科技(集团)有限公司",
+     "type": "其它",
      "pct_float": 33.32,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
      "name": "HKSCC NOMINEES LIMITED",
-     "type": "\u5176\u5b83",
+     "type": "其它",
      "pct_float": 20.65,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 1.57,
      "change_shares": -1398303,
      "change_pct": -3.2,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u718a\u7acb\u6b66",
-     "type": "\u4e2a\u4eba",
+     "name": "熊立武",
+     "type": "个人",
      "pct_float": 0.76,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e0a\u6d77\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u94f6\u534e\u4e2d\u8bc1\u521b\u65b0\u836f\u4ea7\u4e1a\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "上海银行股份有限公司-银华中证创新药产业交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.73,
      "change_shares": -467300,
      "change_pct": -2.3,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u4e2d\u56fd\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u62db\u5546\u56fd\u8bc1\u751f\u7269\u533b\u836f\u6307\u6570\u5206\u7ea7\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国银行股份有限公司-招商国证生物医药指数分级证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.68,
      "change_shares": 273400,
      "change_pct": 1.5,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u6613\u65b9\u8fbe\u6caa\u6df1300\u533b\u836f\u536b\u751f\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国建设银行股份有限公司-易方达沪深300医药卫生交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.58,
      "change_shares": -890600,
      "change_pct": -5.5,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1\u4e00\u4e00\u4e09\u7ec4\u5408",
-     "type": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1",
+     "name": "全国社保基金一一三组合",
+     "type": "全国社保基金",
      "pct_float": 0.52,
      "change_shares": 1155500,
      "change_pct": 9.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5e7f\u53d1\u4e2d\u8bc1\u521b\u65b0\u836f\u4ea7\u4e1a\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国银行股份有限公司-广发中证创新药产业交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.49,
      "change_shares": -231085,
      "change_pct": -1.8,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u4e2d\u56fd\u5de5\u5546\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u6cf0\u67cf\u745e\u6caa\u6df1300\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国工商银行股份有限公司-华泰柏瑞沪深300交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.46,
      "change_shares": 12214827,
      "change_pct": null,
-     "status": "\u65b0\u8fdb"
+     "status": "新进"
     }
    ],
    "cn_holders_period": "2026-11-20",
@@ -1208,77 +1208,77 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 41.662,
       "yoy": 1.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 20.8,
       "yoy": -2.6
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 20.862,
       "yoy": 5.9
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 4.013,
       "yoy": 10.1
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 6.801,
       "yoy": 5.1
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 6.902,
       "yoy": 8.1
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 3.146,
       "yoy": -1.8
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 1.966,
       "yoy": 103.5
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 5.112,
       "yoy": 22.6
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.864,
       "yoy": 31.5
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 4.248,
       "yoy": 21.0
      }
@@ -1291,7 +1291,7 @@
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "600196.SS scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 15.6 is below its usual 22.9 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -0; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought \u00a5220.9M last quarter (bar: >\u00a555.4M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 5 analysts); their average target is \u00a532.90, 59% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n600196.SS \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 15.6 \u4f4e\u4e8e\u8fc7\u53bb 15 \u5e74\u901a\u5e38\u7684 22.9\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 -0\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u672a\u4ea7\u751f\u73b0\u91d1\u4e14\u503a\u52a1\u591a\u4e8e\u73b0\u91d1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff081/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u4e70\u5165 \u00a5220.9M\uff08\u95e8\u69db\uff1a>\u00a555.4M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff081/1\uff09\uff1a\u5206\u6790\u5e08\u5e73\u5747\u8bc4\u7ea7\u4e3a\u4e70\u5165\uff082.00\uff0c\u5171 5 \u4f4d\u5206\u6790\u5e08\uff09\uff1b\u5e73\u5747\u76ee\u6807\u4ef7 \u00a532.90\uff0c\u8f83\u73b0\u4ef7\u9ad8 59%\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 3/7\uff09\u3002",
+   "score_tip": "600196.SS scores 4/10 — Mixed.\nValue (1/2): P/E 15.6 is below its usual 22.9 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -0; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥220.9M last quarter (bar: >¥55.4M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (2.00 from 5 analysts); their average target is ¥32.90, 59% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n600196.SS 评分 4/10 — 中等。\n估值（1/2）：市盈率 15.6 低于过去 15 年通常的 22.9。\n健康（0/2）：增长与现金利润率弱（得分 -0；强为 40 以上）；未产生现金且债务多于现金。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥220.9M（门槛：>¥55.4M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（2.00，共 5 位分析师）；平均目标价 ¥32.90，较现价高 59%。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。",
    "is_new": true
   },
   {
@@ -1333,7 +1333,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/600905.SS",
    "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u4e09\u5ce1\u80fd\u6e90",
+   "name_cn": "三峡能源",
    "ccy": "CNY",
    "pe15y": 22.7,
    "pe15y_years": 5,
@@ -1371,84 +1371,84 @@
    "month_change_pct": -5.97,
    "cn_holders": [
     {
-     "name": "\u4e2d\u56fd\u957f\u6c5f\u4e09\u5ce1\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "中国长江三峡集团有限公司",
+     "type": "其它",
      "pct_float": 29.53,
      "change_shares": 26606912,
      "change_pct": 0.3,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u957f\u6c5f\u4e09\u5ce1\u6295\u8d44\u7ba1\u7406\u6709\u9650\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "长江三峡投资管理有限公司",
+     "type": "投资公司",
      "pct_float": 20.99,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u90fd\u57ce\u4f1f\u4e1a\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "都城伟业集团有限公司",
+     "type": "其它",
      "pct_float": 3.49,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u6d59\u80fd\u8d44\u672c\u63a7\u80a1\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "浙能资本控股有限公司",
+     "type": "其它",
      "pct_float": 3.49,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e09\u5ce1\u8d44\u672c\u63a7\u80a1\u6709\u9650\u8d23\u4efb\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "三峡资本控股有限责任公司",
+     "type": "其它",
      "pct_float": 3.49,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u73e0\u6d77\u878d\u6717\u6295\u8d44\u7ba1\u7406\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "珠海融朗投资管理合伙企业(有限合伙)",
+     "type": "投资公司",
      "pct_float": 2.46,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 2.02,
      "change_shares": -31517864,
      "change_pct": -5.2,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u4e2d\u56fd\u7535\u529b\u5efa\u8bbe\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "中国电力建设集团有限公司",
+     "type": "其它",
      "pct_float": 1.93,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u548c\u8c10\u5065\u5eb7\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4e07\u80fd\u4ea7\u54c1",
-     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "name": "和谐健康保险股份有限公司-万能产品",
+     "type": "保险产品",
      "pct_float": 1.62,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e2d\u56fd\u6c34\u5229\u6c34\u7535\u5efa\u8bbe\u5de5\u7a0b\u54a8\u8be2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "中国水利水电建设工程咨询有限公司",
+     "type": "其它",
      "pct_float": 1.0,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -1462,7 +1462,7 @@
    "opp_count": 0,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 4 warning signs: missed earnings last quarter (-30.0% vs what analysts expected); burning cash (free cash flow is negative) and growth plus profit margins are negative; debt is high and interest cover is thin (2.2\u00d7); big holders net sold \u00a597.1M last quarter.",
+   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-30.0% vs what analysts expected); burning cash (free cash flow is negative) and growth plus profit margins are negative; debt is high and interest cover is thin (2.2×); big holders net sold ¥97.1M last quarter.",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
@@ -1534,77 +1534,77 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 28.399,
       "yoy": -4.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 16.525,
       "yoy": 17.4
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 11.874,
       "yoy": -24.1
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.02,
       "yoy": -53.5
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.423,
       "yoy": -16.2
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 1.676,
       "yoy": 14.1
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 9.755,
       "yoy": -28.4
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 4.723,
       "yoy": -6.7
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 5.032,
       "yoy": -41.2
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.91,
       "yoy": -17.5
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 4.122,
       "yoy": -44.7
      }
@@ -1617,7 +1617,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "600905.SS scores 0/10 \u2014 Weak.\nValue (0/2): P/E 102.7 is above its usual 22.7 over the last 5 years.\nHealth (0/2): growth and cash margins are weak (score -33; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold \u00a597.1M last quarter (bar: >\u00a588.0M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.40 from 3 analysts); their average target is \u00a53.17, 3% above the price; only 3 analysts cover it, so the rating counts for less.\n\ud83e\udea4 Potential trap \u2014 4 warning signs: missed earnings last quarter (-30.0% vs what analysts expected); burning cash (free cash flow is negative) and growth plus profit margins are negative; debt is high and interest cover is thin (2.2\u00d7); big holders net sold \u00a597.1M last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n600905.SS \u8bc4\u5206 0/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff080/2\uff09\uff1a\u5e02\u76c8\u7387 102.7 \u9ad8\u4e8e\u8fc7\u53bb 5 \u5e74\u901a\u5e38\u7684 22.7\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 -33\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u672a\u4ea7\u751f\u73b0\u91d1\u4e14\u503a\u52a1\u591a\u4e8e\u73b0\u91d1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff080/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u5356\u51fa \u00a597.1M\uff08\u95e8\u69db\uff1a>\u00a588.0M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u5206\u6790\u5e08\u5e73\u5747\u8bc4\u7ea7\u4e3a\u4e70\u5165\uff082.40\uff0c\u5171 3 \u4f4d\u5206\u6790\u5e08\uff09\uff1b\u5e73\u5747\u76ee\u6807\u4ef7 \u00a53.17\uff0c\u8f83\u73b0\u4ef7\u9ad8 3%\uff1b\u4ec5 3 \u4f4d\u5206\u6790\u5e08\u8986\u76d6\uff0c\u8bc4\u7ea7\u6743\u91cd\u6709\u9650\u3002\n\ud83e\udea4 \u6f5c\u5728\u9677\u9631 \u2014 4 \u4e2a\u8b66\u793a\u4fe1\u53f7\uff1a\u4e0a\u5b63\u5ea6\u4e1a\u7ee9\u4e0d\u53ca\u9884\u671f\uff08-30.0%\uff0c\u4f4e\u4e8e\u5206\u6790\u5e08\u9884\u671f\uff09\uff1b\u70e7\u94b1\uff08\u81ea\u7531\u73b0\u91d1\u6d41\u4e3a\u8d1f\uff09\uff1b\u589e\u957f\u4e0e\u5229\u6da6\u7387\u5408\u8ba1\u4e3a\u8d1f\uff1b\u503a\u52a1\u9ad8\u4e14\u5229\u606f\u8986\u76d6\u8584\u5f31\uff082.2 \u500d\uff09\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u5356\u51fa \u00a597.1M\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0/7\uff09\u3002"
+   "score_tip": "600905.SS scores 0/10 — Weak.\nValue (0/2): P/E 102.7 is above its usual 22.7 over the last 5 years.\nHealth (0/2): growth and cash margins are weak (score -33; strong is over 40); not generating cash and carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥97.1M last quarter (bar: >¥88.0M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.40 from 3 analysts); their average target is ¥3.17, 3% above the price; only 3 analysts cover it, so the rating counts for less.\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-30.0% vs what analysts expected); burning cash (free cash flow is negative) and growth plus profit margins are negative; debt is high and interest cover is thin (2.2×); big holders net sold ¥97.1M last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n600905.SS 评分 0/10 — 弱。\n估值（0/2）：市盈率 102.7 高于过去 5 年通常的 22.7。\n健康（0/2）：增长与现金利润率弱（得分 -33；强为 40 以上）；未产生现金且债务多于现金。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥97.1M（门槛：>¥88.0M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为买入（2.40，共 3 位分析师）；平均目标价 ¥3.17，较现价高 3%；仅 3 位分析师覆盖，评级权重有限。\n🪤 潜在陷阱 — 4 个警示信号：上季度业绩不及预期（-30.0%，低于分析师预期）；烧钱（自由现金流为负）；增长与利润率合计为负；债务高且利息覆盖薄弱（2.2 倍）；大股东上季度净卖出 ¥97.1M。\n中国评分按 7 个可测分项换算为 /10（原始分 0/7）。"
   },
   {
    "ticker": "601229.SS",
@@ -1650,7 +1650,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/601229.SS",
    "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u4e0a\u6d77\u94f6\u884c",
+   "name_cn": "上海银行",
    "ccy": "CNY",
    "pe15y": 6.7,
    "pe15y_years": 10,
@@ -1691,80 +1691,80 @@
    "cn_insider_sells": 0,
    "cn_insider_events": [
     {
-     "name": "\u725b\u97e7",
-     "role": "\u8463\u4e8b",
+     "name": "牛韧",
+     "role": "董事",
      "direction": "buy",
      "shares": 10000,
      "avg_price": 8.24,
      "date": "2026-11-04"
     },
     {
-     "name": "\u9648\u96f7",
-     "role": "\u8463\u4e8b",
+     "name": "陈雷",
+     "role": "董事",
      "direction": "buy",
      "shares": 30000,
      "avg_price": 8.23,
      "date": "2026-11-04"
     },
     {
-     "name": "\u4fde\u654f\u534e",
-     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "name": "俞敏华",
+     "role": "高级管理人员",
      "direction": "buy",
      "shares": 40000,
      "avg_price": 8.24,
      "date": "2026-11-04"
     },
     {
-     "name": "\u65bd\u7ea2\u654f",
-     "role": "\u8463\u4e8b,\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "name": "施红敏",
+     "role": "董事,高级管理人员",
      "direction": "buy",
      "shares": 66000,
      "avg_price": 8.68,
      "date": "2026-11-02"
     },
     {
-     "name": "\u80e1\u5fb7\u658c",
-     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "name": "胡德斌",
+     "role": "高级管理人员",
      "direction": "buy",
      "shares": 60000,
      "avg_price": 8.63,
      "date": "2026-11-02"
     },
     {
-     "name": "\u987e\u5efa\u5fe0",
-     "role": "\u8463\u4e8b,\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "name": "顾建忠",
+     "role": "董事,高级管理人员",
      "direction": "buy",
      "shares": 100000,
      "avg_price": 8.62,
      "date": "2026-11-02"
     },
     {
-     "name": "\u674e\u6653\u7ea2",
-     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "name": "李晓红",
+     "role": "高级管理人员",
      "direction": "buy",
      "shares": 60000,
      "avg_price": 8.6,
      "date": "2026-11-02"
     },
     {
-     "name": "\u4fde\u654f\u534e",
-     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "name": "俞敏华",
+     "role": "高级管理人员",
      "direction": "buy",
      "shares": 20000,
      "avg_price": 8.57,
      "date": "2026-11-02"
     },
     {
-     "name": "\u6731\u5b88\u5143",
-     "role": "\u8463\u4e8b",
+     "name": "朱守元",
+     "role": "董事",
      "direction": "buy",
      "shares": 30000,
      "avg_price": 8.57,
      "date": "2026-11-02"
     },
     {
-     "name": "\u6b66\u4fca",
-     "role": "\u8463\u4e8b",
+     "name": "武俊",
+     "role": "董事",
      "direction": "buy",
      "shares": 20000,
      "avg_price": 8.6,
@@ -1773,84 +1773,84 @@
    ],
    "cn_holders": [
     {
-     "name": "\u4e0a\u6d77\u8054\u548c\u6295\u8d44\u6709\u9650\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "上海联和投资有限公司",
+     "type": "投资公司",
      "pct_float": 14.63,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e0a\u6d77\u56fd\u9645\u6e2f\u52a1(\u96c6\u56e2)\u80a1\u4efd\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "上海国际港务(集团)股份有限公司",
+     "type": "其它",
      "pct_float": 8.49,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u897f\u73ed\u7259\u6851\u5766\u5fb7\u94f6\u884c\u6709\u9650\u516c\u53f8(BANCO SANTANDER,S.A.)",
-     "type": "\u5176\u5b83",
+     "name": "西班牙桑坦德银行有限公司(BANCO SANTANDER,S.A.)",
+     "type": "其它",
      "pct_float": 6.5,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "TCL\u79d1\u6280\u96c6\u56e2\u80a1\u4efd\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "TCL科技集团股份有限公司",
+     "type": "其它",
      "pct_float": 5.72,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u94f6\u6295\u8d44\u6709\u9650\u8d23\u4efb\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "中国建银投资有限责任公司",
+     "type": "投资公司",
      "pct_float": 4.81,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e2d\u8239\u56fd\u9645\u8d38\u6613\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "中船国际贸易有限公司",
+     "type": "其它",
      "pct_float": 4.05,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-005L-CT001\u6caa",
-     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+     "type": "保险产品",
      "pct_float": 3.02,
      "change_shares": 31893680,
      "change_pct": 8.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e0a\u6d77\u5546\u4e1a\u94f6\u884c\u6709\u9650\u516c\u53f8",
+     "name": "上海商业银行有限公司",
      "type": "QFII",
      "pct_float": 2.98,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 2.53,
      "change_shares": 25991602,
      "change_pct": 7.7,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e0a\u6d77\u4f01\u987a\u5efa\u521b\u8d44\u4ea7\u7ecf\u8425\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "上海企顺建创资产经营有限公司",
+     "type": "其它",
      "pct_float": 1.93,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -1906,35 +1906,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 54.603,
       "yoy": 3.3
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "label_zh": "运营支出",
       "value": 26.319,
       "yoy": 1.9
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 28.284,
       "yoy": 4.7
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 4.111,
       "yoy": 18.8
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 24.173,
       "yoy": 2.6
      }
@@ -1947,7 +1947,7 @@
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "601229.SS scores 1/10 \u2014 Weak.\nValue (0/2): P/E 7.0 is above its usual 6.7 over the last 10 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (1/2): executive buying and selling roughly balanced (\u00a53.8M net in the last 3 months); big holders (funds, insurers, social security and northbound investors) net bought \u00a5478.7M last quarter (bar: >\u00a5118.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n601229.SS \u8bc4\u5206 1/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff080/2\uff09\uff1a\u5e02\u76c8\u7387 7.0 \u9ad8\u4e8e\u8fc7\u53bb 10 \u5e74\u901a\u5e38\u7684 6.7\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u4ea7\u751f\u73b0\u91d1\u4f46\u503a\u52a1\u591a\u4e8e\u73b0\u91d1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff081/2\uff09\uff1a\u9ad8\u7ba1\u4e70\u5356\u5927\u81f4\u5e73\u8861\uff08\u8fd1 3 \u4e2a\u6708\u51c0 \u00a53.8M\uff09\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u4e70\u5165 \u00a5478.7M\uff08\u95e8\u69db\uff1a>\u00a5118.4M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u6682\u65e0\u5206\u6790\u5e08\u8bc4\u7ea7\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002"
+   "score_tip": "601229.SS scores 1/10 — Weak.\nValue (0/2): P/E 7.0 is above its usual 6.7 over the last 10 years.\nHealth (0/2): generates cash but carries more debt than cash.\nBacking (1/2): executive buying and selling roughly balanced (¥3.8M net in the last 3 months); big holders (funds, insurers, social security and northbound investors) net bought ¥478.7M last quarter (bar: >¥118.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n601229.SS 评分 1/10 — 弱。\n估值（0/2）：市盈率 7.0 高于过去 10 年通常的 6.7。\n健康（0/2）：产生现金但债务多于现金。\n股东动向（1/2）：高管买卖大致平衡（近 3 个月净 ¥3.8M）；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥478.7M（门槛：>¥118.4M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。"
   },
   {
    "ticker": "601377.SS",
@@ -1982,7 +1982,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/601377.SS",
    "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u5174\u4e1a\u8bc1\u5238",
+   "name_cn": "兴业证券",
    "ccy": "CNY",
    "pe15y": 25.5,
    "pe15y_years": 15,
@@ -2019,84 +2019,84 @@
    "month_change_pct": -0.38,
    "cn_holders": [
     {
-     "name": "\u798f\u5efa\u7701\u8d22\u653f\u5385",
-     "type": "\u5176\u5b83",
+     "name": "福建省财政厅",
+     "type": "其它",
      "pct_float": 20.49,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u798f\u5efa\u7701\u6295\u8d44\u5f00\u53d1\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "福建省投资开发集团有限责任公司",
+     "type": "投资公司",
      "pct_float": 7.35,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e0a\u6d77\u7533\u65b0(\u96c6\u56e2)\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "上海申新(集团)有限公司",
+     "type": "其它",
      "pct_float": 3.17,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 2.87,
      "change_shares": 89265404,
      "change_pct": 56.4,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u56fd\u6cf0\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "国泰中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 2.65,
      "change_shares": 17307354,
      "change_pct": 8.2,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1\u4e00\u4e00\u516b\u7ec4\u5408",
-     "type": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1",
+     "name": "全国社保基金一一八组合",
+     "type": "全国社保基金",
      "pct_float": 2.22,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u534e\u57df\u6c7d\u8f66\u7cfb\u7edf\u80a1\u4efd\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "华域汽车系统股份有限公司",
+     "type": "其它",
      "pct_float": 1.88,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u534e\u5b9d\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "华宝中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 1.6,
      "change_shares": 1990855,
      "change_pct": 1.5,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u798f\u5efa\u7701\u878d\u8d44\u62c5\u4fdd\u6709\u9650\u8d23\u4efb\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "福建省融资担保有限责任公司",
+     "type": "其它",
      "pct_float": 1.37,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u6f33\u5dde\u5e02\u4e5d\u9f99\u6c5f\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "漳州市九龙江集团有限公司",
+     "type": "其它",
      "pct_float": 0.66,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -2152,35 +2152,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 11.834,
       "yoy": 21.2
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "label_zh": "运营支出",
       "value": 7.67,
       "yoy": 14.8
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 4.164,
       "yoy": 35.2
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.45,
       "yoy": 143.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 3.714,
       "yoy": 28.2
      }
@@ -2193,7 +2193,7 @@
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Mixed",
-   "score_tip": "601377.SS scores 4/10 \u2014 Mixed.\nValue (1/2): P/E 14.7 is below its usual 25.5 over the last 15 years.\nHealth (1/2): generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought \u00a5558.0M last quarter (bar: >\u00a544.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n601377.SS \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 14.7 \u4f4e\u4e8e\u8fc7\u53bb 15 \u5e74\u901a\u5e38\u7684 25.5\u3002\n\u5065\u5eb7\uff081/2\uff09\uff1a\u4ea7\u751f\u73b0\u91d1\u4e14\u73b0\u91d1\u591a\u4e8e\u503a\u52a1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff081/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u4e70\u5165 \u00a5558.0M\uff08\u95e8\u69db\uff1a>\u00a544.4M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u6682\u65e0\u5206\u6790\u5e08\u8bc4\u7ea7\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 3/7\uff09\u3002",
+   "score_tip": "601377.SS scores 4/10 — Mixed.\nValue (1/2): P/E 14.7 is below its usual 25.5 over the last 15 years.\nHealth (1/2): generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥558.0M last quarter (bar: >¥44.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n601377.SS 评分 4/10 — 中等。\n估值（1/2）：市盈率 14.7 低于过去 15 年通常的 25.5。\n健康（1/2）：产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥558.0M（门槛：>¥44.4M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。",
    "is_new": true
   },
   {
@@ -2233,7 +2233,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/601633.SS",
    "high_debt": false,
    "undervalued": false,
-   "name_cn": "\u957f\u57ce\u6c7d\u8f66",
+   "name_cn": "长城汽车",
    "ccy": "CNY",
    "pe15y": 18.0,
    "pe15y_years": 14,
@@ -2269,84 +2269,84 @@
    "month_change_pct": -11.34,
    "cn_holders": [
     {
-     "name": "\u4fdd\u5b9a\u521b\u65b0\u957f\u57ce\u8d44\u4ea7\u7ba1\u7406\u6709\u9650\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "保定创新长城资产管理有限公司",
+     "type": "投资公司",
      "pct_float": 59.95,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
      "name": "HKSCC NOMINEES LIMITED",
-     "type": "\u5176\u5b83",
+     "type": "其它",
      "pct_float": 27.02,
      "change_shares": 81250,
      "change_pct": 0.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u8bc1\u5238\u91d1\u878d\u80a1\u4efd\u6709\u9650\u516c\u53f8",
-     "type": "\u8bc1\u5238\u516c\u53f8",
+     "name": "中国证券金融股份有限公司",
+     "type": "证券公司",
      "pct_float": 0.85,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e2d\u6cf0\u8bc1\u5238\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u590f\u56fd\u8bc1\u81ea\u7531\u73b0\u91d1\u6d41\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中泰证券股份有限公司-华夏国证自由现金流交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.7,
      "change_shares": 8535600,
      "change_pct": 16.7,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1\u4e00\u96f6\u4e09\u7ec4\u5408",
-     "type": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1",
+     "name": "全国社保基金一零三组合",
+     "type": "全国社保基金",
      "pct_float": 0.67,
      "change_shares": 500000,
      "change_pct": 0.9,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 0.33,
      "change_shares": -8655493,
      "change_pct": -23.7,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u5e7f\u53d1\u8bc1\u5238\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u56fd\u6cf0\u5bcc\u65f6\u4e2d\u56fdA\u80a1\u81ea\u7531\u73b0\u91d1\u6d41\u805a\u7126\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "广发证券股份有限公司-国泰富时中国A股自由现金流聚焦交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.18,
      "change_shares": -6096400,
      "change_pct": -29.0,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u4e2d\u56fd\u519c\u4e1a\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u6613\u65b9\u8fbe\u6d88\u8d39\u884c\u4e1a\u80a1\u7968\u578b\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国农业银行股份有限公司-易方达消费行业股票型证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.17,
      "change_shares": -1822200,
      "change_pct": -11.1,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u62db\u5546\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u6cf0\u67cf\u745e\u4e2d\u8bc1\u5168\u6307\u81ea\u7531\u73b0\u91d1\u6d41\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "招商银行股份有限公司-华泰柏瑞中证全指自由现金流交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.13,
      "change_shares": 11303943,
      "change_pct": null,
-     "status": "\u65b0\u8fdb"
+     "status": "新进"
     },
     {
-     "name": "\u56fd\u4fe1\u8bc1\u5238\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5357\u65b9\u4e2d\u8bc1\u5168\u6307\u81ea\u7531\u73b0\u91d1\u6d41\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "国信证券股份有限公司-南方中证全指自由现金流交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.13,
      "change_shares": -4848800,
      "change_pct": -31.0,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -2432,76 +2432,76 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 219.956,
       "yoy": 10.2
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 182.622,
       "yoy": 12.2
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 37.334,
       "yoy": 1.3
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 10.432,
       "yoy": 12.1
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 8.802,
       "yoy": 24.0
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 8.818,
       "yoy": 32.8
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 9.282,
       "yoy": -32.8
      },
      {
       "id": "oth",
       "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "label_zh": "利息及其他收入",
       "value": 2.476
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 11.758,
       "yoy": -17.3
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 1.893,
       "yoy": 20.9
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 9.865,
       "yoy": -22.1
      }
@@ -2514,7 +2514,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "601633.SS scores 3/10 \u2014 Weak.\nValue (1/2): P/E 16.5 is below its usual 18.0 over the last 14 years.\nHealth (1/2): growth and cash margins are weak (score -4; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (\u00a513.0M net last quarter) (bar: >\u00a5102.7M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n601633.SS \u8bc4\u5206 3/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 16.5 \u4f4e\u4e8e\u8fc7\u53bb 14 \u5e74\u901a\u5e38\u7684 18.0\u3002\n\u5065\u5eb7\uff081/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 -4\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u4ea7\u751f\u73b0\u91d1\u4e14\u73b0\u91d1\u591a\u4e8e\u503a\u52a1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff080/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u5927\u81f4\u5e73\u8861\uff08\u4e0a\u5b63\u5ea6\u51c0 \u00a513.0M\uff09\uff08\u95e8\u69db\uff1a>\u00a5102.7M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u6682\u65e0\u5206\u6790\u5e08\u8bc4\u7ea7\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 2/7\uff09\u3002",
+   "score_tip": "601633.SS scores 3/10 — Weak.\nValue (1/2): P/E 16.5 is below its usual 18.0 over the last 14 years.\nHealth (1/2): growth and cash margins are weak (score -4; strong is over 40); generates cash and holds more cash than debt.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥13.0M net last quarter) (bar: >¥102.7M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n601633.SS 评分 3/10 — 弱。\n估值（1/2）：市盈率 16.5 低于过去 14 年通常的 18.0。\n健康（1/2）：增长与现金利润率弱（得分 -4；强为 40 以上）；产生现金且现金多于债务。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 ¥13.0M）（门槛：>¥102.7M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 2/7）。",
    "is_new": true
   },
   {
@@ -2551,7 +2551,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/601878.SS",
    "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u6d59\u5546\u8bc1\u5238",
+   "name_cn": "浙商证券",
    "ccy": "CNY",
    "pe15y": 26.6,
    "pe15y_years": 9,
@@ -2583,84 +2583,84 @@
    "month_change_pct": -0.7,
    "cn_holders": [
     {
-     "name": "\u6d59\u6c5f\u4e0a\u4e09\u9ad8\u901f\u516c\u8def\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "浙江上三高速公路有限公司",
+     "type": "其它",
      "pct_float": 46.85,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u53f0\u5dde\u5e02\u91d1\u878d\u6295\u8d44\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "台州市金融投资集团有限公司",
+     "type": "投资公司",
      "pct_float": 2.51,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u56fd\u6cf0\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国建设银行股份有限公司-国泰中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 2.01,
      "change_shares": 6977473,
      "change_pct": 8.3,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u897f\u5b50\u8054\u5408\u63a7\u80a1\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "西子联合控股有限公司",
+     "type": "其它",
      "pct_float": 1.52,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 1.21,
      "change_shares": -7451454,
      "change_pct": -12.0,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u5b9d\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国建设银行股份有限公司-华宝中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 1.2,
      "change_shares": 532924,
      "change_pct": 1.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u6d59\u6c5f\u534e\u5ddd\u5b9e\u4e1a\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "浙江华川实业集团有限公司",
+     "type": "其它",
      "pct_float": 0.46,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u56fd\u6cf0\u6d77\u901a\u8bc1\u5238\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5929\u5f18\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "国泰海通证券股份有限公司-天弘中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.4,
      "change_shares": 1822800,
      "change_pct": 11.3,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u6613\u65b9\u8fbe\u6caa\u6df1300\u975e\u94f6\u884c\u91d1\u878d\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国建设银行股份有限公司-易方达沪深300非银行金融交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.36,
      "change_shares": -727187,
      "change_pct": -4.3,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u62db\u5546\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u94f6\u534e\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "招商银行股份有限公司-银华中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.3,
      "change_shares": -745200,
      "change_pct": -5.3,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -2716,35 +2716,35 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 8.633,
       "yoy": 33.0
      },
      {
       "id": "opex",
       "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "label_zh": "运营支出",
       "value": 5.173,
       "yoy": 27.3
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 3.46,
       "yoy": 42.7
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.617,
       "yoy": 47.6
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 2.843,
       "yoy": 41.7
      }
@@ -2757,7 +2757,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "601878.SS scores 1/10 \u2014 Weak.\nValue (1/2): P/E 13.5 is below its usual 26.6 over the last 9 years.\nHealth (0/2): not generating free cash right now.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (\u00a53.4M net last quarter) (bar: >\u00a537.3M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.00 from 1 analysts); their average target is \u00a513.30, 62% above the price; only 1 analysts cover it, so the rating counts for less.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n601878.SS \u8bc4\u5206 1/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 13.5 \u4f4e\u4e8e\u8fc7\u53bb 9 \u5e74\u901a\u5e38\u7684 26.6\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u76ee\u524d\u672a\u4ea7\u751f\u81ea\u7531\u73b0\u91d1\u6d41\u3002\n\u80a1\u4e1c\u52a8\u5411\uff080/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u5927\u81f4\u5e73\u8861\uff08\u4e0a\u5b63\u5ea6\u51c0 \u00a53.4M\uff09\uff08\u95e8\u69db\uff1a>\u00a537.3M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u5206\u6790\u5e08\u5e73\u5747\u8bc4\u7ea7\u4e3a\u4e70\u5165\uff082.00\uff0c\u5171 1 \u4f4d\u5206\u6790\u5e08\uff09\uff1b\u5e73\u5747\u76ee\u6807\u4ef7 \u00a513.30\uff0c\u8f83\u73b0\u4ef7\u9ad8 62%\uff1b\u4ec5 1 \u4f4d\u5206\u6790\u5e08\u8986\u76d6\uff0c\u8bc4\u7ea7\u6743\u91cd\u6709\u9650\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002",
+   "score_tip": "601878.SS scores 1/10 — Weak.\nValue (1/2): P/E 13.5 is below its usual 26.6 over the last 9 years.\nHealth (0/2): not generating free cash right now.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥3.4M net last quarter) (bar: >¥37.3M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.00 from 1 analysts); their average target is ¥13.30, 62% above the price; only 1 analysts cover it, so the rating counts for less.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n601878.SS 评分 1/10 — 弱。\n估值（1/2）：市盈率 13.5 低于过去 9 年通常的 26.6。\n健康（0/2）：目前未产生自由现金流。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 ¥3.4M）（门槛：>¥37.3M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为买入（2.00，共 1 位分析师）；平均目标价 ¥13.30，较现价高 62%；仅 1 位分析师覆盖，评级权重有限。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
    "is_new": true
   },
   {
@@ -2793,7 +2793,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/601995.SS",
    "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u4e2d\u91d1\u516c\u53f8",
+   "name_cn": "中金公司",
    "ccy": "CNY",
    "pe15y": 29.2,
    "pe15y_years": 6,
@@ -2828,84 +2828,84 @@
    "month_change_pct": 1.31,
    "cn_holders": [
     {
-     "name": "\u4e2d\u592e\u6c47\u91d1\u6295\u8d44\u6709\u9650\u8d23\u4efb\u516c\u53f8",
-     "type": "\u6295\u8d44\u516c\u53f8",
+     "name": "中央汇金投资有限责任公司",
+     "type": "投资公司",
      "pct_float": 40.11,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97(\u4ee3\u7406\u4eba)\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算(代理人)有限公司",
+     "type": "其它",
      "pct_float": 39.42,
      "change_shares": 4800,
      "change_pct": 0.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 1.73,
      "change_shares": 14110001,
      "change_pct": 20.4,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u56fd\u6cf0\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国建设银行股份有限公司-国泰中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.81,
      "change_shares": 3157550,
      "change_pct": 8.8,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u5b9d\u4e2d\u8bc1\u5168\u6307\u8bc1\u5238\u516c\u53f8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "name": "中国建设银行股份有限公司-华宝中证全指证券公司交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
      "pct_float": 0.5,
      "change_shares": 1041802,
      "change_pct": 4.5,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u6587\u83b1\u6295\u8d44\u5c40",
+     "name": "文莱投资局",
      "type": "QFII",
      "pct_float": 0.21,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5b89\u8054\u4fdd\u9669\u8d44\u7ba1-\u5174\u4e1a\u94f6\u884c-\u5b89\u8054\u4e07\u6cf08\u53f7\u8d44\u4ea7\u7ba1\u7406\u4ea7\u54c1",
-     "type": "\u5176\u4ed6\u7406\u8d22\u4ea7\u54c1",
+     "name": "安联保险资管-兴业银行-安联万泰8号资产管理产品",
+     "type": "其他理财产品",
      "pct_float": 0.2,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5b89\u8054\u4fdd\u9669\u8d44\u7ba1-\u5174\u4e1a\u94f6\u884c-\u5b89\u8054\u4e07\u6cf09\u53f7\u8d44\u4ea7\u7ba1\u7406\u4ea7\u54c1",
-     "type": "\u5176\u4ed6\u7406\u8d22\u4ea7\u54c1",
+     "name": "安联保险资管-兴业银行-安联万泰9号资产管理产品",
+     "type": "其他理财产品",
      "pct_float": 0.2,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5b89\u8054\u4fdd\u9669\u8d44\u7ba1-\u5174\u4e1a\u94f6\u884c-\u5b89\u8054\u4e07\u6cf05\u53f7\u8d44\u4ea7\u7ba1\u7406\u4ea7\u54c1",
-     "type": "\u5176\u4ed6\u7406\u8d22\u4ea7\u54c1",
+     "name": "安联保险资管-兴业银行-安联万泰5号资产管理产品",
+     "type": "其他理财产品",
      "pct_float": 0.18,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u5b89\u8054\u4fdd\u9669\u8d44\u7ba1-\u5174\u4e1a\u94f6\u884c-\u5b89\u8054\u4e07\u6cf06\u53f7\u8d44\u4ea7\u7ba1\u7406\u4ea7\u54c1",
-     "type": "\u5176\u4ed6\u7406\u8d22\u4ea7\u54c1",
+     "name": "安联保险资管-兴业银行-安联万泰6号资产管理产品",
+     "type": "其他理财产品",
      "pct_float": 0.18,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -2986,70 +2986,70 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 40.104,
       "yoy": 29.7
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 13.105,
       "yoy": 28.3
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 26.999,
       "yoy": 30.4
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.011,
       "yoy": 0.0
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 5.98,
       "yoy": -4.9
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 21.008,
       "yoy": 45.8
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 9.295,
       "yoy": 22.2
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 11.713,
       "yoy": 72.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 1.912,
       "yoy": 69.1
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 9.801,
       "yoy": 72.7
      }
@@ -3062,7 +3062,7 @@
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "601995.SS scores 3/10 \u2014 Weak.\nValue (1/2): P/E 9.7 is below its usual 29.2 over the last 6 years.\nHealth (0/2): no growth or cash-flow figures reported, so this can't be scored.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought \u00a5477.3M last quarter (bar: >\u00a5206.8M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n601995.SS \u8bc4\u5206 3/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff081/2\uff09\uff1a\u5e02\u76c8\u7387 9.7 \u4f4e\u4e8e\u8fc7\u53bb 6 \u5e74\u901a\u5e38\u7684 29.2\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u65e0\u589e\u957f\u6216\u73b0\u91d1\u6d41\u6570\u636e\uff0c\u65e0\u6cd5\u8bc4\u5206\u3002\n\u80a1\u4e1c\u52a8\u5411\uff081/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u4e70\u5165 \u00a5477.3M\uff08\u95e8\u69db\uff1a>\u00a5206.8M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u6682\u65e0\u5206\u6790\u5e08\u8bc4\u7ea7\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 2/7\uff09\u3002"
+   "score_tip": "601995.SS scores 3/10 — Weak.\nValue (1/2): P/E 9.7 is below its usual 29.2 over the last 6 years.\nHealth (0/2): no growth or cash-flow figures reported, so this can't be scored.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥477.3M last quarter (bar: >¥206.8M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n601995.SS 评分 3/10 — 弱。\n估值（1/2）：市盈率 9.7 低于过去 6 年通常的 29.2。\n健康（0/2）：无增长或现金流数据，无法评分。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥477.3M（门槛：>¥206.8M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 2/7）。"
   },
   {
    "ticker": "603260.SS",
@@ -3101,7 +3101,7 @@
    "logo": "https://assets.parqet.com/logos/symbol/603260.SS",
    "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u5408\u76db\u7845\u4e1a",
+   "name_cn": "合盛硅业",
    "ccy": "CNY",
    "pe15y": 22.6,
    "pe15y_years": 8,
@@ -3137,84 +3137,84 @@
    "month_change_pct": -10.51,
    "cn_holders": [
     {
-     "name": "\u5b81\u6ce2\u5408\u76db\u96c6\u56e2\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "宁波合盛集团有限公司",
+     "type": "其它",
      "pct_float": 35.34,
      "change_shares": -18043919,
      "change_pct": -4.1,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u7f57\u71da",
-     "type": "\u4e2a\u4eba",
+     "name": "罗燚",
+     "type": "个人",
      "pct_float": 16.28,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u7f57\u70e8\u680b",
-     "type": "\u4e2a\u4eba",
+     "name": "罗烨栋",
+     "type": "个人",
      "pct_float": 15.18,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u8096\u79c0\u826e",
-     "type": "\u4e2a\u4eba",
+     "name": "肖秀艮",
+     "type": "个人",
      "pct_float": 5.08,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u6d59\u6c5f\u7701\u56fd\u6709\u8d44\u672c\u8fd0\u8425\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "浙江省国有资本运营有限公司",
+     "type": "其它",
      "pct_float": 1.33,
      "change_shares": 7881379,
      "change_pct": 100.0,
-     "status": "\u52a0\u4ed3"
+     "status": "加仓"
     },
     {
-     "name": "\u7f57\u7acb\u56fd",
-     "type": "\u4e2a\u4eba",
+     "name": "罗立国",
+     "type": "个人",
      "pct_float": 0.89,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     },
     {
-     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
-     "type": "\u5176\u5b83",
+     "name": "香港中央结算有限公司",
+     "type": "其它",
      "pct_float": 0.83,
      "change_shares": -2602205,
      "change_pct": -20.9,
-     "status": "\u51cf\u4ed3"
+     "status": "减仓"
     },
     {
-     "name": "\u5317\u4eac\u7ca4\u7a57\u79be\u4f01\u4e1a\u7ba1\u7406\u54a8\u8be2\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u5176\u5b83",
+     "name": "北京粤穗禾企业管理咨询合伙企业(有限合伙)",
+     "type": "其它",
      "pct_float": 0.36,
      "change_shares": 4283700,
      "change_pct": null,
-     "status": "\u65b0\u8fdb"
+     "status": "新进"
     },
     {
-     "name": "\u897f\u85cf\u4fe1\u6258\u6709\u9650\u516c\u53f8-\u897f\u85cf\u4fe1\u6258-\u7ae0\u5609171\u53f7\u8d22\u5bcc\u7ba1\u7406\u670d\u52a1\u4fe1\u6258",
-     "type": "\u4fe1\u6258\u8ba1\u5212",
+     "name": "西藏信托有限公司-西藏信托-章嘉171号财富管理服务信托",
+     "type": "信托计划",
      "pct_float": 0.3,
      "change_shares": 3597679,
      "change_pct": null,
-     "status": "\u65b0\u8fdb"
+     "status": "新进"
     },
     {
-     "name": "\u73e0\u6d77\u963f\u5df4\u9a6c\u79c1\u52df\u57fa\u91d1\u6295\u8d44\u7ba1\u7406\u6709\u9650\u516c\u53f8-\u963f\u5df4\u9a6c\u4e07\u8c61\u82b3\u534e21\u53f7\u79c1\u52df\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u79c1\u52df\u57fa\u91d1",
+     "name": "珠海阿巴马私募基金投资管理有限公司-阿巴马万象芳华21号私募证券投资基金",
+     "type": "私募基金",
      "pct_float": 0.23,
      "change_shares": 0,
      "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
+     "status": "不变"
     }
    ],
    "cn_holders_period": "2026-09-30",
@@ -3228,7 +3228,7 @@
    "opp_count": 0,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap \u2014 4 warning signs: missed earnings last quarter (-333.5% vs what analysts expected); growth plus profit margins are negative; losing money at the operating level, so earnings don't cover interest at all (cover -1.4\u00d7); big holders net sold \u00a563.8M last quarter.",
+   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-333.5% vs what analysts expected); growth plus profit margins are negative; losing money at the operating level, so earnings don't cover interest at all (cover -1.4×); big holders net sold ¥63.8M last quarter.",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
@@ -3300,77 +3300,77 @@
      {
       "id": "rev",
       "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "label_zh": "营业收入",
       "value": 26.692,
       "yoy": 0.4
      },
      {
       "id": "cogs",
       "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "label_zh": "营业成本",
       "value": 21.209,
       "yoy": -0.1
      },
      {
       "id": "gp",
       "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
+      "label_zh": "毛利润",
       "value": 5.483,
       "yoy": 2.4
      },
      {
       "id": "rnd",
       "label": "R&D",
-      "label_zh": "\u7814\u53d1",
+      "label_zh": "研发",
       "value": 0.572,
       "yoy": 1.1
      },
      {
       "id": "sga",
       "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "label_zh": "销售及管理",
       "value": 0.218,
       "yoy": 24.6
      },
      {
       "id": "othop",
       "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "label_zh": "其他运营成本",
       "value": 0.733,
       "yoy": 11.9
      },
      {
       "id": "opinc",
       "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "label_zh": "营业利润",
       "value": 3.96,
       "yoy": 0.0
      },
      {
       "id": "othexp",
       "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "label_zh": "利息及其他支出",
       "value": 1.731,
       "yoy": 230.3
      },
      {
       "id": "pre",
       "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "label_zh": "税前利润",
       "value": 2.229,
       "yoy": -35.1
      },
      {
       "id": "tax",
       "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
+      "label_zh": "所得税",
       "value": 0.527,
       "yoy": -38.2
      },
      {
       "id": "net",
       "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
+      "label_zh": "净利润",
       "value": 1.702,
       "yoy": -34.1
      }
@@ -3383,7 +3383,7 @@
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "603260.SS scores 0/10 \u2014 Weak.\nValue (0/2): no P/E \u2014 loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -3; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold \u00a563.8M last quarter (bar: >\u00a529.0M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\n\ud83e\udea4 Potential trap \u2014 4 warning signs: missed earnings last quarter (-333.5% vs what analysts expected); growth plus profit margins are negative; losing money at the operating level, so earnings don't cover interest at all (cover -1.4\u00d7); big holders net sold \u00a563.8M last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n603260.SS \u8bc4\u5206 0/10 \u2014 \u5f31\u3002\n\u4f30\u503c\uff080/2\uff09\uff1a\u65e0\u5e02\u76c8\u7387 \u2014 \u5904\u4e8e\u4e8f\u635f\uff0c\u65e0\u6cd5\u6309\u76c8\u5229\u4f30\u503c\u3002\n\u5065\u5eb7\uff080/2\uff09\uff1a\u589e\u957f\u4e0e\u73b0\u91d1\u5229\u6da6\u7387\u5f31\uff08\u5f97\u5206 -3\uff1b\u5f3a\u4e3a 40 \u4ee5\u4e0a\uff09\uff1b\u4ea7\u751f\u73b0\u91d1\u4f46\u503a\u52a1\u591a\u4e8e\u73b0\u91d1\u3002\n\u80a1\u4e1c\u52a8\u5411\uff080/2\uff09\uff1a\u8fd1 3 \u4e2a\u6708\u65e0\u9ad8\u7ba1\u4ea4\u6613\uff1b\u5927\u80a1\u4e1c\uff08\u57fa\u91d1\u3001\u4fdd\u9669\u3001\u793e\u4fdd\u53ca\u5317\u5411\u6295\u8d44\u8005\uff09\u4e0a\u5b63\u5ea6\u51c0\u5356\u51fa \u00a563.8M\uff08\u95e8\u69db\uff1a>\u00a529.0M\uff0c\u5373\u5e02\u503c\u7684 0.1%\uff09\u3002\n\u5206\u6790\u5e08\u8bc4\u7ea7\uff080/1\uff09\uff1a\u6682\u65e0\u5206\u6790\u5e08\u8bc4\u7ea7\u3002\n\ud83e\udea4 \u6f5c\u5728\u9677\u9631 \u2014 4 \u4e2a\u8b66\u793a\u4fe1\u53f7\uff1a\u4e0a\u5b63\u5ea6\u4e1a\u7ee9\u4e0d\u53ca\u9884\u671f\uff08-333.5%\uff0c\u4f4e\u4e8e\u5206\u6790\u5e08\u9884\u671f\uff09\uff1b\u589e\u957f\u4e0e\u5229\u6da6\u7387\u5408\u8ba1\u4e3a\u8d1f\uff1b\u7ecf\u8425\u5c42\u9762\u4e8f\u635f\uff0c\u76c8\u5229\u5b8c\u5168\u65e0\u6cd5\u8986\u76d6\u5229\u606f\uff08\u8986\u76d6 -1.4 \u500d\uff09\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u5356\u51fa \u00a563.8M\u3002\n\u4e2d\u56fd\u8bc4\u5206\u6309 7 \u4e2a\u53ef\u6d4b\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0/7\uff09\u3002"
+   "score_tip": "603260.SS scores 0/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -3; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥63.8M last quarter (bar: >¥29.0M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-333.5% vs what analysts expected); growth plus profit margins are negative; losing money at the operating level, so earnings don't cover interest at all (cover -1.4×); big holders net sold ¥63.8M last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n603260.SS 评分 0/10 — 弱。\n估值（0/2）：无市盈率 — 处于亏损，无法按盈利估值。\n健康（0/2）：增长与现金利润率弱（得分 -3；强为 40 以上）；产生现金但债务多于现金。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥63.8M（门槛：>¥29.0M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n🪤 潜在陷阱 — 4 个警示信号：上季度业绩不及预期（-333.5%，低于分析师预期）；增长与利润率合计为负；经营层面亏损，盈利完全无法覆盖利息（覆盖 -1.4 倍）；大股东上季度净卖出 ¥63.8M。\n中国评分按 7 个可测分项换算为 /10（原始分 0/7）。"
   }
  ],
  "indices": [
