@@ -1,30 +1,31 @@
 window.__BOLLINGER_CN_WATCHLIST__ = {
- "read_type": "confirmed",
- "check_date": "2026-12-06",
- "as_of": "2026-12-04 close (Fri)",
- "intraweek": false,
+ "read_type": "intra-week",
+ "check_date": "2026-12-07",
+ "as_of": "2026-12-07 close (Mon)",
+ "intraweek": true,
  "note": "CN Watchlist — separate display-only list; updated with the CN TA run.",
  "stocks": [
   {
    "ticker": "601600.SS",
    "status": "watch",
    "close": 7.59,
+   "latest": 7.59,
    "week_of": "2026-11-30",
-   "partial_week_dropped": false,
    "mid": 8.92,
    "lower": 7.51,
+   "upper": 10.33,
    "dist_to_lower_pct": 1.1,
    "weeks_touching": 0,
-   "rsi": 30.8,
+   "rsi": 30.7,
    "rsi_prev": 32.4,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 1.09,
-   "market_cap": 136191565824,
+   "vol_ratio": 0.15,
+   "market_cap": 137088737280,
    "pe": 6.6,
    "forward_pe": 6.5,
-   "ps": 0.54,
-   "fcf_yield": 25.1,
+   "ps": 0.55,
+   "fcf_yield": 25.0,
    "revenue_growth": 1.7,
    "rule40": 24.6,
    "rule40_fcf": 15.3,
@@ -80,7 +81,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 12.0,
    "margin_trend": null,
-   "day_change_pct": -3.07,
+   "day_change_pct": 0.66,
    "cn_holders": [
     {
      "name": "中国铝业集团有限公司",
@@ -187,14 +188,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe_vs_own_pct": -92.2,
    "pe_vs_sector_pct": -41.1,
    "pe_highlight": "green",
-   "score": 6,
-   "score_raw": 4,
-   "score_v": 2,
-   "score_h": 1,
-   "score_b": 0,
-   "score_s": 1,
-   "score_tier": "Mixed",
-   "score_tip": "601600.SS scores 6/10 — Mixed.\nValue (2/2): P/E 6.6 is below its usual 84.5 over the last 13 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score 15; strong is over 40); generates cash, and its net debt is small next to its size (0.6% of market cap).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥22.8M net last quarter) (bar: >¥136.2M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.79 from 11 analysts); their average target is ¥11.30, 49% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n601600.SS 评分 6/10 — 中等。\n估值（2/2）：市盈率 6.6 低于过去 13 年通常的 84.5；符合低估标准（滚动与预期市盈率均低）。\n健康（1/2）：增长与现金利润率弱（得分 15；强为 40 以上）；产生现金，净债务相对规模很小（占市值 0.6%）。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 ¥22.8M）（门槛：>¥136.2M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（1.79，共 11 位分析师）；平均目标价 ¥11.30，较现价高 49%。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。",
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -329,27 +322,36 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "yoy": 11.1
      }
     ]
-   }
+   },
+   "score": 6,
+   "score_raw": 4,
+   "score_v": 2,
+   "score_h": 1,
+   "score_b": 0,
+   "score_s": 1,
+   "score_tier": "Mixed",
+   "score_tip": "601600.SS scores 6/10 — Mixed.\nValue (2/2): P/E 6.6 is below its usual 84.5 over the last 13 years; counts as undervalued (cheap on both trailing and forward earnings).\nHealth (1/2): growth and cash margins are weak (score 15; strong is over 40); generates cash, and its net debt is small next to its size (0.6% of market cap).\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) roughly balanced (¥22.8M net last quarter) (bar: >¥137.1M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.79 from 11 analysts); their average target is ¥11.30, 49% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n601600.SS 评分 6/10 — 中等。\n估值（2/2）：市盈率 6.6 低于过去 13 年通常的 84.5；符合低估标准（滚动与预期市盈率均低）。\n健康（1/2）：增长与现金利润率弱（得分 15；强为 40 以上）；产生现金，净债务相对规模很小（占市值 0.6%）。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）大致平衡（上季度净 ¥22.8M）（门槛：>¥137.1M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（1.79，共 11 位分析师）；平均目标价 ¥11.30，较现价高 49%。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。"
   },
   {
    "ticker": "600958.SS",
    "status": "watch",
    "close": 7.89,
+   "latest": 7.89,
    "week_of": "2026-11-30",
-   "partial_week_dropped": false,
    "mid": 8.66,
    "lower": 7.82,
+   "upper": 9.5,
    "dist_to_lower_pct": 0.8,
    "weeks_touching": 0,
-   "rsi": 31.5,
+   "rsi": 31.4,
    "rsi_prev": 36.2,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 1.41,
-   "market_cap": 85095817216,
+   "vol_ratio": 0.21,
+   "market_cap": 84556554240,
    "pe": 11.4,
-   "forward_pe": 9.5,
-   "ps": 5.72,
+   "forward_pe": 9.4,
+   "ps": 5.69,
    "revenue_growth": -39.6,
    "de_raw": 267.2,
    "debt_to_equity": 2.67,
@@ -399,7 +401,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     100.0
    ],
    "margin_trend": null,
-   "day_change_pct": -1.38,
+   "day_change_pct": -0.63,
    "cn_holders": [
     {
      "name": "申能(集团)有限公司",
@@ -494,7 +496,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.4 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.5; big holders net added ¥1.02B last quarter.",
+   "opp_tip": "Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.4 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.4; big holders net added ¥1.02B last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -506,14 +508,6 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe_vs_own_pct": -60.0,
    "pe_vs_sector_pct": 31.0,
    "pe_highlight": null,
-   "score": 4,
-   "score_raw": 3,
-   "score_v": 1,
-   "score_h": 1,
-   "score_b": 1,
-   "score_s": 0,
-   "score_tier": "Mixed",
-   "score_tip": "600958.SS scores 4/10 — Mixed.\nValue (1/2): P/E 11.4 is below its usual 28.5 over the last 11 years.\nHealth (1/2): generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.02B last quarter (bar: >¥85.1M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.4 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.5; big holders net added ¥1.02B last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n600958.SS 评分 4/10 — 中等。\n估值（1/2）：市盈率 11.4 低于过去 11 年通常的 28.5。\n健康（1/2）：产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥1.02B（门槛：>¥85.1M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n🎯 潜在机会 — 4 个积极信号：过去 3 个季度中有 3 个季度业绩超预期；现金多于债务；市盈率 11.4 低于过去 11 年通常的 28.5，预期市盈率仅 9.5；大股东上季度净增持 ¥1.02B。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。",
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -576,7 +570,15 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "yoy": 68.2
      }
     ]
-   }
+   },
+   "score": 4,
+   "score_raw": 3,
+   "score_v": 1,
+   "score_h": 1,
+   "score_b": 1,
+   "score_s": 0,
+   "score_tier": "Mixed",
+   "score_tip": "600958.SS scores 4/10 — Mixed.\nValue (1/2): P/E 11.4 is below its usual 28.5 over the last 11 years.\nHealth (1/2): generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥1.02B last quarter (bar: >¥84.6M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.4 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.4; big holders net added ¥1.02B last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n600958.SS 评分 4/10 — 中等。\n估值（1/2）：市盈率 11.4 低于过去 11 年通常的 28.5。\n健康（1/2）：产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥1.02B（门槛：>¥84.6M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n🎯 潜在机会 — 4 个积极信号：过去 3 个季度中有 3 个季度业绩超预期；现金多于债务；市盈率 11.4 低于过去 11 年通常的 28.5，预期市盈率仅 9.4；大股东上季度净增持 ¥1.02B。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。"
   },
   {
    "ticker": "002537.SZ",
@@ -593,10 +595,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 39.1,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 1.19,
-   "market_cap": 5903984640,
-   "pe": 17.8,
-   "forward_pe": 16.2,
+   "vol_ratio": 0.16,
+   "market_cap": 5859842560,
+   "pe": 16.6,
+   "forward_pe": 16.1,
    "ps": 0.95,
    "fcf_yield": 8.4,
    "revenue_growth": -6.8,
@@ -623,7 +625,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 9.76,
    "ttm_high_date": "2026-02-01",
    "vs_ttm_high": -45,
-   "pe_ttm_high": 32.5,
+   "pe_ttm_high": 30.3,
    "spark": [
     5.75,
     5.62,
@@ -640,7 +642,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 9.2,
    "margin_trend": 2.2,
-   "day_change_pct": -2.9,
+   "day_change_pct": -0.75,
    "cn_holders": [
     {
      "name": "青岛海立控股有限公司",
@@ -745,7 +747,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 9.2,
+   "pe_vs_sector_pct": 1.8,
    "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
@@ -895,22 +897,23 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "300450.SZ",
    "status": "watch",
    "close": 26.86,
+   "latest": 26.86,
    "week_of": "2026-11-30",
-   "partial_week_dropped": false,
    "mid": 31.82,
    "lower": 26.36,
+   "upper": 37.29,
    "dist_to_lower_pct": 1.9,
    "weeks_touching": 0,
    "rsi": 34.6,
    "rsi_prev": 35.1,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 1.12,
-   "market_cap": 44969590784,
-   "pe": 22.4,
-   "forward_pe": 14.0,
-   "ps": 2.66,
-   "fcf_yield": 13.7,
+   "vol_ratio": 0.14,
+   "market_cap": 45438369792,
+   "pe": 22.6,
+   "forward_pe": 14.2,
+   "ps": 2.69,
+   "fcf_yield": 13.6,
    "revenue_growth": 22.3,
    "rule40": 36.6,
    "rule40_fcf": 58.9,
@@ -944,7 +947,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 67.48,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -60,
-   "pe_ttm_high": 56.3,
+   "pe_ttm_high": 56.8,
    "spark": [
     32.53,
     32.11,
@@ -966,7 +969,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 15.0,
    "margin_trend": 0.3,
-   "day_change_pct": -5.05,
+   "day_change_pct": 1.04,
    "cn_holders": [
     {
      "name": "拉萨欣导创业投资有限公司",
@@ -1061,7 +1064,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.4 is below its usual 50 over the last 11 years, and forward P/E is only 14; big holders net added ¥82.0M last quarter.",
+   "opp_tip": "Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.6 is below its usual 50 over the last 11 years, and forward P/E is only 14.2; big holders net added ¥82.0M last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -1070,17 +1073,9 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -55.2,
-   "pe_vs_sector_pct": 22.4,
+   "pe_vs_own_pct": -54.8,
+   "pe_vs_sector_pct": 23.5,
    "pe_highlight": "green",
-   "score": 6,
-   "score_raw": 4,
-   "score_v": 1,
-   "score_h": 2,
-   "score_b": 1,
-   "score_s": 0,
-   "score_tier": "Mixed",
-   "score_tip": "300450.SZ scores 6/10 — Mixed.\nValue (1/2): P/E 22.4 is below its usual 50.0 over the last 11 years.\nHealth (2/2): growing fast with strong cash margins (score 59; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥82.0M last quarter (bar: >¥45.0M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.08 from 13 analysts); their average target is ¥38.31, 43% above the price.\n🎯 Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.4 is below its usual 50 over the last 11 years, and forward P/E is only 14; big holders net added ¥82.0M last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n300450.SZ 评分 6/10 — 中等。\n估值（1/2）：市盈率 22.4 低于过去 11 年通常的 50.0。\n健康（2/2）：增长快、现金利润率强（得分 59；强为 40 以上）；产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥82.0M（门槛：>¥45.0M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为买入（2.08，共 13 位分析师）；平均目标价 ¥38.31，较现价高 43%。\n🎯 潜在机会 — 4 个积极信号：现金多于债务且利息覆盖充足；增长快、现金利润率强（40 法则超过 40）且产生现金；市盈率 22.4 低于过去 11 年通常的 50，预期市盈率仅 14；大股东上季度净增持 ¥82.0M。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。",
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -1204,7 +1199,15 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "value": 1.56
      }
     ]
-   }
+   },
+   "score": 6,
+   "score_raw": 4,
+   "score_v": 1,
+   "score_h": 2,
+   "score_b": 1,
+   "score_s": 0,
+   "score_tier": "Mixed",
+   "score_tip": "300450.SZ scores 6/10 — Mixed.\nValue (1/2): P/E 22.6 is below its usual 50.0 over the last 11 years.\nHealth (2/2): growing fast with strong cash margins (score 59; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥82.0M last quarter (bar: >¥45.4M = 0.1% of market cap).\nSentiment (0/1): analysts rate it a Buy on average (2.08 from 13 analysts); their average target is ¥38.31, 43% above the price.\n🎯 Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.6 is below its usual 50 over the last 11 years, and forward P/E is only 14.2; big holders net added ¥82.0M last quarter.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n300450.SZ 评分 6/10 — 中等。\n估值（1/2）：市盈率 22.6 低于过去 11 年通常的 50.0。\n健康（2/2）：增长快、现金利润率强（得分 59；强为 40 以上）；产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥82.0M（门槛：>¥45.4M，即市值的 0.1%）。\n分析师评级（0/1）：分析师平均评级为买入（2.08，共 13 位分析师）；平均目标价 ¥38.31，较现价高 43%。\n🎯 潜在机会 — 4 个积极信号：现金多于债务且利息覆盖充足；增长快、现金利润率强（40 法则超过 40）且产生现金；市盈率 22.6 低于过去 11 年通常的 50，预期市盈率仅 14.2；大股东上季度净增持 ¥82.0M。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。"
   },
   {
    "ticker": "601888.SS",
@@ -1217,16 +1220,16 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "upper": 56.79,
    "dist_to_lower_pct": 4.8,
    "weeks_touching": 0,
-   "rsi": 38.4,
+   "rsi": 38.3,
    "rsi_prev": 37.4,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.98,
-   "market_cap": 103598940160,
-   "pe": 24.6,
-   "forward_pe": 19.7,
-   "ps": 1.97,
-   "fcf_yield": -5.8,
+   "vol_ratio": 0.2,
+   "market_cap": 105219620864,
+   "pe": 24.9,
+   "forward_pe": 20.1,
+   "ps": 2.0,
+   "fcf_yield": -5.7,
    "revenue_growth": -4.7,
    "rule40": 5.3,
    "rule40_fcf": -16.0,
@@ -1253,14 +1256,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 37.8,
    "pe10y_years": 10,
-   "pe15y_vs": -27,
+   "pe15y_vs": -26,
    "fcf_ttm": 3516246975,
    "fcf_qoq": 99.9,
    "fcf_yoy": 72.1,
    "ttm_high": 99.81,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -50,
-   "pe_ttm_high": 49.2,
+   "pe_ttm_high": 49.8,
    "spark": [
     51.59,
     51.06,
@@ -1282,7 +1285,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 30.7,
    "margin_trend": -2.3,
-   "day_change_pct": 0.28,
+   "day_change_pct": 1.56,
    "cn_holders": [
     {
      "name": "中国旅游集团有限公司",
@@ -1386,8 +1389,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -26.8,
-   "pe_vs_sector_pct": 50.9,
+   "pe_vs_own_pct": -25.9,
+   "pe_vs_sector_pct": 52.8,
    "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
@@ -1519,7 +1522,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 1,
    "score_tier": "Mixed",
-   "score_tip": "601888.SS scores 6/10 — Mixed.\nValue (1/2): P/E 24.6 is below its usual 33.6 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -16; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥359.0M last quarter (bar: >¥103.6M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.68 from 15 analysts); their average target is ¥67.13, 35% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n601888.SS 评分 6/10 — 中等。\n估值（1/2）：市盈率 24.6 低于过去 15 年通常的 33.6。\n健康（1/2）：增长与现金利润率弱（得分 -16；强为 40 以上）；产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥359.0M（门槛：>¥103.6M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（1.68，共 15 位分析师）；平均目标价 ¥67.13，较现价高 35%。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。"
+   "score_tip": "601888.SS scores 6/10 — Mixed.\nValue (1/2): P/E 24.9 is below its usual 33.6 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -16; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥359.0M last quarter (bar: >¥105.2M = 0.1% of market cap).\nSentiment (1/1): analysts rate it a Buy on average (1.68 from 15 analysts); their average target is ¥67.13, 35% above the price.\nChina score scaled to /10 from the 7 measurable points (raw 4/7).\n601888.SS 评分 6/10 — 中等。\n估值（1/2）：市盈率 24.9 低于过去 15 年通常的 33.6。\n健康（1/2）：增长与现金利润率弱（得分 -16；强为 40 以上）；产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥359.0M（门槛：>¥105.2M，即市值的 0.1%）。\n分析师评级（1/1）：分析师平均评级为买入（1.68，共 15 位分析师）；平均目标价 ¥67.13，较现价高 35%。\n中国评分按 7 个可测分项换算为 /10（原始分 4/7）。"
   },
   {
    "ticker": "000725.SZ",
@@ -1536,9 +1539,9 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 45.2,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 1.06,
-   "market_cap": 158470029312,
-   "pe": 28.7,
+   "vol_ratio": 0.11,
+   "market_cap": 158838554624,
+   "pe": 30.8,
    "forward_pe": 18.7,
    "ps": 0.79,
    "fcf_yield": 6.7,
@@ -1567,14 +1570,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 28.9,
    "pe10y_years": 10,
-   "pe15y_vs": -26,
+   "pe15y_vs": -20,
    "fcf_ttm": 12834133123,
    "fcf_qoq": 86.7,
    "fcf_yoy": 181.1,
    "ttm_high": 9.5,
    "ttm_high_date": "2026-07-01",
    "vs_ttm_high": -55,
-   "pe_ttm_high": 63.4,
+   "pe_ttm_high": 68.0,
    "spark": [
     5.92,
     5.85,
@@ -1596,7 +1599,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 3.1,
    "margin_trend": -7.3,
-   "day_change_pct": -5.08,
+   "day_change_pct": 0.23,
    "cn_holders": [
     {
      "name": "北京国有资本运营管理有限公司",
@@ -1700,9 +1703,9 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -25.6,
-   "pe_vs_sector_pct": -13.8,
-   "pe_highlight": "green",
+   "pe_vs_own_pct": -20.2,
+   "pe_vs_sector_pct": -7.5,
+   "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -1833,7 +1836,319 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "000725.SZ scores 3/10 — Weak.\nValue (1/2): P/E 28.7 is below its usual 38.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -3; strong is over 40); generates cash but carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥844.5M last quarter (bar: >¥158.5M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n000725.SZ 评分 3/10 — 弱。\n估值（1/2）：市盈率 28.7 低于过去 15 年通常的 38.6。\n健康（0/2）：增长与现金利润率弱（得分 -3；强为 40 以上）；产生现金但债务多于现金。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥844.5M（门槛：>¥158.5M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 2/7）。"
+   "score_tip": "000725.SZ scores 3/10 — Weak.\nValue (1/2): P/E 30.8 is below its usual 38.6 over the last 15 years.\nHealth (0/2): growth and cash margins are weak (score -3; strong is over 40); generates cash but carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥844.5M last quarter (bar: >¥158.8M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n000725.SZ 评分 3/10 — 弱。\n估值（1/2）：市盈率 30.8 低于过去 15 年通常的 38.6。\n健康（0/2）：增长与现金利润率弱（得分 -3；强为 40 以上）；产生现金但债务多于现金。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥844.5M（门槛：>¥158.8M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 2/7）。"
+  },
+  {
+   "ticker": "300458.SZ",
+   "status": "watch",
+   "close": 26.65,
+   "latest": 26.65,
+   "week_of": "2026-11-30",
+   "mid": 30.41,
+   "lower": 22.47,
+   "upper": 38.36,
+   "dist_to_lower_pct": 18.6,
+   "weeks_touching": 0,
+   "rsi": 43.9,
+   "rsi_prev": 44.2,
+   "rsi_dir": "flat",
+   "oversold": false,
+   "vol_ratio": 0.16,
+   "market_cap": 25243666432,
+   "pe": 34.8,
+   "forward_pe": 35.3,
+   "ps": 7.26,
+   "fcf_yield": -2.2,
+   "revenue_growth": 10.4,
+   "rule40": 28.9,
+   "rule40_fcf": -5.6,
+   "ebitda_margin": 18.5,
+   "r40_driver": "margin",
+   "de_raw": 1.48,
+   "debt_to_equity": 0.01,
+   "cash": 1023870080,
+   "debt": 54464488,
+   "net_cash": 969405592,
+   "sector": "Technology",
+   "name": "Allwinner Technology Co.,Ltd.",
+   "analyst_rec": "none",
+   "beta": 0.8,
+   "logo": "https://assets.parqet.com/logos/symbol/300458.SZ",
+   "high_debt": false,
+   "undervalued": false,
+   "ccy": "CNY",
+   "fcf_ttm": -52747836,
+   "fcf_qoq": -125.3,
+   "fcf_yoy": -456.5,
+   "ttm_high": 43.13,
+   "ttm_high_date": "2026-07-01",
+   "vs_ttm_high": -38,
+   "pe_ttm_high": 56.3,
+   "spark": [
+    31.27,
+    33.41,
+    32.18,
+    30.61,
+    26.03,
+    30.08,
+    24.76,
+    26.95,
+    28.35,
+    24.39,
+    26.83,
+    26.65
+   ],
+   "int_coverage": 51.7,
+   "margin_trend": null,
+   "day_change_pct": -4.69,
+   "cn_holders": [
+    {
+     "name": "龚晖",
+     "type": "个人",
+     "pct_float": 7.73,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "蔡建宇",
+     "type": "个人",
+     "pct_float": 3.62,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "张建辉",
+     "type": "个人",
+     "pct_float": 2.64,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "香港中央结算有限公司",
+     "type": "其它",
+     "pct_float": 2.6,
+     "change_shares": -2675921,
+     "change_pct": -11.2,
+     "status": "减仓"
+    },
+    {
+     "name": "丁然",
+     "type": "个人",
+     "pct_float": 2.38,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "侯丽荣",
+     "type": "个人",
+     "pct_float": 2.32,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "李龙生",
+     "type": "个人",
+     "pct_float": 1.33,
+     "change_shares": -170000,
+     "change_pct": -1.6,
+     "status": "减仓"
+    },
+    {
+     "name": "中国建设银行股份有限公司-国泰海通创新成长混合型发起式证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.18,
+     "change_shares": 9627484,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "中国工商银行股份有限公司-易方达创业板交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.04,
+     "change_shares": 8489407,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "薛巍",
+     "type": "个人",
+     "pct_float": 0.77,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 2.6,
+    "change_shares": -2675921,
+    "change_pct": -11.2
+   },
+   "cn_inst_net_value": 411501850,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_vs_sector_pct": 4.5,
+   "pe_highlight": null,
+   "sankey": {
+    "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.905
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 0.933
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.597
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.046
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.063
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.227
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.227
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.044
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.009
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.262
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "营业收入",
+      "value": 2.838,
+      "yoy": 24.0
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "营业成本",
+      "value": 1.905,
+      "yoy": 21.0
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "毛利润",
+      "value": 0.933,
+      "yoy": 30.7
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "研发",
+      "value": 0.597,
+      "yoy": 12.0
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "销售及管理",
+      "value": 0.046,
+      "yoy": -4.2
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "其他运营成本",
+      "value": 0.063
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "营业利润",
+      "value": 0.227,
+      "yoy": 70.7
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "利息及其他收入",
+      "value": 0.044,
+      "yoy": 37.5
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "税前利润",
+      "value": 0.271,
+      "yoy": 64.2
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "所得税",
+      "value": 0.009
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "净利润",
+      "value": 0.262,
+      "yoy": 58.8
+     }
+    ]
+   },
+   "score": 1,
+   "score_raw": 1,
+   "score_v": 0,
+   "score_h": 0,
+   "score_b": 1,
+   "score_s": 0,
+   "score_tier": "Weak",
+   "score_tip": "300458.SZ scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥411.5M last quarter (bar: >¥25.2M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n300458.SZ 评分 1/10 — 弱。\n估值（0/2）：市盈率历史不足，无法比较。\n健康（0/2）：增长与现金利润率弱（得分 -6；强为 40 以上）；目前未产生自由现金流。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥411.5M（门槛：>¥25.2M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
+   "name_cn": "全志科技"
   },
   {
    "ticker": "002049.SZ",
@@ -1846,15 +2161,15 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "upper": 70.8,
    "dist_to_lower_pct": 19.6,
    "weeks_touching": 0,
-   "rsi": 41.7,
+   "rsi": 41.8,
    "rsi_prev": 35.2,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 2.06,
-   "market_cap": 45239492608,
-   "pe": 37.0,
-   "forward_pe": 18.9,
-   "ps": 7.42,
+   "vol_ratio": 0.38,
+   "market_cap": 43434971136,
+   "pe": 35.5,
+   "forward_pe": 18.1,
+   "ps": 7.12,
    "fcf_yield": 0.1,
    "revenue_growth": -23.9,
    "rule40": -2.1,
@@ -1880,14 +2195,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 55.0,
    "pe10y_years": 10,
-   "pe15y_vs": -27,
+   "pe15y_vs": -30,
    "fcf_ttm": 1047744181,
    "fcf_qoq": 7.9,
    "fcf_yoy": 25.8,
    "ttm_high": 91.99,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -42,
-   "pe_ttm_high": 63.4,
+   "pe_ttm_high": 60.9,
    "spark": [
     61.28,
     60.6,
@@ -1909,7 +2224,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 20.8,
    "margin_trend": 6.2,
-   "day_change_pct": -0.63,
+   "day_change_pct": -3.99,
    "cn_holders": [
     {
      "name": "西藏紫光春华科技有限公司",
@@ -2013,8 +2328,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -26.6,
-   "pe_vs_sector_pct": 11.1,
+   "pe_vs_own_pct": -29.6,
+   "pe_vs_sector_pct": 6.6,
    "pe_highlight": "green",
    "sankey": {
     "ccy": "CNY",
@@ -2157,28 +2472,29 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Mixed",
-   "score_tip": "002049.SZ scores 4/10 — Mixed.\nValue (1/2): P/E 37.0 is below its usual 50.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -23; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥456.2M last quarter (bar: >¥45.2M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n002049.SZ 评分 4/10 — 中等。\n估值（1/2）：市盈率 37.0 低于过去 15 年通常的 50.4。\n健康（1/2）：增长与现金利润率弱（得分 -23；强为 40 以上）；产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥456.2M（门槛：>¥45.2M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。"
+   "score_tip": "002049.SZ scores 4/10 — Mixed.\nValue (1/2): P/E 35.5 is below its usual 50.4 over the last 15 years.\nHealth (1/2): growth and cash margins are weak (score -23; strong is over 40); generates cash and holds more cash than debt.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥456.2M last quarter (bar: >¥43.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 3/7).\n002049.SZ 评分 4/10 — 中等。\n估值（1/2）：市盈率 35.5 低于过去 15 年通常的 50.4。\n健康（1/2）：增长与现金利润率弱（得分 -23；强为 40 以上）；产生现金且现金多于债务。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥456.2M（门槛：>¥43.4M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 3/7）。"
   },
   {
    "ticker": "300999.SZ",
    "status": "watch",
    "close": 24.42,
+   "latest": 24.42,
    "week_of": "2026-11-30",
-   "partial_week_dropped": false,
    "mid": 25.5,
    "lower": 23.94,
+   "upper": 27.06,
    "dist_to_lower_pct": 2.0,
    "weeks_touching": 0,
-   "rsi": 42.0,
+   "rsi": 41.9,
    "rsi_prev": 45.9,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.89,
-   "market_cap": 132395270144,
-   "pe": 40.0,
-   "forward_pe": 33.5,
-   "ps": 0.52,
-   "fcf_yield": -4.8,
+   "vol_ratio": 0.18,
+   "market_cap": 135539785728,
+   "pe": 41.0,
+   "forward_pe": 34.2,
+   "ps": 0.54,
+   "fcf_yield": -4.7,
    "revenue_growth": 0.5,
    "rule40": 3.6,
    "rule40_fcf": -2.0,
@@ -2204,14 +2520,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 6,
    "pe10y": 74.3,
    "pe10y_years": 6,
-   "pe15y_vs": -46,
+   "pe15y_vs": -45,
    "fcf_ttm": -3715413000,
    "fcf_qoq": 66.4,
    "fcf_yoy": 216.6,
    "ttm_high": 33.61,
    "ttm_high_date": "2026-03-01",
    "vs_ttm_high": -27,
-   "pe_ttm_high": 55.1,
+   "pe_ttm_high": 56.4,
    "spark": [
     25.0,
     24.55,
@@ -2233,7 +2549,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 4.0,
    "margin_trend": -1.2,
-   "day_change_pct": -1.13,
+   "day_change_pct": 2.38,
    "cn_holders": [
     {
      "name": "香港中央结算有限公司",
@@ -2337,17 +2653,9 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -46.2,
-   "pe_vs_sector_pct": 85.2,
+   "pe_vs_own_pct": -44.8,
+   "pe_vs_sector_pct": 89.8,
    "pe_highlight": null,
-   "score": 3,
-   "score_raw": 2,
-   "score_v": 1,
-   "score_h": 0,
-   "score_b": 1,
-   "score_s": 0,
-   "score_tier": "Weak",
-   "score_tip": "300999.SZ scores 3/10 — Weak.\nValue (1/2): P/E 40.0 is below its usual 74.3 over the last 6 years.\nHealth (0/2): growth and cash margins are weak (score -2; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥141.0M last quarter (bar: >¥132.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n300999.SZ 评分 3/10 — 弱。\n估值（1/2）：市盈率 40.0 低于过去 6 年通常的 74.3。\n健康（0/2）：增长与现金利润率弱（得分 -2；强为 40 以上）；未产生现金且债务多于现金。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥141.0M（门槛：>¥132.4M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 2/7）。",
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -2470,319 +2778,15 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
       "yoy": 37.0
      }
     ]
-   }
-  },
-  {
-   "ticker": "300458.SZ",
-   "status": "watch",
-   "close": 26.65,
-   "latest": 26.65,
-   "week_of": "2026-11-30",
-   "mid": 30.41,
-   "lower": 22.47,
-   "upper": 38.36,
-   "dist_to_lower_pct": 18.6,
-   "weeks_touching": 0,
-   "rsi": 44.0,
-   "rsi_prev": 44.2,
-   "rsi_dir": "flat",
-   "oversold": false,
-   "vol_ratio": 1.21,
-   "market_cap": 26485972992,
-   "pe": 42.3,
-   "forward_pe": 37.0,
-   "ps": 7.62,
-   "fcf_yield": -2.1,
-   "revenue_growth": 10.4,
-   "rule40": 28.9,
-   "rule40_fcf": -5.6,
-   "ebitda_margin": 18.5,
-   "r40_driver": "margin",
-   "de_raw": 1.48,
-   "debt_to_equity": 0.01,
-   "cash": 1023870080,
-   "debt": 54464488,
-   "net_cash": 969405592,
-   "sector": "Technology",
-   "name": "Allwinner Technology Co.,Ltd.",
-   "analyst_rec": "none",
-   "beta": 0.8,
-   "logo": "https://assets.parqet.com/logos/symbol/300458.SZ",
-   "high_debt": false,
-   "undervalued": false,
-   "ccy": "CNY",
-   "fcf_ttm": -52747836,
-   "fcf_qoq": -125.3,
-   "fcf_yoy": -456.5,
-   "ttm_high": 43.13,
-   "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -38,
-   "pe_ttm_high": 68.5,
-   "spark": [
-    31.27,
-    33.41,
-    32.18,
-    30.61,
-    26.03,
-    30.08,
-    24.76,
-    26.95,
-    28.35,
-    24.39,
-    26.83,
-    26.65
-   ],
-   "int_coverage": 51.7,
-   "margin_trend": null,
-   "day_change_pct": -2.2,
-   "cn_holders": [
-    {
-     "name": "龚晖",
-     "type": "个人",
-     "pct_float": 7.73,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "蔡建宇",
-     "type": "个人",
-     "pct_float": 3.62,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "张建辉",
-     "type": "个人",
-     "pct_float": 2.64,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "香港中央结算有限公司",
-     "type": "其它",
-     "pct_float": 2.6,
-     "change_shares": -2675921,
-     "change_pct": -11.2,
-     "status": "减仓"
-    },
-    {
-     "name": "丁然",
-     "type": "个人",
-     "pct_float": 2.38,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "侯丽荣",
-     "type": "个人",
-     "pct_float": 2.32,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "李龙生",
-     "type": "个人",
-     "pct_float": 1.33,
-     "change_shares": -170000,
-     "change_pct": -1.6,
-     "status": "减仓"
-    },
-    {
-     "name": "中国建设银行股份有限公司-国泰海通创新成长混合型发起式证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 1.18,
-     "change_shares": 9627484,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "中国工商银行股份有限公司-易方达创业板交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 1.04,
-     "change_shares": 8489407,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "薛巍",
-     "type": "个人",
-     "pct_float": 0.77,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    }
-   ],
-   "cn_holders_period": "2026-09-30",
-   "cn_northbound": {
-    "pct_float": 2.6,
-    "change_shares": -2675921,
-    "change_pct": -11.2
    },
-   "cn_inst_net_value": 411501850,
-   "trap_count": 1,
-   "opp_count": 2,
-   "trap_flag": false,
-   "opp_flag": false,
-   "trap_tip": null,
-   "opp_tip": null,
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": false,
-   "buyback": false,
-   "share_flag_tip": null,
-   "capitulation": false,
-   "capitulation_tip": null,
-   "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 27.0,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.905
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 0.933
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.597
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.046
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.063
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.227
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.227
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.044
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.009
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.262
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "营业收入",
-      "value": 2.838,
-      "yoy": 24.0
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "营业成本",
-      "value": 1.905,
-      "yoy": 21.0
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "毛利润",
-      "value": 0.933,
-      "yoy": 30.7
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "研发",
-      "value": 0.597,
-      "yoy": 12.0
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "销售及管理",
-      "value": 0.046,
-      "yoy": -4.2
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "其他运营成本",
-      "value": 0.063
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "营业利润",
-      "value": 0.227,
-      "yoy": 70.7
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "利息及其他收入",
-      "value": 0.044,
-      "yoy": 37.5
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "税前利润",
-      "value": 0.271,
-      "yoy": 64.2
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "所得税",
-      "value": 0.009
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "净利润",
-      "value": 0.262,
-      "yoy": 58.8
-     }
-    ]
-   },
-   "score": 1,
-   "score_raw": 1,
-   "score_v": 0,
+   "score": 3,
+   "score_raw": 2,
+   "score_v": 1,
    "score_h": 0,
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "300458.SZ scores 1/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score -6; strong is over 40); not generating free cash right now.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥411.5M last quarter (bar: >¥26.5M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n300458.SZ 评分 1/10 — 弱。\n估值（0/2）：市盈率历史不足，无法比较。\n健康（0/2）：增长与现金利润率弱（得分 -6；强为 40 以上）；目前未产生自由现金流。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥411.5M（门槛：>¥26.5M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
-   "name_cn": "全志科技"
+   "score_tip": "300999.SZ scores 3/10 — Weak.\nValue (1/2): P/E 41.0 is below its usual 74.3 over the last 6 years.\nHealth (0/2): growth and cash margins are weak (score -2; strong is over 40); not generating cash and carries more debt than cash.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥141.0M last quarter (bar: >¥135.5M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 2/7).\n300999.SZ 评分 3/10 — 弱。\n估值（1/2）：市盈率 41.0 低于过去 6 年通常的 74.3。\n健康（0/2）：增长与现金利润率弱（得分 -2；强为 40 以上）；未产生现金且债务多于现金。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥141.0M（门槛：>¥135.5M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 2/7）。"
   },
   {
    "ticker": "603881.SS",
@@ -2799,12 +2803,12 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 38.1,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 1.72,
-   "market_cap": 17422077952,
-   "pe": 126.3,
-   "forward_pe": 50.4,
-   "ps": 10.3,
-   "fcf_yield": 0.5,
+   "vol_ratio": 0.23,
+   "market_cap": 16654852096,
+   "pe": 120.8,
+   "forward_pe": 48.2,
+   "ps": 9.84,
+   "fcf_yield": 0.6,
    "revenue_growth": 0.0,
    "rule40": 64.6,
    "rule40_fcf": 5.5,
@@ -2831,7 +2835,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 37.6,
    "ttm_high_date": "2026-02-01",
    "vs_ttm_high": -46,
-   "pe_ttm_high": 235.0,
+   "pe_ttm_high": 224.7,
    "spark": [
     24.16,
     23.93,
@@ -2853,7 +2857,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 3.3,
    "margin_trend": -4.2,
-   "day_change_pct": -1.89,
+   "day_change_pct": -4.4,
    "cn_holders": [
     {
      "name": "上海市北高新(集团)有限公司",
@@ -2958,7 +2962,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": null,
-   "pe_vs_sector_pct": 279.3,
+   "pe_vs_sector_pct": 262.8,
    "pe_highlight": "red",
    "sankey": {
     "ccy": "CNY",
@@ -3102,7 +3106,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 0,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "603881.SS scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥198.5M last quarter (bar: >¥17.4M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n603881.SS 评分 0/10 — 弱。\n估值（0/2）：市盈率历史不足，无法比较。\n健康（0/2）：增长与现金利润率弱（得分 6；强为 40 以上）；产生现金但债务多于现金。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥198.5M（门槛：>¥17.4M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 0/7）。",
+   "score_tip": "603881.SS scores 0/10 — Weak.\nValue (0/2): not enough P/E history to compare against.\nHealth (0/2): growth and cash margins are weak (score 6; strong is over 40); generates cash but carries more debt than cash.\nBacking (0/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net sold ¥198.5M last quarter (bar: >¥16.7M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 0/7).\n603881.SS 评分 0/10 — 弱。\n估值（0/2）：市盈率历史不足，无法比较。\n健康（0/2）：增长与现金利润率弱（得分 6；强为 40 以上）；产生现金但债务多于现金。\n股东动向（0/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净卖出 ¥198.5M（门槛：>¥16.7M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 0/7）。",
    "name_cn": "数据港"
   },
   {
@@ -3120,10 +3124,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 37.1,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.57,
-   "market_cap": 8215436288,
-   "ps": 0.55,
-   "fcf_yield": -10.2,
+   "vol_ratio": 0.09,
+   "market_cap": 8153897472,
+   "ps": 0.54,
+   "fcf_yield": -10.3,
    "revenue_growth": -7.3,
    "rule40": 14.0,
    "rule40_fcf": -12.9,
@@ -3168,7 +3172,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": 1.2,
    "margin_trend": -7.2,
-   "day_change_pct": -3.61,
+   "day_change_pct": -0.75,
    "cn_holders": [
     {
      "name": "晋能控股煤业集团有限公司",
@@ -3424,9 +3428,9 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 38.1,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.94,
-   "market_cap": 3289618944,
-   "ps": 5.02,
+   "vol_ratio": 0.11,
+   "market_cap": 3227550464,
+   "ps": 4.93,
    "fcf_yield": 0.2,
    "revenue_growth": -24.0,
    "rule40": -34.3,
@@ -3467,7 +3471,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    ],
    "int_coverage": -55.2,
    "margin_trend": -4.9,
-   "day_change_pct": -4.15,
+   "day_change_pct": -1.89,
    "cn_holders": [
     {
      "name": "金国培",
@@ -3705,27 +3709,27 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_b": 1,
    "score_s": 0,
    "score_tier": "Weak",
-   "score_tip": "603918.SS scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -23; strong is over 40); not generating free cash right now.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥6.4M last quarter (bar: >¥3.3M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n603918.SS 评分 1/10 — 弱。\n估值（0/2）：无市盈率 — 处于亏损，无法按盈利估值。\n健康（0/2）：增长与现金利润率弱（得分 -23；强为 40 以上）；目前未产生自由现金流。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥6.4M（门槛：>¥3.3M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
+   "score_tip": "603918.SS scores 1/10 — Weak.\nValue (0/2): no P/E — loss-making, so value can't be judged on earnings.\nHealth (0/2): growth and cash margins are weak (score -23; strong is over 40); not generating free cash right now.\nBacking (1/2): no executive trades in the last 3 months; big holders (funds, insurers, social security and northbound investors) net bought ¥6.4M last quarter (bar: >¥3.2M = 0.1% of market cap).\nSentiment (0/1): no analyst rating available.\nChina score scaled to /10 from the 7 measurable points (raw 1/7).\n603918.SS 评分 1/10 — 弱。\n估值（0/2）：无市盈率 — 处于亏损，无法按盈利估值。\n健康（0/2）：增长与现金利润率弱（得分 -23；强为 40 以上）；目前未产生自由现金流。\n股东动向（1/2）：近 3 个月无高管交易；大股东（基金、保险、社保及北向投资者）上季度净买入 ¥6.4M（门槛：>¥3.2M，即市值的 0.1%）。\n分析师评级（0/1）：暂无分析师评级。\n中国评分按 7 个可测分项换算为 /10（原始分 1/7）。",
    "name_cn": "金桥信息"
   }
  ],
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3618.69,
-   "change_pct": -1.24,
-   "week_change_pct": 0.34
+   "value": 3600.62,
+   "change_pct": -0.5,
+   "week_change_pct": -0.5
   },
   {
    "name": "CSI 300",
-   "value": 4005.79,
-   "change_pct": -1.2
+   "value": 3994.11,
+   "change_pct": -0.37
   },
   {
    "name": "Shenzhen Component",
-   "value": 10701.06,
-   "change_pct": -3.03,
-   "week_change_pct": -1.04
+   "value": 10599.24,
+   "change_pct": -0.95,
+   "week_change_pct": -0.95
   }
  ],
  "regime": {
@@ -3736,7 +3740,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
   "mid_slope_pct": -1.36,
   "as_of": "2026-11-30"
  },
- "indices_date": "2026-12-04",
+ "indices_date": "2026-12-07",
  "screaming_buys": [],
  "undervalued": [
   "601600.SS"
