@@ -17151,5 +17151,13 @@ window.__BOLLINGER_WEEKLY_TOPS__ = {
   "price_vs_mid_pct": -3.6,
   "mid_slope_pct": -0.66,
   "as_of": "2026-11-30"
+ },
+ "margin_debt": {
+  "month": "Oct-26",
+  "debit_bn": 1448.4,
+  "mom_pct": -2.1,
+  "yoy_pct": 22.4,
+  "prev_month": "Sep-26",
+  "prev_debit_bn": 1480.1
  }
 };
