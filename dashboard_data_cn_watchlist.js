@@ -79,6 +79,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     9.6,
     -6.2
    ],
+   "est_rev_pct": 7.1,
+   "est_rev_up": 0,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
    "int_coverage": 12.0,
    "margin_trend": null,
    "day_change_pct": 1.54,
@@ -326,6 +330,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 2.0,
    "score_h": 2.0,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "601600.SS scores 3/10 — Weak (company quality).\nHealth dots: ROIC 28.2% · Margins n/a · FCF YoY +138.7% · conversion 2.17× · R40 15 · Revenue +1.7% · Net debt · interest coverage 12.0× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.\n601600.SS 评分 3/10 — 弱（公司质量）。\n健康 — ROIC 28.2% · 自由现金流同比 +138.7% · R40 15 · 营收 +1.7%\n评分按 7 个质量分项换算为 /10（原始分 2/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "g",
@@ -424,6 +430,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     66.7,
     100.0
    ],
+   "est_rev_pct": 1.0,
+   "est_rev_up": 1,
+   "est_rev_down": 1,
+   "est_rev_state": "flat",
    "margin_trend": null,
    "day_change_pct": -0.76,
    "cn_holders": [
@@ -598,7 +608,9 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 0.0,
    "score_h": 0.0,
    "score_tier": "Weak",
-   "score_tip": "600958.SS scores 0/10 — Weak (company quality).\nHealth dots: ROIC n/a · Margins n/a · FCF YoY +18.6% · conversion 0.85× · R40 n/a · Revenue -39.6% · Leverage n/a · Dilution n/a\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.3 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.4; big holders net added ¥1.01B last quarter.\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n600958.SS 评分 0/10 — 弱（公司质量）。\n健康 — ROIC 无数据 · 自由现金流同比 +18.6% · 营收 -39.6%\n🎯 潜在机会 — 4 个积极信号：过去 3 个季度中有 3 个季度业绩超预期；现金多于债务；市盈率 11.3 低于过去 11 年通常的 28.5，预期市盈率仅 9.4；大股东上季度净增持 ¥1.01B。\n评分按 7 个质量分项换算为 /10（原始分 0/7）。价格与基本面的关系见单独的估值标签。",
+   "score_na": true,
+   "score_missing": 6,
+   "score_tip": "600958.SS scores 0/10 — Weak (company quality).\nInsufficient comparable data (6/7 measures missing) — score not meaningful.\nHealth dots: ROIC n/a · Margins n/a · FCF YoY +18.6% · conversion 0.85× · R40 n/a · Revenue -39.6% · Leverage n/a · Dilution n/a\n🎯 Potential opportunity — 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; P/E 11.3 is below its usual 28.5 over the last 11 years, and forward P/E is only 9.4; big holders net added ¥1.01B last quarter.\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n600958.SS 评分 0/10 — 弱（公司质量）。\n可比数据不足（7项中6项缺失）— 评分无意义。\n健康 — ROIC 无数据 · 自由现金流同比 +18.6% · 营收 -39.6%\n🎯 潜在机会 — 4 个积极信号：过去 3 个季度中有 3 个季度业绩超预期；现金多于债务；市盈率 11.3 低于过去 11 年通常的 28.5，预期市盈率仅 9.4；大股东上季度净增持 ¥1.01B。\n评分按 7 个质量分项换算为 /10（原始分 0/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     null,
     null,
@@ -688,6 +700,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     5.35,
     5.4
    ],
+   "est_rev_pct": null,
+   "est_rev_up": null,
+   "est_rev_down": null,
+   "est_rev_state": null,
    "int_coverage": 9.2,
    "margin_trend": null,
    "day_change_pct": 0.19,
@@ -934,6 +950,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 1.5,
    "score_h": 1.5,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "002537.SZ scores 2/10 — Weak (company quality).\nHealth dots: ROIC 8.8% · Margins n/a · FCF YoY +66.8% · conversion 1.70× · R40 1 · Revenue -6.8% · Net cash · interest coverage 9.2× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.\n002537.SZ 评分 2/10 — 弱（公司质量）。\n健康 — ROIC 8.8% · 自由现金流同比 +66.8% · R40 1 · 营收 -6.8%\n评分按 7 个质量分项换算为 /10（原始分 1.5/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "a",
@@ -1040,6 +1058,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     31.9,
     -52.1
    ],
+   "est_rev_pct": -4.6,
+   "est_rev_up": 0,
+   "est_rev_down": 3,
+   "est_rev_state": "down",
    "int_coverage": 15.0,
    "margin_trend": null,
    "day_change_pct": -1.51,
@@ -1276,6 +1298,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 4.0,
    "score_h": 4.0,
    "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "300450.SZ scores 6/10 — Mixed (company quality).\nHealth dots: ROIC 42.1% · Margins n/a · FCF YoY +21.5% · conversion 3.31× · R40 59 · Revenue +22.3% · Net cash · interest coverage 15.0× · Dilution n/a\n🎯 Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.2 is below its usual 50 over the last 11 years, and forward P/E is only 14.3; big holders net added ¥83.4M last quarter.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.\n300450.SZ 评分 6/10 — 中等（公司质量）。\n健康 — ROIC 42.1% · 自由现金流同比 +21.5% · R40 59 · 营收 +22.3%\n🎯 潜在机会 — 4 个积极信号：现金多于债务且利息覆盖充足；增长快、现金利润率强（40 法则超过 40）且产生现金；市盈率 22.2 低于过去 11 年通常的 50，预期市盈率仅 14.3；大股东上季度净增持 ¥83.4M。\n评分按 7 个质量分项换算为 /10（原始分 4/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "g",
@@ -1380,6 +1404,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     6.2,
     77.4
    ],
+   "est_rev_pct": -5.9,
+   "est_rev_up": 0,
+   "est_rev_down": 2,
+   "est_rev_state": "down",
    "int_coverage": 30.7,
    "margin_trend": null,
    "day_change_pct": -1.42,
@@ -1615,6 +1643,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 1.0,
    "score_h": 1.0,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "601888.SS scores 1/10 — Weak (company quality).\nHealth dots: ROIC 7.5% · Margins n/a · FCF YoY +72.1% · conversion 0.84× · R40 -16 · Revenue -4.7% · Net cash · interest coverage 30.7× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n601888.SS 评分 1/10 — 弱（公司质量）。\n健康 — ROIC 7.5% · 自由现金流同比 +72.1% · R40 -16 · 营收 -4.7%\n评分按 7 个质量分项换算为 /10（原始分 1/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
@@ -1719,6 +1749,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     29.4,
     -33.0
    ],
+   "est_rev_pct": null,
+   "est_rev_up": 0,
+   "est_rev_down": 0,
+   "est_rev_state": null,
    "int_coverage": 3.1,
    "margin_trend": null,
    "day_change_pct": -1.81,
@@ -1954,6 +1988,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 0.5,
    "score_h": 0.5,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "000725.SZ scores 1/10 — Weak (company quality).\nHealth dots: ROIC 2.7% · Margins n/a · FCF YoY +181.1% · conversion 2.33× · R40 -3 · Revenue -8.6% · Net debt · interest coverage 3.1× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n000725.SZ 评分 1/10 — 弱（公司质量）。\n健康 — ROIC 2.7% · 自由现金流同比 +181.1% · R40 -3 · 营收 -8.6%\n评分按 7 个质量分项换算为 /10（原始分 0.5/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
@@ -2056,6 +2092,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     -6.8,
     -40.8
    ],
+   "est_rev_pct": -19.0,
+   "est_rev_up": 0,
+   "est_rev_down": 1,
+   "est_rev_state": "down",
    "int_coverage": 20.8,
    "margin_trend": null,
    "day_change_pct": -0.28,
@@ -2302,6 +2342,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 1.5,
    "score_h": 1.5,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "002049.SZ scores 2/10 — Weak (company quality).\nHealth dots: ROIC 14.3% · Margins n/a · FCF YoY +25.8% · conversion 0.65× · R40 -23 · Revenue -23.9% · Net cash · interest coverage 20.8× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.\n002049.SZ 评分 2/10 — 弱（公司质量）。\n健康 — ROIC 14.3% · 自由现金流同比 +25.8% · R40 -23 · 营收 -23.9%\n评分按 7 个质量分项换算为 /10（原始分 1.5/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "a",
@@ -2405,6 +2447,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     -25.0,
     -47.6
    ],
+   "est_rev_pct": -27.7,
+   "est_rev_up": 0,
+   "est_rev_down": 1,
+   "est_rev_state": "down",
    "int_coverage": 4.0,
    "margin_trend": null,
    "day_change_pct": -0.92,
@@ -2640,6 +2686,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 1.0,
    "score_h": 1.0,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "300999.SZ scores 1/10 — Weak (company quality).\nHealth dots: ROIC 2.6% · Margins n/a · FCF YoY +216.6% · conversion -1.15× · R40 -2 · Revenue +0.5% · Net debt · interest coverage 4.0× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n300999.SZ 评分 1/10 — 弱（公司质量）。\n健康 — ROIC 2.6% · 自由现金流同比 +216.6% · R40 -2 · 营收 +0.5%\n评分按 7 个质量分项换算为 /10（原始分 1/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
@@ -2730,6 +2778,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     26.65,
     26.47
    ],
+   "est_rev_pct": null,
+   "est_rev_up": 0,
+   "est_rev_down": 0,
+   "est_rev_state": null,
    "int_coverage": 51.7,
    "margin_trend": null,
    "day_change_pct": -2.18,
@@ -2975,6 +3027,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 2.5,
    "score_h": 2.5,
    "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "300458.SZ scores 4/10 — Mixed (company quality).\nHealth dots: ROIC 13.3% · Margins n/a · FCF YoY -456.5% · conversion -0.08× · R40 -6 · Revenue +10.4% · Net cash · interest coverage 51.7× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.\n300458.SZ 评分 4/10 — 中等（公司质量）。\n健康 — ROIC 13.3% · 自由现金流同比 -456.5% · R40 -6 · 营收 +10.4%\n评分按 7 个质量分项换算为 /10（原始分 2.5/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "a",
@@ -3074,6 +3128,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     -25.0,
     -89.5
    ],
+   "est_rev_pct": 0.0,
+   "est_rev_up": 0,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
    "int_coverage": 3.3,
    "margin_trend": null,
    "day_change_pct": -1.06,
@@ -3321,6 +3379,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 1.0,
    "score_h": 1.0,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "603881.SS scores 1/10 — Weak (company quality).\nHealth dots: ROIC 7.2% · Margins n/a · FCF YoY +477.3% · conversion 4.58× · R40 6 · Revenue +0.0% · Net debt · interest coverage 3.3× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n603881.SS 评分 1/10 — 弱（公司质量）。\n健康 — ROIC 7.2% · 自由现金流同比 +477.3% · R40 6 · 营收 +0.0%\n评分按 7 个质量分项换算为 /10（原始分 1/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
@@ -3414,6 +3474,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     -95.0,
     -11.2
    ],
+   "est_rev_pct": null,
+   "est_rev_up": null,
+   "est_rev_down": null,
+   "est_rev_state": null,
    "int_coverage": 1.2,
    "margin_trend": null,
    "day_change_pct": -1.11,
@@ -3650,6 +3714,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 0.0,
    "score_h": 0.0,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "000767.SZ scores 0/10 — Weak (company quality).\nHealth dots: ROIC 1.6% · Margins n/a · FCF YoY +5077.3% · R40 -13 · Revenue -7.3% · Net debt · interest coverage 1.2× · Dilution n/a\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥75.9M last quarter.\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n000767.SZ 评分 0/10 — 弱（公司质量）。\n健康 — ROIC 1.6% · 自由现金流同比 +5077.3% · R40 -13 · 营收 -7.3%\n🪤 潜在陷阱 — 4 个警示信号：上季度业绩不及预期（-95.0%，低于分析师预期）；增长与利润率合计为负；债务高且利息覆盖薄弱（1.2 倍）；大股东上季度净卖出 ¥75.9M。\n评分按 7 个质量分项换算为 /10（原始分 0/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
@@ -3737,6 +3803,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     9.01,
     8.97
    ],
+   "est_rev_pct": null,
+   "est_rev_up": null,
+   "est_rev_down": null,
+   "est_rev_state": null,
    "int_coverage": -55.2,
    "margin_trend": null,
    "day_change_pct": -0.99,
@@ -3973,6 +4043,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_raw": 0.0,
    "score_h": 0.0,
    "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
    "score_tip": "603918.SS scores 0/10 — Weak (company quality).\nHealth dots: ROIC -7.7% · Margins n/a · FCF YoY +8.2% · R40 -23 · Revenue -24.0% · Net cash · interest coverage -55.2× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n603918.SS 评分 0/10 — 弱（公司质量）。\n健康 — ROIC -7.7% · 自由现金流同比 +8.2% · R40 -23 · 营收 -24.0%\n评分按 7 个质量分项换算为 /10（原始分 0/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
