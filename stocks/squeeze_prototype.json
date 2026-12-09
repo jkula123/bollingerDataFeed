@@ -1,0 +1,72 @@
+{
+ "as_of": "2026-12-04",
+ "funnel": {
+  "universe": 529,
+  "history_ok": 521,
+  "g_washout": 64,
+  "g_deep": 52,
+  "g_coil": 2
+ },
+ "final": [
+  {
+   "ticker": "PDD",
+   "price": 88.43,
+   "ath": 212.6,
+   "pct_below_ath": -58.4,
+   "pct_below_52w": -29.5,
+   "rsi_now": 53.7,
+   "rsi_min_26w": 27.4,
+   "bandwidth_pct": 21.23,
+   "bw_rank_52w": 15.4,
+   "mid_move_6w_pct": 0.09,
+   "contained": true,
+   "weeks_in_squeeze": 10,
+   "coil_high": 91.39,
+   "coil_low": 74.72,
+   "lean": "up",
+   "g_washout": true,
+   "g_deep": true,
+   "g_coil": true,
+   "name": "PDD Holdings Inc.",
+   "sector": "Consumer Cyclical",
+   "ps": 0.27,
+   "pe": 9.6,
+   "market_cap": 121458425856,
+   "high_debt": false,
+   "burning_cash": false,
+   "trap": false
+  }
+ ],
+ "removed_ps": [],
+ "removed_solvency": [],
+ "removed_mcap": [
+  {
+   "ticker": "PODD",
+   "price": 138.9,
+   "ath": 354.88,
+   "pct_below_ath": -60.9,
+   "pct_below_52w": -57.3,
+   "rsi_now": 40.8,
+   "rsi_min_26w": 23.6,
+   "bandwidth_pct": 28.06,
+   "bw_rank_52w": 23.1,
+   "mid_move_6w_pct": -2.12,
+   "contained": true,
+   "weeks_in_squeeze": 1,
+   "coil_high": 144.91,
+   "coil_low": 130.77,
+   "lean": "flat",
+   "g_washout": true,
+   "g_deep": true,
+   "g_coil": true,
+   "name": "Insulet Corporation",
+   "sector": "Healthcare",
+   "ps": 2.87,
+   "pe": 21.6,
+   "market_cap": 9165996032,
+   "high_debt": false,
+   "burning_cash": false,
+   "trap": false
+  }
+ ]
+}

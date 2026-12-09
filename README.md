@@ -23,7 +23,13 @@ v1.2 snapshot (`~/workspace/stocks/dashboard_v1.2/`, tag `1.2`).
   7, 9 (weekend download guard, dead-code archive, cache pruning +
   atomic state writes, shared session-keyed price-history cache,
   regression test suite, same-day info/insider cache, CN statements
-  into the fundamentals cache).
+  into the fundamentals cache). At John's request the tag tree also
+  carries the **full engine tree** under `stocks/` — all 93 git-tracked
+  files from the stocks repo at `e5b2de2` (engine `.py` incl. `tests/`
+  and `archive/`, specs `ta_spec.md` / `popup_card1_spec.md`, configs
+  `ta_config.json` / `watchlist_tab.json` / `watchlist_cn.json` /
+  `universe_mode.json` etc.; tracked files only, so state, caches, data
+  outputs and secrets are excluded by `.gitignore`).
 - Data as of: US weekly Bottoms/Tops and China weekly Bottoms/Tops —
   2026-12-04 close (checked 2026-12-05/06); US/China monthly Bottoms —
   Dec 2026 in progress; US/China monthly Tops — Nov 2026 close;
@@ -50,14 +56,18 @@ v1.2 snapshot (`~/workspace/stocks/dashboard_v1.2/`, tag `1.2`).
 - `dashboard_data_cn_squeeze.json` / `dashboard_data_cn_capitulation.json` /
   `dashboard_data_cn_cluster.json` — China Weekly Bottoms section data.
 - `ta_feed.json` / `ta_feed_cn.json` — TA popup editions (US / CN).
+- `stocks/` (tag tree only) — full engine tree: all 93 git-tracked files
+  from `~/workspace/stocks` at commit `e5b2de2`.
 
 ## Git tag
 
 Tag `1.3` on the `develop` branch of `jkula123/bollingerDataFeed` is a
-lightweight tag pointing at the 2026-12-09 snapshot commit on develop
-(platform v280 HTML + the seventeen dashboard JSONs + the two TA feeds +
-this README — the same twenty files as this directory, blob SHAs verified
-against the local snapshot via the GitHub API). The previous tag `1.2`
+lightweight tag pointing at the 2026-12-09 snapshot commit on develop,
+whose tree holds the dashboard snapshot at root (platform v280 HTML + the
+seventeen dashboard JSONs + the two TA feeds + this README — the same 21
+files as this directory) plus the full engine tree under `stocks/` (93
+tracked files at stocks-repo commit `e5b2de2`), blob SHAs verified
+against the local files via the GitHub API. The previous tag `1.2`
 points at commit `13ca70360194bc9d0427facd17bbce170011b853`.
 
 ## How to roll back

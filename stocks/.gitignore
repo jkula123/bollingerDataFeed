@@ -1,0 +1,89 @@
+# Bollinger monitor + Watchlist TA — local repo.
+# Rule: commit code, specs and hand-maintained inputs only.
+# Everything a script regenerates stays out.
+
+# --- Generated state / watermarks ---
+*_state.json
+*_state_*.json
+state*.json
+ta_last_delivered.json
+
+# --- Caches (all regenerable) ---
+*_cache.json
+thirteenf_cache/
+cusip_map.json
+ticker_cik_map.json
+
+# --- Data outputs ---
+dashboard_data*.json
+lookup_*.json
+lookup_data.json
+cn_lookup_*.json
+ta_lookup_*.json
+ta_latest.json
+ta_feed.json
+ta_calls.jsonl
+ta_trades.jsonl
+wall_ledger.json
+ta_latest_cn.json
+ta_feed_cn.json
+ta_calls_cn.jsonl
+ta_trades_cn.jsonl
+wall_ledger_cn.json
+ta_last_delivered_cn.json
+thirteenf_data.json
+thirteenf_q3_2026.json
+sector_pe_medians.json
+sector_pe_raw.json
+cn_sector_pe_medians.json
+cn_sector_pe_raw.json
+
+# --- News pipeline intermediates ---
+news_candidates*.json
+news_picks*.json
+
+# --- Rendered cards, reports, run logs ---
+chat_card_*.html
+ta_chat_*.html
+ta_reports/
+ta_reports_cn/
+ta_message*.md
+scan_*.md
+thirteenf_q3_2026.md
+last_*.txt
+repair_*.txt
+
+# --- Dashboard release snapshots (tagged separately) ---
+dashboard_v1.0/
+dashboard_v1.1/
+dashboard_v1.2/
+
+# --- Regenerable constituent cache ---
+universe.json
+
+# --- Python ---
+__pycache__/
+*.pyc
+squeeze_state.json
+squeeze_state_cn.json
+squeeze_prototype.json
+squeeze_ledger.jsonl
+squeeze_ledger_cn.jsonl
+capitulation_state.json
+capitulation_state_cn.json
+capitulation_ledger.jsonl
+capitulation_ledger_cn.jsonl
+sector_ps_medians.json
+cn_sector_ps_medians.json
+cluster_ledger.jsonl
+cluster_ledger_cn.jsonl
+pullback_ledger.jsonl
+margin_debt.json
+ta_learning_log_cn.md
+archive/*.json
+archive/*.log
+
+# Test fixtures are committed snapshots, not regenerable outputs
+!tests/fixtures/*.json
+
+history_cache/
