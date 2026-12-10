@@ -348,7 +348,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "ABBV": {
    "ticker": "ABBV",
@@ -706,7 +707,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $300.00 within reach (3% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ABNB": {
    "ticker": "ABNB",
@@ -1016,7 +1018,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ADBE": {
    "ticker": "ADBE",
@@ -1381,7 +1384,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $213.38"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "ADM": {
    "ticker": "ADM",
@@ -1729,7 +1733,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ADP": {
    "ticker": "ADP",
@@ -2072,7 +2077,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "AFL": {
    "ticker": "AFL",
@@ -2391,7 +2397,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $125.00 within reach (0% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "AIZ": {
    "ticker": "AIZ",
@@ -2747,7 +2754,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ALL": {
    "ticker": "ALL",
@@ -3093,7 +3101,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "ALLE": {
    "ticker": "ALLE",
@@ -3418,7 +3427,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $195.00 within reach (3% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "AMD": {
    "ticker": "AMD",
@@ -3756,7 +3766,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "AMGN": {
    "ticker": "AMGN",
@@ -4076,7 +4087,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "AMZN": {
    "ticker": "AMZN",
@@ -4401,7 +4413,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "AOS": {
    "ticker": "AOS",
@@ -4732,7 +4745,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "APTV": {
    "ticker": "APTV",
@@ -5058,7 +5072,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ARM": {
    "ticker": "ARM",
@@ -5425,7 +5440,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "ASML": {
    "ticker": "ASML",
@@ -5780,7 +5796,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "AVGO": {
    "ticker": "AVGO",
@@ -6126,7 +6143,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "AWK": {
    "ticker": "AWK",
@@ -6502,7 +6520,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $160.00 within reach (2% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "AXP": {
    "ticker": "AXP",
@@ -6840,7 +6859,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "BA": {
    "ticker": "BA",
@@ -7190,7 +7210,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "BBY": {
    "ticker": "BBY",
@@ -7501,7 +7522,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "BDX": {
    "ticker": "BDX",
@@ -7816,7 +7838,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "BE": {
    "ticker": "BE",
@@ -8174,7 +8197,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Momentum down \u00b7 weekly RSI fell through 50 (47)"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "BIIB": {
    "ticker": "BIIB",
@@ -8488,7 +8512,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "BMNR": {
    "ticker": "BMNR",
@@ -8857,7 +8882,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "BRK-B": {
    "ticker": "BRK-B",
@@ -9176,7 +9202,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CB": {
    "ticker": "CB",
@@ -9522,7 +9549,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "CBOE": {
    "ticker": "CBOE",
@@ -9839,7 +9867,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "CCEP": {
    "ticker": "CCEP",
@@ -10154,7 +10183,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CDW": {
    "ticker": "CDW",
@@ -10472,7 +10502,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "CEG": {
    "ticker": "CEG",
@@ -10824,7 +10855,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "CELH": {
    "ticker": "CELH",
@@ -11166,7 +11198,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "trigger_level": 35.77000045776367,
     "trigger_note": "Trigger: a push through $35.77 resistance",
     "wall_note": null
-   }
+   },
+   "cmf_distributing": true
   },
   "CHD": {
    "ticker": "CHD",
@@ -11469,7 +11502,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CINF": {
    "ticker": "CINF",
@@ -11811,7 +11845,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CL": {
    "ticker": "CL",
@@ -12147,7 +12182,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $100.00 within reach (1% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CME": {
    "ticker": "CME",
@@ -12481,7 +12517,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $330.00 within reach (2% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "COF": {
    "ticker": "COF",
@@ -12838,7 +12875,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "COHR": {
    "ticker": "COHR",
@@ -13194,7 +13232,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "COIN": {
    "ticker": "COIN",
@@ -13545,7 +13584,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "COR": {
    "ticker": "COR",
@@ -13831,7 +13871,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "COST": {
    "ticker": "COST",
@@ -14161,7 +14202,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "CPAY": {
    "ticker": "CPAY",
@@ -14488,7 +14530,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "CPT": {
    "ticker": "CPT",
@@ -14828,7 +14871,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CRL": {
    "ticker": "CRL",
@@ -15155,7 +15199,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "CRM": {
    "ticker": "CRM",
@@ -15488,7 +15533,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "DD": {
    "ticker": "DD",
@@ -15813,7 +15859,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "DG": {
    "ticker": "DG",
@@ -16109,7 +16156,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "DGX": {
    "ticker": "DGX",
@@ -16447,7 +16495,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "DIS": {
    "ticker": "DIS",
@@ -16791,7 +16840,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "DLTR": {
    "ticker": "DLTR",
@@ -17111,7 +17161,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "DRI": {
    "ticker": "DRI",
@@ -17452,7 +17503,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "DXCM": {
    "ticker": "DXCM",
@@ -17834,7 +17886,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ECL": {
    "ticker": "ECL",
@@ -18149,7 +18202,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $310.00 within reach (0% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "ED": {
    "ticker": "ED",
@@ -18460,7 +18514,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "EG": {
    "ticker": "EG",
@@ -18773,7 +18828,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "EMR": {
    "ticker": "EMR",
@@ -19076,7 +19132,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ETN": {
    "ticker": "ETN",
@@ -19438,7 +19495,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "EW": {
    "ticker": "EW",
@@ -19758,7 +19816,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "EXPD": {
    "ticker": "EXPD",
@@ -20070,7 +20129,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "EXR": {
    "ticker": "EXR",
@@ -20395,7 +20455,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "FAST": {
    "ticker": "FAST",
@@ -20698,7 +20759,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "FERG": {
    "ticker": "FERG",
@@ -21010,7 +21072,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "FOUR": {
    "ticker": "FOUR",
@@ -21336,7 +21399,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "FTV": {
    "ticker": "FTV",
@@ -21656,7 +21720,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "GILD": {
    "ticker": "GILD",
@@ -21969,7 +22034,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "GNRC": {
    "ticker": "GNRC",
@@ -22300,7 +22366,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "GOOG": {
    "ticker": "GOOG",
@@ -22693,7 +22760,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "GRAB": {
    "ticker": "GRAB",
@@ -23034,7 +23102,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "GWW": {
    "ticker": "GWW",
@@ -23370,7 +23439,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "HAS": {
    "ticker": "HAS",
@@ -23704,7 +23774,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "HBAN": {
    "ticker": "HBAN",
@@ -24045,7 +24116,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "HLT": {
    "ticker": "HLT",
@@ -24387,7 +24459,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $380.00 within reach (2% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "HST": {
    "ticker": "HST",
@@ -24697,7 +24770,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "IBM": {
    "ticker": "IBM",
@@ -25021,7 +25095,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "IDXX": {
    "ticker": "IDXX",
@@ -25409,7 +25484,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "IEX": {
    "ticker": "IEX",
@@ -25709,7 +25785,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "IR": {
    "ticker": "IR",
@@ -26026,7 +26103,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "JPM": {
    "ticker": "JPM",
@@ -26376,7 +26454,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "KEY": {
    "ticker": "KEY",
@@ -26712,7 +26791,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "KO": {
    "ticker": "KO",
@@ -27041,7 +27121,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "LH": {
    "ticker": "LH",
@@ -27399,7 +27480,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $390.00 within reach (1% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "LIN": {
    "ticker": "LIN",
@@ -27703,7 +27785,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "LLY": {
    "ticker": "LLY",
@@ -28033,7 +28116,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "LOW": {
    "ticker": "LOW",
@@ -28368,7 +28452,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "LYB": {
    "ticker": "LYB",
@@ -28706,7 +28791,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "LYV": {
    "ticker": "LYV",
@@ -29028,7 +29114,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $200.00 within reach (3% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "MA": {
    "ticker": "MA",
@@ -29371,7 +29458,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "MAR": {
    "ticker": "MAR",
@@ -29695,7 +29783,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "MAS": {
    "ticker": "MAS",
@@ -30035,7 +30124,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "MCK": {
    "ticker": "MCK",
@@ -30380,7 +30470,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "META": {
    "ticker": "META",
@@ -30676,7 +30767,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": true
   },
   "MMM": {
    "ticker": "MMM",
@@ -31007,7 +31099,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "MO": {
    "ticker": "MO",
@@ -31322,7 +31415,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "MRNA": {
    "ticker": "MRNA",
@@ -31639,7 +31733,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "MRVL": {
    "ticker": "MRVL",
@@ -31984,7 +32079,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "MSCI": {
    "ticker": "MSCI",
@@ -32297,7 +32393,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "MSI": {
    "ticker": "MSI",
@@ -32620,7 +32717,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "MTD": {
    "ticker": "MTD",
@@ -32943,7 +33041,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "NBIS": {
    "ticker": "NBIS",
@@ -33302,7 +33401,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "NDAQ": {
    "ticker": "NDAQ",
@@ -33626,7 +33726,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "NDSN": {
    "ticker": "NDSN",
@@ -33933,7 +34034,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "NEXT": {
    "ticker": "NEXT",
@@ -34288,7 +34390,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "NFLX": {
    "ticker": "NFLX",
@@ -34661,7 +34764,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "NOC": {
    "ticker": "NOC",
@@ -35010,7 +35114,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "NOW": {
    "ticker": "NOW",
@@ -35370,7 +35475,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "NUE": {
    "ticker": "NUE",
@@ -35711,7 +35817,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "NVDA": {
    "ticker": "NVDA",
@@ -36022,7 +36129,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $311M (3mo)"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "NVO": {
    "ticker": "NVO",
@@ -36368,7 +36476,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": true
   },
   "NVR": {
    "ticker": "NVR",
@@ -36654,7 +36763,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "NXPI": {
    "ticker": "NXPI",
@@ -36944,7 +37054,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "OMC": {
    "ticker": "OMC",
@@ -37298,7 +37409,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ONDS": {
    "ticker": "ONDS",
@@ -37656,7 +37768,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "ORCL": {
    "ticker": "ORCL",
@@ -38029,7 +38142,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "PANW": {
    "ticker": "PANW",
@@ -38389,7 +38503,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "PATH": {
    "ticker": "PATH",
@@ -38734,7 +38849,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $10.01 | Fundamental risk \u00b7 insiders net sold $39M (3mo)"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "PG": {
    "ticker": "PG",
@@ -39095,7 +39211,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "PLTR": {
    "ticker": "PLTR",
@@ -39436,7 +39553,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": true
   },
   "PPG": {
    "ticker": "PPG",
@@ -39776,7 +39894,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "PSA": {
    "ticker": "PSA",
@@ -40096,7 +40215,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "RDDT": {
    "ticker": "RDDT",
@@ -40455,7 +40575,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "REGN": {
    "ticker": "REGN",
@@ -40814,7 +40935,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "RMD": {
    "ticker": "RMD",
@@ -41125,7 +41247,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "ROST": {
    "ticker": "ROST",
@@ -41465,7 +41588,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "RVTY": {
    "ticker": "RVTY",
@@ -41776,7 +41900,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "SHOP": {
    "ticker": "SHOP",
@@ -42070,7 +42195,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": true
   },
   "SJM": {
    "ticker": "SJM",
@@ -42385,7 +42511,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "SMCI": {
    "ticker": "SMCI",
@@ -42761,7 +42888,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "SOFI": {
    "ticker": "SOFI",
@@ -43125,7 +43253,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "SPCX": {
    "ticker": "SPCX",
@@ -43398,7 +43527,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "SWK": {
    "ticker": "SWK",
@@ -43681,7 +43811,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "SYF": {
    "ticker": "SYF",
@@ -44025,7 +44156,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "TGT": {
    "ticker": "TGT",
@@ -44342,7 +44474,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "TKO": {
    "ticker": "TKO",
@@ -44678,7 +44811,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $220.00 within reach (3% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "TRGP": {
    "ticker": "TRGP",
@@ -44994,7 +45128,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "TRV": {
    "ticker": "TRV",
@@ -45331,7 +45466,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "TSLA": {
    "ticker": "TSLA",
@@ -45677,7 +45813,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "UBER": {
    "ticker": "UBER",
@@ -46023,7 +46160,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $61.69"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "UPS": {
    "ticker": "UPS",
@@ -46362,7 +46500,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "V": {
    "ticker": "V",
@@ -46688,7 +46827,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "VEEV": {
    "ticker": "VEEV",
@@ -47011,7 +47151,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "VG": {
    "ticker": "VG",
@@ -47375,7 +47516,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "VLTO": {
    "ticker": "VLTO",
@@ -47694,7 +47836,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "VRSN": {
    "ticker": "VRSN",
@@ -47979,7 +48122,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "VZ": {
    "ticker": "VZ",
@@ -48304,7 +48448,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "WAT": {
    "ticker": "WAT",
@@ -48613,7 +48758,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "WELL": {
    "ticker": "WELL",
@@ -48940,7 +49086,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "WM": {
    "ticker": "WM",
@@ -49260,7 +49407,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": " \u00b7 call wall $250.00 within reach (2% away)"
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": true
   },
   "WSM": {
    "ticker": "WSM",
@@ -49618,7 +49766,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    ],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "YUM": {
    "ticker": "YUM",
@@ -49933,7 +50082,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ZBH": {
    "ticker": "ZBH",
@@ -50246,7 +50396,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warnings": [],
    "squeeze": null,
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "cmf_distributing": false
   },
   "ZETA": {
    "ticker": "ZETA",
@@ -50556,7 +50707,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "as_of": "2026-12-09",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   }
  }
 };
