@@ -856,7 +856,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "AMD",
@@ -1194,7 +1195,8 @@
       "Call Down \u2192 Sideways",
       "Weekly bias Neutral \u2192 Bullish",
       "Downside warning cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "AMZN",
@@ -1518,7 +1520,8 @@
      "changes": [
       "4H bias Neutral \u2192 Bullish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ANT",
@@ -1570,7 +1573,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": null
     },
     {
      "ticker": "ARM",
@@ -1907,7 +1911,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "ASML",
@@ -2232,7 +2237,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AVGO",
@@ -2548,7 +2554,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AXP",
@@ -2854,7 +2861,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "BA",
@@ -3172,7 +3180,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "BE",
@@ -3498,7 +3507,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "BMNR",
@@ -3839,7 +3849,8 @@
      "trader_lt": false,
      "changes": [
       "Entered turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "CEG",
@@ -4161,7 +4172,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "CELH",
@@ -4489,7 +4501,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": true
     },
     {
      "ticker": "CRM",
@@ -4792,7 +4805,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "FOUR",
@@ -5077,7 +5091,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "GOOG",
@@ -5440,7 +5455,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "GRAB",
@@ -5751,7 +5767,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "META",
@@ -6048,7 +6065,8 @@
       "No longer aligned",
       "Sell area tag cleared",
       "Trader flag cleared"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "MRVL",
@@ -6366,7 +6384,8 @@
      "changes": [
       "4H bias Bearish \u2192 Neutral",
       "No longer aligned"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NBIS",
@@ -6696,7 +6715,8 @@
      "changes": [
       "4H bias Bearish \u2192 Neutral",
       "No longer aligned"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NEXT",
@@ -7019,7 +7039,8 @@
      "trader_flag": "sell",
      "trader_note": "SELL \u2014 entry $6 \u00b7 exit above $7 \u00b7 target $6 \u00b7 RR 1.0\u00d7 \u00b7 VIX 20.7 elevated",
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NFLX",
@@ -7365,7 +7386,8 @@
      "changes": [
       "4H bias Bearish \u2192 Neutral",
       "No longer aligned"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NOW",
@@ -7697,7 +7719,8 @@
      "trader_lt": false,
      "changes": [
       "Now in a \ud83d\udfe2 buy area"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NVDA",
@@ -7979,7 +8002,8 @@
      "changes": [
       "Buy area tag cleared",
       "Sell area tag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NVO",
@@ -8298,7 +8322,8 @@
      "changes": [
       "4H bias Neutral \u2192 Bullish",
       "\u25bc alignments 2\u21920"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "ONDS",
@@ -8624,7 +8649,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "ORCL",
@@ -8967,7 +8993,8 @@
      "trader_lt": false,
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "PATH",
@@ -9280,7 +9307,8 @@
      "trader_lt": false,
      "changes": [
       "Now in a \ud83d\udfe2 buy area"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "PLTR",
@@ -9619,7 +9647,8 @@
      "trader_lt": false,
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "RDDT",
@@ -9952,7 +9981,8 @@
       "4H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes",
       "\u25bc alignments 0\u21922"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SHOP",
@@ -10246,7 +10276,8 @@
       "Now in a \ud83d\udd34 sell area",
       "No longer near the exit trigger",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "SMCI",
@@ -10594,7 +10625,8 @@
      "trader_lt": false,
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SOFI",
@@ -10933,7 +10965,8 @@
       "No longer aligned",
       "Entered turnaround watch",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SPCX",
@@ -11207,7 +11240,8 @@
       "Daily bias Bearish \u2192 Neutral",
       "4H bias Bearish \u2192 Neutral",
       "Downside warning cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "UBER",
@@ -11523,7 +11557,8 @@
      "trader_lt": false,
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "VEEV",
@@ -11846,7 +11881,8 @@
       "Call Sideways \u2192 Up",
       "Daily bias Bearish \u2192 Neutral",
       "4H bias Neutral \u2192 Bearish"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "VG",
@@ -12180,7 +12216,8 @@
      "trader_lt": false,
      "changes": [
       "Now in a \ud83d\udfe2 buy area"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "VZ",
@@ -12504,7 +12541,8 @@
      "changes": [
       "\u25bc alignments 0\u21922",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ZETA",
@@ -12810,7 +12848,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "QQQ",
@@ -13136,7 +13175,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "SPY",
@@ -13464,7 +13504,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     }
    ],
    "trader_flags": [
@@ -14539,7 +14580,8 @@
      "trader_lt": false,
      "changes": [
       "Buy area tag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "AMD",
@@ -14871,7 +14913,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AMZN",
@@ -15192,7 +15235,8 @@
      "changes": [
       "Daily bias Neutral \u2192 Bullish",
       "4H bias Bearish \u2192 Neutral"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ANT",
@@ -15244,7 +15288,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": null
     },
     {
      "ticker": "ARM",
@@ -15576,7 +15621,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "ASML",
@@ -15895,7 +15941,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AVGO",
@@ -16213,7 +16260,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AXP",
@@ -16518,7 +16566,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "BA",
@@ -16845,7 +16894,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "BE",
@@ -17178,7 +17228,8 @@
       "4H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes",
       "\u25bc alignments 1\u21923"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "BMNR",
@@ -17515,7 +17566,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "CEG",
@@ -17841,7 +17893,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "CELH",
@@ -18173,7 +18226,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": true
     },
     {
      "ticker": "CRM",
@@ -18483,7 +18537,8 @@
      "trader_lt": false,
      "changes": [
       "\u25b2 alignments 0\u21922"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "FOUR",
@@ -18783,7 +18838,8 @@
       "Daily bias Bullish \u2192 Neutral",
       "4H bias Neutral \u2192 Bearish",
       "New \u26a0\ufe0f downside warning"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "GOOG",
@@ -19135,7 +19191,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "GRAB",
@@ -19449,7 +19506,8 @@
      "trader_lt": false,
      "changes": [
       "Left turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "META",
@@ -19807,7 +19865,8 @@
       "Now in a \ud83d\udd34 sell area",
       "No longer near the exit trigger",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "MRVL",
@@ -20128,7 +20187,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NBIS",
@@ -20466,7 +20526,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NEXT",
@@ -20791,7 +20852,8 @@
      "trader_lt": false,
      "changes": [
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NFLX",
@@ -21137,7 +21199,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NOW",
@@ -21471,7 +21534,8 @@
      "trader_lt": false,
      "changes": [
       "Buy area tag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NVDA",
@@ -21809,7 +21873,8 @@
      "changes": [
       "Now in a \ud83d\udfe2 buy area",
       "Now in a \ud83d\udd34 sell area"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NVO",
@@ -22142,7 +22207,8 @@
      "trader_lt": false,
      "changes": [
       "4H bias Bullish \u2192 Neutral"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ONDS",
@@ -22467,7 +22533,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "ORCL",
@@ -22810,7 +22877,8 @@
      "changes": [
       "\u25bc alignments 3\u21921",
       "Buy area tag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "PATH",
@@ -23137,7 +23205,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "PLTR",
@@ -23480,7 +23549,8 @@
       "Now in a \ud83d\udd34 sell area",
       "No longer near the exit trigger",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "RDDT",
@@ -23810,7 +23880,8 @@
       "4H bias Bearish \u2192 Neutral",
       "No longer aligned",
       "\u25bc alignments 2\u21920"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SHOP",
@@ -24099,7 +24170,8 @@
       "4H bias Neutral \u2192 Bullish",
       "Now aligned on all 3 timeframes",
       "\u25bc alignments 2\u21920"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SMCI",
@@ -24432,7 +24504,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "SOFI",
@@ -24765,7 +24838,8 @@
      "changes": [
       "\u25b2 alignments 0\u21922",
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SPCX",
@@ -25036,7 +25110,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "UBER",
@@ -25348,7 +25423,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "VEEV",
@@ -25679,7 +25755,8 @@
      "changes": [
       "Call Up \u2192 Sideways",
       "Daily bias Neutral \u2192 Bearish"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "VG",
@@ -26013,7 +26090,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "VZ",
@@ -26341,7 +26419,8 @@
      "trader_lt": false,
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ZETA",
@@ -26664,7 +26743,8 @@
       "4H bias Neutral \u2192 Bullish",
       "Now aligned on all 3 timeframes",
       "\u25b2 alignments 0\u21923"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "QQQ",
@@ -26979,7 +27059,8 @@
       "Weekly bias Bearish \u2192 Neutral",
       "No longer aligned",
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SPY",
@@ -27331,7 +27412,8 @@
       "Call Down \u2192 Sideways",
       "Weekly bias Neutral \u2192 Bullish",
       "Downside warning cleared"
-     ]
+     ],
+     "cmf_distributing": false
     }
    ],
    "trader_flags": [
@@ -28418,7 +28500,8 @@
      "trader_lt": false,
      "changes": [
       "Now in a \ud83d\udfe2 buy area"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "AMD",
@@ -28750,7 +28833,8 @@
       "Weekly bias Bullish \u2192 Neutral",
       "Daily bias Neutral \u2192 Bearish",
       "New \u26a0\ufe0f downside warning"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "AMZN",
@@ -29060,7 +29144,8 @@
       "Sell area tag cleared",
       "Now within 0.5x ATR of the exit trigger",
       "Trader flag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ANT",
@@ -29112,7 +29197,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": null
     },
     {
      "ticker": "ARM",
@@ -29433,7 +29519,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "ASML",
@@ -29751,7 +29838,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AVGO",
@@ -30059,7 +30147,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "AXP",
@@ -30363,7 +30452,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "BA",
@@ -30692,7 +30782,8 @@
       "Now aligned on all 3 timeframes",
       "\u25b2 alignments 2\u21920",
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "BE",
@@ -30998,7 +31089,8 @@
       "4H bias Bullish \u2192 Neutral",
       "New \u26a0\ufe0f downside warning",
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "BMNR",
@@ -31328,7 +31420,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "CEG",
@@ -31646,7 +31739,8 @@
      "changes": [
       "4H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "CELH",
@@ -31975,7 +32069,8 @@
      "changes": [
       "Weekly bias Neutral \u2192 Bullish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "CRM",
@@ -32268,7 +32363,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "FOUR",
@@ -32564,7 +32660,8 @@
      "trader_lt": false,
      "changes": [
       "4H bias Bullish \u2192 Neutral"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "GOOG",
@@ -32914,7 +33011,8 @@
      "changes": [
       "Left turnaround watch",
       "Buy area tag cleared"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "GRAB",
@@ -33235,7 +33333,8 @@
      "trader_lt": false,
      "changes": [
       "Entered turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "META",
@@ -33592,7 +33691,8 @@
       "\u25b2 alignments 0\u21923",
       "Downside warning cleared",
       "Trader flag cleared"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "MRVL",
@@ -33904,7 +34004,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NBIS",
@@ -34226,7 +34327,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NEXT",
@@ -34546,7 +34648,8 @@
      "changes": [
       "4H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "NFLX",
@@ -34886,7 +34989,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NOW",
@@ -35215,7 +35319,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "NVDA",
@@ -35547,7 +35652,8 @@
      "trader_lt": false,
      "changes": [
       "Trader flag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "NVO",
@@ -35864,7 +35970,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "ONDS",
@@ -36171,7 +36278,8 @@
      "trader_lt": false,
      "changes": [
       "Left turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "ORCL",
@@ -36529,7 +36637,8 @@
      "trader_lt": false,
      "changes": [
       "\u25b2 alignments 0\u21922"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "PATH",
@@ -36850,7 +36959,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "PLTR",
@@ -37181,7 +37291,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": true
     },
     {
      "ticker": "RDDT",
@@ -37519,7 +37630,8 @@
       "\u25b2 alignments 2\u21920",
       "\u25bc alignments 0\u21922",
       "Left turnaround watch"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "SHOP",
@@ -37826,7 +37938,8 @@
       "Daily bias Neutral \u2192 Bullish",
       "4H bias Bearish \u2192 Neutral",
       "\u25bc alignments 0\u21922"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SMCI",
@@ -38153,7 +38266,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "SOFI",
@@ -38471,7 +38585,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SPCX",
@@ -38739,7 +38854,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "UBER",
@@ -39037,7 +39153,8 @@
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "VEEV",
@@ -39367,7 +39484,8 @@
      "changes": [
       "Call Sideways \u2192 Up",
       "Daily bias Bearish \u2192 Neutral"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "VG",
@@ -39698,7 +39816,8 @@
      "changes": [
       "4H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "VZ",
@@ -40017,7 +40136,8 @@
      "trader_flag": "sell",
      "trader_note": "SELL \u2014 entry $49 \u00b7 exit above $50 \u00b7 target $45 \u00b7 RR 2.5\u00d7",
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": true
     },
     {
      "ticker": "ZETA",
@@ -40316,7 +40436,8 @@
       "4H bias Bullish \u2192 Neutral",
       "No longer aligned",
       "\u25bc alignments 0\u21922"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "QQQ",
@@ -40631,7 +40752,8 @@
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "SPY",
@@ -40962,7 +41084,8 @@
       "Call Sideways \u2192 Down",
       "Weekly bias Bullish \u2192 Neutral",
       "New \u26a0\ufe0f downside warning"
-     ]
+     ],
+     "cmf_distributing": false
     }
    ],
    "trader_flags": [
