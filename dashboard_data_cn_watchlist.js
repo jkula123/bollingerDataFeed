@@ -1,7 +1,7 @@
 window.__BOLLINGER_CN_WATCHLIST__ = {
  "read_type": "intra-week",
- "check_date": "2026-12-09",
- "as_of": "2026-12-09 close (Wed)",
+ "check_date": "2026-12-10",
+ "as_of": "2026-12-10 close (Thu)",
  "intraweek": true,
  "note": "CN Watchlist — separate display-only list; updated with the CN TA run.",
  "stocks": [
@@ -22,7 +22,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "oversold": false,
    "vol_ratio": 0.89,
    "market_cap": 142112931840,
-   "pe": 6.8,
+   "pe": 6.7,
    "forward_pe": 6.8,
    "ps": 0.57,
    "fcf_yield": 24.1,
@@ -41,7 +41,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.79,
    "analyst_count": 11,
-   "analyst_target": 11.3,
+   "analyst_target": 11.23,
    "beta": 1.58,
    "logo": "https://assets.parqet.com/logos/symbol/601600.SS",
    "high_debt": false,
@@ -59,7 +59,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 15.85,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -50,
-   "pe_ttm_high": 13.6,
+   "pe_ttm_high": 13.4,
    "spark": [
     8.6,
     8.65,
@@ -85,7 +85,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "up",
    "int_coverage": 12.0,
    "margin_trend": null,
-   "day_change_pct": 1.54,
+   "day_change_pct": 0.0,
    "cn_holders": [
     {
      "name": "中国铝业集团有限公司",
@@ -189,7 +189,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -92.0,
+   "pe_vs_own_pct": -92.1,
    "pe_highlight": "green",
    "sankey": {
     "ccy": "CNY",
@@ -366,13 +366,13 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "600958.SS",
    "status": "watch",
    "close": 7.89,
-   "latest": 7.81,
+   "latest": 7.84,
    "week_of": "2026-11-30",
    "mid": 8.66,
    "lower": 7.82,
    "upper": 9.5,
-   "dist_to_lower_pct": -0.2,
-   "weeks_touching": 1,
+   "dist_to_lower_pct": 0.2,
+   "weeks_touching": 0,
    "rsi": 31.4,
    "rsi_prev": 36.2,
    "rsi_dir": "down",
@@ -410,7 +410,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 11.45,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -32,
-   "pe_ttm_high": 16.6,
+   "pe_ttm_high": 16.5,
    "spark": [
     8.71,
     8.65,
@@ -423,7 +423,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     8.11,
     8.22,
     7.89,
-    7.81
+    7.84
    ],
    "earn_surprise": [
     40.0,
@@ -435,7 +435,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_down": 1,
    "est_rev_state": "flat",
    "margin_trend": null,
-   "day_change_pct": -0.76,
+   "day_change_pct": 0.38,
    "cn_holders": [
     {
      "name": "申能(集团)有限公司",
@@ -524,7 +524,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 536279,
     "change_pct": 0.4
    },
-   "cn_inst_net_value": 1006732961,
+   "cn_inst_net_value": 1010600053,
    "trap_count": 0,
    "opp_count": 4,
    "trap_flag": false,
@@ -644,23 +644,23 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "002537.SZ",
    "status": "watch",
    "close": 5.35,
-   "latest": 5.4,
+   "latest": 5.56,
    "week_of": "2026-11-30",
    "mid": 5.68,
    "lower": 4.97,
    "upper": 6.38,
-   "dist_to_lower_pct": 8.6,
+   "dist_to_lower_pct": 11.8,
    "weeks_touching": 0,
    "rsi": 40.9,
    "rsi_prev": 39.1,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.95,
-   "market_cap": 5959162368,
-   "pe": 16.9,
-   "forward_pe": 16.4,
-   "ps": 0.96,
-   "fcf_yield": 8.3,
+   "market_cap": 6135729664,
+   "pe": 17.4,
+   "forward_pe": 16.8,
+   "ps": 0.99,
+   "fcf_yield": 8.1,
    "revenue_growth": -6.8,
    "rule40": 1.2,
    "rule40_fcf": 1.2,
@@ -684,7 +684,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 66.8,
    "ttm_high": 9.76,
    "ttm_high_date": "2026-02-01",
-   "vs_ttm_high": -45,
+   "vs_ttm_high": -43,
    "pe_ttm_high": 30.5,
    "spark": [
     5.62,
@@ -698,7 +698,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     4.98,
     5.25,
     5.35,
-    5.4
+    5.56
    ],
    "est_rev_pct": null,
    "est_rev_up": null,
@@ -706,7 +706,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": 9.2,
    "margin_trend": null,
-   "day_change_pct": 0.19,
+   "day_change_pct": 2.96,
    "cn_holders": [
     {
      "name": "青岛海立控股有限公司",
@@ -795,7 +795,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 2169547,
     "change_pct": 19.9
    },
-   "cn_inst_net_value": 23935430,
+   "cn_inst_net_value": 24644628,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -978,33 +978,33 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "int_coverage": 9.2,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 3.0,
+   "pe_vs_sector_pct": 6.1,
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value — P/E 17 vs sector 16 (+3%) · FCF yield 8.3% · Fwd P/E 16 vs growth -7% · Revenue shrinking (-6.8%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较行业 +3% · 自由现金流收益率 8.3% · 营收萎缩 (-6.8%) — 无 PEG 读数；仅看倍数会读作公允/便宜",
+   "value_tip": "Value — P/E 17 vs sector 16 (+6%) · FCF yield 8.1% · Fwd P/E 17 vs growth -7% · Revenue shrinking (-6.8%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较行业 +6% · 自由现金流收益率 8.1% · 营收萎缩 (-6.8%) — 无 PEG 读数；仅看倍数会读作公允/便宜",
    "name_cn": "海联金汇"
   },
   {
    "ticker": "300450.SZ",
    "status": "watch",
    "close": 26.86,
-   "latest": 27.33,
+   "latest": 27.63,
    "week_of": "2026-11-30",
    "mid": 31.82,
    "lower": 26.36,
    "upper": 37.29,
-   "dist_to_lower_pct": 3.7,
+   "dist_to_lower_pct": 4.8,
    "weeks_touching": 0,
    "rsi": 34.6,
    "rsi_prev": 35.1,
    "rsi_dir": "flat",
    "oversold": false,
    "vol_ratio": 0.95,
-   "market_cap": 45756473344,
-   "pe": 22.2,
-   "forward_pe": 14.3,
-   "ps": 2.71,
-   "fcf_yield": 13.5,
+   "market_cap": 46258737152,
+   "pe": 22.8,
+   "forward_pe": 14.4,
+   "ps": 2.74,
+   "fcf_yield": 13.4,
    "revenue_growth": 22.3,
    "rule40": 36.6,
    "rule40_fcf": 58.9,
@@ -1031,14 +1031,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 11,
    "pe10y": 48.9,
    "pe10y_years": 10,
-   "pe15y_vs": -56,
+   "pe15y_vs": -54,
    "fcf_ttm": 6502417321,
    "fcf_qoq": 4.7,
    "fcf_yoy": 21.5,
    "ttm_high": 67.48,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -59,
-   "pe_ttm_high": 54.8,
+   "pe_ttm_high": 55.7,
    "spark": [
     32.11,
     34.94,
@@ -1051,7 +1051,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     27.38,
     27.24,
     26.86,
-    27.33
+    27.63
    ],
    "earn_surprise": [
     -25.8,
@@ -1064,7 +1064,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "down",
    "int_coverage": 15.0,
    "margin_trend": null,
-   "day_change_pct": -1.51,
+   "day_change_pct": 1.1,
    "cn_holders": [
     {
      "name": "拉萨欣导创业投资有限公司",
@@ -1153,13 +1153,13 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -13848331,
     "change_pct": -27.7
    },
-   "cn_inst_net_value": 83424661,
+   "cn_inst_net_value": 84340409,
    "trap_count": 1,
    "opp_count": 4,
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.2 is below its usual 50 over the last 11 years, and forward P/E is only 14.3; big holders net added ¥83.4M last quarter.",
+   "opp_tip": "Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.8 is below its usual 50 over the last 11 years, and forward P/E is only 14.4; big holders net added ¥84.3M last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -1168,7 +1168,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -55.6,
+   "pe_vs_own_pct": -54.4,
    "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
@@ -1300,7 +1300,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "300450.SZ scores 6/10 — Mixed (company quality).\nHealth dots: ROIC 42.1% · Margins n/a · FCF YoY +21.5% · conversion 3.31× · R40 59 · Revenue +22.3% · Net cash · interest coverage 15.0× · Dilution n/a\n🎯 Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.2 is below its usual 50 over the last 11 years, and forward P/E is only 14.3; big holders net added ¥83.4M last quarter.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.\n300450.SZ 评分 6/10 — 中等（公司质量）。\n健康 — ROIC 42.1% · 自由现金流同比 +21.5% · R40 59 · 营收 +22.3%\n🎯 潜在机会 — 4 个积极信号：现金多于债务且利息覆盖充足；增长快、现金利润率强（40 法则超过 40）且产生现金；市盈率 22.2 低于过去 11 年通常的 50，预期市盈率仅 14.3；大股东上季度净增持 ¥83.4M。\n评分按 7 个质量分项换算为 /10（原始分 4/7）。价格与基本面的关系见单独的估值标签。",
+   "score_tip": "300450.SZ scores 6/10 — Mixed (company quality).\nHealth dots: ROIC 42.1% · Margins n/a · FCF YoY +21.5% · conversion 3.31× · R40 59 · Revenue +22.3% · Net cash · interest coverage 15.0× · Dilution n/a\n🎯 Potential opportunity — 4 positive signs: holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 22.8 is below its usual 50 over the last 11 years, and forward P/E is only 14.4; big holders net added ¥84.3M last quarter.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.\n300450.SZ 评分 6/10 — 中等（公司质量）。\n健康 — ROIC 42.1% · 自由现金流同比 +21.5% · R40 59 · 营收 +22.3%\n🎯 潜在机会 — 4 个积极信号：现金多于债务且利息覆盖充足；增长快、现金利润率强（40 法则超过 40）且产生现金；市盈率 22.8 低于过去 11 年通常的 50，预期市盈率仅 14.4；大股东上季度净增持 ¥84.3M。\n评分按 7 个质量分项换算为 /10（原始分 4/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "g",
     null,
@@ -1326,31 +1326,31 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "int_coverage": 15.0,
     "sbc_pct": null
    },
-   "peg_read": 0.64,
+   "peg_read": 0.65,
    "value_verdict": "cheap",
-   "value_tip": "Value — P/E -56% vs own history · FCF yield 13.5% · Fwd P/E 14 vs growth 22%\n估值 — 市盈率较自身历史 -56% · 自由现金流收益率 13.5% · 预期市盈率 14 对比增长 22%"
+   "value_tip": "Value — P/E -54% vs own history · FCF yield 13.4% · Fwd P/E 14 vs growth 22%\n估值 — 市盈率较自身历史 -54% · 自由现金流收益率 13.4% · 预期市盈率 14 对比增长 22%"
   },
   {
    "ticker": "601888.SS",
    "status": "watch",
    "close": 49.86,
-   "latest": 50.77,
+   "latest": 53.78,
    "week_of": "2026-11-30",
    "mid": 52.18,
    "lower": 47.58,
    "upper": 56.79,
-   "dist_to_lower_pct": 6.7,
+   "dist_to_lower_pct": 13.0,
    "weeks_touching": 0,
    "rsi": 38.3,
    "rsi_prev": 37.4,
    "rsi_dir": "flat",
    "oversold": false,
    "vol_ratio": 0.8,
-   "market_cap": 105489735680,
-   "pe": 25.0,
-   "forward_pe": 20.0,
-   "ps": 2.0,
-   "fcf_yield": -5.7,
+   "market_cap": 111743901696,
+   "pe": 26.5,
+   "forward_pe": 21.2,
+   "ps": 2.12,
+   "fcf_yield": -5.3,
    "revenue_growth": -4.7,
    "rule40": 5.3,
    "rule40_fcf": -16.0,
@@ -1377,14 +1377,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 37.8,
    "pe10y_years": 10,
-   "pe15y_vs": -26,
+   "pe15y_vs": -21,
    "fcf_ttm": 3516246975,
    "fcf_qoq": 99.9,
    "fcf_yoy": 72.1,
    "ttm_high": 99.81,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -49,
-   "pe_ttm_high": 49.1,
+   "vs_ttm_high": -46,
+   "pe_ttm_high": 49.2,
    "spark": [
     51.06,
     51.04,
@@ -1397,7 +1397,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     50.0,
     49.53,
     49.86,
-    50.77
+    53.78
    ],
    "earn_surprise": [
     -27.5,
@@ -1410,7 +1410,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "down",
    "int_coverage": 30.7,
    "margin_trend": null,
-   "day_change_pct": -1.42,
+   "day_change_pct": 5.93,
    "cn_holders": [
     {
      "name": "中国旅游集团有限公司",
@@ -1499,7 +1499,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -121012,
     "change_pct": -0.2
    },
-   "cn_inst_net_value": 365567963,
+   "cn_inst_net_value": 387241384,
    "trap_count": 2,
    "opp_count": 3,
    "trap_flag": false,
@@ -1514,8 +1514,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -25.6,
-   "pe_highlight": null,
+   "pe_vs_own_pct": -21.1,
+   "pe_highlight": "red",
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -1673,28 +1673,28 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    },
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value — P/E -26% vs own history · FCF yield -5.7% · Fwd P/E 20 vs growth -5% · Revenue shrinking (-4.7%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较自身历史 -26% · 自由现金流收益率 -5.7% · 营收萎缩 (-4.7%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
+   "value_tip": "Value — P/E -21% vs own history · FCF yield -5.3% · Fwd P/E 21 vs growth -5% · Revenue shrinking (-4.7%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较自身历史 -21% · 自由现金流收益率 -5.3% · 营收萎缩 (-4.7%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
   },
   {
    "ticker": "000725.SZ",
    "status": "watch",
    "close": 4.3,
-   "latest": 4.35,
+   "latest": 4.38,
    "week_of": "2026-11-30",
    "mid": 5.29,
    "lower": 4.02,
    "upper": 6.56,
-   "dist_to_lower_pct": 8.2,
+   "dist_to_lower_pct": 9.0,
    "weeks_touching": 0,
    "rsi": 40.2,
    "rsi_prev": 45.2,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 0.89,
-   "market_cap": 160312688640,
-   "pe": 29.0,
-   "forward_pe": 18.9,
-   "ps": 0.79,
+   "market_cap": 161418313728,
+   "pe": 29.2,
+   "forward_pe": 19.0,
+   "ps": 0.8,
    "fcf_yield": 6.6,
    "revenue_growth": -8.6,
    "rule40": 12.8,
@@ -1722,7 +1722,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 28.9,
    "pe10y_years": 10,
-   "pe15y_vs": -25,
+   "pe15y_vs": -24,
    "fcf_ttm": 12834133123,
    "fcf_qoq": 86.7,
    "fcf_yoy": 181.1,
@@ -1742,7 +1742,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     4.39,
     4.8,
     4.3,
-    4.35
+    4.38
    ],
    "earn_surprise": [
     74.8,
@@ -1755,7 +1755,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": 3.1,
    "margin_trend": null,
-   "day_change_pct": -1.81,
+   "day_change_pct": 0.69,
    "cn_holders": [
     {
      "name": "北京国有资本运营管理有限公司",
@@ -1844,7 +1844,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -349449803,
     "change_pct": -15.1
    },
-   "cn_inst_net_value": 854358501,
+   "cn_inst_net_value": 860250628,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -1859,7 +1859,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -24.9,
+   "pe_vs_own_pct": -24.4,
    "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
@@ -2018,28 +2018,28 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    },
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value — P/E -25% vs own history · FCF yield 6.6% · Fwd P/E 19 vs growth -9% · Revenue shrinking (-8.6%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较自身历史 -25% · 自由现金流收益率 6.6% · 营收萎缩 (-8.6%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
+   "value_tip": "Value — P/E -24% vs own history · FCF yield 6.6% · Fwd P/E 19 vs growth -9% · Revenue shrinking (-8.6%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较自身历史 -24% · 自由现金流收益率 6.6% · 营收萎缩 (-8.6%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
   },
   {
    "ticker": "002049.SZ",
    "status": "watch",
    "close": 53.65,
-   "latest": 53.0,
+   "latest": 54.17,
    "week_of": "2026-11-30",
    "mid": 57.83,
    "lower": 44.85,
    "upper": 70.8,
-   "dist_to_lower_pct": 18.2,
+   "dist_to_lower_pct": 20.8,
    "weeks_touching": 0,
    "rsi": 41.8,
    "rsi_prev": 35.2,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 1.56,
-   "market_cap": 44691390464,
-   "pe": 35.3,
-   "forward_pe": 18.7,
-   "ps": 7.33,
+   "market_cap": 45677973504,
+   "pe": 36.4,
+   "forward_pe": 19.1,
+   "ps": 7.49,
    "fcf_yield": 0.1,
    "revenue_growth": -23.9,
    "rule40": -2.1,
@@ -2065,14 +2065,14 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "pe15y_years": 15,
    "pe10y": 55.0,
    "pe10y_years": 10,
-   "pe15y_vs": -30,
+   "pe15y_vs": -28,
    "fcf_ttm": 1047744181,
    "fcf_qoq": 7.9,
    "fcf_yoy": 25.8,
    "ttm_high": 91.99,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -42,
-   "pe_ttm_high": 61.3,
+   "vs_ttm_high": -41,
+   "pe_ttm_high": 61.8,
    "spark": [
     60.6,
     57.88,
@@ -2085,7 +2085,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     47.88,
     49.3,
     53.65,
-    53.0
+    54.17
    ],
    "earn_surprise": [
     -59.1,
@@ -2098,7 +2098,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "down",
    "int_coverage": 20.8,
    "margin_trend": null,
-   "day_change_pct": -0.28,
+   "day_change_pct": 2.21,
    "cn_holders": [
     {
      "name": "西藏紫光春华科技有限公司",
@@ -2187,7 +2187,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -363698,
     "change_pct": -2.0
    },
-   "cn_inst_net_value": 450631334,
+   "cn_inst_net_value": 460579233,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -2202,7 +2202,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "share_flag_tip": null,
    "capitulation": false,
    "capitulation_tip": null,
-   "pe_vs_own_pct": -30.0,
+   "pe_vs_own_pct": -27.8,
    "pe_highlight": "green",
    "sankey": {
     "ccy": "CNY",
@@ -2372,372 +2372,28 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    },
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value — P/E -30% vs own history · FCF yield 0.1% · Fwd P/E 19 vs growth -24% · Revenue shrinking (-23.9%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较自身历史 -30% · 自由现金流收益率 0.1% · 营收萎缩 (-23.9%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
-  },
-  {
-   "ticker": "300999.SZ",
-   "status": "watch",
-   "close": 24.42,
-   "latest": 24.8,
-   "week_of": "2026-11-30",
-   "mid": 25.5,
-   "lower": 23.94,
-   "upper": 27.06,
-   "dist_to_lower_pct": 3.6,
-   "weeks_touching": 0,
-   "rsi": 41.9,
-   "rsi_prev": 45.9,
-   "rsi_dir": "down",
-   "oversold": false,
-   "vol_ratio": 0.73,
-   "market_cap": 134455468032,
-   "pe": 40.7,
-   "forward_pe": 34.0,
-   "ps": 0.53,
-   "fcf_yield": -4.7,
-   "revenue_growth": 0.5,
-   "rule40": 3.6,
-   "rule40_fcf": -2.0,
-   "ebitda_margin": 3.1,
-   "r40_driver": "margin",
-   "de_raw": 83.09,
-   "debt_to_equity": 0.83,
-   "cash": 74374316032,
-   "debt": 85191720960,
-   "net_cash": -10817404928,
-   "sector": "Consumer Defensive",
-   "name": "Yihai Kerry Arawana Holdings Co., Ltd",
-   "analyst_rec": "none",
-   "analyst_count": 5,
-   "analyst_target": 28.72,
-   "beta": 0.28,
-   "logo": "https://assets.parqet.com/logos/symbol/300999.SZ",
-   "high_debt": false,
-   "undervalued": false,
-   "name_cn": "金龙鱼",
-   "ccy": "CNY",
-   "pe15y": 74.3,
-   "pe15y_years": 6,
-   "pe10y": 74.3,
-   "pe10y_years": 6,
-   "pe15y_vs": -45,
-   "fcf_ttm": -3715413000,
-   "fcf_qoq": 66.4,
-   "fcf_yoy": 216.6,
-   "ttm_high": 33.61,
-   "ttm_high_date": "2026-03-01",
-   "vs_ttm_high": -26,
-   "pe_ttm_high": 55.2,
-   "spark": [
-    24.4,
-    23.96,
-    25.14,
-    25.45,
-    25.75,
-    24.98,
-    26.05,
-    25.12,
-    25.12,
-    25.07,
-    24.27,
-    24.8
-   ],
-   "earn_surprise": [
-    -60.1,
-    -25.0,
-    -47.6
-   ],
-   "est_rev_pct": -27.7,
-   "est_rev_up": 0,
-   "est_rev_down": 1,
-   "est_rev_state": "down",
-   "int_coverage": 4.0,
-   "margin_trend": null,
-   "day_change_pct": -0.92,
-   "cn_holders": [
-    {
-     "name": "香港中央结算有限公司",
-     "type": "其它",
-     "pct_float": 1.88,
-     "change_shares": 178172,
-     "change_pct": 1.8,
-     "status": "加仓"
-    },
-    {
-     "name": "中国工商银行股份有限公司-中证主要消费交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 1.47,
-     "change_shares": -157298,
-     "change_pct": -1.9,
-     "status": "减仓"
-    },
-    {
-     "name": "刘大鹏",
-     "type": "个人",
-     "pct_float": 1.45,
-     "change_shares": -1196500,
-     "change_pct": -13.2,
-     "status": "减仓"
-    },
-    {
-     "name": "中国工商银行股份有限公司-易方达创业板交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 1.22,
-     "change_shares": 3197067,
-     "change_pct": 92.9,
-     "status": "加仓"
-    },
-    {
-     "name": "蔡玉栋",
-     "type": "个人",
-     "pct_float": 0.6,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "张斌",
-     "type": "个人",
-     "pct_float": 0.54,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "祁玉峰",
-     "type": "个人",
-     "pct_float": 0.5,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    },
-    {
-     "name": "中国工商银行股份有限公司-华泰柏瑞沪深300交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 0.46,
-     "change_shares": 2491000,
-     "change_pct": null,
-     "status": "新进"
-    },
-    {
-     "name": "中信证券股份有限公司-天弘中证食品饮料交易型开放式指数证券投资基金",
-     "type": "证券投资基金",
-     "pct_float": 0.44,
-     "change_shares": 66600,
-     "change_pct": 2.9,
-     "status": "加仓"
-    },
-    {
-     "name": "张华国",
-     "type": "个人",
-     "pct_float": 0.42,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "不变"
-    }
-   ],
-   "cn_holders_period": "2026-09-30",
-   "cn_northbound": {
-    "pct_float": 1.88,
-    "change_shares": 178172,
-    "change_pct": 1.8
-   },
-   "cn_inst_net_value": 143233417,
-   "trap_count": 2,
-   "opp_count": 1,
-   "trap_flag": false,
-   "opp_flag": false,
-   "trap_tip": null,
-   "opp_tip": null,
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": false,
-   "buyback": false,
-   "share_flag_tip": null,
-   "capitulation": false,
-   "capitulation_tip": null,
-   "pe_vs_own_pct": -45.2,
-   "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 229.365
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 15.761
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.288
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 3.946
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 6.71
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 4.817
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 4.817
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.509
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 3.38
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "营业收入",
-      "value": 245.126,
-      "yoy": 2.9
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "营业成本",
-      "value": 229.365,
-      "yoy": 1.7
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "毛利润",
-      "value": 15.761,
-      "yoy": 23.3
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "研发",
-      "value": 0.288,
-      "yoy": 5.1
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "销售及管理",
-      "value": 3.946,
-      "yoy": -0.3
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "其他运营成本",
-      "value": 6.71,
-      "yoy": 5.9
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "营业利润",
-      "value": 4.817,
-      "yoy": 117.4
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "税前利润",
-      "value": 4.889,
-      "yoy": 33.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "所得税",
-      "value": 1.509,
-      "yoy": 27.0
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "净利润",
-      "value": 3.38,
-      "yoy": 37.0
-     }
-    ]
-   },
-   "score": 1,
-   "score_raw": 1.0,
-   "score_h": 1.0,
-   "score_tier": "Weak",
-   "score_na": false,
-   "score_missing": 3,
-   "score_tip": "300999.SZ scores 1/10 — Weak (company quality).\nHealth dots: ROIC 2.6% · Margins n/a · FCF YoY +216.6% · conversion -1.15× · R40 -2 · Revenue +0.5% · Net debt · interest coverage 4.0× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n300999.SZ 评分 1/10 — 弱（公司质量）。\n健康 — ROIC 2.6% · 自由现金流同比 +216.6% · R40 -2 · 营收 +0.5%\n评分按 7 个质量分项换算为 /10（原始分 1/7）。价格与基本面的关系见单独的估值标签。",
-   "health_dots": [
-    "r",
-    null,
-    null,
-    "r",
-    "a",
-    "a",
-    null
-   ],
-   "health_tip": "Health — ROIC 2.6% · Margins n/a · FCF YoY +216.6% · conversion -1.15× · R40 -2 · Revenue +0.5% · Net debt · interest coverage 4.0× · Dilution n/a\n健康 — ROIC 2.6% · 自由现金流同比 +216.6% · R40 -2 · 营收 +0.5%",
-   "health_vals": {
-    "roic": 2.6,
-    "gm": null,
-    "gm_trend": null,
-    "margin_trend": null,
-    "fcf_margin": null,
-    "fcf_yoy": 216.6,
-    "fcf_conv": -1.15,
-    "r40": -2.0,
-    "rev_growth": 0.5,
-    "earn_surprise": null,
-    "nd_ebitda": null,
-    "int_coverage": 4.0,
-    "sbc_pct": null
-   },
-   "peg_read": 68.0,
-   "value_verdict": "expensive",
-   "value_tip": "Value — P/E -45% vs own history · FCF yield -4.7% · Fwd P/E 34 vs growth 0%\n估值 — 市盈率较自身历史 -45% · 自由现金流收益率 -4.7% · 预期市盈率 34 对比增长 0%"
+   "value_tip": "Value — P/E -28% vs own history · FCF yield 0.1% · Fwd P/E 19 vs growth -24% · Revenue shrinking (-23.9%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较自身历史 -28% · 自由现金流收益率 0.1% · 营收萎缩 (-23.9%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
   },
   {
    "ticker": "300458.SZ",
    "status": "watch",
    "close": 26.65,
-   "latest": 26.47,
+   "latest": 26.72,
    "week_of": "2026-11-30",
    "mid": 30.41,
    "lower": 22.47,
    "upper": 38.36,
-   "dist_to_lower_pct": 17.8,
+   "dist_to_lower_pct": 18.9,
    "weeks_touching": 0,
    "rsi": 43.9,
    "rsi_prev": 44.2,
    "rsi_dir": "flat",
    "oversold": false,
    "vol_ratio": 1.01,
-   "market_cap": 26307080192,
-   "pe": 41.4,
-   "forward_pe": 36.8,
-   "ps": 7.57,
+   "market_cap": 26555541504,
+   "pe": 38.7,
+   "forward_pe": 37.1,
+   "ps": 7.64,
    "fcf_yield": -2.1,
    "revenue_growth": 10.4,
    "rule40": 28.9,
@@ -2762,8 +2418,8 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": -456.5,
    "ttm_high": 43.13,
    "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -39,
-   "pe_ttm_high": 67.5,
+   "vs_ttm_high": -38,
+   "pe_ttm_high": 62.5,
    "spark": [
     33.41,
     32.18,
@@ -2776,7 +2432,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     24.39,
     26.83,
     26.65,
-    26.47
+    26.72
    ],
    "est_rev_pct": null,
    "est_rev_up": 0,
@@ -2784,7 +2440,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": 51.7,
    "margin_trend": null,
-   "day_change_pct": -2.18,
+   "day_change_pct": 0.94,
    "cn_holders": [
     {
      "name": "龚晖",
@@ -2873,7 +2529,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -2675921,
     "change_pct": -11.2
    },
-   "cn_inst_net_value": 408722476,
+   "cn_inst_net_value": 412582718,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -2889,7 +2545,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "capitulation": false,
    "capitulation_tip": null,
    "pe_vs_own_pct": null,
-   "pe_highlight": "red",
+   "pe_highlight": null,
    "sankey": {
     "ccy": "CNY",
     "fy_end": "2025-12-31",
@@ -3055,32 +2711,376 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "int_coverage": 51.7,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 26.6,
-   "peg_read": 3.54,
+   "pe_vs_sector_pct": 18.3,
+   "peg_read": 3.57,
    "value_verdict": "expensive",
-   "value_tip": "Value — P/E 41 vs sector 33 (+27%) · FCF yield -2.1% · Fwd P/E 37 vs growth 10%\n估值 — 市盈率较行业 +27% · 自由现金流收益率 -2.1% · 预期市盈率 37 对比增长 10%",
+   "value_tip": "Value — P/E 39 vs sector 33 (+18%) · FCF yield -2.1% · Fwd P/E 37 vs growth 10%\n估值 — 市盈率较行业 +18% · 自由现金流收益率 -2.1% · 预期市盈率 37 对比增长 10%",
    "name_cn": "全志科技"
+  },
+  {
+   "ticker": "300999.SZ",
+   "status": "watch",
+   "close": 24.42,
+   "latest": 25.32,
+   "week_of": "2026-11-30",
+   "mid": 25.5,
+   "lower": 23.94,
+   "upper": 27.06,
+   "dist_to_lower_pct": 5.8,
+   "weeks_touching": 0,
+   "rsi": 41.9,
+   "rsi_prev": 45.9,
+   "rsi_dir": "down",
+   "oversold": false,
+   "vol_ratio": 0.73,
+   "market_cap": 137274695680,
+   "pe": 41.5,
+   "forward_pe": 34.7,
+   "ps": 0.54,
+   "fcf_yield": -4.6,
+   "revenue_growth": 0.5,
+   "rule40": 3.6,
+   "rule40_fcf": -2.0,
+   "ebitda_margin": 3.1,
+   "r40_driver": "margin",
+   "de_raw": 83.09,
+   "debt_to_equity": 0.83,
+   "cash": 74374316032,
+   "debt": 85191720960,
+   "net_cash": -10817404928,
+   "sector": "Consumer Defensive",
+   "name": "Yihai Kerry Arawana Holdings Co., Ltd",
+   "analyst_rec": "none",
+   "analyst_count": 5,
+   "analyst_target": 28.72,
+   "beta": 0.28,
+   "logo": "https://assets.parqet.com/logos/symbol/300999.SZ",
+   "high_debt": false,
+   "undervalued": false,
+   "name_cn": "金龙鱼",
+   "ccy": "CNY",
+   "pe15y": 74.3,
+   "pe15y_years": 6,
+   "pe10y": 74.3,
+   "pe10y_years": 6,
+   "pe15y_vs": -44,
+   "fcf_ttm": -3715413000,
+   "fcf_qoq": 66.4,
+   "fcf_yoy": 216.6,
+   "ttm_high": 33.61,
+   "ttm_high_date": "2026-03-01",
+   "vs_ttm_high": -25,
+   "pe_ttm_high": 55.1,
+   "spark": [
+    24.4,
+    23.96,
+    25.14,
+    25.45,
+    25.75,
+    24.98,
+    26.05,
+    25.12,
+    25.12,
+    25.07,
+    24.27,
+    25.32
+   ],
+   "earn_surprise": [
+    -60.1,
+    -25.0,
+    -47.6
+   ],
+   "est_rev_pct": -27.7,
+   "est_rev_up": 0,
+   "est_rev_down": 1,
+   "est_rev_state": "down",
+   "int_coverage": 4.0,
+   "margin_trend": null,
+   "day_change_pct": 2.1,
+   "cn_holders": [
+    {
+     "name": "香港中央结算有限公司",
+     "type": "其它",
+     "pct_float": 1.88,
+     "change_shares": 178172,
+     "change_pct": 1.8,
+     "status": "加仓"
+    },
+    {
+     "name": "中国工商银行股份有限公司-中证主要消费交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.47,
+     "change_shares": -157298,
+     "change_pct": -1.9,
+     "status": "减仓"
+    },
+    {
+     "name": "刘大鹏",
+     "type": "个人",
+     "pct_float": 1.45,
+     "change_shares": -1196500,
+     "change_pct": -13.2,
+     "status": "减仓"
+    },
+    {
+     "name": "中国工商银行股份有限公司-易方达创业板交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 1.22,
+     "change_shares": 3197067,
+     "change_pct": 92.9,
+     "status": "加仓"
+    },
+    {
+     "name": "蔡玉栋",
+     "type": "个人",
+     "pct_float": 0.6,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "张斌",
+     "type": "个人",
+     "pct_float": 0.54,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "祁玉峰",
+     "type": "个人",
+     "pct_float": 0.5,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    },
+    {
+     "name": "中国工商银行股份有限公司-华泰柏瑞沪深300交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.46,
+     "change_shares": 2491000,
+     "change_pct": null,
+     "status": "新进"
+    },
+    {
+     "name": "中信证券股份有限公司-天弘中证食品饮料交易型开放式指数证券投资基金",
+     "type": "证券投资基金",
+     "pct_float": 0.44,
+     "change_shares": 66600,
+     "change_pct": 2.9,
+     "status": "加仓"
+    },
+    {
+     "name": "张华国",
+     "type": "个人",
+     "pct_float": 0.42,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "不变"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 1.88,
+    "change_shares": 178172,
+    "change_pct": 1.8
+   },
+   "cn_inst_net_value": 146236698,
+   "trap_count": 2,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "capitulation": false,
+   "capitulation_tip": null,
+   "pe_vs_own_pct": -44.1,
+   "pe_highlight": null,
+   "sankey": {
+    "ccy": "CNY",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 229.365
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 15.761
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.288
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 3.946
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 6.71
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 4.817
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 4.817
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 1.509
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 3.38
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "营业收入",
+      "value": 245.126,
+      "yoy": 2.9
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "营业成本",
+      "value": 229.365,
+      "yoy": 1.7
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "毛利润",
+      "value": 15.761,
+      "yoy": 23.3
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "研发",
+      "value": 0.288,
+      "yoy": 5.1
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "销售及管理",
+      "value": 3.946,
+      "yoy": -0.3
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "其他运营成本",
+      "value": 6.71,
+      "yoy": 5.9
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "营业利润",
+      "value": 4.817,
+      "yoy": 117.4
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "税前利润",
+      "value": 4.889,
+      "yoy": 33.7
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "所得税",
+      "value": 1.509,
+      "yoy": 27.0
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "净利润",
+      "value": 3.38,
+      "yoy": 37.0
+     }
+    ]
+   },
+   "score": 1,
+   "score_raw": 1.0,
+   "score_h": 1.0,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "300999.SZ scores 1/10 — Weak (company quality).\nHealth dots: ROIC 2.6% · Margins n/a · FCF YoY +216.6% · conversion -1.15× · R40 -2 · Revenue +0.5% · Net debt · interest coverage 4.0× · Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n300999.SZ 评分 1/10 — 弱（公司质量）。\n健康 — ROIC 2.6% · 自由现金流同比 +216.6% · R40 -2 · 营收 +0.5%\n评分按 7 个质量分项换算为 /10（原始分 1/7）。价格与基本面的关系见单独的估值标签。",
+   "health_dots": [
+    "r",
+    null,
+    null,
+    "r",
+    "a",
+    "a",
+    null
+   ],
+   "health_tip": "Health — ROIC 2.6% · Margins n/a · FCF YoY +216.6% · conversion -1.15× · R40 -2 · Revenue +0.5% · Net debt · interest coverage 4.0× · Dilution n/a\n健康 — ROIC 2.6% · 自由现金流同比 +216.6% · R40 -2 · 营收 +0.5%",
+   "health_vals": {
+    "roic": 2.6,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 216.6,
+    "fcf_conv": -1.15,
+    "r40": -2.0,
+    "rev_growth": 0.5,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 4.0,
+    "sbc_pct": null
+   },
+   "peg_read": 69.4,
+   "value_verdict": "expensive",
+   "value_tip": "Value — P/E -44% vs own history · FCF yield -4.6% · Fwd P/E 35 vs growth 0%\n估值 — 市盈率较自身历史 -44% · 自由现金流收益率 -4.6% · 预期市盈率 35 对比增长 0%"
   },
   {
    "ticker": "603881.SS",
    "status": "watch",
    "close": 20.21,
-   "latest": 19.62,
+   "latest": 19.48,
    "week_of": "2026-11-30",
    "mid": 22.78,
    "lower": 16.79,
    "upper": 28.77,
-   "dist_to_lower_pct": 16.9,
+   "dist_to_lower_pct": 16.0,
    "weeks_touching": 0,
    "rsi": 41.9,
    "rsi_prev": 38.1,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 1.39,
-   "market_cap": 16913469440,
-   "pe": 122.6,
-   "forward_pe": 48.9,
-   "ps": 10.0,
+   "market_cap": 16792780800,
+   "pe": 121.8,
+   "forward_pe": 48.6,
+   "ps": 9.92,
    "fcf_yield": 0.6,
    "revenue_growth": 0.0,
    "rule40": 64.6,
@@ -3108,7 +3108,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 37.6,
    "ttm_high_date": "2026-02-01",
    "vs_ttm_high": -48,
-   "pe_ttm_high": 235.0,
+   "pe_ttm_high": 235.1,
    "spark": [
     23.93,
     22.9,
@@ -3121,7 +3121,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     17.43,
     18.95,
     20.21,
-    19.62
+    19.48
    ],
    "earn_surprise": [
     -13.5,
@@ -3134,7 +3134,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "flat",
    "int_coverage": 3.3,
    "margin_trend": null,
-   "day_change_pct": -1.06,
+   "day_change_pct": -0.71,
    "cn_holders": [
     {
      "name": "上海市北高新(集团)有限公司",
@@ -3223,7 +3223,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -2002795,
     "change_pct": -25.2
    },
-   "cn_inst_net_value": -192659551,
+   "cn_inst_net_value": -191284815,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -3417,19 +3417,19 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "000767.SZ",
    "status": "watch",
    "close": 2.67,
-   "latest": 2.68,
+   "latest": 2.69,
    "week_of": "2026-11-30",
    "mid": 3.27,
    "lower": 2.57,
    "upper": 3.98,
-   "dist_to_lower_pct": 4.3,
+   "dist_to_lower_pct": 4.7,
    "weeks_touching": 0,
    "rsi": 35.1,
    "rsi_prev": 37.1,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 0.47,
-   "market_cap": 8246205440,
+   "market_cap": 8276975104,
    "ps": 0.55,
    "fcf_yield": -10.2,
    "revenue_growth": -7.3,
@@ -3468,7 +3468,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     2.75,
     2.79,
     2.67,
-    2.68
+    2.69
    ],
    "earn_surprise": [
     -95.0,
@@ -3480,7 +3480,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": 1.2,
    "margin_trend": null,
-   "day_change_pct": -1.11,
+   "day_change_pct": 0.37,
    "cn_holders": [
     {
      "name": "晋能控股煤业集团有限公司",
@@ -3569,12 +3569,12 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": -29391726,
     "change_pct": -52.0
    },
-   "cn_inst_net_value": -75920450,
+   "cn_inst_net_value": -76203735,
    "trap_count": 4,
    "opp_count": 0,
    "trap_flag": true,
    "opp_flag": false,
-   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥75.9M last quarter.",
+   "trap_tip": "Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥76.2M last quarter.",
    "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
@@ -3716,7 +3716,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "score_tier": "Weak",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "000767.SZ scores 0/10 — Weak (company quality).\nHealth dots: ROIC 1.6% · Margins n/a · FCF YoY +5077.3% · R40 -13 · Revenue -7.3% · Net debt · interest coverage 1.2× · Dilution n/a\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥75.9M last quarter.\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n000767.SZ 评分 0/10 — 弱（公司质量）。\n健康 — ROIC 1.6% · 自由现金流同比 +5077.3% · R40 -13 · 营收 -7.3%\n🪤 潜在陷阱 — 4 个警示信号：上季度业绩不及预期（-95.0%，低于分析师预期）；增长与利润率合计为负；债务高且利息覆盖薄弱（1.2 倍）；大股东上季度净卖出 ¥75.9M。\n评分按 7 个质量分项换算为 /10（原始分 0/7）。价格与基本面的关系见单独的估值标签。",
+   "score_tip": "000767.SZ scores 0/10 — Weak (company quality).\nHealth dots: ROIC 1.6% · Margins n/a · FCF YoY +5077.3% · R40 -13 · Revenue -7.3% · Net debt · interest coverage 1.2× · Dilution n/a\n🪤 Potential trap — 4 warning signs: missed earnings last quarter (-95.0% vs what analysts expected); growth plus profit margins are negative; debt is high and interest cover is thin (1.2×); big holders net sold ¥76.2M last quarter.\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n000767.SZ 评分 0/10 — 弱（公司质量）。\n健康 — ROIC 1.6% · 自由现金流同比 +5077.3% · R40 -13 · 营收 -7.3%\n🪤 潜在陷阱 — 4 个警示信号：上季度业绩不及预期（-95.0%，低于分析师预期）；增长与利润率合计为负；债务高且利息覆盖薄弱（1.2 倍）；大股东上季度净卖出 ¥76.2M。\n评分按 7 个质量分项换算为 /10（原始分 0/7）。价格与基本面的关系见单独的估值标签。",
    "health_dots": [
     "r",
     null,
@@ -3751,20 +3751,20 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ticker": "603918.SS",
    "status": "watch",
    "close": 9.01,
-   "latest": 8.97,
+   "latest": 9.15,
    "week_of": "2026-11-30",
    "mid": 10.21,
    "lower": 8.31,
    "upper": 12.12,
-   "dist_to_lower_pct": 8.0,
+   "dist_to_lower_pct": 10.1,
    "weeks_touching": 0,
    "rsi": 39.5,
    "rsi_prev": 38.1,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.79,
-   "market_cap": 3275014656,
-   "ps": 5.0,
+   "market_cap": 3340733696,
+   "ps": 5.1,
    "fcf_yield": 0.2,
    "revenue_growth": -24.0,
    "rule40": -34.3,
@@ -3788,7 +3788,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "fcf_yoy": 8.2,
    "ttm_high": 22.17,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -60,
+   "vs_ttm_high": -59,
    "spark": [
     10.41,
     10.41,
@@ -3801,7 +3801,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     8.28,
     8.83,
     9.01,
-    8.97
+    9.15
    ],
    "est_rev_pct": null,
    "est_rev_up": null,
@@ -3809,7 +3809,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": -55.2,
    "margin_trend": null,
-   "day_change_pct": -0.99,
+   "day_change_pct": 2.01,
    "cn_holders": [
     {
      "name": "金国培",
@@ -3898,7 +3898,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "change_shares": 706682,
     "change_pct": 38.3
    },
-   "cn_inst_net_value": 6338938,
+   "cn_inst_net_value": 6466140,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -4071,29 +4071,29 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "int_coverage": -55.2,
     "sbc_pct": null
    },
-   "ps_vs_sector_pct": 1.0,
+   "ps_vs_sector_pct": 3.0,
    "value_verdict": "shrinking",
-   "value_tip": "Value — P/S 5.0 vs sector 5.0 (+1%) · FCF yield 0.2% · Revenue shrinking (-24.0%) — no PEG read; multiple alone would read Fair\n估值 — 市销率较行业 +1% · 自由现金流收益率 0.2% · 营收萎缩 (-24.0%) — 无 PEG 读数；仅看倍数会读作公允/便宜",
+   "value_tip": "Value — P/S 5.1 vs sector 5.0 (+3%) · FCF yield 0.2% · Revenue shrinking (-24.0%) — no PEG read; multiple alone would read Fair\n估值 — 市销率较行业 +3% · 自由现金流收益率 0.2% · 营收萎缩 (-24.0%) — 无 PEG 读数；仅看倍数会读作公允/便宜",
    "name_cn": "金桥信息"
   }
  ],
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3635.07,
-   "change_pct": -0.12,
-   "week_change_pct": 0.45
+   "value": 3652.71,
+   "change_pct": 0.49,
+   "week_change_pct": 0.94
   },
   {
    "name": "CSI 300",
-   "value": 3995.85,
-   "change_pct": -0.52
+   "value": 4016.95,
+   "change_pct": 0.56
   },
   {
    "name": "Shenzhen Component",
-   "value": 10667.45,
-   "change_pct": -0.94,
-   "week_change_pct": -0.31
+   "value": 10795.1,
+   "change_pct": 1.2,
+   "week_change_pct": 0.88
   }
  ],
  "regime": {
@@ -4104,7 +4104,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
   "mid_slope_pct": -1.36,
   "as_of": "2026-11-30"
  },
- "indices_date": "2026-12-09",
+ "indices_date": "2026-12-10",
  "screaming_buys": [],
  "undervalued": [
   "601600.SS"
