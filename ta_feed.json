@@ -34,7 +34,12 @@
      "fund_boost": 4,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
-     "confirm_level": 6.19
+     "confirm_level": 6.19,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
     },
     {
      "ticker": "BA",
@@ -43,7 +48,12 @@
      "fund_boost": 3,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 155.56
+     "confirm_level": 155.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
     },
     {
      "ticker": "PATH",
@@ -52,7 +62,13 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $10.01; daily EMA50 rolling over; insiders net sold $39M (3mo)",
-     "confirm_level": 9.5
+     "confirm_level": 9.5,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $10.01",
+      "Fundamental risk \u00b7 insiders net sold $39M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $10.01 | Fundamental risk \u00b7 insiders net sold $39M (3mo)"
     },
     {
      "ticker": "ADBE",
@@ -61,7 +77,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $213.38; daily EMA50 rolling over",
-     "confirm_level": 190.12
+     "confirm_level": 190.12,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $213.38"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $213.38"
     },
     {
      "ticker": "ONDS",
@@ -70,7 +91,12 @@
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag",
-     "confirm_level": 3.48
+     "confirm_level": 3.48,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
     },
     {
      "ticker": "UBER",
@@ -79,7 +105,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $61.69; daily EMA50 rolling over",
-     "confirm_level": 60.63
+     "confirm_level": 60.63,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $61.69"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $61.69"
     },
     {
      "ticker": "AXP",
@@ -88,7 +119,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
-     "confirm_level": 303.04
+     "confirm_level": 303.04,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
     },
     {
      "ticker": "BE",
@@ -97,7 +133,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; weekly RSI fell through 50 (47)",
-     "confirm_level": 189.0
+     "confirm_level": 189.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Momentum down \u00b7 weekly RSI fell through 50 (47)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Momentum down \u00b7 weekly RSI fell through 50 (47)"
     },
     {
      "ticker": "NVDA",
@@ -106,7 +147,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $311M (3mo)",
-     "confirm_level": 129.51
+     "confirm_level": 129.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $311M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $311M (3mo)"
     },
     {
      "ticker": "ORCL",
@@ -115,7 +161,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 99.34
+     "confirm_level": 99.34,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "VG",
@@ -124,7 +175,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 11.43
+     "confirm_level": 11.43,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "NBIS",
@@ -133,7 +189,12 @@
      "fund_boost": 4,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash",
-     "confirm_level": 94.63
+     "confirm_level": 94.63,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
     },
     {
      "ticker": "ARM",
@@ -142,7 +203,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 160.85
+     "confirm_level": 160.85,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ASML",
@@ -151,7 +216,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 1291.1
+     "confirm_level": 1291.1,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "AVGO",
@@ -160,7 +229,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 314.11
+     "confirm_level": 314.11,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "BMNR",
@@ -169,7 +242,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 11.73
+     "confirm_level": 11.73,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "CEG",
@@ -178,7 +255,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 240.51
+     "confirm_level": 240.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "CRM",
@@ -187,7 +268,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 174.57
+     "confirm_level": 174.57,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GOOG",
@@ -196,7 +281,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 272.0
+     "confirm_level": 272.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GRAB",
@@ -205,7 +294,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 2.74
+     "confirm_level": 2.74,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NOW",
@@ -214,7 +307,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 83.58
+     "confirm_level": 83.58,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "RDDT",
@@ -223,7 +320,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 94.89
+     "confirm_level": 94.89,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SMCI",
@@ -232,7 +333,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 23.38
+     "confirm_level": 23.38,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MRVL",
@@ -241,7 +346,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 146.85
+     "confirm_level": 146.85,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NFLX",
@@ -250,7 +359,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 56.56
+     "confirm_level": 56.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SOFI",
@@ -259,7 +372,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 12.74
+     "confirm_level": 12.74,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "FOUR",
@@ -268,7 +385,12 @@
      "fund_boost": 1,
      "vote": -4,
      "why": "weekly bearish; \u26a0\ufe0f high debt",
-     "confirm_level": 40.78
+     "confirm_level": 40.78,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "NVO",
@@ -277,7 +399,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish",
-     "confirm_level": 41.0
+     "confirm_level": 41.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish"
     },
     {
      "ticker": "QQQ",
@@ -286,17 +412,29 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "daily EMA50 rolling over",
-     "confirm_level": 647.05
+     "confirm_level": 647.05,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over"
     },
     {
      "ticker": "FOUR",
      "kind": "divergence",
-     "why": "Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
+     "why": "Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
     },
     {
      "ticker": "SPY",
      "kind": "divergence",
-     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
     }
    ],
    "squeeze_up": [
@@ -13579,7 +13717,12 @@
      "fund_boost": 4,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash",
-     "confirm_level": 89.65
+     "confirm_level": 89.65,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
     },
     {
      "ticker": "NEXT",
@@ -13588,7 +13731,12 @@
      "fund_boost": 4,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
-     "confirm_level": 6.19
+     "confirm_level": 6.19,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
     },
     {
      "ticker": "BA",
@@ -13597,7 +13745,12 @@
      "fund_boost": 3,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 155.56
+     "confirm_level": 155.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
     },
     {
      "ticker": "BMNR",
@@ -13606,7 +13759,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $11.73; daily EMA50 rolling over",
-     "confirm_level": 3.92
+     "confirm_level": 3.92,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $11.73"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $11.73"
     },
     {
      "ticker": "ONDS",
@@ -13615,7 +13773,12 @@
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag",
-     "confirm_level": 3.48
+     "confirm_level": 3.48,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
     },
     {
      "ticker": "UBER",
@@ -13624,7 +13787,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $63.29; daily EMA50 rolling over",
-     "confirm_level": 60.63
+     "confirm_level": 60.63,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $63.29"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $63.29"
     },
     {
      "ticker": "VG",
@@ -13633,7 +13801,12 @@
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt; insiders net sold $56M (3mo)",
-     "confirm_level": 11.22
+     "confirm_level": 11.22,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt; insiders net sold $56M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt; insiders net sold $56M (3mo)"
     },
     {
      "ticker": "AXP",
@@ -13642,7 +13815,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
-     "confirm_level": 303.04
+     "confirm_level": 303.04,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
     },
     {
      "ticker": "NVDA",
@@ -13651,7 +13829,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $311M (3mo)",
-     "confirm_level": 129.51
+     "confirm_level": 129.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $311M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $311M (3mo)"
     },
     {
      "ticker": "ORCL",
@@ -13660,7 +13843,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 92.27
+     "confirm_level": 92.27,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "PATH",
@@ -13669,7 +13857,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $39M (3mo)",
-     "confirm_level": 10.16
+     "confirm_level": 10.16,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $39M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $39M (3mo)"
     },
     {
      "ticker": "ADBE",
@@ -13678,7 +13871,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 216.95
+     "confirm_level": 216.95,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ARM",
@@ -13687,7 +13884,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 143.55
+     "confirm_level": 143.55,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ASML",
@@ -13696,7 +13897,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 1316.06
+     "confirm_level": 1316.06,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "AVGO",
@@ -13705,7 +13910,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 308.51
+     "confirm_level": 308.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "BE",
@@ -13714,7 +13923,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; weekly RSI fell through 50 (47)",
-     "confirm_level": 185.93
+     "confirm_level": 185.93,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish",
+      "Momentum down \u00b7 weekly RSI fell through 50 (47)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish | Momentum down \u00b7 weekly RSI fell through 50 (47)"
     },
     {
      "ticker": "CEG",
@@ -13723,7 +13937,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 231.3
+     "confirm_level": 231.3,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "CRM",
@@ -13732,7 +13950,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 180.24
+     "confirm_level": 180.24,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GOOG",
@@ -13741,7 +13963,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 272.0
+     "confirm_level": 272.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GRAB",
@@ -13750,7 +13976,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 2.74
+     "confirm_level": 2.74,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MRVL",
@@ -13759,7 +13989,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 132.54
+     "confirm_level": 132.54,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NFLX",
@@ -13768,7 +14002,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 56.56
+     "confirm_level": 56.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NOW",
@@ -13777,7 +14015,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 85.44
+     "confirm_level": 85.44,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SMCI",
@@ -13786,7 +14028,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 21.02
+     "confirm_level": 21.02,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SOFI",
@@ -13795,7 +14041,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 12.74
+     "confirm_level": 12.74,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SPCX",
@@ -13804,7 +14054,12 @@
      "fund_boost": 3,
      "vote": -3,
      "why": "daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo)",
-     "confirm_level": 130.39
+     "confirm_level": 130.39,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo)"
     },
     {
      "ticker": "RDDT",
@@ -13813,7 +14068,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 94.89
+     "confirm_level": 94.89,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "FOUR",
@@ -13822,7 +14081,12 @@
      "fund_boost": 1,
      "vote": -4,
      "why": "weekly bearish; \u26a0\ufe0f high debt",
-     "confirm_level": 40.78
+     "confirm_level": 40.78,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "AMD",
@@ -13831,7 +14095,12 @@
      "fund_boost": 1,
      "vote": -3,
      "why": "daily EMA50 rolling over; insiders net sold $107M (3mo)",
-     "confirm_level": 402.1
+     "confirm_level": 402.1,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $107M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $107M (3mo)"
     },
     {
      "ticker": "NVO",
@@ -13840,7 +14109,11 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "weekly bearish",
-     "confirm_level": 39.53
+     "confirm_level": 39.53,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish"
     },
     {
      "ticker": "QQQ",
@@ -13849,17 +14122,29 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "daily EMA50 rolling over",
-     "confirm_level": 647.05
+     "confirm_level": 647.05,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over"
     },
     {
      "ticker": "FOUR",
      "kind": "divergence",
-     "why": "Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
+     "why": "Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
     },
     {
      "ticker": "SPY",
      "kind": "divergence",
-     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
     }
    ],
    "squeeze_up": [
@@ -27306,7 +27591,12 @@
      "fund_boost": 4,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash",
-     "confirm_level": 89.65
+     "confirm_level": 89.65,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $144M (3mo); \ud83d\udcb8 burning cash"
     },
     {
      "ticker": "NEXT",
@@ -27315,7 +27605,12 @@
      "fund_boost": 4,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
-     "confirm_level": 6.19
+     "confirm_level": 6.19,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
     },
     {
      "ticker": "BA",
@@ -27324,7 +27619,12 @@
      "fund_boost": 3,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 164.62
+     "confirm_level": 164.62,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
     },
     {
      "ticker": "ORCL",
@@ -27333,7 +27633,13 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $96.66; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 87.36
+     "confirm_level": 87.36,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $96.66",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $96.66 | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "NOW",
@@ -27342,7 +27648,12 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; broke below swing support $83.95; daily EMA50 rolling over",
-     "confirm_level": 81.24
+     "confirm_level": 81.24,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Structure down \u00b7 broke below swing support $83.95"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Structure down \u00b7 broke below swing support $83.95"
     },
     {
      "ticker": "ONDS",
@@ -27351,7 +27662,12 @@
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag",
-     "confirm_level": 3.48
+     "confirm_level": 3.48,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag"
     },
     {
      "ticker": "VG",
@@ -27360,7 +27676,12 @@
      "fund_boost": 2,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt; insiders net sold $56M (3mo)",
-     "confirm_level": 11.43
+     "confirm_level": 11.43,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt; insiders net sold $56M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt; insiders net sold $56M (3mo)"
     },
     {
      "ticker": "AXP",
@@ -27369,7 +27690,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
-     "confirm_level": 303.04
+     "confirm_level": 303.04,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
     },
     {
      "ticker": "NVDA",
@@ -27378,7 +27704,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $311M (3mo)",
-     "confirm_level": 129.51
+     "confirm_level": 129.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $311M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $311M (3mo)"
     },
     {
      "ticker": "PATH",
@@ -27387,7 +27718,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $39M (3mo)",
-     "confirm_level": 10.16
+     "confirm_level": 10.16,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $39M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $39M (3mo)"
     },
     {
      "ticker": "ADBE",
@@ -27396,7 +27732,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 213.38
+     "confirm_level": 213.38,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ARM",
@@ -27405,7 +27745,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 143.55
+     "confirm_level": 143.55,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ASML",
@@ -27414,7 +27758,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 1316.06
+     "confirm_level": 1316.06,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "AVGO",
@@ -27423,7 +27771,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 308.51
+     "confirm_level": 308.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "BMNR",
@@ -27432,7 +27784,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 11.73
+     "confirm_level": 11.73,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "CEG",
@@ -27441,7 +27797,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 240.51
+     "confirm_level": 240.51,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "CRM",
@@ -27450,7 +27810,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 179.92
+     "confirm_level": 179.92,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GOOG",
@@ -27459,7 +27823,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 272.0
+     "confirm_level": 272.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GRAB",
@@ -27468,7 +27836,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 2.74
+     "confirm_level": 2.74,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MRVL",
@@ -27477,7 +27849,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 132.54
+     "confirm_level": 132.54,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NFLX",
@@ -27486,7 +27862,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 56.56
+     "confirm_level": 56.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "RDDT",
@@ -27495,7 +27875,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 94.89
+     "confirm_level": 94.89,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SMCI",
@@ -27504,7 +27888,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 21.02
+     "confirm_level": 21.02,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SOFI",
@@ -27513,7 +27901,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 11.95
+     "confirm_level": 11.95,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "UBER",
@@ -27522,7 +27914,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 63.42
+     "confirm_level": 63.42,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "QQQ",
@@ -27531,7 +27927,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 610.15
+     "confirm_level": 610.15,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SPCX",
@@ -27540,7 +27940,12 @@
      "fund_boost": 3,
      "vote": -3,
      "why": "daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo)",
-     "confirm_level": 120.39
+     "confirm_level": 120.39,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $53M (3mo)"
     },
     {
      "ticker": "BE",
@@ -27549,7 +27954,12 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "weekly bearish; weekly RSI fell through 50 (48)",
-     "confirm_level": 189.0
+     "confirm_level": 189.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish",
+      "Momentum down \u00b7 weekly RSI fell through 50 (48)"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish | Momentum down \u00b7 weekly RSI fell through 50 (48)"
     },
     {
      "ticker": "AMD",
@@ -27558,7 +27968,12 @@
      "fund_boost": 1,
      "vote": -3,
      "why": "daily EMA50 rolling over; insiders net sold $107M (3mo)",
-     "confirm_level": 424.03
+     "confirm_level": 424.03,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over",
+      "Fundamental risk \u00b7 insiders net sold $107M (3mo)"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $107M (3mo)"
     },
     {
      "ticker": "NVO",
@@ -27567,7 +27982,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish",
-     "confirm_level": 39.53
+     "confirm_level": 39.53,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish"
     },
     {
      "ticker": "SPY",
@@ -27576,17 +27995,29 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "daily EMA50 rolling over",
-     "confirm_level": 716.58
+     "confirm_level": 716.58,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over"
     },
     {
      "ticker": "FOUR",
      "kind": "divergence",
-     "why": "Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
+     "why": "Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (D) \u2014 price made a higher high but RSI didn't confirm"
     },
     {
      "ticker": "SPY",
      "kind": "divergence",
-     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
     }
    ],
    "squeeze_up": [
