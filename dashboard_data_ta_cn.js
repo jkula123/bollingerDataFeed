@@ -488,7 +488,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "Daily bias Bearish \u2192 Neutral"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "688825.SS",
@@ -730,7 +731,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": true
     },
     {
      "ticker": "603881.SS",
@@ -1028,7 +1030,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "2H bias Bullish \u2192 Neutral"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300458.SZ",
@@ -1288,7 +1291,8 @@ window.__BOLLINGER_TA_CN__ = {
       "2H bias Bearish \u2192 Neutral",
       "No longer aligned",
       "\u25bc alignments 3\u21921"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "600958.SS",
@@ -1554,7 +1558,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "Buy area tag cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "601600.SS",
@@ -1818,7 +1823,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": "sell",
      "trader_note": "SELL \u2014 entry $8 \u00b7 exit above $8 \u00b7 target $7 \u00b7 RR 1.3\u00d7 \u00b7 VIX 20.7 elevated",
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "000725.SZ",
@@ -2098,7 +2104,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "000767.SZ",
@@ -2366,7 +2373,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "002537.SZ",
@@ -2625,7 +2633,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "603918.SS",
@@ -2893,7 +2902,8 @@ window.__BOLLINGER_TA_CN__ = {
       "2H bias Bearish \u2192 Bullish",
       "No longer aligned",
       "Entered turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300999.SZ",
@@ -3194,7 +3204,8 @@ window.__BOLLINGER_TA_CN__ = {
       "No longer aligned",
       "Left turnaround watch",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "601888.SS",
@@ -3478,7 +3489,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Now in a \ud83d\udd34 sell area",
       "No longer near the exit trigger",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300450.SZ",
@@ -3750,7 +3762,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "2H bias Bearish \u2192 Neutral",
       "No longer aligned"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "000001.SS",
@@ -4019,7 +4032,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "399001.SZ",
@@ -4326,7 +4340,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     }
    ],
    "trader_flags": [
@@ -4948,7 +4963,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": true
     },
     {
      "ticker": "688825.SS",
@@ -5192,7 +5208,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "603881.SS",
@@ -5483,7 +5500,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "\u25bc alignments 0\u21922"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300458.SZ",
@@ -5758,7 +5776,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Daily bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes",
       "\u25bc alignments 1\u21923"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "600958.SS",
@@ -6026,7 +6045,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "Now in a \ud83d\udfe2 buy area"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "601600.SS",
@@ -6295,7 +6315,8 @@ window.__BOLLINGER_TA_CN__ = {
       "2H bias Neutral \u2192 Bullish",
       "Now in a \ud83d\udd34 sell area",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "000725.SZ",
@@ -6570,7 +6591,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "000767.SZ",
@@ -6840,7 +6862,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_lt": false,
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "002537.SZ",
@@ -7099,7 +7122,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "603918.SS",
@@ -7359,7 +7383,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "2H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300999.SZ",
@@ -7664,7 +7689,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Now aligned on all 3 timeframes",
       "\u25bc alignments 1\u21923",
       "Entered turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "601888.SS",
@@ -7946,7 +7972,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "300450.SZ",
@@ -8218,7 +8245,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "2H bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "000001.SS",
@@ -8484,7 +8512,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "Daily bias Neutral \u2192 Bearish",
       "\u25b2 alignments 2\u21920"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "399001.SZ",
@@ -8791,7 +8820,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     }
    ],
    "trader_flags": [
@@ -9376,7 +9406,8 @@ window.__BOLLINGER_TA_CN__ = {
       "2H bias Neutral \u2192 Bullish",
       "\u25b2 alignments 3\u21921",
       "Left turnaround watch"
-     ]
+     ],
+     "cmf_distributing": true
     },
     {
      "ticker": "688825.SS",
@@ -9617,7 +9648,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Daily bias Bearish \u2192 Neutral",
       "2H bias Neutral \u2192 Bullish",
       "Downside warning cleared"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "603881.SS",
@@ -9899,7 +9931,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "2H bias Neutral \u2192 Bullish",
       "\u25bc alignments 2\u21920"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300458.SZ",
@@ -10171,7 +10204,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Daily bias Bearish \u2192 Neutral",
       "No longer aligned",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "600958.SS",
@@ -10434,7 +10468,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "601600.SS",
@@ -10704,7 +10739,8 @@ window.__BOLLINGER_TA_CN__ = {
       "No longer aligned",
       "\u25b2 alignments 0\u21922",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "000725.SZ",
@@ -10976,7 +11012,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "Weekly bias Neutral \u2192 Bearish",
       "Now aligned on all 3 timeframes"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "000767.SZ",
@@ -11242,7 +11279,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "\u25b2 alignments 2\u21920",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "002537.SZ",
@@ -11504,7 +11542,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
       "2H bias Neutral \u2192 Bullish"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "603918.SS",
@@ -11753,7 +11792,8 @@ window.__BOLLINGER_TA_CN__ = {
       "No longer aligned",
       "Now within 0.5x ATR of the exit trigger",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300999.SZ",
@@ -12020,7 +12060,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     },
     {
      "ticker": "601888.SS",
@@ -12299,7 +12340,8 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "2H bias Neutral \u2192 Bullish",
       "Left turnaround watch"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "300450.SZ",
@@ -12564,7 +12606,8 @@ window.__BOLLINGER_TA_CN__ = {
       "No longer aligned",
       "\u25bc alignments 2\u21920",
       "Trader flag set: SELL"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "000001.SS",
@@ -12842,7 +12885,8 @@ window.__BOLLINGER_TA_CN__ = {
       "2H bias Bearish \u2192 Bullish",
       "No longer aligned",
       "No longer near the exit trigger"
-     ]
+     ],
+     "cmf_distributing": false
     },
     {
      "ticker": "399001.SZ",
@@ -13158,7 +13202,8 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "changes": []
+     "changes": [],
+     "cmf_distributing": false
     }
    ],
    "trader_flags": [
