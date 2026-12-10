@@ -31,7 +31,12 @@
      "fund_boost": 3,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 2.64
+     "confirm_level": 2.64,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
     },
     {
      "ticker": "600958.SS",
@@ -40,7 +45,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 7.77
+     "confirm_level": 7.77,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "300458.SZ",
@@ -49,7 +59,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 25.33
+     "confirm_level": 25.33,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "000725.SZ",
@@ -58,7 +72,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 4.3
+     "confirm_level": 4.3,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "603918.SS",
@@ -67,7 +85,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 8.85
+     "confirm_level": 8.85,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300999.SZ",
@@ -76,7 +98,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 24.73
+     "confirm_level": 24.73,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300450.SZ",
@@ -85,7 +111,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 27.08
+     "confirm_level": 27.08,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "399001.SZ",
@@ -94,7 +124,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 10540.42
+     "confirm_level": 10540.42,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "002049.SZ",
@@ -103,7 +137,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 51.69
+     "confirm_level": 51.69,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "603881.SS",
@@ -112,7 +150,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 19.0
+     "confirm_level": 19.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "601600.SS",
@@ -121,7 +163,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 7.81
+     "confirm_level": 7.81,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "000001.SS",
@@ -130,7 +176,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 3580.38
+     "confirm_level": 3580.38,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "002537.SZ",
@@ -139,7 +189,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 5.39
+     "confirm_level": 5.39,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "601888.SS",
@@ -148,7 +202,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 50.7
+     "confirm_level": 50.7,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     }
    ],
    "squeeze_up": [],
@@ -4434,7 +4492,12 @@
      "fund_boost": 3,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 2.64
+     "confirm_level": 2.64,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
     },
     {
      "ticker": "600958.SS",
@@ -4443,7 +4506,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 7.77
+     "confirm_level": 7.77,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "000725.SZ",
@@ -4452,7 +4520,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 4.38
+     "confirm_level": 4.38,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "399001.SZ",
@@ -4461,7 +4533,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 10677.84
+     "confirm_level": 10677.84,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "601600.SS",
@@ -4470,7 +4546,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 7.56
+     "confirm_level": 7.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "603918.SS",
@@ -4479,7 +4559,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 9.04
+     "confirm_level": 9.04,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300999.SZ",
@@ -4488,7 +4572,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 24.83
+     "confirm_level": 24.83,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300450.SZ",
@@ -4497,7 +4585,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 27.08
+     "confirm_level": 27.08,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "002049.SZ",
@@ -4506,7 +4598,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 51.69
+     "confirm_level": 51.69,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "603881.SS",
@@ -4515,7 +4611,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 19.82
+     "confirm_level": 19.82,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300458.SZ",
@@ -4524,7 +4624,11 @@
      "fund_boost": 0,
      "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 25.33
+     "confirm_level": 25.33,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "002537.SZ",
@@ -4533,7 +4637,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 5.27
+     "confirm_level": 5.27,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "601888.SS",
@@ -4542,7 +4650,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 50.7
+     "confirm_level": 50.7,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "000001.SS",
@@ -4551,7 +4663,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 3580.38
+     "confirm_level": 3580.38,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     }
    ],
    "squeeze_up": [],
@@ -8757,7 +8873,12 @@
      "fund_boost": 3,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt",
-     "confirm_level": 2.64
+     "confirm_level": 2.64,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
     },
     {
      "ticker": "600958.SS",
@@ -8766,7 +8887,12 @@
      "fund_boost": 1,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 7.77
+     "confirm_level": 7.77,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
     },
     {
      "ticker": "300458.SZ",
@@ -8775,7 +8901,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 25.33
+     "confirm_level": 25.33,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "601600.SS",
@@ -8784,7 +8914,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 7.56
+     "confirm_level": 7.56,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "603918.SS",
@@ -8793,7 +8927,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 7.9
+     "confirm_level": 7.9,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300450.SZ",
@@ -8802,7 +8940,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 27.08
+     "confirm_level": 27.08,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "000001.SS",
@@ -8811,7 +8953,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 3580.38
+     "confirm_level": 3580.38,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "399001.SZ",
@@ -8820,7 +8966,11 @@
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 10540.42
+     "confirm_level": 10540.42,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "002049.SZ",
@@ -8829,7 +8979,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 46.5
+     "confirm_level": 46.5,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "603881.SS",
@@ -8838,7 +8992,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 19.0
+     "confirm_level": 19.0,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "002537.SZ",
@@ -8847,7 +9005,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 5.27
+     "confirm_level": 5.27,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "300999.SZ",
@@ -8856,7 +9018,11 @@
      "fund_boost": 0,
      "vote": -5,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 24.83
+     "confirm_level": 24.83,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "601888.SS",
@@ -8865,7 +9031,11 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 50.61
+     "confirm_level": 50.61,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "000725.SZ",
@@ -8874,7 +9044,11 @@
      "fund_boost": 0,
      "vote": -3,
      "why": "daily EMA50 rolling over",
-     "confirm_level": 4.3
+     "confirm_level": 4.3,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over"
     },
     {
      "ticker": "688825.SS",
@@ -8883,7 +9057,11 @@
      "fund_boost": 0,
      "vote": -2,
      "why": "daily EMA50 rolling over",
-     "confirm_level": 38.8
+     "confirm_level": 38.8,
+     "grouped_lines": [
+      "Trend down \u00b7 daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 daily EMA50 rolling over"
     }
    ],
    "squeeze_up": [],
