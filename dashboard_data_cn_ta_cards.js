@@ -292,7 +292,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Ping An Bank Co., Ltd.",
-   "name_cn": "\u5e73\u5b89\u94f6\u884c"
+   "name_cn": "\u5e73\u5b89\u94f6\u884c",
+   "cmf_distributing": false
   },
   "000333.SZ": {
    "ticker": "000333.SZ",
@@ -567,7 +568,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Midea Group Co., Ltd.",
-   "name_cn": "\u7f8e\u7684\u96c6\u56e2"
+   "name_cn": "\u7f8e\u7684\u96c6\u56e2",
+   "cmf_distributing": false
   },
   "000538.SZ": {
    "ticker": "000538.SZ",
@@ -830,7 +832,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Yunnan Baiyao Group Co.,Ltd",
-   "name_cn": "\u4e91\u5357\u767d\u836f"
+   "name_cn": "\u4e91\u5357\u767d\u836f",
+   "cmf_distributing": false
   },
   "000596.SZ": {
    "ticker": "000596.SZ",
@@ -1146,7 +1149,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Anhui Gujing Distillery Co., Ltd.",
-   "name_cn": "\u53e4\u4e95\u8d21\u9152"
+   "name_cn": "\u53e4\u4e95\u8d21\u9152",
+   "cmf_distributing": false
   },
   "000625.SZ": {
    "ticker": "000625.SZ",
@@ -1439,7 +1443,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Chongqing Changan Automobile Company Limited",
-   "name_cn": "\u957f\u5b89\u6c7d\u8f66"
+   "name_cn": "\u957f\u5b89\u6c7d\u8f66",
+   "cmf_distributing": false
   },
   "000651.SZ": {
    "ticker": "000651.SZ",
@@ -1735,7 +1740,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Gree Electric Appliances, Inc. of Zhuhai",
-   "name_cn": "\u683c\u529b\u7535\u5668"
+   "name_cn": "\u683c\u529b\u7535\u5668",
+   "cmf_distributing": false
   },
   "000725.SZ": {
    "ticker": "000725.SZ",
@@ -2045,7 +2051,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "000767.SZ": {
    "ticker": "000767.SZ",
@@ -2345,7 +2352,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "000807.SZ": {
    "ticker": "000807.SZ",
@@ -2670,7 +2678,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Yunnan Aluminium Co., Ltd.",
-   "name_cn": "\u4e91\u94dd\u80a1\u4efd"
+   "name_cn": "\u4e91\u94dd\u80a1\u4efd",
+   "cmf_distributing": false
   },
   "000895.SZ": {
    "ticker": "000895.SZ",
@@ -2969,7 +2978,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Henan Shuanghui Investment & Development Co.,Ltd.",
-   "name_cn": "\u53cc\u6c47\u53d1\u5c55"
+   "name_cn": "\u53cc\u6c47\u53d1\u5c55",
+   "cmf_distributing": false
   },
   "000963.SZ": {
    "ticker": "000963.SZ",
@@ -3263,7 +3273,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Huadong Medicine Co., Ltd",
-   "name_cn": "\u534e\u4e1c\u533b\u836f"
+   "name_cn": "\u534e\u4e1c\u533b\u836f",
+   "cmf_distributing": false
   },
   "000999.SZ": {
    "ticker": "000999.SZ",
@@ -3524,7 +3535,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Resources Sanjiu Medical & Pharmaceutical Co., Ltd.",
-   "name_cn": "\u534e\u6da6\u4e09\u4e5d"
+   "name_cn": "\u534e\u6da6\u4e09\u4e5d",
+   "cmf_distributing": false
   },
   "001280.SZ": {
    "ticker": "001280.SZ",
@@ -3843,7 +3855,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "China National Uranium Co., Ltd.",
-   "name_cn": "\u4e2d\u56fd\u94c0\u4e1a"
+   "name_cn": "\u4e2d\u56fd\u94c0\u4e1a",
+   "cmf_distributing": false
   },
   "001391.SZ": {
    "ticker": "001391.SZ",
@@ -4132,7 +4145,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Air China Cargo Co., Ltd.",
-   "name_cn": "\u56fd\u8d27\u822a"
+   "name_cn": "\u56fd\u8d27\u822a",
+   "cmf_distributing": false
   },
   "002049.SZ": {
    "ticker": "002049.SZ",
@@ -4423,7 +4437,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": true
   },
   "002179.SZ": {
    "ticker": "002179.SZ",
@@ -4714,7 +4729,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Jonhon Optronic Technology Co., Ltd.",
-   "name_cn": "\u4e2d\u822a\u5149\u7535"
+   "name_cn": "\u4e2d\u822a\u5149\u7535",
+   "cmf_distributing": true
   },
   "002294.SZ": {
    "ticker": "002294.SZ",
@@ -5016,7 +5032,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "Shenzhen Salubris Pharmaceuticals Co., Ltd.",
-   "name_cn": "\u4fe1\u7acb\u6cf0"
+   "name_cn": "\u4fe1\u7acb\u6cf0",
+   "cmf_distributing": false
   },
   "002353.SZ": {
    "ticker": "002353.SZ",
@@ -5366,7 +5383,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Yantai Jereh Oilfield Services Group Co., Ltd.",
-   "name_cn": "\u6770\u745e\u80a1\u4efd"
+   "name_cn": "\u6770\u745e\u80a1\u4efd",
+   "cmf_distributing": false
   },
   "002422.SZ": {
    "ticker": "002422.SZ",
@@ -5649,7 +5667,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "Sichuan Kelun Pharmaceutical Co., Ltd.",
-   "name_cn": "\u79d1\u4f26\u836f\u4e1a"
+   "name_cn": "\u79d1\u4f26\u836f\u4e1a",
+   "cmf_distributing": false
   },
   "002532.SZ": {
    "ticker": "002532.SZ",
@@ -5961,7 +5980,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Tianshan Aluminum Group Co.,Ltd",
-   "name_cn": "\u5929\u5c71\u94dd\u4e1a"
+   "name_cn": "\u5929\u5c71\u94dd\u4e1a",
+   "cmf_distributing": false
   },
   "002537.SZ": {
    "ticker": "002537.SZ",
@@ -6250,7 +6270,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "002594.SZ": {
    "ticker": "002594.SZ",
@@ -6579,7 +6600,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "BYD Company Limited",
-   "name_cn": "\u6bd4\u4e9a\u8fea"
+   "name_cn": "\u6bd4\u4e9a\u8fea",
+   "cmf_distributing": false
   },
   "002625.SZ": {
    "ticker": "002625.SZ",
@@ -6902,7 +6924,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "Kuang-Chi Technologies Co., Ltd.",
-   "name_cn": "\u5149\u542f\u6280\u672f"
+   "name_cn": "\u5149\u542f\u6280\u672f",
+   "cmf_distributing": false
   },
   "003816.SZ": {
    "ticker": "003816.SZ",
@@ -7176,7 +7199,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "CGN Power Co., Ltd.",
-   "name_cn": "\u4e2d\u56fd\u5e7f\u6838"
+   "name_cn": "\u4e2d\u56fd\u5e7f\u6838",
+   "cmf_distributing": false
   },
   "300014.SZ": {
    "ticker": "300014.SZ",
@@ -7497,7 +7521,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "EVE Energy Co., Ltd.",
-   "name_cn": "\u4ebf\u7eac\u9502\u80fd"
+   "name_cn": "\u4ebf\u7eac\u9502\u80fd",
+   "cmf_distributing": false
   },
   "300059.SZ": {
    "ticker": "300059.SZ",
@@ -7806,7 +7831,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    },
    "changes": [],
    "name": "East Money Information Co.,Ltd.",
-   "name_cn": "\u4e1c\u65b9\u8d22\u5bcc"
+   "name_cn": "\u4e1c\u65b9\u8d22\u5bcc",
+   "cmf_distributing": false
   },
   "300450.SZ": {
    "ticker": "300450.SZ",
@@ -8105,7 +8131,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "300458.SZ": {
    "ticker": "300458.SZ",
@@ -8391,7 +8418,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "300628.SZ": {
    "ticker": "300628.SZ",
@@ -8641,7 +8669,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Yealink Network Technology Co., Ltd.",
-   "name_cn": "\u4ebf\u8054\u7f51\u7edc"
+   "name_cn": "\u4ebf\u8054\u7f51\u7edc",
+   "cmf_distributing": false
   },
   "300896.SZ": {
    "ticker": "300896.SZ",
@@ -8961,7 +8990,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Imeik Technology Development Co.,Ltd.",
-   "name_cn": "\u7231\u7f8e\u5ba2"
+   "name_cn": "\u7231\u7f8e\u5ba2",
+   "cmf_distributing": true
   },
   "300999.SZ": {
    "ticker": "300999.SZ",
@@ -9286,7 +9316,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "302132.SZ": {
    "ticker": "302132.SZ",
@@ -9592,7 +9623,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "AVIC Chengdu Aircraft Company Limited",
-   "name_cn": "\u4e2d\u822a\u6210\u98de"
+   "name_cn": "\u4e2d\u822a\u6210\u98de",
+   "cmf_distributing": false
   },
   "600000.SS": {
    "ticker": "600000.SS",
@@ -9874,7 +9906,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shanghai Pudong Development Bank Co., Ltd.",
-   "name_cn": "\u6d66\u53d1\u94f6\u884c"
+   "name_cn": "\u6d66\u53d1\u94f6\u884c",
+   "cmf_distributing": false
   },
   "600018.SS": {
    "ticker": "600018.SS",
@@ -10153,7 +10186,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shanghai International Port (Group) Co., Ltd.",
-   "name_cn": "\u4e0a\u6e2f\u96c6\u56e2"
+   "name_cn": "\u4e0a\u6e2f\u96c6\u56e2",
+   "cmf_distributing": false
   },
   "600025.SS": {
    "ticker": "600025.SS",
@@ -10424,7 +10458,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Huaneng Lancang River Hydropower Inc.",
-   "name_cn": "\u534e\u80fd\u6c34\u7535"
+   "name_cn": "\u534e\u80fd\u6c34\u7535",
+   "cmf_distributing": false
   },
   "600039.SS": {
    "ticker": "600039.SS",
@@ -10702,7 +10737,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Sichuan Road & Bridge Group Co.,Ltd",
-   "name_cn": "\u56db\u5ddd\u8def\u6865"
+   "name_cn": "\u56db\u5ddd\u8def\u6865",
+   "cmf_distributing": false
   },
   "600061.SS": {
    "ticker": "600061.SS",
@@ -11007,7 +11043,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "SDIC Capital Co.,Ltd",
-   "name_cn": "\u56fd\u6295\u8d44\u672c"
+   "name_cn": "\u56fd\u6295\u8d44\u672c",
+   "cmf_distributing": false
   },
   "600196.SS": {
    "ticker": "600196.SS",
@@ -11301,7 +11338,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shanghai Fosun Pharmaceutical (Group) Co., Ltd.",
-   "name_cn": "\u590d\u661f\u533b\u836f"
+   "name_cn": "\u590d\u661f\u533b\u836f",
+   "cmf_distributing": false
   },
   "600233.SS": {
    "ticker": "600233.SS",
@@ -11555,7 +11593,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "YTO Express Group Co.,Ltd.",
-   "name_cn": "\u5706\u901a\u901f\u9012"
+   "name_cn": "\u5706\u901a\u901f\u9012",
+   "cmf_distributing": false
   },
   "600346.SS": {
    "ticker": "600346.SS",
@@ -11880,7 +11919,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Hengli Petrochemical Co.,Ltd.",
-   "name_cn": "\u6052\u529b\u77f3\u5316"
+   "name_cn": "\u6052\u529b\u77f3\u5316",
+   "cmf_distributing": false
   },
   "600406.SS": {
    "ticker": "600406.SS",
@@ -12177,7 +12217,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "NARI Technology Co., Ltd.",
-   "name_cn": "\u56fd\u7535\u5357\u745e"
+   "name_cn": "\u56fd\u7535\u5357\u745e",
+   "cmf_distributing": false
   },
   "600426.SS": {
    "ticker": "600426.SS",
@@ -12471,7 +12512,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shandong Hualu-Hengsheng Chemical Co., Ltd.",
-   "name_cn": "\u534e\u9c81\u6052\u5347"
+   "name_cn": "\u534e\u9c81\u6052\u5347",
+   "cmf_distributing": false
   },
   "600436.SS": {
    "ticker": "600436.SS",
@@ -12790,7 +12832,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "Zhangzhou Pientzehuang Pharmaceutical Co., Ltd.",
-   "name_cn": "\u7247\u4ed4\u7640"
+   "name_cn": "\u7247\u4ed4\u7640",
+   "cmf_distributing": false
   },
   "600515.SS": {
    "ticker": "600515.SS",
@@ -13102,7 +13145,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "Hainan Airport Infrastructure Co., Ltd",
-   "name_cn": "\u6d77\u5357\u673a\u573a"
+   "name_cn": "\u6d77\u5357\u673a\u573a",
+   "cmf_distributing": false
   },
   "600519.SS": {
    "ticker": "600519.SS",
@@ -13378,7 +13422,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Kweichow Moutai Co., Ltd.",
-   "name_cn": "\u8d35\u5dde\u8305\u53f0"
+   "name_cn": "\u8d35\u5dde\u8305\u53f0",
+   "cmf_distributing": false
   },
   "600600.SS": {
    "ticker": "600600.SS",
@@ -13675,7 +13720,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Tsingtao Brewery Company Limited",
-   "name_cn": "\u9752\u5c9b\u5564\u9152"
+   "name_cn": "\u9752\u5c9b\u5564\u9152",
+   "cmf_distributing": false
   },
   "600674.SS": {
    "ticker": "600674.SS",
@@ -13930,7 +13976,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Sichuan Chuantou Energy Co.Ltd",
-   "name_cn": "\u5ddd\u6295\u80fd\u6e90"
+   "name_cn": "\u5ddd\u6295\u80fd\u6e90",
+   "cmf_distributing": false
   },
   "600809.SS": {
    "ticker": "600809.SS",
@@ -14257,7 +14304,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shanxi Xinghuacun Fen Wine Factory Co.,Ltd.",
-   "name_cn": "\u5c71\u897f\u6c7e\u9152"
+   "name_cn": "\u5c71\u897f\u6c7e\u9152",
+   "cmf_distributing": false
   },
   "600887.SS": {
    "ticker": "600887.SS",
@@ -14541,7 +14589,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Inner Mongolia Yili Industrial Group Co., Ltd.",
-   "name_cn": "\u4f0a\u5229\u80a1\u4efd"
+   "name_cn": "\u4f0a\u5229\u80a1\u4efd",
+   "cmf_distributing": false
   },
   "600900.SS": {
    "ticker": "600900.SS",
@@ -14821,7 +14870,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Yangtze Power Co., Ltd.",
-   "name_cn": "\u957f\u6c5f\u7535\u529b"
+   "name_cn": "\u957f\u6c5f\u7535\u529b",
+   "cmf_distributing": false
   },
   "600905.SS": {
    "ticker": "600905.SS",
@@ -15133,7 +15183,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "China Three Gorges Renewables (Group) Co.,Ltd.",
-   "name_cn": "\u4e09\u5ce1\u80fd\u6e90"
+   "name_cn": "\u4e09\u5ce1\u80fd\u6e90",
+   "cmf_distributing": false
   },
   "600918.SS": {
    "ticker": "600918.SS",
@@ -15406,7 +15457,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Zhongtai Securities Co., Ltd.",
-   "name_cn": "\u4e2d\u6cf0\u8bc1\u5238"
+   "name_cn": "\u4e2d\u6cf0\u8bc1\u5238",
+   "cmf_distributing": false
   },
   "600919.SS": {
    "ticker": "600919.SS",
@@ -15682,7 +15734,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of Jiangsu Co., Ltd.",
-   "name_cn": "\u6c5f\u82cf\u94f6\u884c"
+   "name_cn": "\u6c5f\u82cf\u94f6\u884c",
+   "cmf_distributing": false
   },
   "600926.SS": {
    "ticker": "600926.SS",
@@ -15949,7 +16002,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of Hangzhou Co., Ltd.",
-   "name_cn": "\u676d\u5dde\u94f6\u884c"
+   "name_cn": "\u676d\u5dde\u94f6\u884c",
+   "cmf_distributing": false
   },
   "600938.SS": {
    "ticker": "600938.SS",
@@ -16247,7 +16301,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "CNOOC Limited",
-   "name_cn": "\u4e2d\u56fd\u6d77\u6cb9"
+   "name_cn": "\u4e2d\u56fd\u6d77\u6cb9",
+   "cmf_distributing": false
   },
   "600958.SS": {
    "ticker": "600958.SS",
@@ -16543,7 +16598,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "601009.SS": {
    "ticker": "601009.SS",
@@ -16813,7 +16869,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of Nanjing Co., Ltd.",
-   "name_cn": "\u5357\u4eac\u94f6\u884c"
+   "name_cn": "\u5357\u4eac\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601186.SS": {
    "ticker": "601186.SS",
@@ -17096,7 +17153,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Railway Construction Corporation Limited",
-   "name_cn": "\u4e2d\u56fd\u94c1\u5efa"
+   "name_cn": "\u4e2d\u56fd\u94c1\u5efa",
+   "cmf_distributing": false
   },
   "601225.SS": {
    "ticker": "601225.SS",
@@ -17389,7 +17447,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shaanxi Coal Industry Company Limited",
-   "name_cn": "\u9655\u897f\u7164\u4e1a"
+   "name_cn": "\u9655\u897f\u7164\u4e1a",
+   "cmf_distributing": false
   },
   "601229.SS": {
    "ticker": "601229.SS",
@@ -17696,7 +17755,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of Shanghai Co., Ltd.",
-   "name_cn": "\u4e0a\u6d77\u94f6\u884c"
+   "name_cn": "\u4e0a\u6d77\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601238.SS": {
    "ticker": "601238.SS",
@@ -17998,7 +18058,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Guangzhou Automobile Group Co., Ltd.",
-   "name_cn": "\u5e7f\u6c7d\u96c6\u56e2"
+   "name_cn": "\u5e7f\u6c7d\u96c6\u56e2",
+   "cmf_distributing": false
   },
   "601288.SS": {
    "ticker": "601288.SS",
@@ -18256,7 +18317,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Agricultural Bank of China Limited",
-   "name_cn": "\u519c\u4e1a\u94f6\u884c"
+   "name_cn": "\u519c\u4e1a\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601328.SS": {
    "ticker": "601328.SS",
@@ -18502,7 +18564,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of Communications Co., Ltd.",
-   "name_cn": "\u4ea4\u901a\u94f6\u884c"
+   "name_cn": "\u4ea4\u901a\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601377.SS": {
    "ticker": "601377.SS",
@@ -18816,7 +18879,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Industrial Securities Co.,Ltd.",
-   "name_cn": "\u5174\u4e1a\u8bc1\u5238"
+   "name_cn": "\u5174\u4e1a\u8bc1\u5238",
+   "cmf_distributing": false
   },
   "601390.SS": {
    "ticker": "601390.SS",
@@ -19109,7 +19173,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Railway Group Limited",
-   "name_cn": "\u4e2d\u56fd\u4e2d\u94c1"
+   "name_cn": "\u4e2d\u56fd\u4e2d\u94c1",
+   "cmf_distributing": false
   },
   "601398.SS": {
    "ticker": "601398.SS",
@@ -19346,7 +19411,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Industrial and Commercial Bank of China Limited",
-   "name_cn": "\u5de5\u5546\u94f6\u884c"
+   "name_cn": "\u5de5\u5546\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601456.SS": {
    "ticker": "601456.SS",
@@ -19641,7 +19707,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Guolian Minsheng Securities Co., Ltd.",
-   "name_cn": "\u56fd\u8054\u6c11\u751f"
+   "name_cn": "\u56fd\u8054\u6c11\u751f",
+   "cmf_distributing": false
   },
   "601600.SS": {
    "ticker": "601600.SS",
@@ -19935,7 +20002,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "601601.SS": {
    "ticker": "601601.SS",
@@ -20211,7 +20279,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    },
    "changes": [],
    "name": "China Pacific Insurance (Group) Co., Ltd.",
-   "name_cn": "\u4e2d\u56fd\u592a\u4fdd"
+   "name_cn": "\u4e2d\u56fd\u592a\u4fdd",
+   "cmf_distributing": false
   },
   "601607.SS": {
    "ticker": "601607.SS",
@@ -20480,7 +20549,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shanghai Pharmaceuticals Holding Co., Ltd",
-   "name_cn": "\u4e0a\u6d77\u533b\u836f"
+   "name_cn": "\u4e0a\u6d77\u533b\u836f",
+   "cmf_distributing": false
   },
   "601633.SS": {
    "ticker": "601633.SS",
@@ -20784,7 +20854,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Great Wall Motor Company Limited",
-   "name_cn": "\u957f\u57ce\u6c7d\u8f66"
+   "name_cn": "\u957f\u57ce\u6c7d\u8f66",
+   "cmf_distributing": false
   },
   "601669.SS": {
    "ticker": "601669.SS",
@@ -21061,7 +21132,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Power Construction Corporation of China, Ltd",
-   "name_cn": "\u4e2d\u56fd\u7535\u5efa"
+   "name_cn": "\u4e2d\u56fd\u7535\u5efa",
+   "cmf_distributing": false
   },
   "601766.SS": {
    "ticker": "601766.SS",
@@ -21339,7 +21411,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "CRRC Corporation Limited",
-   "name_cn": "\u4e2d\u56fd\u4e2d\u8f66"
+   "name_cn": "\u4e2d\u56fd\u4e2d\u8f66",
+   "cmf_distributing": false
   },
   "601800.SS": {
    "ticker": "601800.SS",
@@ -21637,7 +21710,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Communications Construction Company Limited",
-   "name_cn": "\u4e2d\u56fd\u4ea4\u5efa"
+   "name_cn": "\u4e2d\u56fd\u4ea4\u5efa",
+   "cmf_distributing": false
   },
   "601825.SS": {
    "ticker": "601825.SS",
@@ -21892,7 +21966,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Shanghai Rural Commercial Bank Co., Ltd.",
-   "name_cn": "\u6caa\u519c\u5546\u884c"
+   "name_cn": "\u6caa\u519c\u5546\u884c",
+   "cmf_distributing": false
   },
   "601838.SS": {
    "ticker": "601838.SS",
@@ -22166,7 +22241,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of Chengdu Co., Ltd.",
-   "name_cn": "\u6210\u90fd\u94f6\u884c"
+   "name_cn": "\u6210\u90fd\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601877.SS": {
    "ticker": "601877.SS",
@@ -22473,7 +22549,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Zhejiang Chint Electrics Co., Ltd.",
-   "name_cn": "\u6b63\u6cf0\u7535\u5668"
+   "name_cn": "\u6b63\u6cf0\u7535\u5668",
+   "cmf_distributing": false
   },
   "601878.SS": {
    "ticker": "601878.SS",
@@ -22781,7 +22858,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Zheshang Securities Co., Ltd.",
-   "name_cn": "\u6d59\u5546\u8bc1\u5238"
+   "name_cn": "\u6d59\u5546\u8bc1\u5238",
+   "cmf_distributing": false
   },
   "601881.SS": {
    "ticker": "601881.SS",
@@ -23081,7 +23159,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Galaxy Securities Co., Ltd.",
-   "name_cn": "\u4e2d\u56fd\u94f6\u6cb3"
+   "name_cn": "\u4e2d\u56fd\u94f6\u6cb3",
+   "cmf_distributing": false
   },
   "601888.SS": {
    "ticker": "601888.SS",
@@ -23362,7 +23441,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "as_of": "2026-12-10",
    "warnings": [],
    "warning": null,
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "601898.SS": {
    "ticker": "601898.SS",
@@ -23633,7 +23713,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Coal Energy Company Limited",
-   "name_cn": "\u4e2d\u7164\u80fd\u6e90"
+   "name_cn": "\u4e2d\u7164\u80fd\u6e90",
+   "cmf_distributing": false
   },
   "601919.SS": {
    "ticker": "601919.SS",
@@ -23907,7 +23988,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "COSCO SHIPPING Holdings Co., Ltd.",
-   "name_cn": "\u4e2d\u8fdc\u6d77\u63a7"
+   "name_cn": "\u4e2d\u8fdc\u6d77\u63a7",
+   "cmf_distributing": false
   },
   "601939.SS": {
    "ticker": "601939.SS",
@@ -24160,7 +24242,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Construction Bank Corporation",
-   "name_cn": "\u5efa\u8bbe\u94f6\u884c"
+   "name_cn": "\u5efa\u8bbe\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601985.SS": {
    "ticker": "601985.SS",
@@ -24428,7 +24511,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China National Nuclear Power Co., Ltd.",
-   "name_cn": "\u4e2d\u56fd\u6838\u7535"
+   "name_cn": "\u4e2d\u56fd\u6838\u7535",
+   "cmf_distributing": false
   },
   "601988.SS": {
    "ticker": "601988.SS",
@@ -24681,7 +24765,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Bank of China Limited",
-   "name_cn": "\u4e2d\u56fd\u94f6\u884c"
+   "name_cn": "\u4e2d\u56fd\u94f6\u884c",
+   "cmf_distributing": false
   },
   "601995.SS": {
    "ticker": "601995.SS",
@@ -24979,7 +25064,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China International Capital Corporation Limited",
-   "name_cn": "\u4e2d\u91d1\u516c\u53f8"
+   "name_cn": "\u4e2d\u91d1\u516c\u53f8",
+   "cmf_distributing": false
   },
   "603260.SS": {
    "ticker": "603260.SS",
@@ -25295,7 +25381,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "Rates tailwind (China 10Y falling)"
    ],
    "name": "Hoshine Silicon Industry Co., Ltd.",
-   "name_cn": "\u5408\u76db\u7845\u4e1a"
+   "name_cn": "\u5408\u76db\u7845\u4e1a",
+   "cmf_distributing": false
   },
   "603296.SS": {
    "ticker": "603296.SS",
@@ -25577,7 +25664,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Huaqin Co., Ltd.",
-   "name_cn": "\u534e\u52e4\u6280\u672f"
+   "name_cn": "\u534e\u52e4\u6280\u672f",
+   "cmf_distributing": false
   },
   "603369.SS": {
    "ticker": "603369.SS",
@@ -25847,7 +25935,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "Jiangsu King's Luck Brewery Joint-Stock Co.,Ltd.",
-   "name_cn": "\u4eca\u4e16\u7f18"
+   "name_cn": "\u4eca\u4e16\u7f18",
+   "cmf_distributing": false
   },
   "603881.SS": {
    "ticker": "603881.SS",
@@ -26173,7 +26262,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "603918.SS": {
    "ticker": "603918.SS",
@@ -26467,7 +26557,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
    },
-   "squeeze": null
+   "squeeze": null,
+   "cmf_distributing": false
   },
   "688009.SS": {
    "ticker": "688009.SS",
@@ -26717,7 +26808,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": [],
    "name": "China Railway Signal & Communication Corporation Limited",
-   "name_cn": "\u4e2d\u56fd\u901a\u53f7"
+   "name_cn": "\u4e2d\u56fd\u901a\u53f7",
+   "cmf_distributing": true
   }
  }
 };
