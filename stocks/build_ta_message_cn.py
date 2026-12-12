@@ -21,6 +21,7 @@ import sys
 from datetime import datetime
 
 from ta_i18n_cn import translate
+import warning_grouping
 
 LATEST = "/home/hatch/workspace/stocks/ta_latest_cn.json"
 WL = "/home/hatch/workspace/stocks/watchlist_cn.json"
@@ -59,8 +60,15 @@ def main():
            f"(data as of {d['as_of']} close)")
     acc = d.get("accuracy")
     if acc:
-        hdr += (f"\nCall accuracy (last {acc['matured']} matured): "
+        hdr += (f"\nCall accuracy (last {acc['matured']} matured directional, Conflict excluded): "
                 f"{acc['correct']}/{acc['matured']} = {acc['pct']}%")
+        _cf = acc.get("conflict") or {}
+        if _cf.get("n"):
+            hdr += f" · Conflict 冲突 {_cf['correct']}/{_cf['n']} = {_cf['pct']}%"
+        if acc.get("total_matured"):
+            hdr += (f" ({acc['total_matured']} scored over "
+                    f"{acc['distinct_dates']} dates "
+                    f"共{acc['distinct_dates']}个日期)")
     lines.append(hdr)
 
     # 1b. Market regime (daily trend of the Shanghai + Shenzhen pair)
@@ -94,7 +102,7 @@ def main():
             tgt = money(e["target"]) if e.get("target") is not None else "n/a"
             vix = ""
             if e.get("vix_level") is not None:
-                vix = f" · VIX {e['vix_level']:.1f}"
+                vix = f" · US VIX {e['vix_level']:.1f}"
                 if e.get("vix_band"):
                     vix += f" {e['vix_band']}"
             lines.append(f"**{L(e['ticker'])}** — {side}: entry "
@@ -112,7 +120,7 @@ def main():
             for w in warns:
                 if w["kind"] != kind:
                     continue
-                t, why = w["ticker"], w["why"]
+                t, why = w["ticker"], warning_grouping.display_why(w)
                 if kind == "downside":
                     note = w.get("confirm_note")
                     suffix = f". {note}." if note else "."
@@ -180,7 +188,7 @@ def main():
             lines.append(line)
 
     # 5. Per-stock lines: watchlist order, then the two indices
-    arrows = {"Up": "↑ Up", "Down": "↓ Down", "Sideways": "→ Sideways"}
+    arrows = {"Up": "↑ Up", "Down": "↓ Down", "Sideways": "→ Conflict 冲突"}
     for t in tickers + indices:
         s = stocks.get(t)
         if s is None or s.get("status") == "no_data":
@@ -193,9 +201,18 @@ def main():
         au, ad = s.get("align_up"), s.get("align_down")
         acounts = (f" ▲{au} ▼{ad}" if isinstance(au, int)
                    and isinstance(ad, int) else "")
+    _sr = s.get("sr") or {}
+    def _kt(lv):
+        if not lv:
+            return ""
+        t = lv.get("kind") or ""
+        if lv.get("monthly"):
+            t += " monthly"
+        return f" [{t}]" if t else ""
         line = (f"{L(t)} {money(s['price'])} {prefix}{call}{acounts} — "
                 f"{s['rationale']} "
-                f"(S {money(s['support'])} / R {money(s['resistance'])})")
+                f"(S {money(s['support'])}{_kt(_sr.get('support'))} / "
+            f"R {money(s['resistance'])}{_kt(_sr.get('resistance'))})")
         sz = s.get("sell_zone")
         st = s.get("sell_trigger")
         if sz and st is not None:

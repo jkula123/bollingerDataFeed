@@ -263,6 +263,26 @@ EST_TTL_DAYS = 7
 # values) and are treated as stale, so the method switch invalidates
 # the old cache without deleting the file.
 FV_METHOD = "reg1"
+# Display cap for fv_pct (John, 2026-12-09): a trough anchor EPS makes
+# fv_pct explode (TSLA +2,697%) and the digits stop meaning anything.
+# Display only — the raw fv_pct in data/ledgers is unchanged. The
+# negative side is bounded by -100, so no cap is needed there.
+FV_PCT_DISPLAY_CAP = 300.0
+
+
+def format_fv_pct(fv_pct, decimals=1, signed=True):
+    """Render fv_pct for display, capped at >+300%.
+
+    None -> "". signed=False drops the leading '+' (for phrases like
+    "price >300% above fair value"); the cap marker stays either way.
+    """
+    if fv_pct is None:
+        return ""
+    if fv_pct > FV_PCT_DISPLAY_CAP:
+        return ">+300%" if signed else ">300%"
+    if signed:
+        return f"{fv_pct:+.{decimals}f}%"
+    return f"{fv_pct:.{decimals}f}%"
 
 
 def fy_eps_series(ticker, cik_map=None):

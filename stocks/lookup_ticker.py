@@ -222,6 +222,9 @@ def enrich_row(row):
     es = bs.fetch_earnings_surprises([sym])
     if sym in es:
         row.update(es[sym])
+    er = bs.fetch_estimate_revisions([sym])
+    if sym in er:
+        row.update(er[sym])
     ic = bs.fetch_interest_coverage([sym])
     if sym in ic:
         row.update(ic[sym])
@@ -327,9 +330,15 @@ def main(argv):
     dchg = row.get("day_change_pct")
     day = f"{dchg:+.2f}% today, " if isinstance(dchg, (int, float)) else ""
     print(f"{sym} {row.get('name', '')} — ${px} ({day}{band})")
-    print(f"  score {score}/10 ({tier})"
-          + (f"  flags: {', '.join(flags)}" if flags else "  no flags")
-          + f"  news candidates: {news_n}")
+    if row.get("score_na"):
+        print(f"  score — n/a (insufficient comparable data, "
+              f"{row.get('score_missing')}/7 measures missing)"
+              + (f"  flags: {', '.join(flags)}" if flags else "  no flags")
+              + f"  news candidates: {news_n}")
+    else:
+        print(f"  score {score}/10 ({tier})"
+              + (f"  flags: {', '.join(flags)}" if flags else "  no flags")
+              + f"  news candidates: {news_n}")
     print(f"  wrote {single.name} + upserted into lookup_data.json "
           f"({count} lookup(s) kept) in {dt:.1f}s")
     return 0

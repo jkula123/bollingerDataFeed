@@ -86,6 +86,7 @@ import fundamentals_cache
 import info_cache
 from history_cache import cached_download
 from state_io import save_json_atomic
+import errcount
 
 HERE = Path(__file__).resolve().parent
 UNIVERSE_FILE = HERE / "universe.json"
@@ -222,6 +223,7 @@ def get_market_cap(sym, attempts=3):
             if mc:
                 return sym, float(mc)
         except Exception:
+            errcount.note('get_market_cap')
             pass
         if i < attempts - 1:
             time.sleep(2 * (i + 1))
@@ -386,6 +388,7 @@ def sma4h_trend(tickers, batch=100):
             data = yf.download(chunk, period="60d", interval="1h",
                                auto_adjust=False, progress=False, threads=True)
         except Exception as e:
+            errcount.note('sma4h_trend')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -430,6 +433,7 @@ def fetch_ttm_high(tickers, batch=100):
             data = yf.download(chunk, period="max", interval="1mo",
                                auto_adjust=False, progress=False, threads=True)
         except Exception as e:
+            errcount.note('ttm_high')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -472,6 +476,7 @@ def fetch_putcall(tickers, max_workers=10):
             tk = yf.Ticker(sym)
             exps = tk.options or []
         except Exception:
+            errcount.note('one')
             return sym, None
         if not exps:
             return sym, None
@@ -494,6 +499,7 @@ def fetch_putcall(tickers, max_workers=10):
                 p = float(chain.puts["volume"].fillna(0).sum())
                 c = float(chain.calls["volume"].fillna(0).sum())
             except Exception:
+                errcount.note('one')
                 continue
             if p + c <= 0:
                 continue
@@ -549,10 +555,90 @@ def fetch_earnings_surprises(tickers, max_workers=10):
             vals = [round(float(v), 1) for v in rep["Surprise(%)"].head(3)
                     if v is not None and v == v]
         except Exception:
+            errcount.note('one')
             return sym, None
         if not vals:
             return sym, None
         return sym, {"earn_surprise": vals}
+
+    out = {}
+    with ThreadPoolExecutor(max_workers=max_workers) as ex:
+        for sym, res in ex.map(one, tickers):
+            if res:
+                out[sym] = res
+    return out
+
+
+def estimate_revision_fields(current, ago90, up30, down30):
+    """Pure computation for the estimate-revisions fields (John,
+    2026-12-09). current/ago90: 0y EPS consensus now vs 90 days ago;
+    up30/down30: analyst revision counts, last 30 days.
+
+    est_rev_pct is null when ago90 <= 0 (incl. zero-filled history,
+    common for A-shares), on sign flip (current <= 0 < ago90), or
+    |pct| > 200 (near-zero base) — a % there is meaningless, and the
+    dashboard renders nothing for null state. Counts pass through
+    independently (NaN/missing -> null)."""
+    def _f(v):
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            return None
+        return v if v == v and abs(v) != float("inf") else None
+
+    def _count(v):
+        v = _f(v)
+        return int(v) if v is not None else None
+
+    cur, ago = _f(current), _f(ago90)
+    pct = None
+    if cur is not None and ago is not None and ago > 0 and cur > 0:
+        raw = (cur / ago - 1) * 100
+        if abs(raw) <= 200:
+            pct = round(raw, 1)
+    state = None
+    if pct is not None:
+        state = "up" if pct > 2 else "down" if pct < -2 else "flat"
+    return {"est_rev_pct": pct, "est_rev_up": _count(up30),
+            "est_rev_down": _count(down30), "est_rev_state": state}
+
+
+def fetch_estimate_revisions(tickers, max_workers=10):
+    """Estimate revisions per ticker (John, 2026-12-09): % change in
+    current-fiscal-year (0y) EPS consensus over 90 days + analyst
+    up/down revision counts (30d), from Yahoo eps_trend/eps_revisions.
+
+    Returns {ticker: {est_rev_pct, est_rev_up, est_rev_down,
+    est_rev_state}} for every ticker (explicit nulls where Yahoo has
+    no usable history — CN coverage is thin, e.g. zero-filled 90d
+    history; null state renders nothing). Same-day cached via
+    info_cache; pull failures are omitted (not cached) so the next
+    consumer retries. GOOG reads GOOGL's tables like earnings
+    surprises do."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def produce(sym):
+        fetch_sym = EARNINGS_TICKER_OVERRIDES.get(sym, sym)
+        tk = yf.Ticker(fetch_sym)
+        trend = tk.eps_trend
+        revs = tk.eps_revisions
+        cur = ago = up = down = None
+        if trend is not None and not trend.empty and "0y" in trend.index:
+            row = trend.loc["0y"]
+            cur, ago = row.get("current"), row.get("90daysAgo")
+        if revs is not None and not revs.empty and "0y" in revs.index:
+            row = revs.loc["0y"]
+            up, down = row.get("upLast30days"), row.get("downLast30days")
+        return estimate_revision_fields(cur, ago, up, down)
+
+    def one(sym):
+        try:
+            fields = info_cache.cached_estimate_revisions(
+                sym, lambda: produce(sym))
+        except Exception:
+            errcount.note('estimate_revisions')
+            return sym, None
+        return sym, fields
 
     out = {}
     with ThreadPoolExecutor(max_workers=max_workers) as ex:
@@ -583,6 +669,7 @@ def fetch_interest_coverage(tickers, max_workers=10):
             ebit = float(fin.loc["EBIT"].iloc[0])
             inte = float(fin.loc["Interest Expense"].iloc[0])
         except Exception:
+            errcount.note('one')
             return sym, None
         if inte == 0 or ebit != ebit or inte != inte:
             return sym, None
@@ -621,6 +708,7 @@ def fetch_share_change(tickers, max_workers=10):
             latest = float(s.iloc[0])
             base = float(s.iloc[3])
         except Exception:
+            errcount.note('one')
             return sym, None
         if base == 0 or latest != latest or base != base:
             return sym, None
@@ -664,6 +752,7 @@ def fetch_indices():
             out.append(row)
         return out, data.index[-1].strftime("%Y-%m-%d")
     except Exception as e:
+        errcount.note('indices')
         log(f"  indices download failed: {e}")
         return [], None
 
@@ -699,6 +788,7 @@ def fetch_regime():
                 "mid_slope_pct": round((m_now / m_prev - 1) * 100, 2),
                 "as_of": str(closes.index[-1].date())}
     except Exception as e:
+        errcount.note('regime')
         log(f"  regime download failed: {e}")
         return None
 
@@ -725,6 +815,7 @@ def fetch_margin_debt():
             return {k: v for k, v in cached.items()
                     if not k.startswith("_")}
     except Exception:
+        errcount.note('margin_debt')
         cached = None
     try:
         req = _urlreq.Request(
@@ -755,6 +846,7 @@ def fetch_margin_debt():
             {**out, "_fetched_at": _time.time()}, indent=1))
         return out
     except Exception as e:
+        errcount.note('margin_debt')
         log(f"  margin debt fetch failed: {e}")
         if cached:
             return {k: v for k, v in cached.items()
@@ -791,6 +883,7 @@ def fetch_day_change(tickers):
         data = yf.download(tickers, period="5d", interval="1d", auto_adjust=False,
                            progress=False, threads=True)["Close"].dropna(how="all")
     except Exception as e:
+        errcount.note('day_change')
         log(f"  day-change download failed: {e}")
         return {}
     out = {}
@@ -816,6 +909,7 @@ def fetch_month_change(tickers):
         data = yf.download(tickers, period="6mo", interval="1mo", auto_adjust=False,
                            progress=False, threads=True)["Close"].dropna(how="all")
     except Exception as e:
+        errcount.note('month_change')
         log(f"  month-change download failed: {e}")
         return {}
     out = {}
@@ -845,6 +939,7 @@ def fetch_sparkline(tickers, bars=12, batch=100):
             data = yf.download(chunk, period="1y", interval="1wk",
                                auto_adjust=True, progress=False, threads=True)
         except Exception as e:
+            errcount.note('sparkline')
             log(f"  sparkline download failed: {e}")
             continue
         if data.empty:
@@ -917,6 +1012,7 @@ def scan_tickers(tickers, batch=300):
         try:
             data = cached_download(chunk, period="2y", interval="1wk")
         except Exception as e:
+            errcount.note('tickers')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -1002,6 +1098,7 @@ def scan_intraweek(tickers, batch=300):
         try:
             data = cached_download(chunk, period="2y", interval="1wk")
         except Exception as e:
+            errcount.note('intraweek')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -1075,6 +1172,7 @@ def fetch_fundamentals(sym):
     try:
         info = info_cache.fetch_info(sym)
     except Exception:
+        errcount.note('fundamentals')
         return sym, {}
     # info is same-day cached (info_cache, audit item 7); its
     # mostRecentQuarter is still noted on every call and is the
@@ -1262,6 +1360,7 @@ def _fetch_insider_activity_live(sym):
     try:
         df = yf.Ticker(sym).insider_purchases
     except Exception:
+        errcount.note('insider_activity_live')
         return sym, out
     if df is None or df.empty or df.shape[1] < 2:
         return sym, out
@@ -1296,6 +1395,7 @@ def _fetch_insider_activity_live(sym):
             "insider_pct_buy_6m": round(pct_buy * 100, 1),
         }
     except Exception:
+        errcount.note('insider_activity_live')
         return sym, out
     return sym, out
 
@@ -1312,7 +1412,7 @@ def fetch_insider_dollars(sym, days=90):
         out = _fetch_insider_dollars_live(sym, days)
         stash["out"] = out
         return out or None
-    cached = info_cache.cached_insider(sym, "dollars", produce)
+    cached = info_cache.cached_insider(sym, "dollars_v2", produce)
     return cached if cached is not None else stash["out"]
 
 
@@ -1335,6 +1435,7 @@ def _fetch_insider_dollars_live(sym, days=90):
     try:
         tx = yf.Ticker(sym).insider_transactions
     except Exception:
+        errcount.note('insider_dollars_live')
         return out
     if tx is None or tx.empty:
         return out
@@ -1356,6 +1457,10 @@ def _fetch_insider_dollars_live(sym, days=90):
             "insider_net_dollars_3m": 0,
             "insider_buy_trans_3m": 0,
             "insider_sell_trans_3m": 0,
+            "insider_buy_shares_3m": 0,
+            "insider_sell_shares_3m": 0,
+            "insider_avg_buy_price_3m": None,
+            "insider_avg_sell_price_3m": None,
             "insider_dollars_partial": bool(partial),
         }
 
@@ -1393,6 +1498,7 @@ def _fetch_insider_dollars_live(sym, days=90):
             return float(closes.iloc[-1])
 
     buy_d, sell_d, buy_tr, sell_tr = 0.0, 0.0, 0, 0
+    buy_sh, sell_sh = 0.0, 0.0
     for _, row in recent.iterrows():
         k = kind(row.get("Text"))
         if k is None:
@@ -1410,9 +1516,11 @@ def _fetch_insider_dollars_live(sym, days=90):
             dollars = float(shares) * p
         if k == "buy":
             buy_d += dollars
+            buy_sh += abs(float(shares))
             buy_tr += 1
         else:
             sell_d += dollars
+            sell_sh += abs(float(shares))
             sell_tr += 1
     return {
         "insider_buy_dollars_3m": round(buy_d),
@@ -1420,6 +1528,12 @@ def _fetch_insider_dollars_live(sym, days=90):
         "insider_net_dollars_3m": round(buy_d - sell_d),
         "insider_buy_trans_3m": buy_tr,
         "insider_sell_trans_3m": sell_tr,
+        "insider_buy_shares_3m": int(round(buy_sh)),
+        "insider_sell_shares_3m": int(round(sell_sh)),
+        "insider_avg_buy_price_3m": (round(buy_d / buy_sh, 2)
+                                      if buy_sh > 0 else None),
+        "insider_avg_sell_price_3m": (round(sell_d / sell_sh, 2)
+                                       if sell_sh > 0 else None),
         "insider_dollars_partial": bool(partial),
     }
 
@@ -1449,6 +1563,9 @@ def add_insider_dollars(results, max_workers=10):
         else:
             net = r.get("insider_net_shares_6m")
             price = r.get("close") if r.get("close") is not None else r.get("latest")
+            for _k in ("insider_avg_buy_price_3m",
+                       "insider_buy_dollars_3m", "insider_buy_shares_3m"):
+                r[_k] = None
             if isinstance(net, (int, float)) and isinstance(price, (int, float)):
                 r["insider_net_dollars_3m"] = round(net * price)
         return r
@@ -1500,6 +1617,7 @@ def fetch_fcf_growth(sym):
                 out["fcf_yoy"] = round((vals[0] - year_ago) / abs(year_ago) * 100, 1)
         return out
     except Exception:
+        errcount.note('fcf_growth')
         return {}
 
 
@@ -1531,6 +1649,7 @@ def fetch_margin_trend(sym):
     try:
         q = fundamentals_cache.quarterly_income(sym)
     except Exception:
+        errcount.note('margin_trend')
         return None
     if q is None or q.empty:
         return None
@@ -1546,6 +1665,7 @@ def fetch_margin_trend(sym):
         e0, r0 = float(e[cols[0]]), float(r[cols[0]])
         e4, r4 = float(e[cols[4]]), float(r[cols[4]])
     except Exception:
+        errcount.note('margin_trend')
         return None
     if r0 == 0 or r4 == 0:
         return None
@@ -1709,6 +1829,7 @@ def scan_monthly(tickers, batch=300):
         try:
             data = _download_monthly_5y(chunk)
         except Exception as e:
+            errcount.note('monthly')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -1776,6 +1897,7 @@ def scan_intramonth(tickers, batch=300):
         try:
             data = _download_monthly_5y(chunk)
         except Exception as e:
+            errcount.note('intramonth')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -2133,6 +2255,7 @@ def scan_tickers_tops(tickers, batch=300):
         try:
             data = cached_download(chunk, period="2y", interval="1wk")
         except Exception as e:
+            errcount.note('tickers_tops')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -2213,6 +2336,7 @@ def scan_intraweek_tops(tickers, batch=300):
         try:
             data = cached_download(chunk, period="2y", interval="1wk")
         except Exception as e:
+            errcount.note('intraweek_tops')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -2294,6 +2418,7 @@ def scan_monthly_tops(tickers, batch=300):
         try:
             data = _download_monthly_5y(chunk)
         except Exception as e:
+            errcount.note('monthly_tops')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -2361,6 +2486,7 @@ def scan_intramonth_tops(tickers, batch=300):
         try:
             data = _download_monthly_5y(chunk)
         except Exception as e:
+            errcount.note('intramonth_tops')
             log(f"  download failed: {e}")
             continue
         if data.empty:
@@ -2745,4 +2871,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

@@ -53,6 +53,7 @@ import bollinger_scan as bs  # noqa: E402
 from history_cache import cached_download  # noqa: E402
 import cn_holders  # noqa: E402
 from squeeze_scan import enrich_cn, enrich_us  # noqa: E402
+from state_io import save_json_atomic
 
 MIN_BUYERS = 3
 US_WINDOW_DAYS = 30
@@ -495,10 +496,12 @@ def main():
             for r in new_rows:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
     scorecard = score_ledger(ledger_file)
+    import signal_scorecard
+    signal_scorecard.sync_legacy_ledgers()
 
     out = {"read_type": read_type, "region": region,
            "check_date": today.isoformat(), "stocks": members}
-    out_file.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    save_json_atomic(out_file, out, indent=1, ensure_ascii=False)
     summary = {"region": region,
                "funnel": {"universe": len(tickers),
                           "members": len(members)},

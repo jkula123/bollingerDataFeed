@@ -78,6 +78,7 @@ import json
 import sys
 from datetime import date
 from pathlib import Path
+from state_io import save_json_atomic
 
 import pandas as pd
 import yfinance as yf
@@ -460,11 +461,13 @@ def run_region(region):
                 "".join(json.dumps(r, ensure_ascii=False) + "\n"
                         for r in rows))
     scorecard = score_ledger(ledger_file)
+    import signal_scorecard
+    signal_scorecard.sync_legacy_ledgers()
 
     out = {"read_type": "weekly-capitulation", "region": region,
            "check_date": date.today().isoformat(),
            "stocks": members}
-    out_file.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    save_json_atomic(out_file, out, indent=1, ensure_ascii=False)
     summary = {"region": region, "funnel": funnel,
                "members": [r["ticker"] for r in members],
                "entered": entered, "left": left,

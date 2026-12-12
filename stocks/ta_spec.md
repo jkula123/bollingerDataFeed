@@ -89,8 +89,12 @@ Computed by `tf_indicators` on every participating timeframe:
   (`atr_pct_rank_1y`, needs ≥ 60 bars); only the daily rank is consumed
   (highlight rule 7, §14).
 - Volume ratio: latest volume ÷ the mean of the prior 20 bars' volume.
-- Swing support/resistance: the 20-bar low / high **excluding** the
-  last bar.
+- Swing support/resistance (tactical only since 2026-12-11, §39):
+  the 20-bar low / high **excluding** the last bar. Record
+  `support`/`resistance` are shelf levels (§39); the timeframe
+  swing levels feed `sell_trigger` construction and the
+  `*_tactical` shadow fields only (`sell_zone` is the shelf
+  resistance band, §6).
 - KDJ(`kdj_period` = 9): RSV over 9 bars; K = ⅔·K_prev + ⅓·RSV;
   D = ⅔·D_prev + ⅓·K; J = 3K − 2D; K/D seeded at 50 and held at the
   seed until the first full RSV window exists. Computed and stored on
@@ -157,6 +161,23 @@ renderers and the report quote them.
   −1, Neutral 0) with `weights`: weekly ×3, daily ×2, short TF ×1.
 - Vote ≥ +`call_cutoff` (2.0) = Up; ≤ −`call_cutoff` = Down; else
   Sideways. The returned vote is the raw weighted sum.
+- **Bearish weekly fade (John, 2026-12-11 calibration):** weekly
+  bias Bearish AND weekly RSI < `bearish_fade_rsi` (35) → the weekly
+  vote contributes 0 (neutralized); the Bearish bias label still
+  displays, with a faded note ("Bearish faded (weekly RSI n < 35,
+  vote neutralized)") on report/chat card/popup biases line. Record
+  carries `bearish_fade` + `shadow_call` (unfaded call, only when
+  faded); ledger rows snapshot both so calibration can judge
+  pre/post. US+CN both (shared engine; CN evidence thin, rule
+  symmetric). Evidence: bearish+oversold weeks mean-revert
+  (ta_calibration_2026-12-11.md); RSI<35 chosen over <40 as the
+  smaller step.
+- **Sideways display label (John, 2026-12-11):** internal call value
+  stays `Sideways` in data/ledger/scoring for continuity; every
+  display surface (popup, card-back, chat card, report, daily
+  message, major-changes text, opinion packet) shows **Conflict**
+  (CN: Conflict 冲突) — calibration showed Sideways is timeframe
+  conflict, not neutrality (36% accurate).
 - Missing-timeframe renormalization: when a timeframe is absent (e.g.
   no weekly history for a recent listing), the cutoff scales by
   available weight ÷ total weight — a daily+short-TF-only name faces
@@ -212,14 +233,25 @@ appends the identical caveat to the tag line.
 
 ## 6. Sell levels — `sell_levels`
 
-- `sell_zone` (weekly-based; switched from daily 2026-11-28 — the
-  nearest daily ceilings sat too close to price after a selloff):
-  R = the nearest weekly resistance above price, from the fractal
-  weekly swing highs plus the weekly 20-bar resistance. Zone =
-  R → R + 0.5 × weekly ATR(14). When no swing high sits above price
-  anywhere in the weekly history, R = price + 1 × weekly ATR and the
-  zone is flagged `extension: true`.
-- `sell_trigger` (daily, unchanged by the switch): the nearest daily
+- `sell_zone` = the shelf resistance band itself (John,
+  2026-12-11, aligned to §39 later the same day — it was the last
+  old-style level, anchored to fractal weekly swing highs + the
+  20-week resistance, R → R + 0.5 × weekly ATR; daily-based before
+  2026-11-28): zone low/high = the `sr` resistance Level lo/hi,
+  whatever its kind (shelf / range upper bound / gap zone /
+  big-move origin / band / ATH / monthly; band and ATH levels are
+  zero-width, lo == hi == center). Price can sit inside the band
+  (range top — CELH 32.37–36.33 at $34.83), so `hl.in_sell_zone`
+  (price ≥ zone low) now fires where the old construction (zone
+  low always above price) never did. When there is no shelf
+  resistance (price above every shelf / ATH territory, or `sr`
+  unusable), the extension fallback stands: zone = price + 1 ×
+  weekly ATR → price + 1.5 × weekly ATR, flagged `extension: true`;
+  no weekly ATR either → zone null. Calibration: pre/post split at
+  2026-12-11 like §39 — sell-area membership, BUY reward (zone low)
+  and SELL stop (zone high) all move with the band; past editions
+  and ledger rows keep their recorded zones.
+- `sell_trigger` (daily, unchanged by either switch): the nearest daily
   swing support below price (fractal swing lows plus the daily 20-bar
   support, taking the highest below price); fallback = price − 1 ×
   daily ATR. A daily close below it invalidates the setup.
@@ -254,6 +286,16 @@ levels grid on popup + chat card ("Squeeze coil $47.31–$55.40
 coil is context (its low usually coincides with TA support);
 it feeds no score, flag or warning.
 
+**Level strength (John, 2026-12-11; repointed same day).**
+Annotation only; `level_strength {support, resistance}` reads
+shelf evidence (§39): label from shelf score (≥10 strong,
+≥7.5 medium, else weak — every chosen level already cleared
+the decently-strong bar) plus kind/monthly/touches/weeks-in/
+tests/last-touch/dist/evidence. Friday-opinion packet input
+(§34); no dashboard surface of its own. The original
+daily-swing episode/confluence machinery retired with the S/R
+redefinition.
+
 ## 7. Warnings
 
 All warnings are annotation-only. Every entry carries a `kind`; the
@@ -263,15 +305,15 @@ regime, divergence (ticker order within the last three groups).
 **Downside** (`kind: "downside"`) — fires on a Down call. Risk score:
 - +2 weekly timeframe Bearish;
 - +3 all three timeframes Bearish (aligned down);
-- +2 price below the nearest daily swing support (support broken) —
-  the firing condition and the score use the swing support;
+- +2 price below shelf support (support broken, §39) — the
+  firing condition and the score use the shelf support;
 - +1 daily EMA50 slope down (EMA50 rolling over);
 - +1 weekly RSI crossing down through 50 (previous ≥ 50 > latest);
 - fundamentals boost (tie-break only — it never creates a warning):
   🪤 TRAP +2, ⚠️ high debt +1, insider net selling +1, 💸 burning
   cash +1.
 Sorted by (−risk_score, vote). The warning's confirm level is the
-stock's **exit trigger** (`sell_trigger`), not the swing support —
+stock's **exit trigger** (`sell_trigger`), not shelf support —
 one invalidation level everywhere (audit item 2 fix, 2026-11-29);
 it is carried as data (`confirm_level`).
 **Display cleanup (John, 2026-12-03):** the displayed `why` text
@@ -309,6 +351,23 @@ that were plainly spent.)
 weekly MACD histogram flipped positive → negative on the latest
 completed weekly bar. Distinct from the `regime_conflict` flag (§5):
 this one is the stock's own weekly MACD, not the index regime.
+
+**Warning grouping (John, 2026-12-10, display only).** Warning
+reasons render grouped by family (`warning_grouping.py`): Trend
+down / Structure down / Momentum down / Overbought / Extension /
+Volume / Fundamental risk / Momentum divergence / Regime / Options,
+one grouped line per family with the original detail verbatim
+(e.g. "Trend down · weekly bearish; daily EMA50 rolling over",
+"Fundamental risk · 🪤 TRAP flag; ⚠️ high debt"). Earnings/event
+and unknown reasons stay standalone exception lines — no reason is
+ever dropped. `build_highlights` stamps `grouped_lines` /
+`grouped_why` on every warning (feed contract for the dashboard
+popup; fallback grouping from `why` for older stored editions);
+report, chat message and chat card render the grouped form, CN
+family labels bilingual via `ta_i18n_cn`. Identical grouped lines
+are rendered once even when a card-TA record carries the same
+warning in both `warning` and `warnings`. Detection, risk scores,
+ranking, votes, calls, flags and the ledger are unchanged.
 
 ## 8. Squeeze-up — `build_highlights`
 
@@ -398,7 +457,7 @@ adjacent pivot lows / highs within `pa_double_tol_pct` (2.0%), at
 least `pa_double_min_bars` (5) bars apart, with an intervening
 counter-pivot as the neckline. A **fresh break** = latest close
 beyond the neckline by more than `pa_break_atr_mult` (0.25) × ATR.
-Range break: latest close beyond the 20-bar support / resistance by
+Range break: latest close beyond shelf support / resistance (§39) by
 the same margin. A fresh break scores ±`pa_chart_points` (0.5) only
 under the same volume gate as candles (≥ `pa_candle_vol_min`);
 otherwise display-only with "· light vol" (report notes only since
@@ -443,9 +502,43 @@ only — never in the popup or the chat card** (lines removed 2026-11-28;
 the engine still computes them and buy-area Path A still uses them).
 This is the ICT Fair Value Gap, not FAST Graphs fair value.
 
+**Break of structure (BOS/CHoCH, John, 2026-12-11 — annotation +
+ledger label ONLY, never scored; no vote, gate or flag reads it;
+promotion needs calibration evidence + John's decision, same
+pattern as monthly trend §23 / CMF §25).** Weekly + daily
+(`_bos` in `tf_indicators`; short-TF field null). A break is the
+FIRST completed close beyond a fractal swing pivot level (5/5,
+unique extremum) after that pivot confirmed: pivot at bar p
+confirms at bar p+5, so the breaking bar must be strictly later
+(i > p+5) — a pivot the breaking bar helped confirm never counts
+(no lookahead). Each level breaks at most once; the most recent
+event per timeframe is kept within the lookback
+(`pa_bos_lookback_daily` 60 bars, `pa_bos_lookback_weekly` 52),
+else null. Kind: `bos` when the break runs with the structure in
+place before the break bar (bullish out of HH/HL, bearish out of
+LH/LL — structure from pivots confirmed strictly before the
+break bar), `choch` when against it (bullish out of LH/LL,
+bearish out of HH/HL), plain `break` when prior structure is
+mixed/undeterminable. Record `bos {weekly, daily}` (also
+`hl.bos` per timeframe, feed + card projections, null on stubs):
+`{dir, kind, level, bars_ago, close, volume_confirmed,
+dist_pct, fresh}` — volume_confirmed = break-bar volume ratio
+vs prior 20 bars ≥ `pa_candle_vol_min` (1.2×, the candle gate);
+dist_pct = % the breaking close landed beyond the level
+(positive); fresh = bars_ago ≤ `pa_bos_fresh_bars` (5). Ledger:
+fresh events snapshot `bos_weekly`/`bos_daily` ("<kind>_<dir>")
++ `bos_*_bars_ago` on ta_calls rows, else null — NO backfill,
+labels start with the first edition after wiring (CN 2026-12-11,
+US 2026-12-12). Opinion packet: `price_action.{weekly,daily}.bos`
+(§34). Display, fresh only: one line in the popup Why/Watch
+list ("Daily BOS up through $34.20 · 2 bars ago"; CHoCH reads
+"structure change", mixed "structure break"; CN bilingual),
+same line as a chat-card chip, and a bit on the report's
+price-action line (`bos_text`).
+
 **S/R proximity** (`sr_near`): support / resistance is "near" when
-price is within `sr_near_atr_mult` (0.5) × daily ATR of the daily
-swing level. Near levels render with the soft-yellow highlight in the
+price is within `sr_near_atr_mult` (0.5) × daily ATR of the shelf
+support / resistance (§39; daily swing level before 2026-12-11). Near levels render with the soft-yellow highlight in the
 popup and chat card and bold in the report. (The generated rationale
 prose separately uses fixed 1.02 / 0.98 factors for its "sitting on /
 pressing" phrases — prose only, not the flag.)
@@ -456,7 +549,7 @@ Annotation-only price-location tags; most stocks carry neither. A
 stock may carry both.
 
 **🟢 BUY AREA** — never on a name with the 🪤 TRAP flag:
-- Path A (location + turn): (near daily swing support per `sr_near`
+- Path A (location + turn): (near shelf support per `sr_near` (§39)
   OR price at an unfilled bullish FVG-below zone — inside it or within
   `pa_fvg_near_atr_mult` × ATR of an edge) AND (turnaround present OR
   KDJ J oversold on weekly/daily OR RSI oversold on weekly/daily);
@@ -464,8 +557,8 @@ stock may carry both.
   bounce_risk = false.
 
 **🔴 SELL AREA** — never for a squeeze-up stock:
-- price inside the weekly sell zone (`hl.in_sell_zone`), OR
-- (at daily swing resistance per `sr_near` OR within 3% below the
+- price inside the shelf sell zone (`hl.in_sell_zone`, §6), OR
+- (at shelf resistance per `sr_near` (§39) OR within 3% below the
   sell-zone low) AND (weekly/daily KDJ J ≥ 90 OR weekly/daily
   RSI ≥ 70 OR a daily MACD histogram flip down). The MACD-flip leg
   is suppressed when weekly/daily KDJ or RSI is oversold (John,
@@ -476,15 +569,15 @@ stock may carry both.
   `j_high` and NOT `opt_wall_near_pct`, despite the similar values.
 
 **Line tints** (popup + chat card levels grid): green when price is
-INSIDE the weekly sell zone; red when price is in trigger danger
+INSIDE the shelf sell zone; red when price is in trigger danger
 (§6); neither → the Sell area / Exit pair is de-emphasized (one font
 step smaller, dimmed).
 
 **Sell line text (cleanup, John 2026-12-03):** `sell_reasons`
 carries ONLY the momentum reasons (KDJ stretched / RSI overbought
 / daily MACD flipped down, at most two joined with " + "). The
-location clauses ("inside weekly sell zone", "at resistance",
-"just below weekly sell zone") restated the levels grid's Sell
+location clauses ("inside shelf sell zone", "at resistance",
+"just below shelf sell zone") restated the levels grid's Sell
 area cell and are gone. A location-only tag (inside the zone, no
 momentum reason) still sets `area.sell` — the 🔴 header marker,
 the trader flag and the diff state are unchanged — but
@@ -556,8 +649,38 @@ entry is re-pulled):
   sell-zone low produces a `confluence` string. It appears in the
   options tooltip only — never as the highlight driver, never in a
   tag (feeding it into buy-area Path A is deferred item 8b, §20).
-- **Max pain** is computed (nearest expiry only) and stored in the
-  data, but is **NOT displayed anywhere** (removed 2026-11-28, §20).
+- **Max pain** is computed from the first expiry in the pull
+  window (nearest expiry) and stored as `options.max_pain` with
+  that expiry as `options.max_pain_expiry` (John, 2026-12-11;
+  null whenever max pain is null — a value is never paired with
+  the wrong expiry, and a failed first-expiry chain leaves both
+  null). Display only: 🧲 price-bar magnet ("Max pain $X ·
+  12/12") + Levels footer "🧲 Max pain $X · exp 12/12 · −1.0%
+  from price" (MM/DD date, John 2026-12-11; date segments
+  omitted when the feed predates the field). Never a vote/gate
+  (§20).
+- **Options-implied move** (John, 2026-12-11): the ATM straddle
+  for the first pulled expiry at/after the earnings date when one
+  is known, else the nearest pulled expiry — the market's expected
+  swing into that expiry, as % of price. Computed from the same
+  chain responses the walls already use (no new fetch): per expiry
+  the call + put mid at the strike nearest price where both legs
+  are priced ((bid+ask)/2, lastPrice fallback; a leg whose live
+  spread is wider than 50% of its mid is not a price and that
+  strike is skipped; ties break to the lower strike). Stored on
+  the record as `options.implied_move` {pct, expiry, strike,
+  straddle} and carried into the opinion packet (§34). Null
+  honestly when there is no usable chain/straddle, when earnings
+  is known but no pulled expiry reaches it (the straddle that
+  prices the earnings swing is outside the 30-day pull window —
+  the window itself is untouched), or when the cached straddles
+  were computed at a price more than 2% from today's (same-day
+  cache reuse at a moved price). Annotation + opinion-packet input
+  only — never a vote, never a display element yet. Verified
+  2026-12-11: ORCL Dec 18 straddle $15.35 → 15.86% (earnings
+  Dec 14), NVDA Dec 11 straddle $4.61 → 3.67%, both matched by
+  hand computation from the same chains. US-only in practice
+  (CN has no chain).
 
 ## 13. Wall touches — `wall_level_touches`, `wall_ledger.json`
 
@@ -761,7 +884,7 @@ order, ONLY these events:
 5. turnaround entry / exit;
 6. 🟢 / 🔴 area tags gained / cleared;
 7. squeeze-up membership gained / lost;
-8. entering / leaving the weekly sell zone;
+8. entering / leaving the shelf sell zone (§6);
 9. entering / leaving trigger danger.
 
 NOT diffed: price / RSI / level drift, chip churn, wall-OI drift,
@@ -822,15 +945,29 @@ trading days forward). The band is **ATR-scaled per call**:
 `score_band_atr_mult` (0.5) × the stock's daily ATR% at call time),
 stored on the row. Up correct if the move > band; Down if < −band;
 Sideways if within ±band. Legacy rows without the field fall back to
-a flat 1%. Edition `accuracy` = the last 20 matured calls.
+a flat 1%. Edition `accuracy` headline = the last 20 matured
+DIRECTIONAL (Up/Down) calls, Conflict excluded (John, 2026-12-11);
+Conflict count/accuracy ride separately in `accuracy.conflict` and
+on the chat/report accuracy lines. Scoring itself is unchanged.
+Plus
+the clustered view (John, 2026-12-09): pooled total, distinct
+edition-date count and per-date accuracy (`total_matured`,
+`distinct_dates`, `by_date`). Pooled rows are NOT independent
+observations — one edition date is ~40 tickers sharing one market
+move (120 scored = 3 dates) — so calibration reads accuracy
+clustered by date, and the chat/report lines carry the distinct-
+date count.
 
 **Learning loop** (`ta_review.py`, run by the Saturday cron run;
 every review appended to `ta_learning_log.md`): matured calls are
 bucketed by snapshot features (with/against weekly, aligned-all-3,
 4H-driven, daily RSI zone, high-RSI-up, low-RSI-down, %B extreme,
 fundamentals confirm/conflict). A bucket qualifies only with
-≥ 15 matured calls (`MIN_BUCKET`) AND a win rate ≥ 25 points
-(`MIN_GAP`) from the overall win rate. At most 2 adjustments per
+≥ 15 matured calls (`MIN_BUCKET`) over ≥ 5 distinct edition dates
+(`MIN_BUCKET_DATES`, clustered-evidence gate 2026-12-09 — pooled
+rows from few dates cannot move a parameter) AND a win rate
+≥ 25 points (`MIN_GAP`) from the overall win rate. Reviews log
+per-date accuracy and per-bucket distinct-date counts. At most 2 adjustments per
 review (`MAX_CHANGES`), one small step each, one per parameter, and
 only these bucket → parameter mappings exist:
 - `against_weekly` → `weights.weekly` (step 1, bounds 1–6);
@@ -844,6 +981,17 @@ volume-confirmation, KDJ, price-action (incl. the spent-gate),
 options, wall, RS, SMA200, earnings-window, score-band and
 trigger-danger parameters have no bucket mapping and no bounds
 entry, so the loop cannot tune them.
+
+**Evidence-threshold alerts** (`evidence_alerts.py`, approved
+2026-12-10): each calibration cell — absolute overall / by call /
+snapshot buckets / context splits (value, score tier) / label
+splits (monthly trend, CMF, alignment net, estimate revisions),
+benchmark-relative primary overall / by call / by regime, US+CN,
+plus signal-scorecard cells — surfaces once when it first reaches
+≥ 15 matured over ≥ 5 distinct dates. State
+`evidence_alerts_state.json` (flock + atomic); reruns silent, no
+re-alerts, no rule/display change. Secondary-benchmark (QQQ)
+cells are excluded so the same evidence does not alert twice.
 
 ## 17. Schedule and delivery
 
@@ -930,7 +1078,8 @@ the popup is first opened in the session):
   of its cells has a value.
 - Annotation group order: 🔁 changes line first (chat card; the popup
   shows its "🔁 What changed" section + Δ pill instead), then the
-  regime-conflict line, warnings, squeeze line, turnaround line,
+  regime-conflict line, warnings (reasons grouped by family, §7 —
+  one grouped line per family inside the warning box), squeeze line, turnaround line,
   buy/sell area lines, the fundamentals line, and the macro notes
   line (§26) last. The fundamentals line shows verdict word + the
   single strongest item only — the full note stays in the
@@ -942,6 +1091,245 @@ the popup is first opened in the session):
 - NOT rendered in popup/chat: FVG lines (§10), max pain (§12), the
   standalone short-TF MACD-flip chip (§14), "(mixed)" structure suffixes,
   the rationale line.
+
+**TA test popup (US-only trial, John, 2026-12-10).** A separate
+clearly-labeled "TA test" entry beside the existing US TA button opens
+a TEST popup for desktop comparison; existing TA popup remains
+canonical and CN is unchanged until John promotes the layout (CN sync
+resumes on promotion). Hierarchy with ALL info visible, no
+click-to-expand detail: verdict sentence, context chips (score/tier,
+value, estimate revisions, insider/flags where present), Why
+(grouped warnings/reasons), Levels, Detail rows. Levels desktop one
+row — Support · Trigger · Sell zone · Resistance — mobile wraps 2×2.
+Every field the current US popup shows is carried (vote, per-TF bias
+scores/notes, KDJ, %B, volume, structure, divergence, buy/sell area
++ reasons, turnaround, squeeze, trader flag/note/RR/VIX, earnings,
+short interest/days-to-cover, options walls/put-call/breaks/expiry,
+regime/macro, major changes, fundamentals lean, growth, trap/opp,
+FV gap, monthly trend, CMF, Fib, FVG, alignment detail,
+ATR/volatility); null/absence rules follow current popup. Same live
+TA feed + page-side watchlist context; no engine/ledger/call change.
+Code isolated/marked TEST for clean promotion or removal. Readability
+fix same day (John: coloring flattened, Detail hard to absorb, walls/
+extreme OI not quick-glance): semantic coloring restored throughout
+(bullish/bearish, RSI/KDJ extreme pills, CMF, alignment, warnings,
+trader flag, value/score chips); options walls are prominent tinted
+callouts inside Support/Resistance (strike+OI at level size, EXTREME
+OI badge, % of chain, expiry/imbalance/distance) with an options strip
+(put/call when in feed, max pain, total OI, expiries, confluence) and
+tinted wall-break/expiry lines in Levels; Detail grouped under
+Timeframes / Momentum / Structure / Volatility / Options /
+Fundamentals / Changes, two-column muted-label/color-coded-value rows
+on desktop, all visible. Detail simplification same day (John: exact
+KDJ etc. not needed): Detail becomes state rows — Trend (TF arrows +
+monthly), Momentum (RSI band, KDJ state/cross/extreme, MACD state),
+Money flow (CMF state), RS exact % + leader/laggard, Volatility state
++ squeeze, Structure plain language, Gaps/Fib exact levels, Options
+state, Positioning exact short %/days-to-cover, earnings exact days,
+Changes. Exact diagnostics no longer displayed in test Detail (KDJ
+numbers, %B decimals, MACD histogram, ATR percentile, bias decimals,
+FVG fill %); their states/exceptions (fresh crosses, divergence,
+extreme OI, wall breaks, turnaround) still surface. Walls/extreme OI
+callouts stay prominent in Levels; semantic coloring kept.
+Simplified layout same day (John approved NVDA mock; Detail section
+still too dense): NO Detail section, no click-expand. Order is verdict
+sentence → context chips (score/value/estimates/insider-flags) → Why
+→ Watch → Levels → one muted context line. Why carries trend per
+timeframe + monthly, momentum state (RSI band, KDJ state/cross, MACD
+state), money flow as CMF inflow/outflow daily+weekly plus the
+accumulating tell (John explicitly wants CMF inflow visible; exact CMF
+not displayed), relative strength exact % + leader/laggard, and grouped
+warnings integrated. Watch is exceptions only: divergence, fresh
+crosses, extreme OI, wall breaks, turnaround signs, volatility/squeeze
+state, earnings proximity. Levels unchanged (desktop Support ·
+Trigger · Sell zone · Resistance, walls/extreme OI callouts prominent
+inside support/resistance, mobile 2×2); muted line under Levels carries
+FVG, Fib, short interest/days, options state/max pain/expiry where
+present. Exact display dropped in test popup: KDJ values, %B, MACD
+histogram, CMF exact, bias decimals, ATR percentile, FVG fill %,
+alignment family detail, volume exact unless extreme, structure codes,
+Fib anchors, total OI/expiry list, full macro line, minor changes.
+Semantic coloring kept; trader flag + note/RR/VIX prominent when
+present; buy/sell area tags visible. Price-position bar + two-column
+levels same day (John desktop review): a linear bar above Levels with
+labeled markers — Support, Current price (thick marker + "Current
+price $X" label above bar, colored by the TA call with the arrow
+following the horizontal bar / predicted direction, John
+2026-12-10: Up = green "Current price $X →", Down = red "Current
+price $X ←", Sideways = neutral "Current price $X ◆"), Sell zone,
+Resistance, Put wall (thick green),
+Call wall (thick red) — every marker dotted-guided to a
+staggered/combined label with no overlap desktop or mobile; bar
+labels are short whole-dollar / whole-percent, wrapping at most two
+lines (exact values stay in Levels) — except the current-price
+and support/resistance labels, which show the actual price with
+decimals (John, 2026-12-11); EXTREME
+OI badge + OI share on wall labels; bar hidden when levels
+insufficient. Bearish confirmation (the trigger, renamed in the test
+popup — John, 2026-12-10; existing popup and CN keep "Trigger") IS
+plotted on the bar (John added it back same day after first removing
+it): distinct dark-red diamond marker + short wrapped "Bearish
+confirmation $X" label (whole dollars on bar, exact in Levels),
+dotted guide, included in scale. Bar scale spans
+min/max across plotted levels (support, resistance, price, sell
+zone, put/call walls, bearish confirmation, max pain if plotted)
+with padding (ADBE: put wall 155 must show even though
+support is 213.38) — EXCEPT far options walls, capped per the
+40% rule below. Price below support labels "Support broken $X";
+price above resistance labels "Resistance broken $X". Levels are two
+columns (Support + put-wall callout left, Resistance + call-wall
+callout right, price/trigger center desktop; sell zone + max pain
+footer). Why/Watch unchanged. Price-bar emphasis same day (John:
+support/resistance must read at a glance; current price stays
+white): neutral bar track with NO green/red zone shading (John
+approved removing the shading, 2026-12-10). Marker system (John
+approved, 2026-12-10): support thick solid green, put wall thin
+hollow green, current price white with dark outline, bearish
+confirmation dark-red diamond, resistance thick solid red, call
+wall thin hollow red; labels match marker colors. Broken level
+marker itself shows it (John, 2026-12-10): price below support →
+support marker hollow/striped green with red ✕ overlay + "Support
+broken $X" label; intact support thick solid green. Symmetric for
+resistance broken (hollow/striped red + ✕ + "Resistance broken
+$X"); intact resistance thick solid red. Current
+price marker is white with a dark outline and its label is white
+"Current price" text on a dark chip in both themes; only the price
+number and the arrow on the label's second line take the
+prediction color (Up green "──→", Down red "←──", Sideways
+neutral "◆"); the arrow is half the earlier length with a solid
+line, not dotted/dashed segments (John, 2026-12-10). Full-range scale, short wrapped
+labels, dotted guides, staggered lanes unchanged; near-identical
+levels (e.g. PLTR call wall = sell-zone low) stagger rather than
+re-clamp the scale. Stock-section separation same day (John approved
+mock, 2026-12-10; scrolling the test popup, each new stock blended
+into the previous ticker): each stock is its own bordered rounded
+card with a shaded ticker header band (ticker large/bold + call),
+an accent rule under the header, and a clear vertical gap between
+stocks. Content, price bar, markers, and labels unchanged.
+Header-band color fix same day (John: the green-tinted band made
+every stock look like it was going up): the header band is neutral
+grey/blue-grey with a neutral accent rule — no green/red tint
+regardless of TA call; only the call pill/text keeps the prediction
+color (green Up / red Down / neutral Sideways).
+Type hierarchy same day (John, 2026-12-10): Why/Watch/Levels
+headings bold, body copy under them regular (non-bold) weight;
+semantic colors kept.
+Plain-language momentum same day (John, 2026-12-10): KDJ shown
+only as "Momentum falling / washed out / turning up / stretched"
+(no K/D/J numbers or K<D jargon); RSI shown as state only
+(oversold / overbought / neutral, no number); weekly/daily
+timeframe context in plain words where useful.
+Broken-level Levels boxes same day (John, 2026-12-10: "The
+support box below the price bar don't show when support
+broken"): in the test popup only, price below support makes
+the Levels support box read "Support broken" + exact value
+with hollow/striped broken styling and a ✕ badge matching
+the price-bar marker; symmetric for price above resistance
+("Resistance broken"). Intact support/resistance boxes
+unchanged; existing popup and CN unchanged. Sell zone is dotted on the price bar itself, NOT a dotted Levels box
+(John corrected same day: "Sell zone dotted on the price bar..not
+actual box"); the Levels sell-zone box keeps a solid border.
+Momentum-strength arrow same day (John, 2026-12-10): the
+price-bar second-line arrow encodes momentum strength —
+strong = longer/thicker solid arrow (━━━→ / ←━━━) with a
+tiny "strong" word under it, weak = shorter/thinner
+(─→ / ←─) with tiny "weak", medium = current ──→ / ←──
+with no word; Sideways keeps neutral ◆, no word. Prediction
+color, white marker/label, only price number + arrow (+
+strength word) colored, unchanged. Display-only derivation
+from existing feed fields, no call/vote/engine change:
+call-direction score, TF weights weekly 3 / daily 2 / 4H 1 —
+bias Bullish +1 / Bearish −1 (×weight), MACD sign
+(×weight/2), KDJ K−D clamped /20 (×weight/2), RSI distance
+from 50 clamped /25 (×weight/2), normalized by available
+maximum; ≥0.45 strong, ≤0.15 weak, else medium. Bar shifted
+down to fit the strength word without overlap.
+CMF plain-language strength same day (John, 2026-12-10):
+Why Money flow reads "Strong inflow / Inflow / Neutral /
+Outflow / Strong outflow" for daily and weekly, display-only
+from cmf_daily/cmf_weekly — strong at |CMF| ≥0.15,
+inflow/outflow beyond ±0.05, Neutral within ±0.05 (exact CMF
+still not shown); quiet-accumulation tell kept when present.
+No engine/vote/call change; existing popup and CN unchanged.
+
+Later price-bar refinements same day (John, 2026-12-10, published
+after his final "Publish now"; existing popup and CN unchanged):
+- Far-wall cap: an options wall more than 40% from current price is
+  not plotted to scale (BA's $300 call wall, +85% from ~$162, crowded
+  the bar); it becomes an off-scale label with its marker placed at
+  the bar end. Walls within 40% plot normally.
+- Money flow on the bar: a "💰 Strong inflow" (green) / "💰 Strong
+  outflow" (red) label under the current price; quiet
+  accumulation/distribution notice as a pill on the bar when present
+  (accumulation = inflow while price flat/down over 20 days;
+  distribution = the outflow mirror). Accuracy is unproven —
+  annotation only, judged at the December calibration; no
+  call/vote/engine change.
+- Momentum vs flow wording must not blur: the arrow label reads
+  "🏃 strong momentum" / "🏃 weak momentum" (running-man icon,
+  strong arrow extra thick, solid CSS arrow with no glyph gap),
+  flow keeps "💰 Strong inflow/outflow"; momentum and flow labels
+  share one font size. MACD/KDJ crosses surface only as plain
+  "momentum turning up/down".
+- Ticker on its own line above the "Current price" label.
+- Support/resistance icons sit directly above their bar markers,
+  not in the labels: 🛡️ support, 🚧 resistance (🧱 was unclear).
+  No sell-zone icon (John cancelled it).
+- Bullish confirmation (close above resistance) is plotted on the
+  bar and shown in the Levels box below, mirroring bearish
+  confirmation; no separate Price box above it (John had it removed).
+- What's changed is visual: colored chips, one change per row,
+  material changes first (call flip, trader flag, buy/sell area),
+  minor bias shuffles dropped; the Δ changed pill on the ticker
+  header is restored.
+- Upcoming earnings date chip in the ticker header band (John:
+  important); the feed currently carries the date only within
+  7 days, so further-out names show no chip yet.
+- Fib 61.8% (§24) shows as a price-bar marker only when near price,
+  otherwise a small Levels line.
+- NOT built at that publish: daily/weekly/monthly trend chips were
+  proposed but John went straight to "Publish now" — built later the
+  same day, see promotion note below.
+
+Promotion + final refinements (John, 2026-12-10, published live):
+- Timeframe direction chips under the header (Monthly/Weekly/Daily/
+  4H, colored) and a fundamentals-lean line at the bottom of Why —
+  the two important items missing from the new popup vs the old.
+- Flow strength is 1–5 💰 money bags by CMF strength (John chose
+  bags over $ signs or a Strong word); momentum strength is the
+  matching 1–5 🏃 running men. Display-only, no call/vote change.
+  Momentum formula (US+CN identical, Up/Down calls only): per
+  timeframe (weekly weight 3, daily 2, short TF 1), alignment with
+  call direction from bias (full weight) + MACD sign, KDJ K−D
+  (clamped /20), RSI−50 (clamped /25) at half weight each;
+  normalized by available maximum. Normalized ≥0.65→5, ≥0.45→4,
+  ≥0.30→3, >0.15→2, otherwise 1.
+- Layout cleanup published (tighter spacing, aligned chip rows,
+  short bar tags), then John promoted the test design to the main
+  TA popup and removed TA test; CN synced bilingual in the same
+  pass per §28. This supersedes the "existing popup and CN
+  unchanged" notes above.
+- Bullish confirmation removed on promotion (John: it is the same
+  level as resistance); bearish-confirmation diamond stays. This
+  supersedes the bullish-confirmation bullet above.
+- Whale marker (John, 2026-12-10): 🐋 "Bought $X" on the price bar
+  at the share-weighted average price cluster buyers paid
+  (cluster_event buyers_detail avg_price via the cluster feed;
+  CN sync reads the China cluster feed, label bilingual). No
+  marker is invented from insider net $/counts (mismatched
+  windows, no honest average); absent a cluster event for the
+  ticker, no whale shows — at publish no US or CN watchlist name
+  qualified. A whale >40% from price takes the far-wall off-scale
+  treatment. Annotation only.
+- Max pain magnet (John, 2026-12-11): 🧲 marker + "Max pain $X ·
+  12/12" label on the price bar at the nearest-expiry max pain
+  strike (US only; CN has no options; MM/DD date segment omitted
+  on feeds without `max_pain_expiry`). Included in bar scale;
+  >40% from price takes the far-wall off-scale treatment.
+  Annotation only — a magnet reference into expiry, never a
+  direction signal. The Levels footer max pain line stays and
+  carries the fuller expiry form ("🧲 Max pain $X · exp 12/12 ·
+  −1.0% from price").
 
 **Markdown report** (`ta_reports/YYYY-MM-DD.md`): header with the
 accuracy line, market regime, and the macro line (§26) directly
@@ -992,9 +1380,10 @@ Removed or declined; do not re-add without a fresh instruction:
   call pill).
 - **Standalone short-TF MACD-flip chip** (removed — too noisy alone; the
   flip remains data + turnaround sign 2).
-- **Max pain in any display** (computed and stored only).
+- **Max pain as a decision signal** (display only: Levels footer +
+  🧲 price-bar magnet, John 2026-12-11; never a vote/gate).
 - **FVG lines in the popup / chat card** (report only).
-- **Daily-based sell areas** (superseded by the weekly-resistance
+- **Daily-based sell areas** (superseded by the shelf-resistance
   sell zone, §6).
 - **Per-stock buy/sell verdicts** — the TA deliberately has no
   buy/sell verdict per stock; the 🟢/🔴 area tags are
@@ -1106,7 +1495,10 @@ hold, **SELL wins** (risk first).
    fear level at the setup. Context only, never a gate: a VIX
    spike marks washouts, so it must not veto the flag. Bands are
    the macro layer's (calm <20, elevated 20–30, stressed ≥30);
-   CN surfaces localize via ta_i18n_cn.
+   CN surfaces localize via ta_i18n_cn and label the bit
+   "US VIX 美国恐慌指数" (John, 2026-12-11 — S&P implied vol is
+   global risk context for A-shares, not a domestic gauge; the
+   `vix_level`/`vix_band` fields are unchanged).
 
 **Long-term variant:** when BUY fires and the source fundamentals
 row also shows a real value case — `fv_pct ≤ trader_lt_fv_pct`
@@ -1115,7 +1507,7 @@ row also shows a real value case — `fv_pct ≤ trader_lt_fv_pct`
 `trader_note` says the target is a waypoint, not an exit.
 
 **SELL (a holder's exit day) — ANY one:**
-1. `area.sell == true` (§11 — in the weekly sell zone, or just
+1. `area.sell == true` (§11 — in the shelf sell zone, or just
    below it with stretched KDJ/RSI or a daily MACD flip down; never
    fires for squeeze_up stocks by §11 construction).
 2. Invalidation imminent: `hl.trigger_danger == true` (price
@@ -1125,7 +1517,18 @@ row also shows a real value case — `fv_pct ≤ trader_lt_fv_pct`
 
 **PLUS a geometry gate (John, 2026-12-04):** either path fires
 only when the short's reward/risk — `(price − support) /
-(sell_zone.high − price)` — is ≥ `trader_min_rr_sell` (1.0).
+(sell_zone.high − price)`, support = shelf support (§39) and
+sell_zone.high = the resistance band top (§6; a close above the
+band invalidates the sell) — is
+≥ `trader_min_rr_sell` (1.0). **Shadow geometry (John,
+2026-12-11):** the old 20-bar tactical support is scored
+alongside (`trader_shadow {target, rr, would_flag}` on the
+record/feed; ledger rows carry `shadow_target`/`shadow_rr`/
+`shadow_status`/`shadow_close_reason`/`shadow_r_multiple`,
+and shadow-only SELLs — old geometry would have flagged, shelf
+did not — open `shadow_only` rows). `flag_geometry_report`
+reports live vs shadow closed/avg R in the report header. The
+shadow never drives the live flag.
 The Dec 3 edition printed 22 SELLs, most with RR near zero
 (ADBE 0.01×, NOW 0.05×): names already sitting on support, or
 whose invalidation zone is far above, are bad shorts by
@@ -1139,7 +1542,8 @@ edition inherits the gate via the shared code (§28 sync rule).
 set in the previous edition opens a paper trade:
 `{date, ticker, side, entry (edition close), trigger, target, rr}`
 — BUY: trigger = `sell_trigger`, target = `sell_zone.low`; SELL:
-trigger = `sell_zone.high`, target = `support`. Open trades are
+trigger = `sell_zone.high`, target = shelf `support` (§39;
+shadow target = `support_tactical`). Open trades are
 checked on each later edition's daily **closes only** (the
 closed-bars doctrine): BUY closes stopped on the first close
 ≤ trigger (−1R), at target on the first close ≥ target (+rr R),
@@ -1212,6 +1616,14 @@ is sliceable from day one.
 **Config:** `monthly_ema_fast` (20), `monthly_ema_slow` (50)
 under a `monthly` section in ta_config.json.
 
+**Monthly-conviction annotation (John, 2026-12-11).** Display-only
+line on Down calls, from `monthly_conviction` on the record/feed:
+monthly down/mixed → "Monthly trend supports Down — high conviction
+context" (`high`; calibration Down accuracy 88.9%/84.8%); monthly up
+→ "Down against monthly uptrend — lower conviction" (`against`;
+51.9%). Popup + card-back + chat card + report biases line, CN
+bilingual. No vote/gate change.
+
 **Surfaces.** TA popup: one segment in the stock block's biases
 area — "Monthly ↑ Up" / "Monthly ↓ Down" / "Monthly → Mixed",
 muted, absent when null. Chat TA card: same segment. Report:
@@ -1261,7 +1673,19 @@ confluence, §14). Each timeframe's level entry also carries its
 own `near` / `confluent` / `confluent_with` flags (the latter
 naming the reinforced level: "support", "resistance", "put wall",
 "call wall", "sell zone" or "FVG") so renderers know which level
-a tag rides on. No ledger snapshot in v1.
+a tag rides on.
+
+**Ledger labels (John, 2026-12-11).** Every `ta_calls` row
+snapshots `fib_near`, `fib_confluent`, `fib_dist_pct` (signed
+distance to the nearest weekly/daily level:
+(price/level − 1) × 100, positive = price above the level) and
+`fib_kind` (that nearest level's side, support/resistance);
+nulls when no level exists. Purpose: the December calibration
+slices on them to test whether near-Fib names actually bounce
+(or reject) more than base rate — until then the level is
+unproven and display stays annotation-only. No backfill: labels
+start with the first editions after wiring (CN 2026-12-11,
+US 2026-12-12).
 
 **Hard limits.** ANNOTATION ONLY: never a score, vote, bias,
 warning, tag, turnaround sign, or trader-flag input.
@@ -1309,7 +1733,13 @@ slow signal by design.
   null when `cmf_daily` is null.
 - `cmf_accumulating` (the tell, bool): `cmf_daily` > 0 AND the
   20-trading-day price return ≤ 0 — money flowing in while
-  price has not risen.
+  price has not risen. The return is `ret20_pct`: last close vs
+  the close 20 trading bars earlier (21 closes).
+- `cmf_distributing` (quiet distribution, bool; John spotted the
+  tracking gap 2026-12-10): the exact mirror — `cmf_daily` < 0
+  AND that same 20-trading-day price return ≥ 0 — money flowing
+  out while price has not fallen. It is a tracked field, not a
+  display proxy: display reads `cmf_distributing` itself.
 
 **Hard limits.** ANNOTATION ONLY in v1: never a score, vote,
 bias, warning, tag, trader-flag input, or turnaround sign.
@@ -1318,11 +1748,16 @@ Promotion to a turnaround sign requires the December evidence
 outperforming), John's decision, and a spec amendment — the
 same evidence bar as §23.
 
-**Storage.** Per-record fields in ta_latest / ta_feed. Every
-new `ta_calls.jsonl` row snapshots `cmf_daily`, `cmf_weekly`,
-`cmf_accumulating`. The build BACKFILLS all three onto existing
-ledger rows as of each row's own date (the 20 daily bars ending
-on the call date are known at that close — no lookahead).
+**Storage.** Per-record fields in ta_latest / ta_feed and the
+card-TA records (US+CN). Every new `ta_calls.jsonl` /
+`ta_calls_cn.jsonl` row snapshots `cmf_daily`, `cmf_weekly`,
+`cmf_accumulating`, `cmf_distributing`. The original build
+backfilled the first three onto existing ledger rows as of each
+row's own date; `cmf_distribution_backfill.py` backfills
+`cmf_distributing` the same no-lookahead way (bars truncated at
+each row/record `as_of`, scored fields preserved, null when the
+label cannot be computed honestly) across both ledgers, both
+ta_latest/ta_feed files, and both card-TA files.
 
 **Config:** `cmf_period` (20), `cmf_deadband` (0.05) under a
 `cmf` section in ta_config.json.
@@ -1331,8 +1766,9 @@ on the call date are known at that close — no lookahead).
 block's biases area, beside the §23 monthly segment —
 "CMF D +0.12 · W −0.03", with the daily value colored green
 when state is "acc", red when "dist", muted when neutral; when
-`cmf_accumulating` is true, append "· accumulating". Absent
-when both values are null. **Extreme pill (John, 2026-12-03):**
+`cmf_accumulating` is true, append "· accumulating", and when
+`cmf_distributing` is true, append "· distributing" (CN
+bilingual). Absent when both values are null. **Extreme pill (John, 2026-12-03):**
 on either timeframe, a value with |CMF| ≥ 0.25 wears a pill
 instead of plain colored text — green pill (`#dcfce7` /
 `#166534`) when positive, red pill (`#fee2e2` / `#991b1b`)
@@ -1402,8 +1838,13 @@ curve and US credit. It adds the domestic drivers: the **China
 10Y government yield** (Eastmoney `RPTA_WEB_TREASURYYIELD`,
 field `EMM00166466`; Rising/Falling/Mixed from the same EMA50
 legs, value in %) and **USD/CNY** (Yahoo `CNY=X`; Up = the pair
-rising = a weaker yuan). Line format: "Macro: CN 10Y Falling
-1.56% · USD/CNY Down 6.65 · DXY Up · VIX Down 18.5 calm · WTI
+rising = a weaker yuan). The VIX leg is labeled **US VIX**
+(John, 2026-12-11; bilingual "US VIX 美国恐慌指数") on every CN
+surface — macro line, trader-flag bit (§22), chat message,
+report, popup — because ^VIX is S&P implied vol: global risk
+context for A-shares, never domestic evidence. Line format:
+"Macro: CN 10Y Falling
+1.56% · USD/CNY Down 6.65 · DXY Up · US VIX Down 18.5 calm · WTI
 Down · copper Down · EEM Down · FXI Down" (segments omitted on
 fetch failure, as US). The CN rates note keys off the China 10Y
 with the same `fwd_pe_rates` threshold: "Rates headwind (China
@@ -1698,8 +2139,9 @@ Every key in `ta_config.json`, and where this spec covers it:
 ## Appendix B — literals in code (NOT config keys)
 
 Values a rebuild must take from the code, since config does not carry
-them: fractal pivot window 5/5; S/R = 20-bar extremes excluding the
-last bar; timeframe minimum 30 bars; RSI extreme 30/70 (§14 rule 1);
+them: fractal pivot window 5/5; tactical S/R = 20-bar extremes
+excluding the last bar, shelf S/R per §39 (literals in
+`sr_levels.py`); timeframe minimum 30 bars; RSI extreme 30/70 (§14 rule 1);
 volume tier-2 bar 2.0; ATR-extreme rank ≥ 90; KDJ J scoring legs
 ±0.5; sell-area J ≥ 90 and 3% zone approach (§11); squeeze short
 interest ≥ 10% / ≥ 3 days and bandwidth rank ≤ 25; downside risk
@@ -1729,3 +2171,569 @@ otherwise muted); snapshotted on every ledger row (`rs_3m_pct`,
 `rs_state`) so calibration can test whether Up calls with rising RS
 did better. Promotion to any gate/vote requires that evidence +
 John's decision.
+
+## 30. Estimate revisions — ledger label only (approved 2026-12-10)
+
+Annotation/ledger label ONLY: no vote, no gate, no trader-flag
+change, no chat/dashboard display change in this pass. Every new
+`ta_calls.jsonl` / `ta_calls_cn.jsonl` row (shared ledger builder;
+CN inherits in the same pass per §28 sync rule) snapshots
+`est_rev_pct` / `est_rev_up` / `est_rev_down` / `est_rev_state`
+from `bollinger_scan.fetch_estimate_revisions` (same-day cached):
+current-fiscal-year (0y) EPS consensus % change over 90 days,
+analyst up/down revision counts over 30 days, state up > +2% /
+down < −2% / flat within ±2%. Failure or thin coverage (incl.
+SPY/QQQ and CN index records) writes explicit nulls and never
+breaks the TA run. Purpose: calibration can test whether calls
+with rising estimates did better. Promotion to any gate/vote
+requires that evidence + John's decision.
+
+## 31. Benchmark-relative call scoring — reports only (approved 2026-12-10)
+
+Absolute accuracy (§16) stays primary and remains the chat headline.
+Relative scoring exists so calibration can separate stock-picking
+skill from regime tailwind: in a falling market most Down calls are
+absolutely correct without any edge. No vote, gate, trader-flag or
+learning-loop parameter reads it.
+
+For every matured ledger row, excess return = the stored
+`move_5d_pct` minus the benchmark return over the exact same
+entry/exit bar dates absolute scoring used (entry bar on/just
+before `as_of`, exit 5 trading bars later; benchmark bars must
+exist on those exact dates — no stale-bar substitution, no
+lookahead). Benchmarks: SPY primary + QQQ secondary (US),
+510300.SS CSI 300 ETF (CN — Yahoo 000300.SS index history is
+broken, as in the signal scorecard). Fields on the row:
+`rel_benchmark`, `rel_entry_date`, `rel_exit_date`,
+`rel_bench_ret_pct`, `rel_excess_pct`, `rel_correct`, `rel_regime`
+(plus `rel2_*` for QQQ). Benchmark fetch failure writes explicit
+nulls, notes errcount, retries next run, never breaks the TA run.
+
+Relative hit: Up if excess > 0; Down if excess < 0; Sideways if
+|excess| ≤ the call's stored ATR-scaled `score_band_pct` (legacy
+fallback 1% — the same band absolute scoring uses). The primary
+benchmark's own calls (SPY vs SPY ≡ 0) are stored but excluded
+from summaries. `rel_regime` is the edition regime pair
+(SPY/QQQ US, 000001.SS/399001.SZ CN) evaluated point-in-time at
+the entry bar with the market-regime EMA50 rule: both Up → Up,
+both Down → Down, else Mixed, incomplete pair → null.
+
+Reporting: TA report and `ta_review.py` log/JSON carry a
+benchmark-relative section — overall, by call direction, by
+regime at call (QQQ overall/by-call secondary) — each cell n,
+distinct edition dates, hit rate, mean/median excess; cells with
+n < 15 or < 5 distinct dates are marked not conclusive (clustered
+evidence, §16). Existing matured rows are backfilled by
+recomputation from price history (`python3 ta_relative.py`);
+CN inherits via shared code per §28 sync rule.
+
+## 32. Context-complete ledger labels (approved 2026-12-10)
+
+Annotation/ledger labels ONLY: no vote, gate, trader-flag, call,
+chat, report-headline or dashboard display change. Every new
+`ta_calls.jsonl` / `ta_calls_cn.jsonl` row (shared builder in
+`main()`; CN inherits in the same pass per §28 sync rule) carries
+point-in-time non-TA context beside the alignment tally (§27) and
+estimate revisions (§30), so combinations (call + company + price
++ revisions) can be tested at calibration instead of each signal
+alone. Promotion of any label to a gate/vote requires that
+evidence + John's decision.
+
+Fields: `score`, `score_na`, `score_tier`, `value_verdict`
+(cheap/fair/expensive/shrinking/n/a as stored), `growth_state`
+(growing/flat/shrinking on the growth pill's ±2% revenue band),
+`revenue_growth`, `trap_count`, `opp_count`, `trap_flag`,
+`opp_flag`, `buy_area`, `sell_area`, `trader_flag`
+(buy_lt/buy/sell/none; null for indices), `trader_lt`, `regime`
+(edition pair states, e.g. `{"SPY": "Down", "QQQ": "Down"}` /
+`{"000001.SS": ..., "399001.SZ": ...}`), `regime_conflict`,
+`earnings_in_days` (full next-earnings distance, not just the
+≤7d display window), `fv_pct` (US; CN null), `undervalued`,
+`high_debt`, `squeeze`, `burning_cash`, `diluting`,
+`context_as_of`, `context_data_as_of`.
+
+Sources and as-of handling: company/price fields come from the
+watchlist enrichment row `fund_assessment` already reads
+(`dashboard_data_watchlist.json` / `dashboard_data_cn_watchlist.json`)
+— no new downloads. The CN dump runs immediately before the CN TA
+cron, so CN context is same-close; the US dump refreshes
+Wed/Fri/Sun, so a US edition can carry fundamentals from an
+earlier session. That lag is explicit, never hidden:
+`context_as_of` is the dump's `check_date` and
+`context_data_as_of` its `as_of` stamp. No lookahead: the dump
+always predates the TA run that reads it. Area tags, trader flag
+and regime come from the TA record/edition itself (trader flag
+and regime finalize after those layers run; the ledger write is
+deferred to that point). Earnings distance reuses the cached
+`fetch_next_earnings` date list from `analyze_ticker`. Indices
+(SPY/QQQ, CN pair) carry explicit nulls for fund/earnings/trader
+fields; area and regime labels still apply. A missing fund row
+(pending name) or any fetch/compute failure writes explicit
+nulls, notes errcount, and never breaks the TA run. `squeeze`
+is null on CN rows (not computed in CN enrichment).
+
+Reporting: `ta_review.py` log/JSON carry context splits by
+`value_verdict` and score tier (`score_na` rows bucket as n/a;
+pre-§32 rows excluded) — n, distinct edition dates, absolute
+and benchmark-relative hit rates, cells with n < 15 or < 5
+distinct dates marked not conclusive. No learning-loop
+adjustment reads the splits.
+
+## 33. Card-back TA for all dashboard cards (John, 2026-12-10)
+
+Every dashboard card flip (US+CN; Bottoms/Tops/Watchlist/special
+views; desktop popup, mobile cards, compare cards) shows that
+stock's CURRENT TA on the back — same data and layout as the
+watchlist TA popup. Pros/cons call-outs and card-back news are
+scrapped; the news pull is stopped (the watchlist dump schedule is
+kept). Card TA is current-only: no 3-edition history and no
+changes diff on the card back (the watchlist TA popup keeps its
+3-day history).
+
+Backend: `ta_cards.py --region us|cn [--force] [--workers N]`
+writes `dashboard_data_ta_cards.json` /
+`dashboard_data_cn_ta_cards.json` (feed globals
+`__BOLLINGER_TA_CARDS__` / `__BOLLINGER_CN_TA_CARDS__`), shape
+`{region, generated_date, as_of, market_regime, macro, stocks:
+{TICKER: feed-style record}}` with the same projection keys as a
+ta_feed edition stock plus `as_of`/`warning`/`warnings`/`squeeze`.
+Universe = union of tickers across all current dashboard dumps for
+the region; fundamentals row prefers the watchlist row, else the
+main-view row. Reuse first (John, 2026-12-10): watchlist records
+are seeded from the current daily TA feed and never recomputed
+here; dashboard row fundamentals and the info/options/earnings
+caches are reused; existing card records are preserved
+incrementally. Only missing outside-watchlist names are analyzed
+initially, and stale outside-watchlist records on a scheduled
+refresh. A failed refresh keeps the previous good record
+(`stale_preserved`); a name with no record gets an explicit
+no-data stub. Trader flags display as on the watchlist TA but are
+display-only here — no paper trades open for non-watchlist names,
+and this script never writes ta_latest/ta_feed, the calls ledger,
+the paper-trade ledger, or the wall ledger (wall touches attach
+read-only).
+
+Refresh cadence: outside-watchlist TA updates ONLY on existing
+scheduled dashboard pulls — the weekly/monthly/intramonth Tops
+crons and the last Saturday special scan (cluster) run
+`ta_cards.py` before the feed push. No new daily cadence.
+Same-day reruns are incremental (missing tickers only), so the
+special-scan run fills special-only names without redoing the
+universe. CN mirrors US in the same pass per §28 (2H, ¥, bilingual
+names/labels).
+
+## 34. Friday watchlist AI opinion (John, 2026-12-10)
+
+Watchlist only (US+CN, §28 sync), plus the index pairs SPY/QQQ
+(US) and 000001.SS 上证综指 / 399001.SZ 深证成指 (CN) (John,
+2026-12-11): every Friday Strider judges buy/sell/hold for
+each watchlist stock from data already on disk — no new network
+pulls. US runs Friday after the TA edition and watchlist dump; CN
+Friday after the CN TA edition. Pending/no-data names are judged with
+their insufficient-data context stated; indices carry no company
+fundamentals and are judged on TA/macro only (packet
+`data_note`: "index — no company fundamentals").
+
+Backend: `ai_opinion.py --region us|cn --packet-out PATH` builds a
+compact packet from `ta_latest[_cn].json` + the watchlist dump +
+special-scan dumps (cluster/capitulation/pullback/squeeze) where a
+ticker appears: price/as_of, call/vote/biases, trader flag/area/
+warnings/turnaround, levels, RSI/KDJ state, CMF/quiet, RS, monthly
+trend, alignment, earnings, options walls/max pain (US), score/
+value/growth, valuation/FV, fundamentals positives/negatives,
+estimate revisions, insider/13F/cluster (CN holders/northbound),
+regime/macro. No raw tip/health blobs.
+
+Judgment format (John-approved NVO mock): "Strider opinion · HOLD ·
+medium conviction" + a 2–3 sentence reason balancing valuation/
+fundamentals vs trend/flow, ending with what would change the
+verdict (buy trigger/pullback and sell invalidation levels); main
+risk as a short phrase. Hold is allowed when neither buy nor sell
+is honest. CN reason/risk are bilingual (`reason_zh`/`risk_zh`
+required) and render bilingual — English first, Chinese under it,
+for reason and risk alike (John, 2026-12-11; the renderer
+previously showed Chinese only). Missing zh shows English only;
+missing English shows zh. CN packet instructions state the macro
+line's US VIX is S&P implied vol — US/global risk context only,
+weighted lightly for A-shares, never primary evidence for a CN
+verdict (John, 2026-12-11; same wording in the CN Friday and
+material-change cron bodies). US instructions untouched.
+
+Friday headline check (John, 2026-12-11 — US only): at Friday
+packet build only, `ai_opinion.py --packet-out PATH --headlines`
+checks each ticker for major company-specific headlines from the
+past week, reusing the dormant `news.fetch_candidates` (Yahoo via
+yfinance, 7-day window, junk pre-filter; no new fetch code). One
+line per ticker at most, and only when a tier-0 candidate exists —
+the company is named in the TITLE itself and the title carries an
+impact keyword (guidance, regulatory action, M&A, ...). The
+title-mention bar matters because the packet line shows the title
+only; a summary-only mention (e.g. a Heico story naming Boeing)
+would present another company's headline as this ticker's. If
+nothing qualifies, the packet carries nothing for that ticker — no
+padding. Headlines never override TA/fundamentals; they may only
+tip a close call or add a risk line to the reason. The check runs
+at Friday generation only — never daily, never in the
+material-change detector (store/detect rebuild the packet without
+headlines, so no network happens outside Friday generation), and a
+failed fetch degrades to no line, never a failed packet. CN has no
+headline check: Yahoo carries no usable A-share company news
+(verified 2026-12-11 — zero candidates across five watchlist
+names), so the CN packet is built without `--headlines`. Verified
+live 2026-12-11: US packet 41 tickers, 17 with a headline line
+(e.g. NVDA export-controls statement, ORCL earnings + target
+cut); SPY/QQQ had no qualifying item that week.
+
+Packet audit (John, 2026-12-11): the packet now carries every
+judgment-relevant field already on disk — short % of float + days
+to cover (TA record first, watchlist row fallback), Health legs
+(`health_dots`, the 7 legs in ROIC·Margins·Cash·R40·Growth·
+Leverage·Dilution order, g/a/r/null), own-history P/E (`pe15y` /
+`pe15y_vs`), last-3-quarter earnings surprises, EBITDA margin +
+margin trend, Rule of 40 (+ FCF variant), fair P/E + FV growth,
+PEG read, debt/equity, interest coverage, cash runway, 3y share
+change, opp/trap counts, analyst count/mean, market cap, put/call
+volume ratio, Bollinger band levels + distance to lower band,
+latest-day move, buyback flag, insider average bought price +
+buy dollars, weekly KDJ + J-extremes, RS direction/state, monthly
+MACD, alignment breadth counts, Bollinger bandwidth percentile,
+trigger danger, trader note + LT variant, per-ticker macro notes,
+major changes, near/confluent Fib 61.8% level, unfilled bullish
+FVG below (daily first, else weekly), the options-implied move
+(§12), shelf S/R detail (§39: `levels.sr` — kind, zone lo–hi,
+next level each side, broken levels, ATH/ATL distance,
+monthly-extension marks) and level strength from shelf
+evidence (`levels.support_strength` / `resistance_strength` —
+score label, touches, weeks in band, test episodes; the
+packet instructions tell the judge to weigh it when picking
+buy triggers and invalidations — a strong shelf support is a
+likelier bounce point and a cleaner invalidation, a weak,
+monthly-extended or broken level deserves a wider margin or
+the next level). Raw tip/health blobs stay out by design.
+
+Full price action in packet (John, 2026-12-11): `price_action`
+{weekly, daily} carries swing structure (+flip), candlestick
+kind, chart pattern (kind, neckline — double-pattern
+counter-pivot or broken range bound, carried on the engine
+record from this date — fresh-break flag), gap (direction,
+held/filled, size in ATRs, likewise carried from this date),
+RSI divergence, FVG zones both sides incl. virgin zones
+and filled %, and break of structure (`bos`: dir/kind/level/
+bars_ago/fresh/volume_confirmed, §10 — added 2026-12-11);
+`volume_confirmed` mirrors the engine volume
+gate (false = light-volume display-only, weigh less). Before
+this the packet carried only structure_daily /
+divergence_daily / fvg_below, and the 2026-12-11 CELH BUY
+cited none of its location evidence (range-top shelf
+resistance, extreme call wall overhead, max pain below, FVG
+supply above). Packet instructions now require the reason to
+name the strongest material evidence AGAINST the verdict —
+wall/max pain on the wrong side, buying into shelf
+resistance / selling into shelf support, opposing price
+action — with conviction reflecting that balance; approved
+format unchanged. Annotation/packet-input only.
+
+Market breadth (John, 2026-12-11): packet-level `breadth`
+{as_of, pct_above_50d, advancing, declining, unchanged,
+universe, with_data} — % of the monitor universe above its 50-day
+average plus advance/decline on the latest close, US 530 names
+(518 index constituents + 12-name scan watchlist, minus SNDK) /
+CN CSI 300, from daily closes via the shared history cache
+(2y/1d, chunked like the scans) — the same Yahoo source, no new
+source. Friday packet build only (`--breadth`); store/detect
+never pay it. A cold session cache downloads the universe (~1
+min Friday morning; warm cache ~2s). `as_of` is the most common
+last bar date in the data, so if Yahoo's bulk endpoint lags the
+latest close the packet labels breadth a session stale rather
+than pretending it is current (observed 2026-12-11: US breadth
+as_of Dec 9 while the TA edition was Dec 10; CN as_of Dec 10).
+Weight it for index calls, lightly for single names. Verified
+live 2026-12-11: US 55.9% above 50d (258a/267d), CN 46.3%
+(198a/93d).
+
+Short-interest trend (John, 2026-12-11): `short_interest_history
+.jsonl`, append-only, one row per ticker per fetch date {date,
+ticker, short_pct, days_to_cover}, written by the TA run from
+the values it already fetches (fetch_frames — the single writer;
+deduped per ticker/date; never raises). The packet carries
+`short_pct_change_pp` (change in short % of float vs ~3 months
+ago) + `short_pct_base_date` + `short_lookback_days` (the actual
+span). Base is the snapshot nearest 90 days before the latest,
+or the earliest held when that is at least 14 days back; null
+until two snapshots span ≥ 14 days — Yahoo short interest
+updates on settlement cycles, so a shorter span is noise, and a
+single reading has no trend. Seeded 2026-12-11 from that day's
+TA edition (37 rows); the trend first becomes non-null once
+history spans 14 days (~Dec 25). SPY/QQQ/GOOG have no short
+value in this edition (Yahoo returns none), so their trend stays
+null until Yahoo supplies one. Annotation + packet input only.
+
+Store: `ai_opinion.py --region us|cn --input PATH` validates exact
+coverage — watchlist + index pair (US 39+SPY/QQQ, CN 13+上证综指/
+深证成指; unknown/missing/empty reason rejects the whole
+store, prior feed preserved) and atomically writes
+`dashboard_data_ai_opinion.json` /
+`dashboard_data_cn_ai_opinion.json` (feed globals
+`__BOLLINGER_AI_OPINION__` / `__BOLLINGER_CN_AI_OPINION__`), shape
+`{region, generated_date, as_of, opinions:{TICKER:{verdict,
+conviction, reason, reason_zh, risk, risk_zh, price, as_of}}}`.
+Before the first Friday the feed is the empty shape
+(`generated_date: null, opinions: {}`) and the display hides.
+Each store appends to `ai_opinions.jsonl` (idempotent per
+region/generated_date/ticker) for later scoring.
+
+Annotation only: the opinion never changes TA calls, trader flags,
+or any rule-based ledger. Display: near the top of the watchlist TA
+popup and the watchlist card-back TA only — never Bottoms/Tops/
+special cards; index opinions (both regions) render in the TA
+popup's Indices section. Index opinions are excluded from scoring
+(SPY vs SPY meaningless; 上证/深证 vs the 510300.SS benchmark
+near-meaningless for the indices themselves). The Friday opinion
+stays visible every day through the week until the next Friday
+replaces it; visibility is not tied to the daily TA edition date,
+and the generated/Friday date is shown small so its age is clear.
+Feed freshness: 10-day threshold, no alert before the first
+scheduled Friday (2026-12-11).
+
+Frontend note (2026-12-11, index opinions): both TA popup
+renderers show the opinion box in their Indices section (US
+SPY/QQQ, CN 上证综指/深证成指); no feed-loading change was needed
+(`VIEW_FEEDS` already includes the opinion feed, `opinionEl` reads
+the feed global). No card-back surface: indices have no dashboard
+cards, so the Indices section is their only opinion surface. CN
+opinions render bilingual (English reason first, Chinese under;
+same for risk).
+
+## 35. Momentum-icon tracking (John, 2026-12-10)
+
+The displayed 1–5 🏃 strength is now scored, not just shown.
+`momentum_strength.py` is the backend copy of the exact frontend
+formula (§ price-bar promotion note): Up/Down only, Sideways null;
+weekly ×3 / daily ×2 / short TF ×1 (CN 2H under the historical
+`4h` key); bias full weight, MACD sign + clamp((K−D)/20) +
+clamp((RSI−50)/25) at half weight, normalized by available maximum;
+≥0.65→5, ≥0.45→4, ≥0.30→3, >0.15→2, else 1. Fields
+`momentum_norm`/`momentum_icons` ride TA records, feed and card
+projections and are snapshotted on every new US+CN ledger row.
+Existing ledger rows were backfilled from their own snapshots only
+(no lookahead, scored fields preserved, idempotent). `ta_review`
+and evidence alerts split by icon count and norm bucket with n,
+distinct dates, absolute + relative hit rate and mean/median
+excess; n<15 or <5 dates is not conclusive. Annotation/scoring
+only — no call, vote or display-formula change.
+
+## 36. Insider average bought price / whale fallback (John, 2026-12-10)
+
+US `fetch_insider_dollars` now also saves same-90-day-window
+`insider_buy_shares_3m`/`insider_sell_shares_3m` and
+`insider_avg_buy_price_3m = buy_dollars/buy_shares` (sell average
+symmetric, display buy only); zero buys → null average. Cache kind
+is `dollars_v2` so pre-field cached dicts cannot hide the fields.
+`insider_dollars_partial` (Yahoo 150-row cap) is preserved. CN
+Eastmoney executive disclosures aggregate the same window into
+`cn_insider_buy_value_3m`, `cn_insider_sell_value_3m`,
+`cn_insider_buy_shares_3m`, `cn_insider_sell_shares_3m`,
+`cn_insider_avg_buy_price_3m` (¥; cache entries lacking the field
+refetch once). TA/feed/card records normalize both regions to
+`insider_avg_buy_price_3m`, `insider_buy_dollars_3m`,
+`insider_net_dollars_3m`, `insider_buy_shares_3m`,
+`insider_dollars_partial` (CN values are ¥ despite the field
+names). Whale display gate: cluster-buying average first;
+otherwise insider average only when net insider value > 0 AND buy
+value ≥ 1M local currency, labelled 🐋 Bought $X (CN ¥/bilingual).
+This supersedes the earlier "no whale without a cluster event"
+note. Annotation only.
+
+## 37. Sector relative strength (John, 2026-12-10)
+
+Annotation + ledger label only, no vote/gate. Contract fields
+exactly `sector_rs_pct`, `sector_rs_rising`, `sector_benchmark`
+on TA records/feed/card projection, snapshotted on new ledger
+rows. US: stock 63-trading-bar return minus SPDR sector ETF
+return (Technology XLK, Financial Services XLF, Healthcare XLV,
+Consumer Cyclical XLY, Consumer Defensive XLP, Energy XLE,
+Industrials XLI, Basic Materials XLB, Utilities XLU, Real Estate
+XLRE, Communication Services XLC; GICS aliases accepted);
+`sector_rs_rising` = stock/ETF RS line above its 50-trading-day
+(10-week) average. Exact common dates, truncated at `as_of`;
+unknown/missing sector → nulls. Existing rows backfilled
+no-lookahead from current dashboard sector + price history.
+CN gap (explicit, not fabricated): Yahoo history for CSI sector
+indices returns zero/one bar and available A-share sector ETFs are
+narrow subsectors, not honest broad-sector benchmarks for the
+stored sector field, so CN fields are null until a reliable
+benchmark history exists. Review/evidence split leader
+(pct>0 + rising) / laggard (pct≤−10 + not rising) / neutral and
+by benchmark, not-conclusive below n≥15 + ≥5 dates.
+
+## 38. AI opinion material updates + scoring (John, 2026-12-10)
+
+Friday full refresh (§34) plus material-change updates only; no
+daily full refresh. Opinion schema adds optional numeric
+`buy_trigger`/`sell_invalidation` (positive/finite when present;
+CN bilingual unchanged) and a stored `context` snapshot (TA call,
+trader flag, earnings date, estimate-revision pct/state, price,
+as_of). Packets include `prior_opinion` per ticker.
+`ai_opinion.py --region us|cn --detect-material` compares stored
+context vs current packet and outputs affected tickers+reasons;
+triggers only: earnings date change or earnings passed, trader
+flag change, price crossing stored buy_trigger/sell_invalidation,
+estimate-revision state change or |pct change| ≥5 points, TA call
+change. The detector generates no opinions.
+`--partial-input PATH --tickers A,B [--date] [--reason]` replaces
+only affected tickers (exact coverage validated, unknown/missing
+rejected, prior feed preserved), preserves the original Friday
+`generated_date`, stamps per-opinion `updated_date`/
+`update_reason`, and appends ledger rows idempotently per
+region/ticker/opinion-date/reason.
+Scoring: `ai_opinion.py --score` writes `ai_opinion_scores.json`
++ `ai_opinion_scorecard.md`. Buy/Sell/Hold at 5/20 trading days
+vs SPY (US) / 510300.SS (CN), exact entry (`as_of`) and exit bars
+for stock and benchmark, no stale substitution. Index opinions
+(SPY/QQQ, 000001.SS/399001.SZ) are never scored — SPY vs the SPY
+benchmark is meaningless, QQQ vs SPY answers a different question
+than the opinion asked, and 上证/深证 vs 510300.SS is
+near-meaningless for the indices themselves (John, 2026-12-11). Buy hit excess>0,
+Sell hit excess<0, Hold hit |excess|≤1%. Compared with the same
+ticker/date rule TA call (Up≈Buy, Down≈Sell, Sideways≈Hold):
+agreement, AI-only wins/losses, rule-only wins/losses, by
+verdict/conviction/region/horizon. Friday and material updates
+are separate point-in-time opinions, deduped by
+region/ticker/as_of (latest wins) so same ticker/date never
+double-counts. Evidence cells alert only at n≥15 + ≥5 dates.
+
+## 39. Shelf support/resistance — full replacement (John, 2026-12-11)
+
+John: the old 20-bar daily swing S/R is "very inaccurate".
+Support/resistance are now the **nearest decently strong weekly
+consolidation shelf** each side, everywhere: record
+`support`/`resistance` (shelf centers), `sr_near`, buy/sell
+areas (§11), downside-warning support leg (§7), squeeze trigger
+(§7), trader-flag SELL geometry (§22, shadow-scored), chart
+range break (§10), turnaround confirmation (prior edition's
+support), Fib/wall confluence targets (§§12/24), major-change
+crosses, opinion packet (§34), chat/report level lines, price
+bar + Levels boxes (§18), card-back TA (§33). `sell_zone` was
+aligned to the shelf resistance band later the same day (§6);
+`sell_trigger` is unchanged (tactical daily invalidation). Old 20-bar levels
+ride as `support_tactical`/`resistance_tactical` for shadow
+scoring only; never displayed. US+CN identical method (§28
+sync; ¥, 2H short TF unchanged). Prototype + ground truth:
+`sr_shelf_prototype.md` v1–v5 (CELH range bounds ≈27/≈34, VZ
+48.88 first + 51.43 band next, NOW broken ≈81 / resistance
+≈158 / monthly support zone 69.78–71.19, NVO zones containing
+36.13/50.50, QQQ resistance zone containing 702.85, CRM
+shelf-first, NEXT support 6.04). Production: `sr_levels.py`,
+ported exactly.
+
+Algorithm (literals in `sr_levels.py`, not config):
+- Weekly bars Yahoo `period=max`, split-adjusted; shelves from
+  the last **156 completed weeks** (3y; in-progress week
+  dropped). Fractal pivots 2/2 pooled highs+lows, greedy
+  clustered within 2% of running band mean; zone = center ±1%.
+- Shelf score = touches×2 + min(weeks closing in zone,24)/3 +
+  recency 1 (touched ≤26w) + zone-test episodes (approach and
+  ≥3% reversal within 4w, capped +3) + 2 band confluence
+  (shelf within 2% of a qualifying band). **Bar 6.0**; nearest
+  clearing candidate each side, **no distance cap**; at-price
+  shelves (zone contains price) are not S/R. Layered: nearest +
+  next distinct level (≥1.5% away) each side.
+- Other candidates: unfilled weekly gaps ≥4% (edge nearest
+  price is the level, score 5+gap% capped 12; gaps count —
+  John confirmed); big-move origins (≥35% from a pivot ≤52w
+  ago, no base since — suffix episode <8w; fast ≤10w origins
+  run-through-skip shelves between price and origin, slower
+  ≤16w origins are layered candidates only); ATH/ATL when
+  within 25% of price (score 10); Bollinger bands (weekly/
+  monthly 20 upper/lower, mid bands never) **only when the
+  middle band is flat+neutral** — flat = |20-SMA change| ≤2%
+  over 8 completed weeks / 4 completed months, neutral = %B in
+  [0.25,0.75] — and respected ≥3 episodes; the gate also
+  applies to the shelf band-confluence bonus.
+- **Range override:** ≥26w suffix episode, closes in a ≤45%
+  band, start/end within 15%, ≥2 tests of each bound → S/R are
+  the bound clusters; interior shelves skipped; next levels
+  beyond the bounds from normal candidates.
+- **Broken levels:** nearest formed shelf across price with ≥4
+  of the last 8 weekly closes on the old side is labeled
+  broken support (overhead) / broken resistance (below);
+  the next real shelf beyond is the S/R on that side.
+- **Monthly extension:** a side with no qualifying weekly
+  level switches to monthly bars (last 120 completed months):
+  swing clusters (monthly lows/highs, greedy 2%, span cap 4%,
+  zone ±1%, touches as episodes ≥2 months apart), unfilled
+  monthly gaps ≥4%, monthly big-move origins, ATH/ATL uncapped
+  last resort. Score = episodes×2 + min(months in zone,24)/3 +
+  test episodes capped +3; **bar 5.0**. Cluster traded >3%
+  beyond after last touch is broken/interior, skipped (re-touch
+  revalidates). Extended levels marked `monthly` with
+  `formed`/`age_years`. In-window weekly levels never
+  overridden.
+- ATH/ATL from the full weekly series with week-of dates and
+  `first_bar` (truncation honesty); `ath_dist_pct`/
+  `atl_dist_pct` vs price.
+- Record `sr {mode, support, resistance, next_support,
+  next_resistance, broken_support, broken_resistance, ath,
+  ath_week, ath_dist_pct, atl, atl_week, atl_dist_pct,
+  first_bar}`; Level = `{lo, hi, center, kind, score,
+  evidence, dist_pct, touches, weeks_in, tests, last_touch,
+  monthly, age_years, formed}`. Kinds: shelf / gap / band /
+  range lower bound / range upper bound / big-move origin /
+  ATH / ATL / ATH / big-move origin / broken support / broken
+  resistance. Flows into feed editions + card feeds; stubs and
+  pre-2026-12-11 editions carry null/absent `sr` and render as
+  before. Unusable long history (<12 weekly bars or fetch
+  failure): `sr` null, tactical levels stand in as
+  support/resistance so no consumer sees a hole.
+- Display (§18): price-bar markers at shelf centers; levels
+  beyond ±40% of price are dashed off-scale end labels (far-wall
+  rule); broken levels use the broken striped treatment;
+  Levels boxes show zone lo–hi, kind tag, monthly mark + age,
+  next/broken lines, ATH distance. Tactical levels never shown.
+- **Calibration break:** ledger rows keep recorded levels; the
+  new definition applies going forward only. Calibration
+  splits pre/post 2026-12-11; flag geometry judged live-vs-
+  shadow (§22). Impact on the 2026-12-10 editions reproduced
+  exactly from the prototype: US buy areas 6→4, sell areas
+  +AMD, flags VZ SELL lost / AXP SELL gained; CN buy areas
+  0→1, sell areas +688825.SS, 3 of 4 SELLs lost. First values
+  land CN Fri 2026-12-11 15:40, US Sat 2026-12-12 06:45;
+  card-back outside-watchlist on existing scheduled pulls.
+
+## 40. CLI strictness + rerun idempotency (2026-12-12)
+
+Incident 2026-12-11: `ta_watchlist.py --help` ignored the flag and
+ran the full US edition over the previous close, appending 40
+duplicate ledger rows (removed by hand) and a duplicate feed
+edition that later pushed the real Dec 10 edition out of the
+3-edition window (restored from feed-repo history). Root causes:
+the entry point only special-cased `--ticker`/`--cn` and fell
+through to `main()` on anything else, and every dedupe key used
+`run_date` (calendar day) instead of `as_of` (data session).
+
+- **Strict CLI** (`parse_cli`): exactly three forms run anything —
+  no args (US edition), `--cn` (China edition), `--ticker TK`
+  (lookup, no state writes). `--help`/`-h` prints usage, exit 0.
+  Anything else (unknown flag, missing/extra arguments) prints
+  usage to stderr and exits 2 without running. Cron bodies use
+  only the no-args and `--cn` forms; chat lookup uses `--ticker`.
+- **Ledger idempotency**: prediction-ledger rows are keyed
+  `(as_of, ticker)` — one call per ticker per session. A re-run
+  over the same close, same day or later, refreshes the
+  still-unscored row in place (keeping the original edition
+  `date`); a scored row is history, never rewritten and never
+  duplicated. The run logs refreshed/skipped counts to stderr.
+  Chosen over skip-append because a deliberate re-run after a
+  code fix should correct the edition; chosen over replace-all
+  because scored rows must stay point-in-time.
+- **Feed idempotency**: previous-edition selection and edition
+  insertion key on `as_of` (`select_prev_editions`,
+  `merge_edition`). A same-`as_of` re-run diffs against the
+  prior session and replaces its own edition in the 3-edition
+  window instead of duplicating it.
+- **Paper trades**: opening a flag trade is additionally guarded
+  by an existing open trade for the same ticker+side, so a
+  cross-day re-run cannot open a duplicate.
+- US and CN share the entry point and all guards. Regression
+  tests: strict parse, `--help`/unknown subprocess runs touching
+  no state files, ledger key, feed merge/prev selection.

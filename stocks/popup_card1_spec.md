@@ -108,7 +108,9 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
   (overbought); 30–70 plain, no pill. Same on the table's Score column,
   both card builders, and chat lookup cards.
 - Flags row: ALL flag pills on their own row, wrapping (💎 🔶 ⚠️ 📈/➡️ 🔥 NEW 🪤 🎯
-  💸 💧 ✂️ 💥, Tops adds 🔺 + 🔶-sell). NVDA carries only 🎯 OPPORTUNITY; ONDS carries
+  💸 💧 ✂️ 💥, Tops adds 🔺 + 🔶-sell). Flag outcomes (trap / opportunity /
+  screaming buy / cluster / capitulation / pullback / estimate revisions)
+  are scored in the signal outcome scorecard — see `signal_scorecard.md`. NVDA carries only 🎯 OPPORTUNITY; ONDS carries
   🔥 SQUEEZE, 🪤 TRAP, 💧 DILUTING, NEW. 💥 CAPITULATION (added 2026-12-06) is a red
   pill (CN bilingual 💥 CAPITULATION 恐慌抛售） whose tooltip is the row's
   capitulation_tip: the washout figures, plus — when the row's growth measures say
@@ -159,7 +161,9 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
 - SENTIMENT: 2-column grid — Insiders ("Sold $960M" + "(0B/5S)" small muted under;
   label is just "Insiders", no "3mo"), Short ("41.9%" + "4.5d" small muted under),
   Analysts ("Buy (1.79)", count in the label "Analysts · 55"), Target ("$16.68" +
-  "+294%" small muted under), Put/call ("0.34 · bullish"). (Beta was briefly the
+  "+294%" small muted under), Put/call ("0.34 · bullish"), Estimates (estimate-
+  revisions pill, see Highlights; absent when `est_rev_state` is null — CN
+  coverage is thin). (Beta was briefly the
   sixth Sentiment item on 2026-11-26; John moved it under the sparkline the
   same day — see the price block and Highlights.)
 - 13F: its OWN full-width row below Sentiment, hairline above. Header row
@@ -185,7 +189,7 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
   plus the trap/opportunity/diluting/buyback lines. Monthly popup: months-touching
   in the header, month change instead of day change.
 
-## Flip back (added 2026-11-20)
+## Flip back (added 2026-11-20; SUPERSEDED 2026-12-10 — see Card-back TA at end)
 - Clicking anywhere on the card flips it over (CSS 3D rotateY, 0.5s); clicking again
   flips back. The × close button and the "Why this score" toggle do NOT flip
   (stopPropagation). Hint line at the bottom of the front: "↻ Click card to flip —
@@ -273,7 +277,7 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
 - Avg P/E is always two rows ("Avg P/E 10y", "Avg P/E 15y") even when the windows coincide — never a collapsed "Avg P/E · 10y/15y" label (reported 2026-11-21; the collapsed label was a chat-only invention, the popup shows two rows).
 - Fair value, FCF YoY coloring and Money flow apply to the chat card exactly as on the dashboard cards — the chat card must carry all three: (a) the FV line directly under the Beta line in the price block, with the |fv_pct| ≥ 50% dollar-value pill rule (see Fair value); (b) the FCF TTM second line colored like Revenue YoY — green at ≥ +30%, red at ≤ −10%, plain otherwise (see Highlights → FCF YoY; the chat-only "YoY"-dropping abbreviation above still applies to its text); (c) the Money flow button in the header next to the score pill, opening the Sankey as an expanding panel under the card (see Money flow — Sankey chart).
 
-## Card-back news (pipeline live 2026-11-20; rendering built v139, shared 19:31)
+## Card-back news (pipeline live 2026-11-20; SCRAPPED 2026-12-10 — see Card-back TA at end)
 - On the flip back, BELOW the call-outs, hairline above, "📰 Recent news" label.
   Same on the mobile card back.
 - Up to 3 items from row.news: headline as a LINK to item.url (opens in a new
@@ -423,6 +427,14 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
   directly under the Beta line in the price block (under the sparkline)
   — "FV $233.28 (−36.0%)" on one line, same % coloring and number
   formatting as the table.
+- **Display cap (John, 2026-12-09):** fv_pct above +300% renders as
+  ">+300%" on every surface (table, cards, chat lookup, TA fundamentals
+  line as "price >300% above fair value") — a trough anchor EPS makes
+  the raw % explode (TSLA +2,697%) and the digits stop meaning
+  anything. Display only: the raw `fv_pct` value in data/ledgers is
+  unchanged (trader-flag LT variant and the pill rule read the raw
+  value). The negative side is bounded by −100%, so no cap there.
+  Python formatter: `pe_history.format_fv_pct`.
 - **Pill rule (John, 2026-11-27):** when |fv_pct| ≥ 50%, the FV DOLLAR
   VALUE wears a pill — green pill when under fair value, red pill when
   over (the table's green/red pill colors). The % itself NEVER wears
@@ -478,6 +490,21 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
   pair whenever P/E is missing or > 100.
 - **Earnings surprise %**: green at ≥ +5%, red at ≤ −5%, plain otherwise; the
   3 quarter dots are colored per beat/miss. ✓ in cards.
+- **Estimate revisions** (added 2026-12-09, John's request): % change in
+  current-fiscal-year (0y) EPS consensus over 90 days (Yahoo `eps_trend`),
+  fields `est_rev_pct` (1dp) / `est_rev_up` / `est_rev_down` (analyst
+  revision counts, last 30 days) / `est_rev_state`. Pill: "Estimates ↑ +6%"
+  green when pct > +2, "Estimates ↓ −9%" red when pct < −2, "Estimates →
+  flat" muted within ±2. Placement: TABLE — Earnings column, line under the
+  EPS surprise dots (surprise = past vs estimate, revisions = estimate
+  moving); CARDS — Sentiment grid with Analysts/Target. Tooltip carries the
+  counts ("forward EPS revised up 6% in 90 days · 18 up / 2 down"). Null
+  state renders NOTHING (no pill, no line): backend nulls pct when the
+  90-days-ago consensus is ≤ 0 (incl. zero-filled history, common for
+  A-shares), on sign flip, or |pct| > 200. CN label bilingual:
+  盈利预期上调 (up) / 盈利预期下调 (down) / 盈利预期持平 (flat); CN coverage
+  thin by data, not by design — nulls are expected there. Display-only,
+  never part of the score.
 - **Revenue YoY**: green `.earn-rev-up` at ≥ +30%, red `.earn-rev-down` at
   ≤ −10%, plain otherwise. ✓ FIXED 2026-11-20 (repair-authorized build):
   both card builders now color it like the table's earnings cell.
@@ -532,20 +559,36 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
   go hollow. Tooltip = `health_tip` with every underlying number; CN rows
   append the Chinese line (`cn_scan.add_health_tip_zh`). **Value pill**
   (price-dependent, separate from score): Cheap (green) / Fair (amber) /
-  Expensive (red) / n/a, median of three independent reads (John,
+  Expensive (red) / Shrinking (brown, override below) / n/a, median of
+  three independent reads (John,
   2026-12-08): (A) multiple vs normal — P/E vs own history ±25%,
   fallbacks in order: forward P/E > 40 guardrail (Expensive), P/E vs
   sector median ±25%, P/S vs sector median ±25%; (B) FCF yield
   (≥5% / 2–5% / <2%); (C) price vs growth — forward P/E vs
   growth-implied fair multiple clamp(growth, 8, 30) at ±25% bands,
   growth = fv_growth else revenue_growth (replaced the FV-gap read,
-  which double-counted A). Needing ≥2 reads; fields
+  which double-counted A). **Shrinking override** (John, 2026-12-09):
+  revenue_growth < −2% turns a Fair/Cheap verdict into **Shrinking**
+  (CN: 营收萎缩) — the PEG read is undefined on negative growth, so
+  Fair/Cheap would mislead for a shrinking business (value trap);
+  −2% aligns with the growth pill's ±2% Flat band (−2..0 stays
+  Fair/Cheap); Expensive is unchanged. Tooltip carries "Revenue shrinking (X%) —
+  no PEG read; multiple alone would read Fair/Cheap" (+ CN line).
+  Needing ≥2 reads; fields
   `value_verdict`/`value_tip`/`ps_vs_sector_pct`/`pe_vs_sector_pct`/
   `fwd_pe_guardrail`/`peg_read`, CN bilingual tip. The page renders the
   feed's `value_verdict`/`value_tip` when present (single source of
   truth).
   Computed inside `add_scores`, so every scored row carries
   `health_dots`/`health_tip`/`health_vals`/`value_verdict`/`value_tip`.
+  **Score n/a** (John, 2026-12-09): ≥4 of 7 dots hollow → `score_na`
+  true (+ `score_missing` count) — the number measures missing data,
+  not company quality (financials median 1/10 on 5.6/7 hollow), so
+  surfaces render a grey "— n/a" pill instead of a Weak verdict;
+  numeric score fields stay in the data for sorting/history, n/a
+  rows sort last in backend rankings, tooltip carries "Insufficient
+  comparable data (k/7 measures missing) — score not meaningful"
+  (+ CN 可比数据不足…评分无意义).
 - **RSI arrow**: green ↑ improving / red ↓ worsening / muted → flat. ✓ in cards.
 - **vs High**: plain muted, NO color — confirm it stays plain on every
   surface. ✓ in cards.
@@ -618,3 +661,68 @@ widget-052ae3f2; ONDS reference mockup: widget-90cae29d. All values real data.
 ## Outlier highlighting — REMOVED (2026-11-20)
 - A "⚡ Outliers:" line under the flags row was mocked on ONDS and removed at John's
   request. Do not re-add it or propose in-row outlier highlighting unprompted.
+
+## TA test popup — US-only trial (John, 2026-12-10)
+Separate "TA test" entry beside existing US TA button; existing TA
+popup canonical, CN unchanged until promotion. Simplified hierarchy
+(verdict, context chips, Why incl. CMF inflow/outflow, Watch
+exceptions, price-position bar without Trigger marker and scaled to
+include all plotted levels incl. walls, two-column Levels with
+wall/extreme-OI callouts, one muted context line), NO Detail section,
+no click-to-expand. Full design in ta_spec.md §18.
+
+## Card-back TA (John, 2026-12-10; supersedes Flip back + Card-back news)
+- Every dashboard card flip (US+CN, Bottoms/Tops/Watchlist/special,
+  desktop popup / mobile / compare) shows that stock's CURRENT TA
+  on the back, same data and layout as the watchlist TA popup.
+  No pros/cons, no news, no 3-day history/changes on the card back.
+- Data: `dashboard_data_ta_cards.json` / `dashboard_data_cn_ta_cards.json`
+  via `ta_cards.py` (ta_spec.md §33). Watchlist records reuse the
+  daily TA feed; outside-watchlist TA refreshes only on existing
+  scheduled dashboard pulls, never a new daily cadence.
+- The news pull is stopped; stale `news` fields may remain in dump
+  rows unused. News code is dormant, not deleted.
+
+## Insider-average + sector-RS data contract (2026-12-10)
+
+TA/feed/card records carry `insider_avg_buy_price_3m`,
+`insider_buy_dollars_3m`, `insider_net_dollars_3m`,
+`insider_buy_shares_3m`, `insider_dollars_partial` (CN values ¥,
+normalized from `cn_insider_*` dashboard fields). Whale marker:
+cluster-buying average first; otherwise insider average only when
+net > 0 and buy value ≥ 1M local currency, 🐋 Bought $X (CN ¥).
+Sector RS contract is exactly `sector_rs_pct`,
+`sector_rs_rising`, `sector_benchmark` (US SPDR ETF; CN explicit
+nulls — no honest broad benchmark history yet). Both annotation
+only. See ta_spec.md §36–§37.
+
+## Shelf S/R on TA surfaces (John, 2026-12-11)
+Card-back TA and the TA popup show shelf support/resistance
+(ta_spec.md §39): price-bar markers at shelf centers, levels
+beyond ±40% as dashed off-scale end labels, broken levels
+striped/✕, Levels boxes with zone lo–hi + kind tag + monthly
+mark/age + next/broken lines + ATH distance. Records without
+`sr` render as before; tactical levels never displayed.
+US+CN in sync, CN bilingual.
+
+## Intraweek developing rows (John, 2026-12-12)
+- Wed/Fri intraweek runs merge developing TOUCHES (latest price through
+  the closed-week band) into the four weekly dashboard files
+  (US/CN × Bottoms/Tops) as full enriched rows via
+  `intraweek_dashboard.py`, run by the intraweek crons after the warning
+  check, followed by the feed push. Near (within 2%) names are NOT
+  added — touches only; the near section stays confirmed-only.
+- Developing rows carry `developing: true`, status "touch", and show a
+  small "developing" pill (CN: "developing 形成中") beside the ticker on
+  table + cards, distinct from the teal NEW badge. File metadata:
+  `developing_count`, `developing_as_of`, `developing_tickers`.
+- NEW (`is_new`) on first appearance in the file only (one-refresh
+  semantics): still developing on the second intraweek run keeps the
+  row, loses NEW; a name that stops touching is removed on that merge.
+  Confirmed Saturday rows are the untouched base (confirmed wins, no
+  duplicates). Saturday's dump overwrites wholesale — no developing
+  residue; a name already shown developing gets no second NEW when it
+  confirms, a name first touching Friday's session gets NEW Saturday.
+- Counts, sections, filters, heatmap and derived lists
+  (screaming/undervalued/oversold, tops equivalents) include developing
+  rows like confirmed rows. Alert state/chat counts unchanged.

@@ -28,6 +28,8 @@ SHANGHAI = ZoneInfo("Asia/Shanghai")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bollinger_scan as bs
+from state_io import save_json_atomic
+import errcount
 import cn_scan
 from dump_monthly_dashboard import next_intramonth_day
 
@@ -73,7 +75,7 @@ def main():
         next_update = "Next intra-month check: " + nxt.strftime("%d %b %Y")
 
     results = cn_scan.enrich_fundamentals_cn(bs.sort_by_pe(rows))
-    results = cn_scan.enrich_cn_rows(results, monthly=True, tops=False)
+    results = cn_scan.enrich_cn_rows(results, monthly=True, tops=False, signal_date=cn_scan.latest_cn_close_date().isoformat(), source="cn_monthly")
     bs.mark_new(results, OUT)
     indices, indices_date = cn_scan.fetch_indices_cn()
     regime = cn_scan.fetch_regime_cn()
@@ -93,7 +95,7 @@ def main():
         "undervalued": [r["ticker"] for r in results if r.get("undervalued")],
         "oversold": [(r["ticker"], r.get("rsi")) for r in results if r.get("oversold")],
     }
-    OUT.write_text(json.dumps(out, indent=1, default=str))
+    save_json_atomic(OUT, out, indent=1, default=str)
     print(f"wrote {len(results)} CN stocks ({read_type}, as of {as_of}) to {OUT}")
     print("touching:", [r["ticker"] for r in results if r["status"] == "touch"])
     print("near:", [r["ticker"] for r in results if r["status"] == "near"])
@@ -101,4 +103,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

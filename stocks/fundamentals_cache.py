@@ -57,6 +57,8 @@ from pathlib import Path
 import pandas as pd
 import yfinance as yf
 
+from state_io import file_lock, load_json, merge_dicts, save_json_atomic
+
 HERE = Path(__file__).resolve().parent
 CACHE_FILE = HERE / "fundamentals_cache.json"
 TTL_DAYS = 45
@@ -132,11 +134,17 @@ def _load():
 
 
 def _save_locked():
-    global _dirty, _last_save
+    global _dirty, _last_save, _file_cache
     if not _dirty or _file_cache is None:
         return
     try:
-        CACHE_FILE.write_text(json.dumps(_file_cache, separators=(",", ":")))
+        # Merge under flock (audit item 1): overlapping dumps each
+        # hold a full in-memory copy; last-writer-wins lost entries.
+        with file_lock(CACHE_FILE):
+            disk = load_json(CACHE_FILE, {})
+            _file_cache = merge_dicts(disk, _file_cache)
+            save_json_atomic(CACHE_FILE, _file_cache,
+                             separators=(",", ":"))
         _dirty = False
         _last_save = time.time()
     except Exception:

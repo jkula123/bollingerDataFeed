@@ -3,6 +3,8 @@
 scheduled-task delivery spec. Writes the message to stdout and to
 ~/workspace/stocks/ta_message_2026-11-30.md for the run record."""
 import json
+
+import warning_grouping
 from datetime import datetime
 
 LATEST = "/home/hatch/workspace/stocks/ta_latest.json"
@@ -27,7 +29,13 @@ lines = []
 hdr = f"📊 Watchlist TA — {d['run_date']} (data as of {d['as_of']} close)"
 acc = d.get("accuracy")
 if acc:
-    hdr += f"\nCall accuracy (last {acc['matured']} matured): {acc['correct']}/{acc['matured']} = {acc['pct']}%"
+    hdr += f"\nCall accuracy (last {acc['matured']} matured directional, Conflict excluded): {acc['correct']}/{acc['matured']} = {acc['pct']}%"
+    _cf = acc.get("conflict") or {}
+    if _cf.get("n"):
+        hdr += f" · Conflict {_cf['correct']}/{_cf['n']} = {_cf['pct']}%"
+    if acc.get("total_matured"):
+        hdr += (f" ({acc['total_matured']} scored over "
+                f"{acc['distinct_dates']} dates)")
 lines.append(hdr)
 
 # 1b. Market regime
@@ -79,7 +87,7 @@ else:
         for w in warns:
             if w["kind"] != kind:
                 continue
-            t, why = w["ticker"], w["why"]
+            t, why = w["ticker"], warning_grouping.display_why(w)
             if kind == "downside":
                 lines.append(f"**{t}** — {why}.")
             elif kind == "top":
@@ -142,7 +150,7 @@ else:
         lines.append(line)
 
 # 5. Per-stock lines: watchlist order, then TA-only indices
-arrows = {"Up": "↑ Up", "Down": "↓ Down", "Sideways": "→ Sideways"}
+arrows = {"Up": "↑ Up", "Down": "↓ Down", "Sideways": "→ Conflict"}
 for t in tickers + ta_only:
     s = stocks.get(t)
     if s is None:
@@ -160,8 +168,17 @@ for t in tickers + ta_only:
     au, ad = s.get("align_up"), s.get("align_down")
     acounts = (f" ▲{au} ▼{ad}" if isinstance(au, int)
                and isinstance(ad, int) else "")
+    _sr = s.get("sr") or {}
+    def _kt(lv):
+        if not lv:
+            return ""
+        t = lv.get("kind") or ""
+        if lv.get("monthly"):
+            t += " monthly"
+        return f" [{t}]" if t else ""
     line = (f"{t} {money(s['price'])} {prefix}{call}{acounts} — {s['rationale']} "
-            f"(S {money(s['support'])} / R {money(s['resistance'])})")
+            f"(S {money(s['support'])}{_kt(_sr.get('support'))} / "
+            f"R {money(s['resistance'])}{_kt(_sr.get('resistance'))})")
     sz = s.get("sell_zone")
     st = s.get("sell_trigger")
     if sz and st is not None:

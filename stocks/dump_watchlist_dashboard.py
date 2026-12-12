@@ -34,9 +34,12 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import bollinger_scan as bs
+from state_io import save_json_atomic
+import errcount
 import lookup_ticker
 import news
 import score_list
+import signal_scorecard
 from dump_weekly_dashboard import SHANGHAI, latest_close_date
 
 LIST_FILE = HERE / "watchlist_tab.json"
@@ -126,6 +129,7 @@ def main():
     # Capitulation pill: inherited from the Capitulation section's
     # 3-week retention (the flag itself is print-week-only).
     results = score_list.stamp_capitulation_from_section(results)
+    signal_scorecard.capture_rows(results, "us", as_of_date.isoformat(), "us_watchlist")
     # Keep the judged news refresh_news.py wrote (new tickers get []).
     news.carry_forward(results, OUT)
     # A reused row whose ticker is new to this file keeps the weekly
@@ -156,7 +160,7 @@ def main():
         "oversold": [(r["ticker"], r.get("rsi")) for r in results
                      if r.get("oversold")],
     }
-    OUT.write_text(json.dumps(out, indent=1, default=str))
+    save_json_atomic(OUT, out, indent=1, default=str)
     print(f"wrote {len(results)} watchlist stocks (as of {out['as_of']}) "
           f"to {OUT}")
     if pending:
@@ -171,4 +175,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

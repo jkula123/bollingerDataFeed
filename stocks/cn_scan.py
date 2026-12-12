@@ -104,6 +104,7 @@ import cn_pe_history
 import sankey
 import score_list
 from state_io import save_json_atomic
+import errcount
 
 HERE = Path(__file__).resolve().parent
 CN_UNIVERSE_FILE = HERE / "cn_universe.json"
@@ -215,6 +216,7 @@ def fetch_fundamentals_cn(sym):
     try:
         info = bs.info_cache.fetch_info(sym)
     except Exception:
+        errcount.note('fundamentals_cn')
         return sym, {}
     # Refresh signal for the statement cache (audit item 9, mirroring
     # bs.fetch_fundamentals): mostRecentQuarter exists for A-shares
@@ -366,6 +368,7 @@ def cn_sector_pe_medians():
         medians = {s: v["median_pe"] for s, v in raw.items()
                    if isinstance(v, dict) and _num(v.get("median_pe"))}
     except Exception:
+        errcount.note('cn_sector_pe_medians')
         medians = {}
     _CN_MEDIANS_CACHE = medians
     return medians
@@ -457,7 +460,8 @@ def add_overvalued_cn(results):
 # Full dump enrichment (the CN subset of the US dump pipeline, in order)
 # ---------------------------------------------------------------------------
 
-def enrich_cn_rows(results, monthly=False, tops=False):
+def enrich_cn_rows(results, monthly=False, tops=False,
+                   signal_date=None, source=None):
     """Everything the CN dashboard dumps attach, in the US dumps' order:
     fundamentals -> P/E history (cn_pe_history) -> FCF growth ->
     TTM high -> sparkline -> earnings surprises -> interest
@@ -493,6 +497,10 @@ def enrich_cn_rows(results, monthly=False, tops=False):
     for r in results:
         if r["ticker"] in es:
             r.update(es[r["ticker"]])
+    er = bs.fetch_estimate_revisions([r["ticker"] for r in results])
+    for r in results:
+        if r["ticker"] in er:
+            r.update(er[r["ticker"]])
     ic = bs.fetch_interest_coverage([r["ticker"] for r in results])
     for r in results:
         if r["ticker"] in ic:
@@ -526,6 +534,9 @@ def enrich_cn_rows(results, monthly=False, tops=False):
     add_score_tip_zh(results)
     add_health_tip_zh(results)
     add_value_tip_zh(results)
+    if signal_date and source:
+        import signal_scorecard
+        signal_scorecard.capture_rows(results, "cn", signal_date, source)
     return results
 
 
@@ -845,8 +856,11 @@ def _score_tip_zh(r):
     raw_s = f"{raw:g}" if _num(raw) else "?"
     lines = [f"{r['ticker']} 评分 {r.get('score')}/10 — "
              f"{_TIER_ZH.get(r.get('score_tier'), r.get('score_tier'))}"
-             f"（公司质量）。",
-             _health_zh_line(r)]
+             f"（公司质量）。"]
+    if r.get("score_na"):
+        lines.append(f"可比数据不足（7项中{r.get('score_missing')}项缺失）"
+                     f"— 评分无意义。")
+    lines.append(_health_zh_line(r))
     lines += _zh_flag_line(r)
     lines.append(f"评分按 7 个质量分项换算为 /10（原始分 {raw_s}/7）。"
                  f"价格与基本面的关系见单独的估值标签。")
@@ -909,6 +923,10 @@ def add_value_tip_zh(results):
             frag.append(f"预期市盈率 {r['forward_pe']:.0f} 对比增长 "
                         f"{g:.0f}%" if _num(g) else
                         f"预期市盈率 {r['forward_pe']:.0f}")
+        if r.get("value_verdict") == "shrinking" \
+                and _num(r.get("revenue_growth")):
+            frag.append(f"营收萎缩 ({r['revenue_growth']:+.1f}%) — "
+                        f"无 PEG 读数；仅看倍数会读作公允/便宜")
         r["value_tip"] = tip + "\n估值 — " + (" · ".join(frag) if frag else "无数据")
     return results
 
@@ -961,12 +979,14 @@ def fetch_indices_cn():
                 try:
                     pc = yf.Ticker(sym).fast_info.get("previousClose")
                 except Exception:
+                    errcount.note('indices_cn')
                     pc = None
                 if isinstance(pc, (int, float)) and pc > 0:
                     row["change_pct"] = round((v / pc - 1) * 100, 2)
             out.append(row)
         return out, last.strftime("%Y-%m-%d")
     except Exception as e:
+        errcount.note('indices_cn')
         log(f"  CN indices download failed: {e}")
         return [], None
 
@@ -1004,6 +1024,7 @@ def fetch_regime_cn():
                 "mid_slope_pct": round((m_now / m_prev - 1) * 100, 2),
                 "as_of": str(closes.index[-1].date())}
     except Exception as e:
+        errcount.note('regime_cn')
         print(f"  CN regime download failed: {e}", file=sys.stderr)
         return None
 
@@ -1016,6 +1037,7 @@ def latest_cn_close_date():
         if not data.empty:
             return data.index[-1].date()
     except Exception:
+        errcount.note('latest_cn_close_date')
         pass
     return date.today() - timedelta(days=1)
 
@@ -1205,4 +1227,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

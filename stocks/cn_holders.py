@@ -134,6 +134,8 @@ def _fetch_insiders_live(ticker):
     cutoff = date.today() - timedelta(days=INSIDER_WINDOW_DAYS)
     net_value = 0.0
     net_shares = 0
+    buy_value = sell_value = 0.0
+    buy_shares = sell_shares = 0
     buys = sells = 0
     events = []
     page = 1
@@ -175,8 +177,12 @@ def _fetch_insiders_live(ticker):
             net_shares += int(shares)
             if shares > 0:
                 buys += 1
+                buy_value += abs(value)
+                buy_shares += int(shares)
             else:
                 sells += 1
+                sell_value += abs(value)
+                sell_shares += abs(int(shares))
             # Individual transaction for display: name and role
             # verbatim in Chinese, exactly as the feed returns them.
             events.append({
@@ -197,6 +203,14 @@ def _fetch_insiders_live(ticker):
         "cn_insider_net_shares": net_shares,
         "cn_insider_buys": buys,
         "cn_insider_sells": sells,
+        "cn_insider_buy_value_3m": int(round(buy_value)),
+        "cn_insider_sell_value_3m": int(round(sell_value)),
+        "cn_insider_buy_shares_3m": buy_shares,
+        "cn_insider_sell_shares_3m": sell_shares,
+        "cn_insider_avg_buy_price_3m": (
+            round(buy_value / buy_shares, 2) if buy_shares else None),
+        "cn_insider_avg_sell_price_3m": (
+            round(sell_value / sell_shares, 2) if sell_shares else None),
         # Rows arrive newest first; keep the 10 most recent.
         "cn_insider_events": events[:10],
     }
@@ -213,7 +227,9 @@ def fetch_cn_insiders(ticker, _cache=None):
     # so the display field is not suppressed for a week. (An empty
     # entry needs no events: there were no trades to list.)
     if _fresh(entry) and (not entry.get("data")
-                          or "cn_insider_events" in entry["data"]):
+                          or ("cn_insider_events" in entry["data"]
+                              and "cn_insider_avg_buy_price_3m"
+                              in entry["data"])):
         return dict(entry.get("data") or {})
     try:
         data = _fetch_insiders_live(ticker)

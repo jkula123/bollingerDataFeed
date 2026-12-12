@@ -68,6 +68,7 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 import bollinger_scan as bs  # noqa: E402
 from history_cache import cached_download  # noqa: E402
+from state_io import save_json_atomic
 
 BW_PCTILE = 25.0        # bandwidth percentile gate (quartile)
 BW_WINDOW = 52          # trailing weeks for the percentile
@@ -515,7 +516,7 @@ def run_region(region):
     out = {"read_type": "weekly-squeeze", "region": region,
            "check_date": date.today().isoformat(),
            "stocks": members}
-    out_file.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    save_json_atomic(out_file, out, indent=1, ensure_ascii=False)
     summary = {"region": region, "funnel": funnel,
                "members": [r["ticker"] for r in members],
                "entered": entered, "fired_up": fired_up,

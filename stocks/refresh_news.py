@@ -39,6 +39,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from news import fetch_candidates, fetch_news, MAX_ITEMS
+from state_io import save_json_atomic
 
 FILES = [
     "dashboard_data.json",
@@ -133,7 +134,7 @@ def cmd_apply_picks(picks_path, candidates_path):
             r["news"] = items
             if items:
                 with_news += 1
-        (HERE / name).write_text(json.dumps(d, indent=1, default=str))
+        save_json_atomic(HERE / name, d, indent=1, default=str)
     n_tickers = sum(1 for v in news_map.values() if v)
     print(f"news: {n_tickers} tickers with news, "
           f"{len(news_map) - n_tickers} with none (empty list kept)")
@@ -164,7 +165,7 @@ def cmd_legacy():
     for name, d in data.items():
         for r in d.get("stocks", []):
             r["news"] = news_map.get(r["ticker"], [])
-        (HERE / name).write_text(json.dumps(d, indent=1, default=str))
+        save_json_atomic(HERE / name, d, indent=1, default=str)
     print(f"news: {with_news} tickers with news, "
           f"{len(tickers) - with_news} with none (empty list kept)")
     res = subprocess.run([sys.executable, PUSH])

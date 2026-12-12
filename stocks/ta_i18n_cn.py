@@ -39,7 +39,7 @@ Public API:
 """
 import re
 
-_CALL = {"Up": "Up 上涨", "Down": "Down 下跌", "Sideways": "Sideways 震荡"}
+_CALL = {"Up": "Up 上涨", "Down": "Down 下跌", "Sideways": "Conflict 冲突", "Conflict": "Conflict 冲突"}
 _BIAS = {"Bullish": "Bullish 偏多", "Bearish": "Bearish 偏空",
          "Neutral": "Neutral 中性"}
 _TF = {"Weekly": "Weekly 周线", "Daily": "Daily 日线", "2H": "2H", "4H": "4H"}
@@ -105,6 +105,8 @@ PATTERNS = [
     # Warning why-parts
     (r"broke below swing support ¥([\d,\.]+)",
      lambda m: f"broke below swing support 跌破摆动支撑 ¥{m.group(1)}"),
+    (r"broke below shelf support ¥([\d,\.]+)",
+     lambda m: f"broke below shelf support 跌破平台支撑 ¥{m.group(1)}"),
     (r"weekly RSI fell through 50 \((\d+)\)",
      lambda m: f"weekly RSI fell through 50 周线RSI跌破50 ({m.group(1)})"),
     (r"high short interest \(([\d\.]+)% of float, ([\d\.]+)d to cover\)",
@@ -175,7 +177,7 @@ PATTERNS = [
     # Fundamentals fair-value items
     (r"price (\d+)% below fair value",
      lambda m: f"price 价格低于公允价值 {m.group(1)}%"),
-    (r"price (\d+)% above fair value",
+    (r"price (>?[\d]+)% above fair value",
      lambda m: f"price 价格高于公允价值 {m.group(1)}%"),
     # Generic "% away" suffix (walls, Fib)
     (r"([\d\.]+)% away",
@@ -267,6 +269,8 @@ PHRASES = [
      "daily below lower Bollinger band 日线低于布林下轨 (stretched 超卖拉伸）"),
     ("sitting on daily support", "sitting on daily support 位于日线支撑"),
     ("pressing daily resistance", "pressing daily resistance 压近日线阻力"),
+    ("sitting on shelf support", "sitting on shelf support 位于平台支撑"),
+    ("pressing shelf resistance", "pressing shelf resistance 压近平台阻力"),
     # ---- timeframe_bias notes
     ("above EMA50", "above EMA50 高于EMA50"),
     ("below EMA50", "below EMA50 低于EMA50"),
@@ -294,6 +298,18 @@ PHRASES = [
     ("Squeeze coil", "Squeeze coil 挤压区间"),
     ("in squeeze", "in squeeze 挤压中"),
     # ---- warning why-parts
+    # Grouped warning family labels (John, 2026-12-10;
+    # warning_grouping.py) — bilingual like every CN TA surface.
+    ("Trend down · ", "Trend down 趋势向下 · "),
+    ("Structure down · ", "Structure down 结构向下 · "),
+    ("Momentum down · ", "Momentum down 动量向下 · "),
+    ("Momentum divergence · ", "Momentum divergence 动量背离 · "),
+    ("Fundamental risk · ", "Fundamental risk 基本面风险 · "),
+    ("Overbought · ", "Overbought 超买 · "),
+    ("Extension · ", "Extension 过度延伸 · "),
+    ("Volume · ", "Volume 成交量 · "),
+    ("Regime · ", "Regime 机制 · "),
+    ("Options · ", "Options 期权 · "),
     ("weekly bearish", "weekly bearish 周线偏空"),
     ("all three timeframes aligned down",
      "all three timeframes aligned down 三周期一致向下"),
@@ -304,6 +320,7 @@ PHRASES = [
      "Bollinger bandwidth squeeze 布林带宽挤压（过去一年最低四分位） "
      "with momentum turning up 动量转强"),
     ("No clear swing resistance", "No clear swing resistance 无明确摆动阻力"),
+    ("No clear resistance", "No clear resistance 无明确阻力"),
     ("Bearish RSI divergence (W) — price made a higher high but RSI "
      "didn't confirm",
      "Bearish RSI divergence 看跌RSI背离 (W) — price made a higher high "
@@ -387,6 +404,7 @@ PHRASES = [
     ("3M ", "3M 三月期 "),
     ("curve ", "curve 收益率曲线 "),
     ("DXY", "DXY 美元指数"),
+    ("US VIX", "US VIX 美国恐慌指数"),
     ("VIX", "VIX 恐慌指数"),
     ("credit ", "credit 信用 "),
     ("WTI ", "WTI 原油 "),
@@ -607,14 +625,16 @@ PHRASES = [
      "the call above still governs direction. 买入区域：价格位于底部（支撑或未回补的看涨公允价值缺口），伴有早期转向信号且无陷阱标记——或优质评级的反转。卖出区域：价格位于周线卖出区域，或在阻力处伴随拉伸/走弱动量。属于位置标记，不是交易指令——上方的信号仍决定方向。"),
     ("The call is a weighted vote of the three timeframe "
      "biases — weekly ×3, daily ×2, short timeframe ×1. If "
-     "neither side clears the cutoff the call is Sideways. "
+     "neither side clears the cutoff the call is Conflict "
+     "(timeframes disagree, no edge). "
      "Fundamentals never change the call; they only confirm "
      "or conflict with it.",
      "The call is a weighted vote of the three timeframe "
      "biases — weekly ×3, daily ×2, short timeframe ×1. If "
-     "neither side clears the cutoff the call is Sideways. "
+     "neither side clears the cutoff the call is Conflict "
+     "(timeframes disagree, no edge). "
      "Fundamentals never change the call; they only confirm "
-     "or conflict with it. 信号是三个周期偏向的加权投票——周线×3、日线×2、短周期×1。任一方未越过阈值则为震荡。基本面从不改变信号，只确认或冲突。"),
+     "or conflict with it. 信号是三个周期偏向的加权投票——周线×3、日线×2、短周期×1。任一方未越过阈值则为冲突（周期不一致，无优势）。基本面从不改变信号，只确认或冲突。"),
     ("Each timeframe&#x27;s bias scores its trend (price and "
      "EMA20 vs EMA50, EMA50 slope), momentum (RSI zones, "
      "MACD), Bollinger %B and price action (swing structure, "
@@ -684,6 +704,7 @@ PHRASES.extend([
     ("Gap ", "Gap 跳空 "),
     (" · top decile", " · top decile 最高十分位"),
     (" · accumulating", " · accumulating 吸筹中"),
+    (" · distributing", " · distributing 派发中"),
     (" · confirmed · day ", " · confirmed 已确认 · day 第"),
     ("sell trigger: close below ", "sell trigger 卖出触发： close below 跌破 "),
     ("exit trigger: close below ", "exit trigger 退出触发： close below 跌破 "),
@@ -708,7 +729,7 @@ PATTERNS.extend([
 # because the surrounding pattern/phrase already translated them; the
 # entries below cover standalone occurrences (report lines, chat chips).
 WORDS = [
-    ("Up", "Up 上涨"), ("Down", "Down 下跌"), ("Sideways", "Sideways 震荡"),
+    ("Up", "Up 上涨"), ("Down", "Down 下跌"), ("Sideways", "Conflict 冲突"), ("Conflict", "Conflict 冲突"),
     ("Bullish", "Bullish 偏多"), ("Bearish", "Bearish 偏空"),
     ("Neutral", "Neutral 中性"), ("Mixed", "Mixed 混合"),
     ("Rising", "Rising 上升"), ("Falling", "Falling 下降"),
@@ -723,6 +744,7 @@ WORDS = [
     ("Soft", "Soft 偏弱"), ("Firm", "Firm 偏强"),
     ("steepening", "steepening 趋陡"), ("flattening", "flattening 趋平"),
     ("accumulating", "accumulating 吸筹中"),
+    ("distributing", "distributing 派发中"),
     ("lean positive", "lean positive 偏乐观"),
     ("lean negative", "lean negative 偏悲观"),
     ("bp", "bp 基点"),
@@ -865,6 +887,18 @@ WORDS.extend([
 # still win where they apply.
 PHRASES.extend([
     ("BUY · LT", "BUY · LT 买入·长期"),
+])
+# Calibration display (John, 2026-12-11): bearish fade + monthly
+# conviction annotation, bilingual.
+PHRASES.extend([
+    ("Bearish faded", "Bearish faded 看跌已淡化"),
+    ("vote neutralized", "vote neutralized 投票已中和"),
+    ("Monthly trend supports Down — high conviction context",
+     "Monthly trend supports Down — high conviction context "
+     "月线趋势支持下跌——高确信背景"),
+    ("Down against monthly uptrend — lower conviction",
+     "Down against monthly uptrend — lower conviction "
+     "下跌与月线上升趋势相悖——确信度较低"),
 ])
 WORDS.extend([
     ("BUY", "BUY 买入"),

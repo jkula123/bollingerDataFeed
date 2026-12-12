@@ -21,10 +21,13 @@ SHANGHAI = ZoneInfo("Asia/Shanghai")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bollinger_scan as bs
+from state_io import save_json_atomic
+import errcount
 import thirteenf
 import pe_history
 import sankey
 import score_list
+import signal_scorecard
 import earnings_validate
 import news
 
@@ -92,6 +95,10 @@ def main():
     for r in results:
         if r["ticker"] in es:
             r.update(es[r["ticker"]])
+    er = bs.fetch_estimate_revisions([r["ticker"] for r in results])
+    for r in results:
+        if r["ticker"] in er:
+            r.update(er[r["ticker"]])
     # Validate Yahoo's reported EPS against EDGAR (observational only:
     # flags dual-class disagreements and gap anomalies for review,
     # never changes any row data).
@@ -116,6 +123,7 @@ def main():
     score_list.add_capitulation(results)
     score_list.add_pe_highlight(results)
     score_list.add_scores(results)
+    signal_scorecard.capture_rows(results, "us", as_of_date.isoformat(), "us_weekly")
     bs.mark_new(results, OUT)
     # Keep the card-back news refresh_news.py wrote: dumps never fetch news,
     # they only carry the previous run's lists forward (new tickers get []).
@@ -141,7 +149,7 @@ def main():
         "undervalued": [r["ticker"] for r in results if r.get("undervalued")],
         "oversold": [(r["ticker"], r.get("rsi")) for r in results if r.get("oversold")],
     }
-    OUT.write_text(json.dumps(out, indent=1, default=str))
+    save_json_atomic(OUT, out, indent=1, default=str)
     print(f"wrote {len(results)} stocks ({read_type}, as of {out['as_of']}) to {OUT}")
     print("touching:", sum(1 for r in results if r["status"] == "touch"),
           "near:", sum(1 for r in results if r["status"] == "near"))
@@ -149,4 +157,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

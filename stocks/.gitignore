@@ -78,6 +78,11 @@ cn_sector_ps_medians.json
 cluster_ledger.jsonl
 cluster_ledger_cn.jsonl
 pullback_ledger.jsonl
+signal_episodes.jsonl
+ai_opinions.jsonl
+ai_opinion_scores.json
+ai_opinion_scorecard.md
+short_interest_history.jsonl
 margin_debt.json
 ta_learning_log_cn.md
 archive/*.json
@@ -87,3 +92,6 @@ archive/*.log
 !tests/fixtures/*.json
 
 history_cache/
+dashboard_v1.3/
+*.lock
+dashboard_v1.4/

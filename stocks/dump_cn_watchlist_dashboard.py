@@ -40,6 +40,8 @@ SHANGHAI = ZoneInfo("Asia/Shanghai")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import bollinger_scan as bs
+from state_io import save_json_atomic
+import errcount
 import cn_scan
 import lookup_ticker
 import score_list
@@ -138,7 +140,7 @@ def main():
         print(f"  {sym}: base row ok")
     if results:
         results = cn_scan.enrich_fundamentals_cn(results)
-        results = cn_scan.enrich_cn_rows(results, monthly=False, tops=False)
+        results = cn_scan.enrich_cn_rows(results, monthly=False, tops=False, signal_date=as_of_date.isoformat(), source="cn_watchlist")
         for r in results:
             r["status"] = "watch"
             r.pop("news_candidates", None)
@@ -168,7 +170,7 @@ def main():
         "oversold": [(r["ticker"], r.get("rsi")) for r in results
                      if r.get("oversold")],
     }
-    OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    save_json_atomic(OUT, out, indent=1, ensure_ascii=False)
     print(f"wrote {len(results)} CN watchlist stocks (as of {out['as_of']}) "
           f"to {OUT}")
     if pending:
@@ -183,4 +185,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

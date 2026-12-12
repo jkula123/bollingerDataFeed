@@ -98,9 +98,9 @@ before the counter renders neither.
 Monthly trend + CMF + Fib (John, 2026-12-02; spec §§23–25):
 "Monthly ↑ Up / ↓ Down / → Mixed" and the "CMF D +0.12 · W −0.03"
 segment (daily value green when accumulating, red when
-distributing, muted when neutral; "· accumulating" appended on the
-quiet-accumulation tell) ride on the biases line, mirroring the
-popup/report. A confluent Fib 61.8% level tags the level cell it
+distributing, muted when neutral; "· accumulating" / "· distributing"
+appended on the exact quiet-accumulation/distribution tells)
+ride on the biases line, mirroring the popup/report. A confluent Fib 61.8% level tags the level cell it
 reinforces in the levels grid; a near-but-not-confluent level (or
 one confluent only with an FVG edge, which has no popup cell)
 gets one small line under the grid. Nothing renders when no level
@@ -112,6 +112,8 @@ import math
 import os
 import re
 import sys
+
+import warning_grouping
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
@@ -244,6 +246,10 @@ T_MACD = ("The MACD histogram just changed sign — the earliest momentum "
 T_STRUCT = ("The swing highs and lows just changed character — higher highs "
             "and higher lows is bullish structure, lower highs and lower "
             "lows is bearish.")
+T_BOS = ("Break of structure: price closed through the most recent "
+         "swing high/low. BOS = with the prior structure (trend "
+         "continuation); structure change (CHoCH) = against it, the "
+         "first sign the trend may be turning. Annotation only.")
 T_CANDLE = ("A candlestick reversal pattern on the latest completed bar, "
             "at a meaningful place in the trend.")
 T_CHART = ("A chart pattern from the swing points: double bottom/top, or "
@@ -307,7 +313,8 @@ T_AREA = ("Buy area: price is at a floor (support or an unfilled "
           "the call above still governs direction.")
 T_CALL = ("The call is a weighted vote of the three timeframe "
           "biases — weekly ×3, daily ×2, short timeframe ×1. If "
-          "neither side clears the cutoff the call is Sideways. "
+          "neither side clears the cutoff the call is Conflict "
+          "(timeframes disagree, no edge). "
           "Fundamentals never change the call; they only confirm "
           "or conflict with it.")
 T_BIAS = ("Each timeframe's bias scores its trend (price and "
@@ -444,7 +451,8 @@ def render(s):
             title = T_ALIGN
         arrow = {"Up": "↑", "Down": "↓"}.get(call, "→")
         t = f' title="{esc(title)}"' if title else ""
-        head.append(f'<span class="{cls}"{t}>{arrow} {esc(call)}</span>')
+        _lbl = "Conflict" if call == "Sideways" else call
+        head.append(f'<span class="{cls}"{t}>{arrow} {esc(_lbl)}</span>')
     # Trader flag (John, 2026-12-01; spec §22): a setup-gated
     # BUY / BUY · LT / SELL chip beside the call pill, native
     # tooltip = trader_note. Absent when the record carries no flag.
@@ -508,6 +516,19 @@ def render(s):
         # distributing, muted neutral); the weekly value stays
         # muted.
         ann_parts = []
+        if s.get("bearish_fade"):
+            _rsiw = s.get("rsi_w")
+            ann_parts.append(
+                "Bearish faded (weekly RSI "
+                + (f"{_rsiw:.0f} " if is_num(_rsiw) else "")
+                + "< 35, vote neutralized)")
+        _mc = s.get("monthly_conviction")
+        if _mc == "high":
+            ann_parts.append(
+                "Monthly trend supports Down — high conviction context")
+        elif _mc == "against":
+            ann_parts.append(
+                "Down against monthly uptrend — lower conviction")
         _mt = s.get("monthly_trend")
         if _mt:
             _marrow = {"up": "↑ Up", "down": "↓ Down",
@@ -551,6 +572,8 @@ def render(s):
             _cseg = "CMF " + " · ".join(_cmf_bits)
             if s.get("cmf_accumulating"):
                 _cseg += " · accumulating"
+            if s.get("cmf_distributing"):
+                _cseg += " · distributing"
             ann_parts.append(f'<span title="{esc(T_CMF)}">{_cseg}</span>')
         out.append(f'<div class="tac-detail" title="{esc(T_BIAS)}">'
                    f'{" · ".join(parts)}</div>')
@@ -680,6 +703,25 @@ def render(s):
                         f"Structure flipped {'up' if st == 'HH/HL' else 'down'} "
                         f"({short})", T_STRUCT))
                     break
+        # Fresh break of structure (John, 2026-12-11): one chip
+        # per timeframe with a fresh (<=5 bars) event; annotation
+        # only. Wording mirrors ta_watchlist.bos_text.
+        if hl.get("bos"):
+            for tf, _lbl, short in TFS[:2]:
+                ev = hl["bos"].get(tf)
+                if not ev or not ev.get("fresh"):
+                    continue
+                kind = {"bos": "BOS", "choch": "structure change",
+                        "break": "structure break"}.get(
+                            ev.get("kind"), "BOS")
+                ago = ev.get("bars_ago") or 0
+                when = ("latest bar" if ago == 0 else
+                        f"{ago} bar{'s' if ago != 1 else ''} ago")
+                chips.append(chip(
+                    "tac-hl-pill " + ("tac-hl-os" if ev.get("dir") == "up"
+                                      else "tac-hl-ob"),
+                    f"{_lbl} {kind} {ev.get('dir')} through "
+                    f"${ev.get('level'):,.2f} · {when}", T_BOS))
         # Pattern family (cleanup, John 2026-12-03): candlesticks
         # and chart patterns are ONE display family — at most one
         # pattern chip renders. Candidates rank by timeframe
@@ -1213,27 +1255,34 @@ def render(s):
 
     # ---- warnings: every kind renders in the same slot, labeled —
     # downside keeps its why + confirm note; top / regime /
-    # divergence carry their own labels. warn_list was resolved
-    # above, before the highlights strip.
+    # divergence carry their own labels. Reasons render grouped by
+    # family (John, 2026-12-10; warning_grouping.py), one grouped
+    # line per family inside the warning box, kind label prefixed
+    # to the first line. warn_list was resolved above, before the
+    # highlights strip.
     for w in warn_list:
         if not isinstance(w, dict) or not w:
             continue
         kind = w.get("kind") or "downside"
-        wtxt = str(w.get("why") or "")
+        glines = warning_grouping.display_lines(w)
         if kind == "top":
-            wline, wtip = "⚠️ Top warning — " + wtxt, T_TOP
+            prefix, wtip = "⚠️ Top warning — ", T_TOP
         elif kind == "regime":
-            wline, wtip = "⚠️ Regime — " + wtxt, T_REGIME
+            prefix, wtip = "⚠️ Regime — ", T_REGIME
         elif kind == "divergence":
-            wline, wtip = "⚠️ Divergence — " + wtxt, T_DIV
+            prefix, wtip = "⚠️ Divergence — ", T_DIV
         else:
+            prefix, wtip = "⚠️ ", T_WARN
+            if not glines:
+                glines = ["Downside warning"]
             wnote = str(w.get("confirm_note") or "")
-            wline = "⚠️ " + (wtxt or "Downside warning")
             if wnote:
-                wline += (" " if wtxt.endswith((".", "!", "?")) else ". ") + wnote
-            wtip = T_WARN
+                glines = glines + [wnote]
+        body = "<br>".join(
+            esc((prefix if i == 0 else "") + ln)
+            for i, ln in enumerate(glines))
         ann.append(f'<div class="tac-warning" title="{esc(wtip)}">'
-                   f'{esc(wline)}</div>')
+                   f'{body}</div>')
 
     # ---- squeeze-up (the lookup payload has always carried the
     # stock's squeeze entry; the card renders it now so the

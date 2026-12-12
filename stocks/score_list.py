@@ -44,6 +44,7 @@ import os
 import sys
 import time
 from datetime import date
+import errcount
 
 WEEKLY = "/home/hatch/workspace/stocks/dashboard_data.json"
 MONTHLY = "/home/hatch/workspace/stocks/dashboard_data_monthly.json"
@@ -536,10 +537,12 @@ def _load_sector_pe_medians():
         medians = {s: v["median_pe"] for s, v in raw.items()
                    if isinstance(v, dict) and _num(v.get("median_pe"))}
     except Exception:
+        errcount.note('_load_sector_pe_medians')
         medians = {}
     try:
         age_days = (time.time() - os.path.getmtime(SECTOR_PE_MEDIANS_FILE)) / 86400
     except Exception:
+        errcount.note('_load_sector_pe_medians')
         age_days = float("inf")
     if age_days > SECTOR_PE_MAX_AGE_DAYS:
         try:
@@ -553,6 +556,7 @@ def _load_sector_pe_medians():
             if len(fresh) >= 10:
                 medians = fresh
         except Exception:
+            errcount.note('_load_sector_pe_medians')
             pass  # keep the old medians (possibly empty)
     _SECTOR_PE_CACHE = medians
     return medians
@@ -652,8 +656,17 @@ def score_row(r):
     raw = sum(_DOT_POINTS.get(d, 0.0) for d in dots)
     total = scale_score(raw)
     raw_s = f"{raw:g}"
+    # Score n/a (John, 2026-12-09): >=4 of 7 dots hollow means the
+    # number measures missing data, not company quality (financials
+    # median 1/10 on 5.6/7 hollow). Numeric fields stay in the data
+    # for sorting/history; score_na tells surfaces to render
+    # "— n/a" instead of a Weak verdict.
+    missing = sum(1 for d in dots if d is None)
+    score_na = missing >= 4
     tip = (f"{r.get('ticker')} scores {total}/10 — {tier(total)} "
            f"(company quality).\n"
+           + (f"Insufficient comparable data ({missing}/7 measures "
+              f"missing) — score not meaningful.\n" if score_na else "")
            + health_tip.replace("Health — ", "Health dots: ", 1)
            + _flag_lines(r)
            + f"\nScore scaled to /10 from the 7 quality points "
@@ -664,6 +677,8 @@ def score_row(r):
         "score_raw": raw,
         "score_h": raw,
         "score_tier": tier(total),
+        "score_na": score_na,
+        "score_missing": missing,
         "score_tip": tip,
         "health_dots": dots,
         "health_tip": health_tip,
@@ -685,6 +700,7 @@ def _load_sector_ps_medians(cn=False):
                 if isinstance(v, dict) and _num(v.get("median_ps"))
                 and (v.get("n") or 0) >= 5}
     except Exception:
+        errcount.note('_load_sector_ps_medians')
         return {}
 
 
@@ -697,6 +713,7 @@ def _load_cn_sector_pe_medians():
                 if isinstance(v, dict) and _num(v.get("median_pe"))
                 and (v.get("n") or 0) >= 5}
     except Exception:
+        errcount.note('_load_cn_sector_pe_medians')
         return {}
 
 
@@ -712,6 +729,11 @@ def add_value_verdict(results):
         clamp(growth, 8, 30), ±25% bands; growth = fv_growth (EPS
         regression) else revenue_growth. Replaced the FV-gap read
         2026-12-08 (it double-counted read A).
+    Shrinking override (John, 2026-12-09): revenue_growth < -2 turns
+    a Fair/Cheap verdict into "shrinking" — the PEG read is undefined
+    on negative growth, so Fair/Cheap would mislead (value trap).
+    -2 aligns with the growth pill's ±2% Flat band: -2..0 is flat,
+    not shrinking. Expensive is unchanged (already honest).
     Fields: value_verdict, value_tip, plus ps_vs_sector_pct /
     pe_vs_sector_pct / fwd_pe_guardrail / peg_read when used."""
     ps_medians, pe_medians = {}, {}
@@ -782,6 +804,12 @@ def add_value_verdict(results):
                 verdict = "expensive"
             else:
                 verdict = "fair"
+        rg = r.get("revenue_growth")
+        if verdict in ("fair", "cheap") and _num(rg) and rg < -2:
+            parts.append(f"Revenue shrinking ({rg:+.1f}%) — no PEG "
+                         f"read; multiple alone would read "
+                         f"{verdict.capitalize()}")
+            verdict = "shrinking"
         r["value_verdict"] = verdict
         r["value_tip"] = ("Value — " + " · ".join(parts)) if parts \
             else "Value — no read"
@@ -1047,6 +1075,7 @@ def score_all(path):
             "value": v, "health": h, "backing": b, "sentiment": s,
             "total": sc["score"],
             "tier": sc["score_tier"],
+            "score_na": sc["score_na"],
             "pe": r.get("pe"),
             "pe15y": r.get("pe15y"),
             "fwd_pe": r.get("forward_pe"),
@@ -1065,8 +1094,10 @@ def score_all(path):
             "undervalued": bool(r.get("undervalued")),
             "streak": r.get("weeks_touching", r.get("months_touching")),
         })
-    # Rank: total desc, then value desc, then health desc, then ticker
-    rows.sort(key=lambda x: (-x["total"], -x["value"], -x["health"], x["ticker"]))
+    # Rank: total desc, then value desc, then health desc, then ticker;
+    # score_na rows last (missing data is not a Weak verdict).
+    rows.sort(key=lambda x: (x["score_na"], -x["total"], -x["value"],
+                             -x["health"], x["ticker"]))
     return d, rows
 
 

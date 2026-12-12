@@ -9,11 +9,46 @@ Also: pruning for the per-ticker-per-day caches (options_cache.json,
 earnings_cache.json — keys "TICKER|YYYY-MM-DD"), which grew forever.
 The options bad-pull guard needs only the last 5 pulls per ticker;
 14 days is ample.
+
+Locking (audit item 1, 2026-12-09): overlapping crons (Wed/Fri
+06:52 Bottoms+Tops, TA 06:45, Saturday chain) share cache files;
+atomic replace prevented corruption but last-writer-wins silently
+lost entries. file_lock() is an flock on "<path>.lock";
+DatedCacheFile.save() re-reads and merges under the lock.
 """
+import fcntl
 import json
 import os
 import tempfile
+from contextlib import contextmanager
 from datetime import date, timedelta
+
+
+@contextmanager
+def file_lock(path):
+    """Exclusive flock on "<path>.lock" for the block's duration."""
+    lock_path = str(path) + ".lock"
+    fd = os.open(lock_path, os.O_CREAT | os.O_RDWR, 0o644)
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX)
+        yield
+    finally:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_UN)
+        finally:
+            os.close(fd)
+
+
+def merge_dicts(disk, memory):
+    """Merge two dict-shaped caches; memory wins per key, one level
+    deep for dict values (insider cache kinds under one dated key)."""
+    merged = dict(disk) if isinstance(disk, dict) else {}
+    for key, value in (memory or {}).items():
+        if isinstance(value, dict) and isinstance(merged.get(key), dict):
+            merged[key] = {**merged[key], **value}
+        else:
+            merged[key] = value
+    return merged
 
 
 def load_json(path, default=None):
@@ -86,8 +121,14 @@ class DatedCacheFile:
         return self._data
 
     def save(self):
-        prune_dated_keys(self._data, days=self.prune_days)
-        save_json_atomic(self.path, self._data)
+        # Merge under lock: another process may have saved entries
+        # since our load; re-read disk and keep both sets.
+        with file_lock(self.path):
+            disk = load_json(self.path, {})
+            merged = merge_dicts(disk, self._data or {})
+            prune_dated_keys(merged, days=self.prune_days)
+            save_json_atomic(self.path, merged)
+            self._data = merged
         try:
             self._mtime = os.path.getmtime(self.path)
         except OSError:

@@ -65,6 +65,7 @@ sys.path.insert(0, str(BASE))
 import bollinger_scan as bs  # noqa: E402
 from history_cache import cached_download  # noqa: E402
 from squeeze_scan import enrich_us, rsi_series  # noqa: E402
+from state_io import save_json_atomic
 
 WARMUP = 62
 IGNITION_MAX_AGE = 52
@@ -351,10 +352,12 @@ def main():
             for r in new_rows:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
     scorecard = score_ledger()
+    import signal_scorecard
+    signal_scorecard.sync_legacy_ledgers()
 
     out = {"read_type": "weekly-pullback", "region": "us",
            "check_date": date.today().isoformat(), "stocks": members}
-    OUT_FILE.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    save_json_atomic(OUT_FILE, out, indent=1, ensure_ascii=False)
     summary = {"region": "us",
                "funnel": {"universe": len(tickers),
                           "members": len(members)},

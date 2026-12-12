@@ -38,8 +38,9 @@ from state_io import DatedCacheFile
 BASE = os.path.dirname(os.path.abspath(__file__))
 _INFO_FILE = DatedCacheFile(os.path.join(BASE, "info_cache.json"))
 _INSIDER_FILE = DatedCacheFile(os.path.join(BASE, "insider_cache.json"))
+_EST_REV_FILE = DatedCacheFile(os.path.join(BASE, "est_rev_cache.json"))
 _lock = threading.RLock()
-_dirty = {"info": 0, "insider": 0}
+_dirty = {"info": 0, "insider": 0, "est_rev": 0}
 _FLUSH_EVERY = 20  # dirty entries before an interim save
 
 
@@ -90,9 +91,10 @@ def _cached(cache_file, bucket, sym, kind, producer):
 
 
 def _flush_locked(bucket):
-    if _dirty[bucket]:
+    if _dirty.get(bucket):
         try:
-            (_INFO_FILE if bucket == "info" else _INSIDER_FILE).save()
+            {"info": _INFO_FILE, "insider": _INSIDER_FILE,
+             "est_rev": _EST_REV_FILE}[bucket].save()
         except Exception:
             pass
         _dirty[bucket] = 0
@@ -102,6 +104,7 @@ def flush():
     with _lock:
         _flush_locked("info")
         _flush_locked("insider")
+        _flush_locked("est_rev")
 
 
 atexit.register(flush)
@@ -122,3 +125,12 @@ def cached_insider(sym, kind, producer):
     cached. producer returns the dict, or None to not cache
     (failure / indistinguishable empty). Returns dict or None."""
     return _cached(_INSIDER_FILE, "insider", sym, kind, producer)
+
+
+def cached_estimate_revisions(sym, producer):
+    """Estimate-revision fields dict, same-day cached (revisions move
+    slowly; several dumps + lookups share one pull per day). producer
+    returns the fields dict — explicit nulls for no-data are cached
+    (CN coverage is thin; don't re-pull known-empty names all day),
+    None/{} means failure and is not cached."""
+    return _cached(_EST_REV_FILE, "est_rev", sym, "est_rev", producer)

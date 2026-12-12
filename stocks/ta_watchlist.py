@@ -63,7 +63,14 @@ import pandas as pd
 import yfinance as yf
 
 from state_io import DatedCacheFile, load_json, save_json_atomic
+import errcount
 import info_cache
+import momentum_strength
+import sector_rs
+import sr_levels
+import ta_relative
+import warning_grouping
+from pe_history import format_fv_pct
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 WATCHLIST = os.path.join(BASE, "watchlist_tab.json")
@@ -105,6 +112,11 @@ DEFAULT_CONFIG = {
     "weights": {"weekly": 3, "daily": 2, "4h": 1},
     "rsi_strong": 60, "rsi_mild": 50, "rsi_weak": 40,
     "pct_b_threshold": 0.5, "bias_cutoff": 2.0, "call_cutoff": 2.0,
+    # Bearish weekly fade (John, 2026-12-11 calibration): weekly
+    # Bearish + weekly RSI below this -> weekly vote neutralized
+    # (label stays Bearish). Backtest: bearish+oversold weeks
+    # mean-revert; RSI<35 was the smaller-step threshold.
+    "bearish_fade_rsi": 35,
     "vol_confirm_threshold": 1.5, "vol_confirm_points": 0.5,
     # KDJ scored on weekly + daily only (John, 2026-11-28); the short
     # timeframe (4H; 2H for CN A-shares) ignores KDJ.
@@ -425,7 +437,10 @@ def _chart_pattern(df, ph, pl, atr_v, support, resistance,
     or None. Volume gate (2026-11-29, mirroring the candlestick
     rule): a fresh break only scores when the break bar's own
     timeframe volume ratio >= pa_candle_vol_min; below that the
-    break is display-only ("light vol") — scored carries that."""
+    break is display-only ("light vol") — scored carries that.
+    neckline (double-pattern counter-pivot, or the broken range
+    bound) is carried for the opinion packet (John, 2026-12-11);
+    annotation only, no scoring change."""
     if atr_v is None or len(df) < 25:
         return None
     vol_ok = bool(vol_ratio is not None
@@ -449,7 +464,8 @@ def _chart_pattern(df, ph, pl, atr_v, support, resistance,
     if best:
         kind, neckline = best
         fb = bool(close > neckline + brk)
-        double = {"kind": kind, "fresh_break": fb,
+        double = {"kind": kind, "neckline": round(neckline, 2),
+                  "fresh_break": fb,
                   "scored": bool(fb and vol_ok)}
     else:
         best = None
@@ -464,15 +480,18 @@ def _chart_pattern(df, ph, pl, atr_v, support, resistance,
         if best:
             kind, neckline = best
             fb = bool(close < neckline - brk)
-            double = {"kind": kind, "fresh_break": fb,
+            double = {"kind": kind, "neckline": round(neckline, 2),
+                      "fresh_break": fb,
                       "scored": bool(fb and vol_ok)}
     rng_break = None
     if resistance is not None and close > resistance + brk:
-        rng_break = {"kind": "range_break_up", "fresh_break": True,
-                     "scored": vol_ok}
+        rng_break = {"kind": "range_break_up",
+                     "neckline": round(resistance, 2),
+                     "fresh_break": True, "scored": vol_ok}
     elif support is not None and close < support - brk:
-        rng_break = {"kind": "range_break_down", "fresh_break": True,
-                     "scored": vol_ok}
+        rng_break = {"kind": "range_break_down",
+                     "neckline": round(support, 2),
+                     "fresh_break": True, "scored": vol_ok}
     if double and double["fresh_break"]:
         return double
     if rng_break:
@@ -502,10 +521,12 @@ def _gap(df, atr_v, vol_ratio=None):
     if o > ph_ and (o - ph_) >= need:
         held = bool(l > ph_)
         return {"dir": "up", "held": held,
+                "size_atr": round((o - ph_) / atr_v, 2),
                 "scored": bool(held and vol_ok)}
     if o < pl_ and (pl_ - o) >= need:
         held = bool(h < pl_)
         return {"dir": "down", "held": held,
+                "size_atr": round((pl_ - o) / atr_v, 2),
                 "scored": bool(held and vol_ok)}
     return None
 
@@ -667,6 +688,143 @@ def _divergence(df, rsi_s, ph, pl):
     return None, None
 
 
+def _bos(df, ph, pl, tf):
+    """Explicit break of structure (John, 2026-12-11; spec §10).
+    Annotation + ledger label ONLY — never scored, no vote/gate/flag.
+
+    A break = the first completed close beyond a fractal swing
+    pivot level (5/5, unique extremum — pivot_points) after that
+    pivot was confirmed: the pivot at bar p is confirmed by bar
+    p+5, so the breaking bar must be strictly later (i > p+5) —
+    a pivot the breaking bar itself helped confirm never counts
+    (no lookahead). Each level breaks at most once: the event is
+    the FIRST close through it; later closes through the same
+    level are not new events. The most recent event per timeframe
+    is kept, within the lookback (daily 60 bars, weekly 52);
+    older than that -> None.
+
+    Kind: BOS when the break runs WITH the structure in place
+    before the break bar (bullish break out of HH/HL, bearish out
+    of LH/LL — structure from pivots confirmed strictly before
+    the break bar); CHoCH (change of character) when it runs
+    AGAINST it (bullish break out of LH/LL, bearish out of
+    HH/HL); mixed or undeterminable prior structure -> plain
+    "break". volume_confirmed = the break bar's volume ratio
+    (vs the prior 20 bars) cleared pa_candle_vol_min, the same
+    gate candles/chart breaks/gaps use. dist_pct = how far the
+    breaking close landed beyond the level, % (positive).
+    fresh = bars_ago <= pa_bos_fresh_bars (5)."""
+    n = len(df)
+    lookback = int(CONFIG.get(
+        "pa_bos_lookback_weekly" if tf == "weekly"
+        else "pa_bos_lookback_daily", 52 if tf == "weekly" else 60))
+    if n < 25:
+        return None
+    close = df["Close"].to_numpy(dtype=float)
+    vol = (df["Volume"].to_numpy(dtype=float)
+           if "Volume" in df else None)
+    events = []  # (break_bar, dir, level)
+    for pivots, direction in ((ph, "up"), (pl, "down")):
+        for p, level in pivots:
+            for i in range(p + 6, n):
+                if (close[i] > level if direction == "up"
+                        else close[i] < level):
+                    events.append((i, direction, float(level)))
+                    break  # first close through; level spent
+    if not events:
+        return None
+    i, direction, level = max(events, key=lambda e: e[0])
+    bars_ago = int(n - 1 - i)
+    if bars_ago >= lookback:
+        return None
+    # Structure in place before the break bar: pivots confirmed
+    # strictly before it (p + 5 < i).
+    prior = _structure_class(
+        [(p, v) for p, v in ph if p + 5 < i],
+        [(p, v) for p, v in pl if p + 5 < i])
+    if prior == "HH/HL":
+        kind = "bos" if direction == "up" else "choch"
+    elif prior == "LH/LL":
+        kind = "bos" if direction == "down" else "choch"
+    else:
+        kind = "break"
+    vol_conf = False
+    if vol is not None and i >= 20:
+        avg = vol[i - 20:i].mean()
+        vol_conf = bool(avg and avg > 0 and vol[i] / avg
+                        >= CONFIG.get("pa_candle_vol_min", 1.2))
+    dist = ((close[i] - level) if direction == "up"
+            else (level - close[i])) / level * 100.0 if level else 0.0
+    return {"dir": direction, "kind": kind,
+            "level": round(level, 2),
+            "bars_ago": bars_ago,
+            "close": round(float(close[i]), 2),
+            "volume_confirmed": vol_conf,
+            "dist_pct": round(float(dist), 2),
+            "fresh": bool(bars_ago <= int(
+                CONFIG.get("pa_bos_fresh_bars", 5)))}
+
+
+def bos_ledger_labels(r):
+    """Fresh BOS/CHoCH ledger labels (John, 2026-12-11): per
+    timeframe "<kind>_<dir>" + bars_ago when the event is fresh
+    (<= pa_bos_fresh_bars), else nulls. Annotation only."""
+    out = {}
+    bos = r.get("bos") or {}
+    for tf in ("weekly", "daily"):
+        ev = bos.get(tf) or {}
+        fresh = bool(ev.get("fresh"))
+        out[f"bos_{tf}"] = (f"{ev.get('kind')}_{ev.get('dir')}"
+                            if fresh else None)
+        out[f"bos_{tf}_bars_ago"] = (ev.get("bars_ago")
+                                     if fresh else None)
+    return out
+
+
+def fib_ledger_labels(r):
+    """Fib 61.8% ledger labels (John, 2026-12-11; spec §24):
+    fib_near / fib_confluent as stored on the record, plus the
+    signed distance to the NEAREST fib level (weekly or daily,
+    whichever is closer): fib_dist_pct = (price/level - 1) x 100,
+    positive = price above the level; fib_kind names that nearest
+    level's side (support/resistance) so calibration can slice
+    bounce-at-support vs rejection-at-resistance. Nulls when no
+    fib level exists. Annotation only — calibration tests whether
+    near-Fib names bounce more than base rate."""
+    fib = r.get("fib") or {}
+    price = r.get("price")
+    nearest = None
+    for tf in ("weekly", "daily"):
+        e = fib.get(tf) or {}
+        lvl = e.get("level")
+        if lvl and price:
+            dist = (float(price) / float(lvl) - 1.0) * 100.0
+            if nearest is None or abs(dist) < abs(nearest[0]):
+                nearest = (dist, e.get("kind"))
+    return {"fib_near": r.get("fib_near"),
+            "fib_confluent": r.get("fib_confluent"),
+            "fib_dist_pct": (round(nearest[0], 2)
+                             if nearest else None),
+            "fib_kind": nearest[1] if nearest else None}
+
+
+def bos_text(ev, tf_label, cur="$"):
+    """One plain line for a fresh BOS/CHoCH event, e.g. "Daily
+    BOS up through $34.20 · 2 bars ago" / "Weekly structure
+    change down through $81.24 · 1 bar ago". None when not
+    fresh. Shared wording for report + chat card; the dashboard
+    popup mirrors it (CN bilingual there)."""
+    if not ev or not ev.get("fresh"):
+        return None
+    kind = {"bos": "BOS", "choch": "structure change",
+            "break": "structure break"}.get(ev.get("kind"), "BOS")
+    ago = ev.get("bars_ago") or 0
+    when = ("latest bar" if ago == 0
+            else f"{ago} bar{'s' if ago != 1 else ''} ago")
+    return (f"{tf_label} {kind} {ev.get('dir')} through "
+            f"{cur}{ev.get('level'):,.2f} · {when}")
+
+
 def _div_spent_frac(ind):
     """The divergence spent gate as a price fraction, for ONE
     timeframe's indicator dict (2026-11-29, ATR-scaled — replacing
@@ -704,7 +862,7 @@ def _div_live(ind, kind, price):
     return price <= pp * (1.0 + _spent)
 
 
-def tf_indicators(df, with_sma200, tf=None):
+def tf_indicators(df, with_sma200, tf=None, sr_pair=None):
     """Indicator snapshot for one timeframe's OHLCV frame."""
     close = df["Close"]
     out = {"bars": int(len(df))}
@@ -825,6 +983,7 @@ def tf_indicators(df, with_sma200, tf=None):
                   "below_virgin": None, "above_virgin": None}
     out["divergence"] = None
     out["div_pivot_price"] = None
+    out["bos"] = None
     if tf in ("weekly", "daily"):
         kind, cdir = _candle_pattern(df, out.get("ema20"))
         if kind:
@@ -838,15 +997,23 @@ def tf_indicators(df, with_sma200, tf=None):
                 "kind": kind, "dir": cdir,
                 "vol_ratio": (round(vr, 2) if vr is not None else None),
                 "scored": scored}
+        # Range break judged against shelf S/R (John, 2026-12-11
+        # redefinition); the timeframe's own 20-bar swing levels
+        # stay on the snapshot for sell_zone/sell_trigger only.
+        _sr_sup, _sr_res = sr_pair if sr_pair else (
+            out.get("support"), out.get("resistance"))
         out["chart_pattern"] = _chart_pattern(
-            df, ph, pl, out.get("atr"), out.get("support"),
-            out.get("resistance"), out.get("vol_ratio"))
+            df, ph, pl, out.get("atr"), _sr_sup, _sr_res,
+            out.get("vol_ratio"))
         out["gap"] = _gap(df, out.get("atr"), out.get("vol_ratio"))
         out["fvg"] = _fvg(df, out.get("atr"),
                           lookback=(CONFIG.get("pa_fvg_lookback_weekly", 156)
                                     if tf == "weekly" else None))
         out["divergence"], out["div_pivot_price"] = _divergence(
             df, rsi_s, ph, pl)
+        # Break of structure (John, 2026-12-11): annotation +
+        # ledger label only — timeframe_bias never reads it.
+        out["bos"] = _bos(df, ph, pl, tf)
     return out
 
 
@@ -1014,7 +1181,36 @@ def timeframe_bias(ind, tf=None):
     return bias, score, notes
 
 
-def overall_call(biases):
+def bearish_fade_active(biases, weekly_rsi):
+    """Bearish weekly fade (John, 2026-12-11): weekly bias Bearish
+    and weekly RSI < bearish_fade_rsi (35) -> the weekly vote is
+    neutralized in overall_call; the Bearish label still displays.
+    US+CN both (shared engine; CN evidence thin, rule symmetric)."""
+    thr = CONFIG.get("bearish_fade_rsi", 35)
+    return bool(biases.get("weekly") == "Bearish"
+                and weekly_rsi is not None and thr is not None
+                and weekly_rsi < thr)
+
+
+def call_display_label(call):
+    """Display label for a call (John, 2026-12-11): internal value
+    stays "Sideways" in data/ledger for continuity; surfaces show
+    "Conflict" — calibration showed Sideways is timeframe conflict,
+    not neutrality (36% accurate)."""
+    return "Conflict" if call == "Sideways" else call
+
+
+def monthly_conviction(call, monthly_trend):
+    """Monthly-trend conviction annotation on Down calls (John,
+    2026-12-11; display only, no vote/gate): Down in monthly
+    down/mixed = "high" (88.9%/84.8% accurate in calibration),
+    Down in monthly up = "against" (51.9%). Else None."""
+    if call != "Down" or not monthly_trend:
+        return None
+    return "against" if monthly_trend == "up" else "high"
+
+
+def overall_call(biases, fade_weekly=False):
     """Weighted vote (weights from ta_config.json). >=call_cutoff Up.
 
     Missing-timeframe renormalization (2026-11-29): when a timeframe
@@ -1024,7 +1220,10 @@ def overall_call(biases):
     call_cutoff x 0.5 instead of needing both remaining timeframes
     at full weight to leave Sideways. Per-timeframe bias labels are
     unaffected; the returned vote is the raw weighted sum."""
-    total = sum(WEIGHTS[tf] * BIAS_VALUE[b] for tf, b in biases.items())
+    total = sum(WEIGHTS[tf] * BIAS_VALUE[b]
+                for tf, b in biases.items()
+                if not (fade_weekly and tf == "weekly"
+                        and b == "Bearish"))
     avail = sum(WEIGHTS[tf] for tf in biases)
     tot_w = sum(WEIGHTS.values())
     cut = CONFIG["call_cutoff"] * (avail / tot_w) if tot_w else CONFIG["call_cutoff"]
@@ -1140,6 +1339,7 @@ def build_hl(r):
         "chart_pattern": per(lambda ind: ind.get("chart_pattern")),
         "gap": per(lambda ind: ind.get("gap")),
         "divergence": per(lambda ind: ind.get("divergence")),
+        "bos": per(lambda ind: ind.get("bos")),
         "fvg": per(lambda ind: ind.get("fvg")),
         "fvg_near": per(fvg_near_tf),
         # Market context (John, 2026-11-28): RS vs SPY (the chip
@@ -1152,7 +1352,8 @@ def build_hl(r):
     }
 
 
-def build_rationale(tfs, biases, price, short_lbl="4H"):
+def build_rationale(tfs, biases, price, short_lbl="4H",
+                    support=None, resistance=None):
     """Short generated rationale naming the decisive signals."""
     bits = []
     w = tfs.get("weekly")
@@ -1181,11 +1382,11 @@ def build_rationale(tfs, biases, price, short_lbl="4H"):
             bits.append("daily above upper Bollinger band (extended)")
         elif d["pct_b"] < 0:
             bits.append("daily below lower Bollinger band (stretched)")
-    if d and d.get("support") and d.get("resistance"):
-        if price <= d["support"] * 1.02:
-            bits.append("sitting on daily support")
-        elif price >= d["resistance"] * 0.98:
-            bits.append("pressing daily resistance")
+    if support and resistance:
+        if price <= support * 1.02:
+            bits.append("sitting on shelf support")
+        elif price >= resistance * 0.98:
+            bits.append("pressing shelf resistance")
     return ", ".join(bits)
 
 
@@ -1219,42 +1420,43 @@ def swing_points(df, left=5, right=5):
     return sorted(set(sh)), sorted(set(sl))
 
 
-def sell_levels(weekly_df, ind_weekly, daily_df, ind_daily, price):
-    """Key sell area (WEEKLY-based) + protective exit trigger (daily).
+def sell_levels(weekly_df, ind_weekly, daily_df, ind_daily, price,
+                sr=None):
+    """Key sell area (shelf resistance band) + exit trigger (daily).
 
-    sell_zone: the overhead sell-into area, from the nearest WEEKLY
-    swing resistance R up to R + 0.5x weekly ATR(14). R candidates are
-    the fractal swing highs on weekly bars plus the 20-week resistance
-    (the weekly frame's 20-bar high excluding the last bar). If price
-    is already above that resistance, R is the next weekly swing high
-    above price; if no swing high sits above price anywhere in the
-    weekly history, R = price + 1x weekly ATR and the zone is flagged
-    as an extension zone. (Switched from daily to weekly resistance
-    2026-11-28 at John's request — the nearest daily ceilings sat too
-    close to price after the selloff to be useful sell areas.)
+    sell_zone: the shelf resistance band itself (John, 2026-12-11 —
+    aligned to the §39 shelf S/R; before that it anchored to fractal
+    weekly swing highs + the 20-week resistance, the last old-style
+    level left). Zone low/high = the sr resistance Level lo/hi,
+    whatever its kind (shelf / range upper bound / gap zone /
+    big-move origin / band / ATH / monthly — band and ATH levels are
+    zero-width, lo == hi == center). Price can sit inside the band
+    (range top, CELH) — hl.in_sell_zone (price >= zone low) then
+    reads true, where the old construction (zone low always above
+    price) never fired. When there is no shelf resistance (price
+    above every shelf / ATH territory, or sr unusable), the
+    extension fallback stands: zone = price + 1x weekly ATR to
+    price + 1.5x weekly ATR, flagged extension: true. No weekly ATR
+    and no shelf resistance -> zone None.
     sell_trigger: UNCHANGED — the nearest daily swing support below
-    price; a daily close below it invalidates the setup.
+    price; a daily close below it invalidates the setup. Tactical
+    invalidation, distinct from structural shelf support.
     Returns (sell_zone dict | None, sell_trigger float | None).
     """
     if price is None:
         return None, None
-    # --- sell zone from WEEKLY resistance
+    # --- sell zone = shelf resistance band (§39)
     zone = None
     watr = (ind_weekly or {}).get("atr")
-    if weekly_df is not None and watr:
-        swing_highs, _ = swing_points(weekly_df)
-        res20w = ind_weekly.get("resistance")
-        above = [h for h in swing_highs if h > price]
-        if res20w is not None and res20w > price:
-            above.append(float(res20w))
-        extension = False
-        if above:
-            r = min(above)
-        else:
-            r = price + watr
-            extension = True
-        zone = {"low": round(r, 2), "high": round(r + 0.5 * watr, 2),
-                "extension": extension}
+    res = (sr or {}).get("resistance")
+    if res and res.get("lo") is not None and res.get("hi") is not None:
+        zone = {"low": round(float(res["lo"]), 2),
+                "high": round(float(res["hi"]), 2),
+                "extension": False}
+    elif watr:
+        zone = {"low": round(price + watr, 2),
+                "high": round(price + 1.5 * watr, 2),
+                "extension": True}
     # --- sell trigger from DAILY support (unchanged)
     trigger = None
     datr = (ind_daily or {}).get("atr")
@@ -1269,6 +1471,12 @@ def sell_levels(weekly_df, ind_weekly, daily_df, ind_daily, price):
 
 
 OPTIONS_CACHE = os.path.join(BASE, "options_cache.json")
+# Append-only short-interest snapshots (John, 2026-12-11): one row
+# per ticker per fetch date, from the values the TA run already
+# fetches — no new source. The opinion packet's short-interest
+# trend reads this file; see ai_opinion.short_interest_trend.
+SHORT_HISTORY = os.path.join(BASE, "short_interest_history.jsonl")
+_SHORT_HISTORY_KEYS = None
 _OPTIONS_CACHE_FILE = None
 
 
@@ -1301,7 +1509,69 @@ def _max_pain(calls, puts):
     return float(K[int(np.argmin(payout))])
 
 
-def _pull_options(tk):
+def _option_mid(row):
+    """(mid, spread_ratio) for one option row. Mid is (bid+ask)/2
+    when both are live, else lastPrice. spread_ratio is
+    (ask-bid)/mid when bid/ask are live, else None."""
+    try:
+        bid = float(row.get("bid"))
+        ask = float(row.get("ask"))
+    except Exception:
+        bid = ask = float("nan")
+    if bid == bid and ask == ask and bid > 0 and ask >= bid:
+        mid = (bid + ask) / 2.0
+        return mid, ((ask - bid) / mid if mid > 0 else None)
+    try:
+        last = float(row.get("lastPrice"))
+    except Exception:
+        last = float("nan")
+    if last == last and last > 0:
+        return last, None
+    return None, None
+
+
+def _atm_straddle(calls, puts, price):
+    """ATM straddle at the strike nearest `price` where both legs
+    are priced: {"strike", "straddle", "move_pct"} or None. A leg
+    whose live bid/ask spread is wider than 50% of its mid is not
+    a price and that strike is skipped. Vectorized — this runs per
+    expiry per ticker in the TA batch. Pure; unit-tested with
+    synthetic chains."""
+    if calls is None or puts is None or len(calls) == 0 \
+            or len(puts) == 0 or not price:
+        return None
+
+    def _mids(df):
+        def _col(name):
+            if name in df.columns:
+                return pd.to_numeric(df[name], errors="coerce")
+            return pd.Series(float("nan"), index=df.index)
+        bid, ask = _col("bid"), _col("ask")
+        last = _col("lastPrice")
+        live = bid.notna() & ask.notna() & (bid > 0) & (ask >= bid)
+        mid = pd.Series(np.where(live, (bid + ask) / 2.0, last),
+                        index=df.index)
+        spr = pd.Series(np.where(
+            live, (ask - bid) / mid.replace(0, np.nan), np.nan),
+            index=df.index)
+        ok = mid.notna() & (mid > 0) & (spr.isna() | (spr <= 0.5))
+        strikes = _col("strike")
+        return {float(k): float(m) for k, m in
+                zip(strikes[ok], mid[ok]) if pd.notna(k)}
+    cm, pm = _mids(calls), _mids(puts)
+    # Nearest to price; ties break to the lower strike so the
+    # choice is deterministic.
+    common = sorted(set(cm) & set(pm),
+                    key=lambda k: (abs(k - price), k))
+    if not common:
+        return None
+    k = common[0]
+    straddle = cm[k] + pm[k]
+    return {"strike": k, "straddle": round(straddle, 2),
+            "move_pct": round(straddle / price * 100, 2)}
+
+
+def _pull_options(tk, price=None):
     """Raw option-chain pull: open interest by strike aggregated over
     every expiry within the next opt_window_days days (30 — John,
     2026-12-05, replacing the nearest-two-expiries window: with
@@ -1311,7 +1581,10 @@ def _pull_options(tk):
     for the nearest expiry. When no expiry falls inside the window
     (illiquid names with sparse monthlies), the single nearest
     expiry is used so the walls do not vanish. Returns {"calls":
-    [[strike, oi], ...], "puts": [...], "max_pain", "expiries",
+    [[strike, oi], ...], "puts": [...], "max_pain",
+    "max_pain_expiry" (the expiry max pain was computed from — the
+    first in the pull window; None whenever max_pain is None, so a
+    value is never paired with the wrong expiry), "expiries",
     "total_oi", "window_days", "detail"} or None when there is no
     usable chain. "detail" keeps the per-expiry split the aggregate
     throws away — {"calls": {strike: {expiry: oi}}, "puts": {...}}
@@ -1321,6 +1594,7 @@ def _pull_options(tk):
         t = yf.Ticker(tk)
         all_exps = list(t.options or [])
     except Exception:
+        errcount.note('_pull_options')
         return None
     if not all_exps:
         return None
@@ -1331,6 +1605,7 @@ def _pull_options(tk):
         try:
             d = (date.fromisoformat(str(e)[:10]) - today).days
         except Exception:
+            errcount.note('_pull_options')
             continue
         if 0 <= d <= window:
             exps.append(e)
@@ -1340,17 +1615,29 @@ def _pull_options(tk):
     detail = {"calls": {}, "puts": {}}
     total = 0.0
     max_pain = None
+    max_pain_expiry = None
+    straddles = []
     used = []
     for j, exp in enumerate(exps):
         try:
             ch = t.option_chain(exp)
         except Exception:
+            errcount.note('_pull_options')
             continue
         calls = getattr(ch, "calls", None)
         puts = getattr(ch, "puts", None)
         if calls is None or puts is None or len(calls) == 0 or len(puts) == 0:
             continue
         used.append(exp)
+        # ATM straddle for this expiry (John, 2026-12-11): the same
+        # chain response the walls already use — no new fetch, just
+        # two more numbers retained per expiry. straddle_price
+        # records the reference price so a same-day cache reuse at
+        # a moved price can be detected downstream.
+        if price:
+            st = _atm_straddle(calls, puts, price)
+            if st:
+                straddles.append({"expiry": exp, **st})
         for dfc, acc, dkey in ((calls, call_oi, "calls"),
                                (puts, put_oi, "puts")):
             for k, v in dfc.groupby("strike")["openInterest"].sum().items():
@@ -1362,23 +1649,30 @@ def _pull_options(tk):
             try:
                 max_pain = _max_pain(calls, puts)
             except Exception:
+                errcount.note('_pull_options')
                 max_pain = None
+            if max_pain is not None:
+                max_pain_expiry = str(exp)[:10]
     if not used or total <= 0:
         return None
     return {"calls": sorted(call_oi.items()), "puts": sorted(put_oi.items()),
-            "max_pain": max_pain, "expiries": used,
+            "max_pain": max_pain, "max_pain_expiry": max_pain_expiry,
+            "expiries": used,
             "total_oi": int(round(total)), "window_days": window,
-            "detail": detail}
+            "detail": detail, "straddles": straddles,
+            "straddle_price": price}
 
 
 def fetch_options_levels(tk, price, support, resistance, zone_low,
-                         datr=None):
+                         datr=None, earnings_next=None):
     """Options positioning levels (John, 2026-11-28): put wall = the
     strike below price with the highest put open interest, call wall
     = the strike above price with the highest call open interest
     (both aggregated over every expiry within the next
     opt_window_days days, 30 by default — John, 2026-12-05); max
-    pain from the nearest expiry only. Each wall also carries
+    pain from the nearest expiry only, with that expiry carried as
+    max_pain_expiry for the Levels footer (John, 2026-12-11). Each
+    wall also carries
     top_expiry / top_expiry_share (the expiry holding the largest
     share of the strike's OI — the wall's shelf life) and opp_oi
     (the opposite side's OI at the same strike, for the break
@@ -1403,11 +1697,15 @@ def fetch_options_levels(tk, price, support, resistance, zone_low,
     cache = _options_cache_file().load()
     key = f"{tk}|{date.today().isoformat()}"
     data = cache.get(key)
-    stale = isinstance(data, dict) and \
+    stale = isinstance(data, dict) and (
         data.get("window_days") != CONFIG.get("opt_window_days", 30)
+        # Pre-2026-12-11 cache entries carry max_pain without its
+        # expiry; refetch once so the footer can show the date.
+        or (data.get("max_pain") is not None
+            and "max_pain_expiry" not in data))
     fresh = key not in cache or stale
     if fresh:
-        data = _pull_options(tk)
+        data = _pull_options(tk, price)
     # Bad-pull guard (John, 2026-12-09): Yahoo occasionally returns a
     # chain with open interest missing at the normal strikes (NVDA
     # 2026-12-08: total OI 82,623 vs 5.64M the prior edition, so the
@@ -1440,7 +1738,7 @@ def fetch_options_levels(tk, price, support, resistance, zone_low,
         return bool(d["total_oi"] < 0.25 * median)
     if _collapsed(data):
         if fresh:
-            retry = _pull_options(tk)
+            retry = _pull_options(tk, price)
             if retry and not _collapsed(retry):
                 data = retry
         if _collapsed(data):
@@ -1449,6 +1747,7 @@ def fetch_options_levels(tk, price, support, resistance, zone_low,
                 try:
                     _options_cache_file().save()
                 except Exception:
+                    errcount.note('options_levels')
                     pass
             return None
     if fresh:
@@ -1456,6 +1755,7 @@ def fetch_options_levels(tk, price, support, resistance, zone_low,
         try:
             _options_cache_file().save()
         except Exception:
+            errcount.note('options_levels')
             pass
     if not data:
         return None
@@ -1472,13 +1772,47 @@ def fetch_options_levels(tk, price, support, resistance, zone_low,
                 det[_side][float(_k)] = {
                     str(e): float(o) for e, o in (_per or {}).items()}
             except Exception:
+                errcount.note('options_levels')
                 continue
     below = [(k, v) for k, v in put_oi.items() if k < price and v > 0]
     above = [(k, v) for k, v in call_oi.items() if k > price and v > 0]
     put_wall = max(below, key=lambda kv: kv[1]) if below else None
     call_wall = max(above, key=lambda kv: kv[1]) if above else None
+    # Options-implied move (John, 2026-12-11): the ATM straddle
+    # for the first pulled expiry at/after the earnings date when
+    # one is known, else the nearest pulled expiry — the market's
+    # expected swing into that expiry, as % of price. Null when
+    # earnings is known but no pulled expiry reaches it (the
+    # straddle that prices the earnings swing is outside the
+    # 30-day pull window — the window itself is untouched, walls
+    # aggregate over it), when the cached straddles were computed
+    # at a price more than 2% from today's (same-day cache reuse
+    # at a moved price), or when there is no usable straddle.
+    # Annotation + opinion-packet input only — never a vote.
+    implied = None
+    _sprice = data.get("straddle_price")
+    if data.get("straddles") and _sprice and price \
+            and abs(price - _sprice) / price <= 0.02:
+        _exps = [str(e)[:10] for e in data.get("expiries") or []]
+        _chosen = None
+        if earnings_next:
+            _ed = str(earnings_next)[:10]
+            for _e in _exps:
+                if _e >= _ed:
+                    _chosen = _e
+                    break
+        else:
+            _chosen = _exps[0] if _exps else None
+        if _chosen is not None:
+            _st = next((s for s in data["straddles"]
+                        if str(s.get("expiry"))[:10] == _chosen),
+                       None)
+            if _st:
+                implied = {"pct": _st["move_pct"], "expiry": _chosen,
+                           "strike": _st["strike"],
+                           "straddle": _st["straddle"]}
     if put_wall is None and call_wall is None \
-            and data.get("max_pain") is None:
+            and data.get("max_pain") is None and implied is None:
         return None
     total_oi = int(data.get("total_oi") or 0)
 
@@ -1514,11 +1848,18 @@ def fetch_options_levels(tk, price, support, resistance, zone_low,
         "put_wall": _wall(put_wall, "puts"),
         "call_wall": _wall(call_wall, "calls"),
         "max_pain": data.get("max_pain"),
+        # Expiry the max pain strike belongs to (John, 2026-12-11);
+        # null without a max pain value — never shown unpaired.
+        "max_pain_expiry": (data.get("max_pain_expiry")
+                            if data.get("max_pain") is not None
+                            else None),
         "expiries": data.get("expiries") or [],
         "total_oi": total_oi,
         "thin": bool(total_oi < 5000),
         "confluence": [],
     }
+    if implied:
+        out["implied_move"] = implied
     conf = []
 
     def near(a, b):
@@ -2079,6 +2420,48 @@ def short_tf_label(tk):
     return "2H" if is_cn_ticker(tk) else "4H"
 
 
+def snapshot_short_interest(tk, short, when=None):
+    """Append one short-interest snapshot row (John, 2026-12-11):
+    {date, ticker, short_pct, days_to_cover}, one row per ticker
+    per date, from the values the TA run already fetches — no new
+    source. The opinion packet's short-interest trend reads this
+    file. The date is the fetch date (run date), not the edition
+    as_of: the value is "as known on this date". Never raises —
+    a snapshot failure must not break a TA run."""
+    try:
+        sp = (short or {}).get("short_pct")
+        if sp is None:
+            return False
+        day = (when or date.today()).isoformat()
+        global _SHORT_HISTORY_KEYS
+        if _SHORT_HISTORY_KEYS is None:
+            keys = set()
+            if os.path.exists(SHORT_HISTORY):
+                with open(SHORT_HISTORY) as f:
+                    for line in f:
+                        try:
+                            r = json.loads(line)
+                            keys.add((r.get("ticker"),
+                                      r.get("date")))
+                        except Exception:
+                            continue
+            _SHORT_HISTORY_KEYS = keys
+        if (tk, day) in _SHORT_HISTORY_KEYS:
+            return False
+        dtc = (short or {}).get("days_to_cover")
+        row = {"date": day, "ticker": tk,
+               "short_pct": round(float(sp), 2),
+               "days_to_cover": (round(float(dtc), 2)
+                                if dtc is not None else None)}
+        with open(SHORT_HISTORY, "a") as f:
+            f.write(json.dumps(row, separators=(",", ":")) + "\n")
+        _SHORT_HISTORY_KEYS.add((tk, day))
+        return True
+    except Exception:
+        errcount.note('short_history')
+        return False
+
+
 def fetch_frames(ticker):
     t = yf.Ticker(ticker)
     daily = clean(t.history(period="2y", interval="1d", auto_adjust=False))
@@ -2091,7 +2474,11 @@ def fetch_frames(ticker):
             "short_pct": float(spf) * 100.0 if spf is not None else None,
             "days_to_cover": float(info["shortRatio"]) if info.get("shortRatio") is not None else None,
         }
+        # Snapshot for the short-interest trend (packet input):
+        # the TA run is the single writer; deduped per ticker/date.
+        snapshot_short_interest(ticker, short)
     except Exception:
+        errcount.note('frames')
         short = {"short_pct": None, "days_to_cover": None}
     h4 = None
     try:
@@ -2111,6 +2498,7 @@ def fetch_frames(ticker):
             if len(h4) < 15:
                 h4 = None
     except Exception:
+        errcount.note('frames')
         h4 = None
     return daily, weekly, h4, short
 
@@ -2143,14 +2531,76 @@ def load_ta_only():
         return []
 
 
-def load_fundamentals():
-    """Watchlist dashboard rows by ticker (already-pulled fundamentals)."""
+def load_fundamentals_with_meta():
+    """Watchlist dashboard rows by ticker + dump provenance.
+
+    This is the same already-pulled enrichment fund_assessment has
+    always read (CN dump runs immediately before the CN TA cron;
+    the US dump refreshes Wed/Fri/Sun, so a US edition can carry
+    fundamentals from an earlier session). The meta dates ride on
+    ledger context labels (spec §32) so that lag is explicit and
+    never mistaken for same-close data."""
     try:
         with open(FUND_FILE) as f:
             d = json.load(f)
-        return {r["ticker"]: r for r in d.get("stocks", [])}
+        meta = {"context_as_of": d.get("check_date"),
+                "context_data_as_of": d.get("as_of")}
+        return {r["ticker"]: r for r in d.get("stocks", [])}, meta
     except Exception:
-        return {}
+        errcount.note('load_fundamentals')
+        return {}, {"context_as_of": None, "context_data_as_of": None}
+
+
+def load_fundamentals():
+    """Watchlist dashboard rows by ticker (already-pulled fundamentals)."""
+    return load_fundamentals_with_meta()[0]
+
+
+def attach_insider_avg(record, row):
+    """Copy the whale-marker insider-average contract onto a TA
+    record from its dashboard row (John, 2026-12-10). US rows carry
+    insider_*_3m ($); CN rows carry cn_insider_* (¥) and are
+    normalized to the same record field names. Display gate (page):
+    cluster average first, else insider average only when net > 0
+    and buy value >= 1M in local currency."""
+    row = row or {}
+    record["insider_avg_buy_price_3m"] = (
+        row.get("insider_avg_buy_price_3m")
+        if row.get("insider_avg_buy_price_3m") is not None
+        else row.get("cn_insider_avg_buy_price_3m"))
+    record["insider_buy_dollars_3m"] = (
+        row.get("insider_buy_dollars_3m")
+        if row.get("insider_buy_dollars_3m") is not None
+        else row.get("cn_insider_buy_value_3m"))
+    record["insider_net_dollars_3m"] = (
+        row.get("insider_net_dollars_3m")
+        if row.get("insider_net_dollars_3m") is not None
+        else row.get("cn_insider_net"))
+    record["insider_buy_shares_3m"] = (
+        row.get("insider_buy_shares_3m")
+        if row.get("insider_buy_shares_3m") is not None
+        else row.get("cn_insider_buy_shares_3m"))
+    record["insider_dollars_partial"] = bool(
+        row.get("insider_dollars_partial"))
+    return record
+
+
+def attach_sector_rs(record, row, daily=None, region=None):
+    """Sector RS annotation (John, 2026-12-10): exact contract
+    sector_rs_pct/sector_rs_rising/sector_benchmark. US SPDR ETF by
+    sector; CN explicit nulls (no honest broad benchmark history).
+    Never a vote/gate."""
+    if region is None:
+        region = "cn" if CN_MODE else "us"
+    benchmark = sector_rs.benchmark_for_sector(
+        (row or {}).get("sector"), region=region)
+    stock = daily
+    if stock is None:
+        stock = record.get("_daily_close_tail")
+    bench = bench_daily(benchmark) if benchmark else None
+    return sector_rs.attach_sector_rs(
+        record, row, stock_series=stock, bench_series=bench,
+        region=region)
 
 
 def fund_assessment(row, call):
@@ -2193,7 +2643,8 @@ def fund_assessment(row, call):
         pos.append(f"{f13_lbl} {money(f13)}")
     fv = row.get("fv_pct")
     if fv is not None and fv <= -20:
-        pos.append(f"price {abs(fv):.0f}% below fair value")
+        pos.append(f"price {format_fv_pct(abs(fv), 0, signed=False)} "
+                   f"below fair value")
     if row.get("pe_highlight") == "green":
         pos.append("P/E cheap vs own history/sector")
     if row.get("buyback"):
@@ -2212,7 +2663,9 @@ def fund_assessment(row, call):
     if row.get("diluting"):
         neg.append("💧 diluting shareholders")
     if fv is not None and fv >= 30:
-        neg.append(f"price {fv:.0f}% above fair value")
+        # Display capped at >300% (format_fv_pct); raw fv unchanged.
+        neg.append(f"price {format_fv_pct(fv, 0, signed=False)} "
+                   f"above fair value")
     if row.get("pe_highlight") == "red":
         neg.append("P/E expensive vs own history/sector")
     net = len(pos) - len(neg)
@@ -2250,7 +2703,7 @@ def build_highlights(results):
     Downside warnings: overall call Down, ranked by a risk score —
       +2 weekly timeframe bearish
       +3 all three timeframes bearish (weekly+daily+4H aligned down)
-      +2 price below the nearest daily swing support (support broken)
+      +2 price below shelf support (support broken)
       +1 daily EMA50 slope down (EMA50 rolling over)
       +1 weekly RSI crossing down through 50
     Squeeze-up opportunities: overall call Up AND at least one of —
@@ -2258,7 +2711,7 @@ def build_highlights(results):
           >= 3 (John's existing SQUEEZE definition)
       (b) Bollinger bandwidth in its lowest quartile of the past year
           with daily MACD histogram or RSI turning up
-      (c) price above the nearest daily swing resistance on a daily
+      (c) price above shelf resistance on a daily
           volume ratio >= 1.5x (volume-backed breakout)
     """
     warnings, squeeze = [], []
@@ -2282,7 +2735,7 @@ def build_highlights(results):
                 risk += 3
             sup = r.get("support")
             if sup is not None and price < sup:
-                risk += 2; why.append(f"broke below swing support ${sup:,.2f}")
+                risk += 2; why.append(f"broke below shelf support ${sup:,.2f}")
             if d.get("ema50_slope") == "down":
                 risk += 1; why.append("daily EMA50 rolling over")
             wr, wrp = w.get("rsi"), w.get("rsi_prev")
@@ -2375,7 +2828,7 @@ def build_highlights(results):
                     "trigger_level": res,
                     "trigger_note": (
                         f"Trigger: a push through ${res:,.2f} resistance"
-                        if res is not None else "No clear swing resistance"),
+                        if res is not None else "No clear resistance"),
                     "wall_note": wall_note,
                 })
     warnings.sort(key=lambda x: (-x["risk_score"], x["vote"]))
@@ -2456,6 +2909,10 @@ def build_highlights(results):
                 "why": ("Weekly MACD just flipped down — regime "
                         "change against the call.")})
     warnings = warnings + top_w + regime_w + div_w
+    # Display grouping (John, 2026-12-10): stamp grouped_lines /
+    # grouped_why for popup/report/chat rendering. Detection,
+    # risk scores and ranking above are unchanged.
+    warning_grouping.stamp(warnings)
     squeeze.sort(key=lambda x: -x["fund_rank"])
     return warnings, squeeze
 
@@ -2586,14 +3043,14 @@ def build_areas(results, funds, squeeze_up):
     returns the top-level (buy_areas, sell_areas) lists.
 
     BUY AREA — either path, and never with the 🪤 TRAP flag:
-      Path A (location + turn): (near daily swing support OR price at
+      Path A (location + turn): (near shelf support OR price at
         an unfilled bullish FVG-below zone) AND (turnaround present OR
         KDJ J oversold on weekly/daily OR RSI oversold on weekly/daily)
       Path B (quality turnaround): turnaround with quality and not
         bounce_risk.
     SELL AREA — never for a squeeze_up stock:
-      inside the weekly sell zone, OR ((at daily swing resistance OR
-      within 3% below the sell-zone low) AND (weekly/daily KDJ J >= 90
+      inside the shelf sell zone (§6 band), OR ((at shelf resistance
+      OR within 3% below the sell-zone low) AND (weekly/daily KDJ J >= 90
       OR weekly/daily RSI >= 70 OR a daily MACD flip down — the flip
       leg suppressed when weekly/daily KDJ/RSI is oversold, John
       2026-12-09: a flip at the lows is washout, not topping)).
@@ -2746,13 +3203,16 @@ def build_trader_flags(results, funds, warnings, macro=None):
     downside_set = {w.get("ticker") for w in (warnings or [])
                     if w.get("kind") == "downside"}
     # VIX context bit (John, 2026-12-08): fear level at the setup,
-    # annotation only — never a gate on the flag.
+    # annotation only — never a gate on the flag. CN edition labels
+    # it "US VIX" (John, 2026-12-11): S&P implied vol is global
+    # risk context for A-shares, not a domestic gauge.
     _m = macro or {}
     _vix_level = _m.get("vix_level")
     _vix_band = _m.get("vix_band")
+    _vix_label = "US VIX" if _m.get("variant") == "cn" else "VIX"
     vix_bit = None
     if _vix_level is not None:
-        vix_bit = f"VIX {_vix_level:.1f}"
+        vix_bit = f"{_vix_label} {_vix_level:.1f}"
         if _vix_band:
             vix_bit += f" {_vix_band}"
     min_rr = CONFIG.get("trader_min_rr", 2.0)
@@ -2763,6 +3223,7 @@ def build_trader_flags(results, funds, warnings, macro=None):
         r["trader_note"] = None
         r["trader_lt"] = False
         r["trader_rr"] = None
+        r["trader_shadow"] = None
         if r.get("status") != "ok" or r.get("index"):
             continue
         price = r.get("price")
@@ -2817,6 +3278,23 @@ def build_trader_flags(results, funds, warnings, macro=None):
             sell_rr = (price - support) / (ztrig - price)
         sell = bool(sell_raw and sell_rr is not None
                     and sell_rr >= min_rr_sell)
+        # Shadow geometry (John, 2026-12-11): the old 20-bar
+        # tactical support as SELL target, scored in the flag
+        # ledger alongside the shelf geometry so the two rulers
+        # can be judged. Never drives the live flag.
+        _tact = r.get("support_tactical")
+        _shadow_rr = None
+        if (ztrig is not None and _tact is not None
+                and ztrig > price > _tact):
+            _shadow_rr = (price - _tact) / (ztrig - price)
+        if sell_raw:
+            r["trader_shadow"] = {
+                "target": _tact,
+                "rr": (round(_shadow_rr, 2)
+                       if _shadow_rr is not None else None),
+                "would_flag": bool(_shadow_rr is not None
+                                   and _shadow_rr >= min_rr_sell),
+            }
         # SELL wins ties.
         if sell:
             bits = [f"entry {money(price)}"]
@@ -2838,6 +3316,10 @@ def build_trader_flags(results, funds, warnings, macro=None):
                         "target": support,
                         "rr": (round(sell_rr, 2)
                                if sell_rr is not None else None),
+                        "shadow_target": (r.get("trader_shadow")
+                                          or {}).get("target"),
+                        "shadow_rr": (r.get("trader_shadow")
+                                      or {}).get("rr"),
                         "vix_level": _vix_level,
                         "vix_band": _vix_band,
                         "note": note})
@@ -2887,6 +3369,67 @@ def load_trades():
     return rows
 
 
+def _trade_outcome(side, entry, trig, tgt, rr, closes, expire_days):
+    """(reason, date, close, r_multiple) or None while open.
+    Shared by live geometry and shadow geometry scoring."""
+    risk = None
+    if entry is not None and trig is not None:
+        risk = abs(entry - trig) if side == "buy" else abs(trig - entry)
+    for cdate, cclose in closes:
+        if side == "buy":
+            if trig is not None and cclose <= trig:
+                return ("stopped", cdate, cclose, -1.0)
+            if tgt is not None and cclose >= tgt:
+                return ("target", cdate, cclose, rr)
+        else:
+            if trig is not None and cclose >= trig:
+                return ("stopped", cdate, cclose, -1.0)
+            if tgt is not None and cclose <= tgt:
+                return ("target", cdate, cclose, rr)
+    if len(closes) >= expire_days:
+        cdate, cclose = closes[-1]
+        r_mult = None
+        if risk and risk > 0 and entry is not None:
+            r_mult = ((cclose - entry) if side == "buy"
+                      else (entry - cclose)) / risk
+        return ("expired", cdate, cclose,
+                round(r_mult, 2) if r_mult is not None else None)
+    return None
+
+
+def flag_geometry_report(rows=None):
+    """Live (shelf) vs shadow (old 20-bar) SELL geometry outcomes
+    from the paper-trade ledger (John, 2026-12-11). Shadow-only
+    rows count only in the shadow column; live rows with a shadow
+    target count in both. Returns dict of counts/avg R."""
+    if rows is None:
+        rows = load_trades()
+    def agg(sel):
+        closed = [r for r in rows if sel(r)]
+        rs = [r["r_multiple"] for r in closed
+              if r.get("r_multiple") is not None]
+        return {"closed": len(closed),
+                "avg_r": (round(sum(rs) / len(rs), 2) if rs else None),
+                "total_r": (round(sum(rs), 2) if rs else None)}
+    live = agg(lambda r: r.get("side") == "sell"
+               and not r.get("shadow_only")
+               and r.get("status") == "closed")
+    shadow_rows = []
+    for r in rows:
+        if r.get("side") != "sell":
+            continue
+        if r.get("shadow_only"):
+            if r.get("status") == "closed":
+                shadow_rows.append(r.get("r_multiple"))
+        elif r.get("shadow_status") == "closed":
+            shadow_rows.append(r.get("shadow_r_multiple"))
+    srs = [x for x in shadow_rows if x is not None]
+    shadow = {"closed": len(shadow_rows),
+              "avg_r": (round(sum(srs) / len(srs), 2) if srs else None),
+              "total_r": (round(sum(srs), 2) if srs else None)}
+    return {"live_sell": live, "shadow_sell": shadow}
+
+
 def update_trades_ledger(results, prev_edition, run_date, daily_frames):
     """Paper-trade ledger (spec §22). A flag that was not set in the
     previous edition opens a paper trade; open trades are checked on
@@ -2898,17 +3441,25 @@ def update_trades_ledger(results, prev_edition, run_date, daily_frames):
     (opened, closed) counts."""
     try:
         prev_flags = {}
+        prev_shadow = {}
         if prev_edition:
             for s in prev_edition.get("stocks") or []:
                 if s.get("trader_flag"):
                     prev_flags[s.get("ticker")] = s["trader_flag"]
+                if (s.get("trader_shadow") or {}).get("would_flag"):
+                    prev_shadow[s.get("ticker")] = True
         rows = load_trades()
         expire_days = int(CONFIG.get("trader_expire_days", 15))
         opened = closed = 0
         # New flags open trades (deduped by date+ticker+side so a
-        # same-day re-run never opens a second trade).
+        # same-day re-run never opens a second trade; plus an
+        # open-trade guard so a re-run over the same close on a
+        # later calendar day cannot duplicate it either, spec §40).
         seen = {(r.get("date"), r.get("ticker"), r.get("side"))
                 for r in rows}
+        open_keys = {(r.get("ticker"), r.get("side"))
+                     for r in rows if r.get("status") == "open"
+                     and not r.get("shadow_only")}
         for tk, r in results.items():
             if r.get("status") != "ok" or r.get("index"):
                 continue
@@ -2919,6 +3470,8 @@ def update_trades_ledger(results, prev_edition, run_date, daily_frames):
                 continue
             if (run_date, tk, side) in seen:
                 continue
+            if (tk, side) in open_keys:
+                continue
             zone = r.get("sell_zone") or {}
             if side == "buy":
                 trig, tgt = r.get("sell_trigger"), zone.get("low")
@@ -2926,16 +3479,64 @@ def update_trades_ledger(results, prev_edition, run_date, daily_frames):
             else:
                 trig, tgt = zone.get("high"), r.get("support")
                 rr = r.get("trader_rr")
+            _sh = r.get("trader_shadow") or {}
             rows.append({"date": run_date, "ticker": tk, "side": side,
                          "entry": r.get("price"), "trigger": trig,
                          "target": tgt, "rr": rr, "status": "open",
                          "close_date": None, "close_reason": None,
-                         "close_price": None, "r_multiple": None})
+                         "close_price": None, "r_multiple": None,
+                         "shadow_target": (_sh.get("target")
+                                           if side == "sell" else None),
+                         "shadow_rr": (_sh.get("rr")
+                                       if side == "sell" else None),
+                         "shadow_status": ("open" if side == "sell"
+                                           and _sh.get("target")
+                                           is not None else None),
+                         "shadow_close_reason": None,
+                         "shadow_r_multiple": None})
             seen.add((run_date, tk, side))
+            open_keys.add((tk, side))
             opened += 1
-        # Check open trades against daily closes after the trade date.
+        # Shadow-only SELLs: old geometry would have flagged, the
+        # shelf geometry did not. Opened as shadow rows so the
+        # old ruler's flag set is scored too (John, 2026-12-11).
+        for tk, r in results.items():
+            if r.get("status") != "ok" or r.get("index"):
+                continue
+            _sh = r.get("trader_shadow") or {}
+            if not _sh.get("would_flag"):
+                continue
+            if r.get("trader_flag") == "sell":
+                continue  # shadow rides the live row above
+            if prev_shadow.get(tk):
+                continue
+            if any(r0.get("ticker") == tk and r0.get("shadow_only")
+                   and r0.get("status") == "open" for r0 in rows):
+                continue
+            if (run_date, tk, "sell-shadow") in seen:
+                continue
+            zone = r.get("sell_zone") or {}
+            rows.append({"date": run_date, "ticker": tk,
+                         "side": "sell", "shadow_only": True,
+                         "entry": r.get("price"),
+                         "trigger": zone.get("high"),
+                         "target": _sh.get("target"),
+                         "rr": _sh.get("rr"), "status": "open",
+                         "close_date": None, "close_reason": None,
+                         "close_price": None, "r_multiple": None,
+                         "shadow_target": _sh.get("target"),
+                         "shadow_rr": _sh.get("rr"),
+                         "shadow_status": "open",
+                         "shadow_close_reason": None,
+                         "shadow_r_multiple": None})
+            seen.add((run_date, tk, "sell-shadow"))
+            opened += 1
+        # Check open trades against daily closes after the trade
+        # date. Shadow geometry (old tactical target) is scored
+        # independently on the same closes (John, 2026-12-11).
         for tr in rows:
-            if tr.get("status") != "open":
+            if tr.get("status") != "open" \
+                    and tr.get("shadow_status") != "open":
                 continue
             tk = tr.get("ticker")
             df = daily_frames.get(tk)
@@ -2950,47 +3551,43 @@ def update_trades_ledger(results, prev_edition, run_date, daily_frames):
                 continue
             if not closes:
                 continue
-            entry, trig, tgt = (tr.get("entry"), tr.get("trigger"),
-                                tr.get("target"))
-            side = tr.get("side")
-            risk = None
-            if entry is not None and trig is not None:
-                risk = abs(entry - trig) if side == "buy" \
-                    else abs(trig - entry)
-            outcome = None
-            for cdate, cclose in closes:
-                if side == "buy":
-                    if trig is not None and cclose <= trig:
-                        outcome = ("stopped", cdate, cclose, -1.0)
-                        break
-                    if tgt is not None and cclose >= tgt:
-                        outcome = ("target", cdate, cclose, tr.get("rr"))
-                        break
+            if tr.get("status") == "open":
+                outcome = _trade_outcome(
+                    tr.get("side"), tr.get("entry"),
+                    tr.get("trigger"), tr.get("target"),
+                    tr.get("rr"), closes, expire_days)
+                if outcome is not None:
+                    reason, cdate, cclose, r_mult = outcome
+                    tr["status"] = "closed"
+                    tr["close_reason"] = reason
+                    tr["close_date"] = cdate
+                    tr["close_price"] = round(cclose, 2)
+                    tr["r_multiple"] = (round(r_mult, 2)
+                                        if r_mult is not None
+                                        else None)
+                    closed += 1
+            if tr.get("shadow_status") == "open":
+                if tr.get("shadow_only"):
+                    if tr.get("status") == "closed":
+                        tr["shadow_status"] = "closed"
+                        tr["shadow_close_reason"] = \
+                            tr.get("close_reason")
+                        tr["shadow_r_multiple"] = \
+                            tr.get("r_multiple")
                 else:
-                    if trig is not None and cclose >= trig:
-                        outcome = ("stopped", cdate, cclose, -1.0)
-                        break
-                    if tgt is not None and cclose <= tgt:
-                        outcome = ("target", cdate, cclose, tr.get("rr"))
-                        break
-            if outcome is None and len(closes) >= expire_days:
-                cdate, cclose = closes[-1]
-                r_mult = None
-                if risk and risk > 0 and entry is not None:
-                    r_mult = ((cclose - entry) if side == "buy"
-                              else (entry - cclose)) / risk
-                outcome = ("expired", cdate, cclose,
-                           (round(r_mult, 2)
-                            if r_mult is not None else None))
-            if outcome is not None:
-                reason, cdate, cclose, r_mult = outcome
-                tr["status"] = "closed"
-                tr["close_reason"] = reason
-                tr["close_date"] = cdate
-                tr["close_price"] = round(cclose, 2)
-                tr["r_multiple"] = (round(r_mult, 2)
-                                    if r_mult is not None else None)
-                closed += 1
+                    outcome = _trade_outcome(
+                        tr.get("side"), tr.get("entry"),
+                        tr.get("trigger"),
+                        tr.get("shadow_target"),
+                        tr.get("shadow_rr"), closes, expire_days)
+                    if outcome is not None:
+                        reason, cdate, cclose, r_mult = outcome
+                        tr["shadow_status"] = "closed"
+                        tr["shadow_close_reason"] = reason
+                        tr["shadow_r_multiple"] = (
+                            round(r_mult, 2)
+                            if r_mult is not None else None)
+                        closed += 1
         if opened or closed:
             with open(TRADES_LEDGER, "w") as f:
                 for row in rows:
@@ -3174,6 +3771,184 @@ def build_alignment(results):
 
 
 # ------------------------------------------------------------------ ledger
+EST_REV_NULL = {"est_rev_pct": None, "est_rev_up": None,
+                "est_rev_down": None, "est_rev_state": None}
+
+
+def est_rev_snapshot(tickers, fetcher=None):
+    """Estimate-revision ledger labels (John, 2026-12-10; spec §30).
+
+    {ticker: {est_rev_pct, est_rev_up, est_rev_down, est_rev_state}}
+    for every ticker, explicit nulls on failure/thin coverage
+    (indices included). Annotation only — never a vote or gate.
+    Same-day cached via bollinger_scan.fetch_estimate_revisions."""
+    out = {tk: dict(EST_REV_NULL) for tk in tickers}
+    try:
+        if fetcher is None:
+            import bollinger_scan
+            fetcher = bollinger_scan.fetch_estimate_revisions
+        got = fetcher(list(tickers)) or {}
+    except Exception:
+        errcount.note('estimate_revisions_ta')
+        return out
+    for tk, fields in got.items():
+        if tk in out and isinstance(fields, dict):
+            out[tk] = {k: fields.get(k) for k in EST_REV_NULL}
+    return out
+
+
+# Context-complete ledger labels (John, 2026-12-10; spec §32):
+# point-in-time non-TA context on every new call row so call +
+# company + price + revisions combinations can be tested later.
+# Annotation only — nothing here feeds a vote, gate or flag.
+CONTEXT_NULL = {
+    "score": None, "score_na": None, "score_tier": None,
+    "value_verdict": None, "growth_state": None,
+    "revenue_growth": None, "trap_count": None, "opp_count": None,
+    "trap_flag": None, "opp_flag": None, "buy_area": None,
+    "sell_area": None, "trader_flag": None, "trader_lt": None,
+    "regime": None, "regime_conflict": None,
+    "earnings_in_days": None, "fv_pct": None,
+    "undervalued": None, "high_debt": None, "squeeze": None,
+    "burning_cash": None, "diluting": None,
+    "context_as_of": None, "context_data_as_of": None,
+}
+
+
+def _ctx_num(v):
+    return v if isinstance(v, (int, float)) and v == v else None
+
+
+def _ctx_bool(v):
+    return v if isinstance(v, bool) else None
+
+
+def _trader_label(result):
+    """Ledger trader-flag label: buy_lt / buy / sell / none for an
+    evaluated stock, None for indices or before the flag layer has
+    run (finalize_ledger_context fills it in)."""
+    if result.get("index"):
+        return None
+    if "trader_flag" not in result:
+        return None
+    flag = result.get("trader_flag")
+    if flag == "buy":
+        return "buy_lt" if result.get("trader_lt") else "buy"
+    if flag == "sell":
+        return "sell"
+    return "none"
+
+
+def ledger_context(tk, result, fund_row, meta=None, regime=None,
+                   earnings_fetcher=None):
+    """Non-TA context labels for one new ledger row (spec §32).
+
+    Company/price fields come from the watchlist enrichment row
+    fund_assessment already reads; meta carries that dump's
+    check/data dates (context_as_of / context_data_as_of) so a
+    lagging US dump is explicit. Area tags come from the TA
+    record; earnings distance is the full next-earnings distance
+    (not just the <=7d display window) via the same cached
+    fetch_next_earnings analyze_ticker used. Trader flag and
+    regime finalize later in main() once those layers exist.
+    Indices get explicit nulls for fund/earnings/trader fields.
+    Any failure -> nulls + errcount, never raises."""
+    result = result if isinstance(result, dict) else {}
+    out = dict(CONTEXT_NULL)
+    try:
+        area = result.get("area")
+        if isinstance(area, dict):
+            out["buy_area"] = bool(area.get("buy"))
+            out["sell_area"] = bool(area.get("sell"))
+        if regime:
+            out["regime"] = dict(regime)
+        if isinstance(result.get("regime_conflict"), bool):
+            out["regime_conflict"] = result["regime_conflict"]
+        out["trader_flag"] = _trader_label(result)
+        if not result.get("index") and "trader_lt" in result:
+            out["trader_lt"] = bool(result.get("trader_lt"))
+        if result.get("index"):
+            return out
+        meta = meta if isinstance(meta, dict) else {}
+        out["context_as_of"] = meta.get("context_as_of")
+        out["context_data_as_of"] = meta.get("context_data_as_of")
+        if fund_row is not None and not isinstance(fund_row, dict):
+            errcount.note('ledger_context')
+            fund_row = None
+        row = fund_row or {}
+        out["score"] = _ctx_num(row.get("score"))
+        out["score_na"] = _ctx_bool(row.get("score_na"))
+        tier = row.get("score_tier")
+        out["score_tier"] = tier if isinstance(tier, str) else None
+        verdict = row.get("value_verdict")
+        out["value_verdict"] = (verdict if isinstance(verdict, str)
+                                else None)
+        rg = _ctx_num(row.get("revenue_growth"))
+        out["revenue_growth"] = rg
+        # Growth-pill ±2% flat band (dashboard convention).
+        out["growth_state"] = (None if rg is None else
+                               "growing" if rg > 2 else
+                               "shrinking" if rg < -2 else "flat")
+        for k in ("trap_count", "opp_count"):
+            v = _ctx_num(row.get(k))
+            out[k] = int(v) if v is not None else None
+        for k in ("trap_flag", "opp_flag", "undervalued",
+                  "high_debt", "squeeze", "burning_cash",
+                  "diluting"):
+            out[k] = _ctx_bool(row.get(k))
+        out["fv_pct"] = _ctx_num(row.get("fv_pct"))
+        # Earnings distance: the record only carries it inside the
+        # display window; the cached date list gives the full
+        # distance for the ledger label.
+        days = result.get("earnings_in_days")
+        if isinstance(days, int):
+            out["earnings_in_days"] = days
+        elif result.get("as_of"):
+            try:
+                fetcher = earnings_fetcher or fetch_next_earnings
+                nxt = fetcher(tk, result["as_of"])
+                if nxt:
+                    delta = (date.fromisoformat(nxt)
+                             - date.fromisoformat(
+                                 result["as_of"])).days
+                    out["earnings_in_days"] = (delta if delta >= 0
+                                               else None)
+            except Exception:
+                errcount.note('ledger_context')
+                out["earnings_in_days"] = None
+    except Exception:
+        errcount.note('ledger_context')
+        return dict(CONTEXT_NULL)
+    return out
+
+
+def finalize_ledger_context(rows_by_ticker, results, regime):
+    """Fill trader-flag / regime labels on pending ledger rows
+    once those layers have run (they postdate the ledger append
+    point in main()). Annotation only; failure -> nulls +
+    errcount, never breaks the TA run."""
+    for tk, row in (rows_by_ticker or {}).items():
+        try:
+            r = (results or {}).get(tk) or {}
+            row["regime"] = dict(regime) if regime else None
+            row["regime_conflict"] = (
+                r["regime_conflict"]
+                if isinstance(r.get("regime_conflict"), bool)
+                else None)
+            row["trader_flag"] = _trader_label(r)
+            row["trader_lt"] = (None if r.get("index") else
+                                bool(r.get("trader_lt")))
+            area = r.get("area")
+            if isinstance(area, dict):
+                row["buy_area"] = bool(area.get("buy"))
+                row["sell_area"] = bool(area.get("sell"))
+        except Exception:
+            errcount.note('ledger_context')
+            for k in ("regime", "regime_conflict", "trader_flag",
+                      "trader_lt"):
+                row[k] = None
+
+
 def load_ledger():
     rows = []
     if os.path.exists(LEDGER):
@@ -3231,14 +4006,71 @@ def score_matured_calls(rows, daily_frames):
     return changed
 
 
+def _series_from_frames(frames):
+    """Daily frames -> {ticker: [(date_iso, close), ...]} for
+    ta_relative scoring (spec §31)."""
+    out = {}
+    for tk, df in frames.items():
+        if df is None:
+            continue
+        bars = []
+        for ts, v in df["Close"].items():
+            fv = float(v)
+            if fv == fv and fv:
+                bars.append((ts.date().isoformat(), fv))
+        if bars:
+            out[tk] = bars
+    return out
+
+
 def accuracy_summary(rows):
+    """Rolling accuracy + clustered-by-date breakdown (John,
+    2026-12-09). The headline stays the last 20 matured calls, but
+    pooled rows are NOT independent observations — one edition date
+    is ~40 tickers sharing one market move — so the summary also
+    carries the pooled total, the distinct edition-date count and
+    per-date accuracy. Calibration/learning decisions must read the
+    clustered view (spec §16)."""
     matured = [r for r in rows if r.get("scored")]
     if not matured:
         return None
-    recent = matured[-20:]
+    # Headline excludes Sideways/Conflict (John, 2026-12-11):
+    # last 20 matured DIRECTIONAL (Up/Down) calls; Conflict count/
+    # accuracy reported separately in "conflict". Scoring unchanged.
+    directional = [r for r in matured if r.get("call") != "Sideways"]
+    conflict_rows = [r for r in matured if r.get("call") == "Sideways"]
+    recent = directional[-20:] if directional else matured[-20:]
     hits = sum(1 for r in recent if r["correct"])
+    by_date = {}
+    for r in matured:
+        d = r.get("date") or r.get("as_of") or "?"
+        slot = by_date.setdefault(d, {"date": d, "n": 0, "correct": 0})
+        slot["n"] += 1
+        slot["correct"] += 1 if r["correct"] else 0
+    dates = []
+    for d in sorted(by_date):
+        s = by_date[d]
+        s["pct"] = round(s["correct"] / s["n"] * 100.0, 1)
+        dates.append(s)
+    total_hits = sum(1 for r in matured if r["correct"])
     return {"matured": len(recent), "correct": hits,
-            "pct": round(hits / len(recent) * 100.0, 1)}
+            "pct": round(hits / len(recent) * 100.0, 1),
+            "total_matured": len(matured),
+            "total_correct": total_hits,
+            "total_pct": round(total_hits / len(matured) * 100.0, 1),
+            "distinct_dates": len(dates),
+            "by_date": dates,
+            "conflict": {
+                "n": len(conflict_rows),
+                "correct": sum(1 for r in conflict_rows
+                               if r["correct"]),
+                "pct": (round(sum(1 for r in conflict_rows
+                                  if r["correct"])
+                              / len(conflict_rows) * 100.0, 1)
+                        if conflict_rows else None)},
+            # Benchmark-relative read (John, 2026-12-10; spec §31):
+            # reports/calibration only, never the chat headline.
+            "relative": ta_relative.relative_summary(rows)}
 
 
 # ------------------------------------------------------- day-over-day diff
@@ -3302,7 +4134,8 @@ def _diff_states(prev, new):
     tags, squeeze, sell-zone / trigger proximity."""
     ch = []
     if prev["call"] != new["call"]:
-        ch.append(f"Call {prev['call']} → {new['call']}")
+        ch.append(f"Call {call_display_label(prev['call'])} → "
+                  f"{call_display_label(new['call'])}")
     for tf, lbl in _DIFF_TFS:
         if tf == "4h":
             lbl = new.get("tf_short") or lbl
@@ -3427,7 +4260,8 @@ def _turnaround_confirmation(new_s, prev_s, prevprev_on_watch):
     nc, pc = new_s.get("call"), prev_s.get("call")
     if nc in _CALL_RANK and pc in _CALL_RANK \
             and _CALL_RANK[nc] > _CALL_RANK[pc]:
-        markers.append(f"call {pc}→{nc}")
+        markers.append(f"call {call_display_label(pc)}→"
+                       f"{call_display_label(nc)}")
     price, sup = new_s.get("price"), prev_s.get("support")
     new_low = price is not None and sup is not None and price < sup
     confirmed = bool(markers) and not new_low
@@ -3670,6 +4504,7 @@ def bench_daily(tk):
             df = clean(yf.Ticker(tk).history(period="2y", interval="1d",
                                              auto_adjust=False))
         except Exception:
+            errcount.note('bench_daily')
             df = None
         _BENCH_CACHE[tk] = df
     return _BENCH_CACHE[tk]
@@ -3747,6 +4582,7 @@ def fetch_monthly(tk):
             df = clean(yf.Ticker(tk).history(period="10y", interval="1mo",
                                              auto_adjust=False))
         except Exception:
+            errcount.note('monthly')
             df = None
         _MONTHLY_CACHE[tk] = df
     return _MONTHLY_CACHE[tk]
@@ -3813,6 +4649,24 @@ def cmf_value(df, period=None):
     if tot == 0:
         return None
     return float((mfm * v).sum() / tot)
+
+
+def cmf_quiet_flags(cmf_daily, ret20):
+    """Quiet accumulation/distribution tells (§25), exact mirrors.
+
+    Accumulating: daily CMF > 0 while the 20-trading-day price
+    return (ret20_pct: last close vs close 20 bars earlier) is
+    <= 0. Distributing: daily CMF < 0 while that same return is
+    >= 0. Missing CMF/return makes both False on an analyzed
+    record; no-data stubs carry null instead. Annotation only.
+    """
+    accumulating = bool(
+        cmf_daily is not None and cmf_daily > 0
+        and ret20 is not None and ret20 <= 0)
+    distributing = bool(
+        cmf_daily is not None and cmf_daily < 0
+        and ret20 is not None and ret20 >= 0)
+    return accumulating, distributing
 
 
 def fib_level(df, lookback, ratio=None):
@@ -3945,6 +4799,11 @@ def fib_display_bits(r):
     return bits
 
 
+# Level strength (John, 2026-12-11) now reads shelf evidence
+# via shelf_level_strength() below; the old daily-swing
+# episode/confluence machinery retired with the S/R
+# redefinition (sr_levels.py).
+
 # ------------------------------------------- global macro layer (2026-11-30)
 _MACRO_CACHE = {}
 
@@ -3957,6 +4816,7 @@ def macro_daily(tk):
             df = clean(yf.Ticker(tk).history(period="1y", interval="1d",
                                              auto_adjust=False))
         except Exception:
+            errcount.note('macro_daily')
             df = None
         _MACRO_CACHE[tk] = df
     return _MACRO_CACHE[tk]
@@ -4109,7 +4969,9 @@ def build_macro():
 # The CN TA edition does NOT reuse the US macro object: US HYG/LQD
 # credit and the US curve are poor proxies for A-share conditions.
 # The CN variant keeps the global legs (DXY, VIX, WTI, copper, EEM,
-# FXI), drops US yields/curve/credit, and adds the domestic drivers:
+# FXI), drops US yields/curve/credit, and adds the domestic drivers.
+# VIX is S&P implied vol, so CN surfaces label it "US VIX"
+# (John, 2026-12-11) — global risk context, not a China gauge.
 # the China 10Y government yield (Eastmoney treasury-yield series)
 # and USD/CNY (Yahoo CNY=X). The CN rates note keys off the China
 # 10Y. Annotation only, exactly like the US layer.
@@ -4147,6 +5009,7 @@ def cn10y_series():
                 s = pd.Series([v for _, v in pts],
                               index=pd.to_datetime([d for d, _ in pts]))
         except Exception:
+            errcount.note('cn10y_series')
             s = None
         _CN10Y_CACHE["s"] = s
     return _CN10Y_CACHE["s"]
@@ -4169,7 +5032,7 @@ def macro_line_cn(m):
     if m.get("dollar"):
         parts.append(f"DXY {m['dollar']}")
     if m.get("vix") or m.get("vix_level") is not None:
-        seg = "VIX"
+        seg = "US VIX"
         if m.get("vix"):
             seg += f" {m['vix']}"
         if m.get("vix_level") is not None:
@@ -4321,16 +5184,48 @@ def fetch_next_earnings(tk, as_of):
             if ed is not None and len(ed):
                 dates = sorted({d.date().isoformat() for d in ed.index})
         except Exception:
+            errcount.note('next_earnings')
             dates = []
         cache[key] = dates
         try:
             _earnings_cache_file().save()
         except Exception:
+            errcount.note('next_earnings')
             pass
     for d in dates or []:
         if d >= as_of:
             return d
     return None
+
+
+def shelf_level_strength(sr):
+    """Level-strength read repointed to shelf evidence (John,
+    2026-12-11): label from the shelf score (>=10 strong,
+    >=7.5 medium, else weak — every chosen level already cleared
+    the decently-strong bar) plus kind/touches/weeks/tests.
+    Opinion-packet input; no dashboard surface of its own."""
+    if not sr:
+        return None
+    out = {}
+    for side in ("support", "resistance"):
+        lv = sr.get(side)
+        if not lv:
+            out[side] = None
+            continue
+        score = lv.get("score") or 0
+        out[side] = {
+            "label": ("strong" if score >= 10
+                      else "medium" if score >= 7.5 else "weak"),
+            "score": score, "kind": lv.get("kind"),
+            "monthly": bool(lv.get("monthly")),
+            "touches": lv.get("touches"),
+            "weeks_in": lv.get("weeks_in"),
+            "tests": lv.get("tests"),
+            "last_touch": lv.get("last_touch"),
+            "dist_pct": lv.get("dist_pct"),
+            "evidence": lv.get("evidence"),
+        }
+    return out
 
 
 def analyze_ticker(tk):
@@ -4341,6 +5236,7 @@ def analyze_ticker(tk):
     try:
         daily, weekly, h4, short = fetch_frames(tk)
     except Exception as exc:
+        errcount.note('analyze_ticker')
         return {"ticker": tk, "status": "error", "error": str(exc)[:200]}, None
     if daily is None and weekly is None:
         # Annotation-only fields (§§23–25) are null on the stub.
@@ -4349,14 +5245,44 @@ def analyze_ticker(tk):
                 "fib": None, "fib_near": None, "fib_confluent": None,
                 "cmf_daily": None, "cmf_weekly": None,
                 "cmf_state": None, "cmf_accumulating": None,
-                "rs_3m_pct": None, "rs_dir": None, "rs_state": None}, None
+                "cmf_distributing": None,
+                "momentum_norm": None, "momentum_icons": None,
+                "sector_rs_pct": None, "sector_rs_rising": None,
+                "sector_benchmark": None,
+                "rs_3m_pct": None, "rs_dir": None, "rs_state": None,
+                "level_strength": None, "sr": None, "bos": None,
+                "bearish_fade": None, "shadow_call": None,
+                "monthly_conviction": None,
+                "support_tactical": None,
+                "resistance_tactical": None}, None
+    price = None
+    if daily is not None:
+        price = float(daily["Close"].iloc[-1])
+        as_of = daily.index[-1].date().isoformat()
+    elif weekly is not None:
+        price = float(weekly["Close"].iloc[-1])
+        as_of = weekly.index[-1].date().isoformat()
+    # Shelf S/R (John, 2026-12-11 full replacement): support /
+    # resistance are weekly consolidation shelf centers; the old
+    # 20-bar daily swing levels ride along as *_tactical for
+    # shadow flag scoring and sell-trigger construction. On
+    # unusable long history sr is None and the tactical levels
+    # stand in, so no consumer sees a hole.
+    sr = sr_levels.fetch_levels(tk, price, as_of) if price else None
+    _sr_pair = None
+    if sr:
+        _sr_pair = ((sr.get("support") or {}).get("center"),
+                    (sr.get("resistance") or {}).get("center"))
     tfs, biases, scores = {}, {}, {}
     if weekly is not None and len(weekly) >= 30:
-        tfs["weekly"] = tf_indicators(weekly, with_sma200=True, tf="weekly")
+        tfs["weekly"] = tf_indicators(weekly, with_sma200=True,
+                                      tf="weekly", sr_pair=_sr_pair)
     if daily is not None and len(daily) >= 30:
-        tfs["daily"] = tf_indicators(daily, with_sma200=True, tf="daily")
+        tfs["daily"] = tf_indicators(daily, with_sma200=True,
+                                     tf="daily", sr_pair=_sr_pair)
     if h4 is not None and len(h4) >= 30:
-        tfs["4h"] = tf_indicators(h4, with_sma200=False, tf="4h")
+        tfs["4h"] = tf_indicators(h4, with_sma200=False, tf="4h",
+                                  sr_pair=_sr_pair)
     # Relative strength vs the edition's benchmark (daily only):
     # SPY for the US edition, 000001.SS for the CN edition
     # (RS_BENCH). Stashed on the daily indicator dict so
@@ -4375,13 +5301,6 @@ def analyze_ticker(tk):
         ind["bias"] = b
         ind["bias_score"] = s
         ind["notes"] = notes
-    price = None
-    if daily is not None:
-        price = float(daily["Close"].iloc[-1])
-        as_of = daily.index[-1].date().isoformat()
-    elif weekly is not None:
-        price = float(weekly["Close"].iloc[-1])
-        as_of = weekly.index[-1].date().isoformat()
     if not biases:
         # Bars exist but too few for any timeframe (e.g. ANT, listed
         # 2026-11-19 with only a handful of bars): treat as no data.
@@ -4392,8 +5311,23 @@ def analyze_ticker(tk):
                 "fib": None, "fib_near": None, "fib_confluent": None,
                 "cmf_daily": None, "cmf_weekly": None,
                 "cmf_state": None, "cmf_accumulating": None,
-                "rs_3m_pct": None, "rs_dir": None, "rs_state": None}, daily
-    call, vote = overall_call(biases) if biases else ("Sideways", 0)
+                "cmf_distributing": None,
+                "momentum_norm": None, "momentum_icons": None,
+                "sector_rs_pct": None, "sector_rs_rising": None,
+                "sector_benchmark": None,
+                "rs_3m_pct": None, "rs_dir": None, "rs_state": None,
+                "level_strength": None, "sr": None, "bos": None,
+                "bearish_fade": None, "shadow_call": None,
+                "monthly_conviction": None,
+                "support_tactical": None,
+                "resistance_tactical": None}, daily
+    _fade = bearish_fade_active(
+        biases, (tfs.get("weekly") or {}).get("rsi")) if biases else False
+    call, vote = (overall_call(biases, fade_weekly=_fade)
+                  if biases else ("Sideways", 0))
+    # Shadow unfaded call for calibration pre/post judging; only
+    # stored when the fade actually applied.
+    _shadow_call = overall_call(biases)[0] if _fade else None
     # Earnings proximity (annotation only): flag when the next
     # earnings date falls within earnings_window_days calendar days
     # after this stock's as_of.
@@ -4404,6 +5338,7 @@ def analyze_ticker(tk):
             _days = (date.fromisoformat(_ed)
                      - date.fromisoformat(as_of)).days
         except Exception:
+            errcount.note('analyze_ticker')
             _days = None
         if _days is not None and 0 <= _days <= int(
                 CONFIG.get("earnings_window_days", 7)):
@@ -4414,7 +5349,8 @@ def analyze_ticker(tk):
         bw = bollinger_bandwidth(daily["Close"]).dropna().tail(252)
         if len(bw) >= 60:
             bw_rank = float((bw.iloc[:-1] <= bw.iloc[-1]).mean() * 100.0)
-    zone, trigger = sell_levels(weekly, tfs.get("weekly", {}), daily, d, price)
+    zone, trigger = sell_levels(weekly, tfs.get("weekly", {}), daily, d,
+                                price, sr=sr)
     result = {
         "ticker": tk,
         "status": "ok",
@@ -4423,11 +5359,26 @@ def analyze_ticker(tk):
         "as_of": as_of,
         "call": call,
         "vote": vote,
+        "bearish_fade": _fade,
+        "shadow_call": _shadow_call,
+        "monthly_conviction": None,
         "biases": biases,
-        "support": d.get("support"),
-        "resistance": d.get("resistance"),
-        "sr_near": sr_near(price, d.get("support"), d.get("resistance"),
-                           d.get("atr")),
+        "momentum_norm": None,
+        "momentum_icons": None,
+        "sector_rs_pct": None,
+        "sector_rs_rising": None,
+        "sector_benchmark": None,
+        "support": (_sr_pair[0] if _sr_pair else d.get("support")),
+        "resistance": (_sr_pair[1] if _sr_pair
+                       else d.get("resistance")),
+        "support_tactical": d.get("support"),
+        "resistance_tactical": d.get("resistance"),
+        "sr": sr,
+        "sr_near": sr_near(
+            price,
+            _sr_pair[0] if _sr_pair else d.get("support"),
+            _sr_pair[1] if _sr_pair else d.get("resistance"),
+            d.get("atr")),
         "sell_zone": zone,
         "sell_trigger": trigger,
         "rsi_daily": (tfs.get("daily") or {}).get("rsi"),
@@ -4440,13 +5391,17 @@ def analyze_ticker(tk):
         "earn_suffix": earnings_tag_suffix(earnings_next,
                                            earnings_in_days),
         "bw_pct_rank_1y": bw_rank,
-        "rationale": build_rationale(tfs, biases, price,
-                                     short_tf_label(tk)) if price else "",
+        "rationale": build_rationale(
+            tfs, biases, price, short_tf_label(tk),
+            support=(_sr_pair[0] if _sr_pair else d.get("support")),
+            resistance=(_sr_pair[1] if _sr_pair
+                        else d.get("resistance"))) if price else "",
         "timeframes": tfs,
     }
     result["options"] = fetch_options_levels(
         tk, price, result["support"], result["resistance"],
-        (zone or {}).get("low"), d.get("atr"))
+        (zone or {}).get("low"), d.get("atr"),
+        earnings_next=earnings_next)
     if result["options"]:
         # Wall level-touch counts from the daily bars (display only).
         for _side, _wkey in (("put", "put_wall"), ("call", "call_wall")):
@@ -4463,6 +5418,7 @@ def analyze_ticker(tk):
         datetime.now(ZoneInfo("America/New_York")).date())
     result["monthly_trend"] = _mt
     result["monthly_macd_up"] = _mm
+    result["monthly_conviction"] = monthly_conviction(call, _mt)
     _cmf_d = cmf_value(daily)
     _cmf_w = cmf_value(weekly)
     _db = (CONFIG.get("cmf") or {}).get("cmf_deadband", 0.05)
@@ -4478,11 +5434,17 @@ def analyze_ticker(tk):
     result["cmf_daily"] = _cmf_d
     result["cmf_weekly"] = _cmf_w
     result["cmf_state"] = _cmf_state
-    result["cmf_accumulating"] = bool(
-        _cmf_d is not None and _cmf_d > 0
-        and _ret20 is not None and _ret20 <= 0)
+    result["cmf_accumulating"], result["cmf_distributing"] = \
+        cmf_quiet_flags(_cmf_d, _ret20)
     result["fib"], result["fib_near"], result["fib_confluent"] = \
         build_fib_levels(result, weekly, daily)
+    # Level strength repointed to shelf evidence (John,
+    # 2026-12-11): annotation only — opinion packet input (§34).
+    result["level_strength"] = shelf_level_strength(sr)
+    # Break of structure (John, 2026-12-11): weekly + daily most
+    # recent event, annotation + ledger label only.
+    result["bos"] = {"weekly": (tfs.get("weekly") or {}).get("bos"),
+                     "daily": (tfs.get("daily") or {}).get("bos")}
     # RS 3-month read (John, 2026-12-08): excess return vs the
     # edition benchmark over 63 trading days + RS-line direction
     # (ratio vs its 50-day mean). Annotation + ledger label only;
@@ -4510,7 +5472,14 @@ def analyze_ticker(tk):
                     "laggard" if _excess <= -10 and not _rising else
                     "neutral")
     except Exception:
+        errcount.note('analyze_ticker')
         pass
+    if daily is not None and "Close" in daily:
+        result["_daily_close_tail"] = [
+            (ts.date().isoformat(), float(v))
+            for ts, v in daily["Close"].dropna().tail(90).items()]
+    result["momentum_norm"], result["momentum_icons"] = \
+        momentum_strength.from_timeframes(call, tfs)
     return result, daily
 
 
@@ -4557,12 +5526,14 @@ def main():
         if daily_df is not None:
             daily_frames[tk] = daily_df
 
-    funds = load_fundamentals()
+    funds, fund_meta = load_fundamentals_with_meta()
     for tk, r in results.items():
         if r.get("status") != "ok":
             continue
         fa = fund_assessment(funds.get(tk), r["call"])
         r["fundamentals"] = fa
+        attach_insider_avg(r, funds.get(tk))
+        attach_sector_rs(r, funds.get(tk), daily_frames.get(tk))
         if fa and fa["sharp_conflict"]:
             r["rationale"] += (f" ⚠ FUNDAMENTALS CONFLICT: {fa['conflict_reason']}"
                                " against the TA call")
@@ -4606,8 +5577,33 @@ def main():
     # ---- ledger: score matured calls, then append today's
     rows = load_ledger()
     changed = score_matured_calls(rows, daily_frames)
+    # Benchmark-relative scoring (spec §31): same 5-day window,
+    # excess vs SPY/QQQ (US) or 510300.SS (CN). Reports only;
+    # benchmark failure writes nulls and never breaks the run.
+    _region = "cn" if CN_MODE else "us"
+    _series = _series_from_frames(daily_frames)
+    _need = {ta_relative.PRIMARY[_region],
+             ta_relative.SECONDARY[_region],
+             *ta_relative.REGIME_PAIR[_region]} - {None}
+    for _tk in _need - set(_series):
+        _df = bench_daily(_tk)
+        if _df is not None:
+            _series.update(_series_from_frames({_tk: _df}))
+    if ta_relative.PRIMARY[_region] not in _series:
+        errcount.note('relative_benchmark')
+    changed = ta_relative.score_relative_calls(
+        rows, _series, _region) or changed
     acc = accuracy_summary(rows)
-    existing = {(r["date"], r["ticker"]): i for i, r in enumerate(rows)}
+    est_revs = est_rev_snapshot(tickers)
+    # Context-complete labels (spec §32): pending rows are held by
+    # ticker so trader-flag / regime labels can finalize after
+    # those layers run; the ledger write is deferred to there.
+    pending_context_rows = {}
+    # Idempotency (spec §40): keyed on (as_of, ticker), not run_date,
+    # so a re-run over the same close on a later calendar day
+    # refreshes rows in place instead of duplicating the edition.
+    existing = {ledger_row_key(r): i for i, r in enumerate(rows)}
+    _ledger_refreshed = _ledger_skipped_scored = 0
     for tk in tickers:
         r = results[tk]
         if r.get("status") == "ok":
@@ -4665,10 +5661,14 @@ def main():
                        "score_band_pct": round(band, 2),
                        # §§23 + 25 ledger labels (John, 2026-12-02):
                        # monthly trend + MACD sign, CMF daily/weekly
-                       # + the quiet-accumulation tell. Annotation
+                       # + quiet accumulation/distribution tells. Annotation
                        # only — the December calibration slices on
-                       # them; nothing scores off them. No fib
-                       # snapshot in v1 (§24).
+                       # them; nothing scores off them.
+                       # Bearish-fade labels (John, 2026-12-11):
+                       # fade flag + shadow unfaded call so
+                       # calibration can judge pre/post.
+                       "bearish_fade": bool(r.get("bearish_fade")),
+                       "shadow_call": r.get("shadow_call"),
                        "monthly_trend": r.get("monthly_trend"),
                        "monthly_macd_up": r.get("monthly_macd_up"),
                        "cmf_daily": (round(r["cmf_daily"], 4)
@@ -4678,9 +5678,43 @@ def main():
                                       if r.get("cmf_weekly") is not None
                                       else None),
                        "cmf_accumulating": r.get("cmf_accumulating"),
+                       "cmf_distributing": r.get("cmf_distributing"),
+                       # Displayed momentum-icon strength
+                       # (John, 2026-12-10): exact frontend
+                       # formula, annotation/scoring only.
+                       "momentum_norm": r.get("momentum_norm"),
+                       "momentum_icons": r.get("momentum_icons"),
+                       "sector_rs_pct": r.get("sector_rs_pct"),
+                       "sector_rs_rising": r.get("sector_rs_rising"),
+                       "sector_benchmark": r.get("sector_benchmark"),
                        # RS 3m label (John, 2026-12-08).
                        "rs_3m_pct": r.get("rs_3m_pct"),
                        "rs_state": r.get("rs_state"),
+                       # BOS/CHoCH labels (John, 2026-12-11;
+                       # spec §10): fresh (<=5 bars) event label
+                       # + bars_ago per timeframe, else null.
+                       # Annotation only — December calibration
+                       # slices on them. No backfill: labels
+                       # start with the first edition after
+                       # wiring (CN 2026-12-11, US 2026-12-12).
+                       **bos_ledger_labels(r),
+                       # Fib 61.8% labels (John, 2026-12-11;
+                       # spec §24): near/confluent + signed
+                       # distance to nearest level + its kind.
+                       # Annotation only — calibration tests
+                       # whether near-Fib bounces beat base rate.
+                       # No backfill: labels start CN 2026-12-11,
+                       # US 2026-12-12.
+                       **fib_ledger_labels(r),
+                       # Estimate-revision labels (John, 2026-12-10;
+                       # spec §30). Annotation only.
+                       **est_revs.get(tk, EST_REV_NULL),
+                       # Context-complete labels (John, 2026-12-10;
+                       # spec §32): score/value/growth/flags/areas/
+                       # earnings/fv + dump provenance. Trader flag
+                       # and regime finalize below. Annotation only.
+                       **ledger_context(tk, r, funds.get(tk),
+                                        fund_meta),
                        # Alignment counter labels (John, 2026-12-05):
                        # the family counts + per-family detail and
                        # breadth, snapshotted so the December
@@ -4695,22 +5729,35 @@ def main():
                        "align_breadth_down":
                            r.get("align_breadth_down"),
                        "snapshot": snapshot}
-            key = (run_date, tk)
+            key = ledger_row_key(new_row)
             if key in existing:
-                # Same-day re-run: refresh the still-unmatured row in
-                # place (new call, new band) instead of duplicating
-                # it; a scored row is history and never rewritten.
+                # Re-run over the same close (same day or later):
+                # refresh the still-unmatured row in place (new call,
+                # new band) instead of duplicating it, keeping the
+                # original edition date; a scored row is history and
+                # never rewritten or duplicated.
                 idx = existing[key]
                 if not rows[idx].get("scored"):
+                    new_row["date"] = rows[idx].get("date", run_date)
                     rows[idx] = new_row
+                    pending_context_rows[tk] = new_row
                     changed = True
+                    _ledger_refreshed += 1
+                else:
+                    _ledger_skipped_scored += 1
             else:
+                existing[key] = len(rows)
                 rows.append(new_row)
+                pending_context_rows[tk] = new_row
                 changed = True
-    if changed:
-        with open(LEDGER, "w") as f:
-            for row in rows:
-                f.write(json.dumps(row) + "\n")
+    if _ledger_refreshed or _ledger_skipped_scored:
+        print(f"ledger idempotency: refreshed {_ledger_refreshed} "
+              f"existing row(s) in place, skipped "
+              f"{_ledger_skipped_scored} scored row(s) — no duplicate "
+              f"append for this as_of", file=sys.stderr)
+    # Ledger write deferred until after the trader-flag layer
+    # (spec §32): pending rows still need their final trader-flag
+    # and regime labels. Scoring/accuracy above are unaffected.
 
     as_ofs = [r["as_of"] for r in results.values() if r.get("as_of")]
     latest_as_of = max(as_ofs) if as_ofs else run_date
@@ -4776,6 +5823,11 @@ def main():
                               for tf, ind in r["timeframes"].items()},
                 "support": r["support"],
                 "resistance": r["resistance"],
+                "support_tactical": r.get("support_tactical"),
+                "resistance_tactical": r.get("resistance_tactical"),
+                "sr": r.get("sr"),
+                "bos": r.get("bos"),
+                "level_strength": r.get("level_strength"),
                 "sr_near": r.get("sr_near"),
                 "rs20": r.get("rs20"),
                 "earnings_next": r.get("earnings_next"),
@@ -4791,6 +5843,8 @@ def main():
                 # 61.8% levels, CMF — annotation only.
                 "monthly_trend": r.get("monthly_trend"),
                 "monthly_macd_up": r.get("monthly_macd_up"),
+                "bearish_fade": bool(r.get("bearish_fade")),
+                "monthly_conviction": r.get("monthly_conviction"),
                 "fib": r.get("fib"),
                 "fib_near": r.get("fib_near"),
                 "fib_confluent": r.get("fib_confluent"),
@@ -4798,6 +5852,22 @@ def main():
                 "cmf_weekly": r.get("cmf_weekly"),
                 "cmf_state": r.get("cmf_state"),
                 "cmf_accumulating": r.get("cmf_accumulating"),
+                "cmf_distributing": r.get("cmf_distributing"),
+                "momentum_norm": r.get("momentum_norm"),
+                "momentum_icons": r.get("momentum_icons"),
+                "sector_rs_pct": r.get("sector_rs_pct"),
+                "sector_rs_rising": r.get("sector_rs_rising"),
+                "sector_benchmark": r.get("sector_benchmark"),
+                "insider_avg_buy_price_3m":
+                    r.get("insider_avg_buy_price_3m"),
+                "insider_buy_dollars_3m":
+                    r.get("insider_buy_dollars_3m"),
+                "insider_net_dollars_3m":
+                    r.get("insider_net_dollars_3m"),
+                "insider_buy_shares_3m":
+                    r.get("insider_buy_shares_3m"),
+                "insider_dollars_partial":
+                    bool(r.get("insider_dollars_partial")),
                 "rs_3m_pct": r.get("rs_3m_pct"),
                 "rs_dir": r.get("rs_dir"),
                 "rs_state": r.get("rs_state"),
@@ -4841,7 +5911,10 @@ def main():
                 "price": r.get("price"), "call": None,
                 "biases": {}, "rsi_w": None, "rsi_d": None, "rsi_4h": None,
                 "macd_sign": None, "support": None,
-                "resistance": None, "sr_near": None, "rationale": "",
+                "resistance": None, "support_tactical": None,
+                "resistance_tactical": None, "sr": None, "bos": None,
+                "level_strength": None,
+                "sr_near": None, "rationale": "",
                 "rs20": None, "earnings_next": None,
                 "earnings_in_days": None, "earn_suffix": None,
                 "regime_conflict": None,
@@ -4853,6 +5926,15 @@ def main():
                 "fib": None, "fib_near": None, "fib_confluent": None,
                 "cmf_daily": None, "cmf_weekly": None,
                 "cmf_state": None, "cmf_accumulating": None,
+                "cmf_distributing": None,
+                "momentum_norm": None, "momentum_icons": None,
+                "sector_rs_pct": None, "sector_rs_rising": None,
+                "sector_benchmark": None,
+                "insider_avg_buy_price_3m": None,
+                "insider_buy_dollars_3m": None,
+                "insider_net_dollars_3m": None,
+                "insider_buy_shares_3m": None,
+                "insider_dollars_partial": False,
                 "turnaround": None, "area": None,
                 "sell_zone": None, "sell_trigger": None, "kdj": None,
                 "structure": None, "fvg": None,
@@ -4885,15 +5967,12 @@ def main():
     # Runs BEFORE the diff and the trader flag: the flag's
     # direction leg reads turnaround.confirmed, and the diff reads
     # the flag — so both must see the confirmed state.
-    prev_edition = next(
-        (e for e in feed.get("editions", []) if e.get("date") != run_date),
-        None)
-    prevprev_edition = None
-    if prev_edition is not None:
-        for e in feed.get("editions", []):
-            if e is not prev_edition and e.get("date") != run_date:
-                prevprev_edition = e
-                break
+    # Keyed on as_of, not run_date (spec §40): a re-run over the
+    # same close on a later calendar day must diff against the
+    # prior session and replace its own edition, not duplicate it
+    # or push the prior session out of the feed.
+    prev_edition, prevprev_edition = select_prev_editions(
+        feed.get("editions", []), latest_as_of)
     # ---- trigger-danger hysteresis + squeeze-coil annotation
     # (John, 2026-12-05): post-passes over the full records; both
     # must land before the trader flag and the major-changes
@@ -4920,7 +5999,17 @@ def main():
         es["trader_flag"] = _rr.get("trader_flag")
         es["trader_note"] = _rr.get("trader_note")
         es["trader_lt"] = bool(_rr.get("trader_lt"))
+        es["trader_shadow"] = _rr.get("trader_shadow")
     edition["trader_flags"] = trader_flags
+
+    # ---- ledger write (deferred from the append point, spec
+    # §32): finalize trader-flag / regime context labels on the
+    # pending rows, then persist scoring + new rows together.
+    finalize_ledger_context(pending_context_rows, results, regime)
+    if changed:
+        with open(LEDGER, "w") as f:
+            for row in rows:
+                f.write(json.dumps(row) + "\n")
 
     # ---- day-over-day major changes vs the previous stored edition
     # (the newest stored edition that is not today's own re-run).
@@ -4948,22 +6037,47 @@ def main():
     # trade; open trades are checked on daily closes only.
     update_trades_ledger(results, prev_edition, run_date, daily_frames)
 
-    editions = [e for e in feed.get("editions", []) if e.get("date") != run_date]
-    editions.insert(0, edition)
-    feed = {"editions": editions[:3]}
-    with open(FEED_JSON, "w") as f:
-        json.dump(feed, f, indent=1, default=str)
-    with open(LATEST_JSON, "w") as f:
-        json.dump(payload, f, indent=1, default=str)
+    for _r in results.values():
+        _r.pop("_daily_close_tail", None)
+    feed = {"editions": merge_edition(feed.get("editions", []),
+                                      edition)}
+    save_json_atomic(FEED_JSON, feed, indent=1, default=str)
+    save_json_atomic(LATEST_JSON, payload, indent=1, default=str)
 
     # ---- markdown report
     os.makedirs(REPORT_DIR, exist_ok=True)
     lines = [f"# Watchlist TA — {run_date} (data as of {latest_as_of} close)", ""]
     if acc:
         lines.append(
-            f"**Call accuracy (last {acc['matured']} matured calls, each "
-            f"judged against its own ATR-scaled band): "
-            f"{acc['correct']}/{acc['matured']} = {acc['pct']}%**")
+            f"**Call accuracy (last {acc['matured']} matured directional "
+            f"calls, Conflict excluded, each judged against its own "
+            f"ATR-scaled band): "
+            f"{acc['correct']}/{acc['matured']} = {acc['pct']}%**"
+            + (f" · Conflict: {acc['conflict']['correct']}/"
+               f"{acc['conflict']['n']} = {acc['conflict']['pct']}%"
+               if (acc.get("conflict") or {}).get("n") else ""))
+        if acc.get("by_date"):
+            # Clustered view (2026-12-09): pooled rows share edition
+            # dates, so they are not independent observations.
+            per_date = " · ".join(
+                f"{s['date']} {s['correct']}/{s['n']} ({s['pct']}%)"
+                for s in acc["by_date"])
+            lines.append(
+                f"Pooled: {acc['total_correct']}/{acc['total_matured']} "
+                f"= {acc['total_pct']}% over {acc['distinct_dates']} "
+                f"edition date(s) — by date: {per_date}")
+        # Benchmark-relative section (spec §31, reports only).
+        lines.extend(ta_relative.format_relative_lines(
+            acc.get("relative")))
+        lines.append("")
+    _geo = flag_geometry_report()
+    if _geo["shadow_sell"]["closed"] or _geo["live_sell"]["closed"]:
+        lines.append(
+            "**SELL flag geometry (shelf target vs shadow old "
+            f"20-bar target): live {_geo['live_sell']['closed']} "
+            f"closed, avg R {_geo['live_sell']['avg_r']}; shadow "
+            f"{_geo['shadow_sell']['closed']} closed, avg R "
+            f"{_geo['shadow_sell']['avg_r']}**")
         lines.append("")
     if regime:
         lines.append("**Market regime (daily trend): "
@@ -5000,13 +6114,13 @@ def main():
     if warnings:
         for wn in _wk["downside"]:
             lines.append(f"- **{wn['ticker']}** — ⚠️ Downside warning: "
-                         f"{wn['why']}.")
+                         f"{warning_grouping.display_why(wn)}.")
         for wn in _wk["top"]:
-            lines.append(f"- **{wn['ticker']}** — ⚠️ Top warning: {wn['why']}")
+            lines.append(f"- **{wn['ticker']}** — ⚠️ Top warning: {warning_grouping.display_why(wn)}")
         for wn in _wk["regime"]:
-            lines.append(f"- **{wn['ticker']}** — ⚠️ Regime: {wn['why']}")
+            lines.append(f"- **{wn['ticker']}** — ⚠️ Regime: {warning_grouping.display_why(wn)}")
         for wn in _wk["divergence"]:
-            lines.append(f"- **{wn['ticker']}** — ⚠️ Divergence: {wn['why']}")
+            lines.append(f"- **{wn['ticker']}** — ⚠️ Divergence: {warning_grouping.display_why(wn)}")
     else:
         lines.append("- None today.")
     lines.append("")
@@ -5053,7 +6167,7 @@ def main():
     else:
         lines.append("- None today.")
     lines.append("")
-    arrow = {"Up": "↑ Up", "Down": "↓ Down", "Sideways": "→ Sideways"}
+    arrow = {"Up": "↑ Up", "Down": "↓ Down", "Sideways": "→ Conflict"}
     warns_by_ticker = {}
     for wn in warnings:
         warns_by_ticker.setdefault(wn["ticker"], []).append(wn)
@@ -5093,6 +6207,17 @@ def main():
         _bias_line = (f"- Biases: {bias_lbl('weekly', 'Weekly')} · "
                       f"{bias_lbl('daily', 'Daily')} · "
                       f"{bias_lbl('4h', r.get('tf_short') or '4H')}")
+        if r.get("bearish_fade"):
+            _bias_line += (f" · Bearish faded (weekly RSI "
+                           f"{r.get('rsi_weekly'):.0f} < 35, vote "
+                           f"neutralized)"
+                           if r.get("rsi_weekly") is not None
+                           else " · Bearish faded (vote neutralized)")
+        _mc = r.get("monthly_conviction")
+        if _mc == "high":
+            _bias_line += " · Monthly trend supports Down — high conviction context"
+        elif _mc == "against":
+            _bias_line += " · Down against monthly uptrend — lower conviction"
         _mt = r.get("monthly_trend")
         if _mt:
             _marrow = {"up": "↑ Up", "down": "↓ Down",
@@ -5107,6 +6232,8 @@ def main():
             _bias_line += " · CMF " + " · ".join(_cmf_bits)
             if r.get("cmf_accumulating"):
                 _bias_line += " · accumulating"
+            if r.get("cmf_distributing"):
+                _bias_line += " · distributing"
         if r.get("rs_3m_pct") is not None:
             _bias_line += (f" · RS {r['rs_3m_pct']:+.1f}% vs {RS_BENCH}"
                            f" · {r.get('rs_dir') or ''}")
@@ -5164,6 +6291,11 @@ def main():
                 pa_bits.append(
                     f"{'Bearish' if dv == 'bearish' else 'Bullish'} "
                     f"RSI divergence ({s})")
+            # Fresh BOS/CHoCH only (John, 2026-12-11).
+            _bt = bos_text(ind.get("bos"),
+                           "Weekly" if tfk == "weekly" else "Daily")
+            if _bt:
+                pa_bits.append(_bt)
             fv = ind.get("fvg") or {}
             for side in ("below", "above"):
                 z = fv.get(side)
@@ -5191,7 +6323,33 @@ def main():
         # level it reinforces; a near-but-not-confluent level gets
         # its one line — both appended to the levels line, nothing
         # when no level is near or confluent.
-        _lv_line = f"- Support {_sup} · Resistance {_res}"
+        _sr = r.get("sr") or {}
+        def _kind_tag(lv):
+            if not lv:
+                return ""
+            tag = lv.get("kind") or ""
+            if lv.get("monthly"):
+                tag += " · monthly"
+            return f" [{tag}]" if tag else ""
+        _lv_line = (f"- Support {_sup}{_kind_tag(_sr.get('support'))}"
+                    f" · Resistance {_res}"
+                    f"{_kind_tag(_sr.get('resistance'))}")
+        _sr_bits = []
+        for _lbl, _key in (("Next support", "next_support"),
+                           ("Next resistance", "next_resistance"),
+                           ("Broken support", "broken_support"),
+                           ("Broken resistance", "broken_resistance")):
+            _lv = _sr.get(_key)
+            if _lv:
+                _sr_bits.append(
+                    f"{_lbl} {fmt(_lv['center'])}"
+                    f"{_kind_tag(_lv)}")
+        if _sr.get("ath_dist_pct") is not None:
+            _sr_bits.append(
+                f"ATH {fmt(_sr.get('ath'))} "
+                f"({_sr['ath_dist_pct']:+.0f}%)")
+        if _sr_bits:
+            _lv_line += " · " + " · ".join(_sr_bits)
         _fib_bits = fib_display_bits(r)
         if _fib_bits:
             _lv_line += " · " + " · ".join(_fib_bits)
@@ -5307,13 +6465,13 @@ def main():
             _kind = wn.get("kind", "downside")
             if _kind == "downside":
                 lines.append(
-                    f"- ⚠️ **Downside warning:** {wn['why']}.")
+                    f"- ⚠️ **Downside warning:** {warning_grouping.display_why(wn)}.")
             elif _kind == "top":
-                lines.append(f"- ⚠️ **Top warning:** {wn['why']}.")
+                lines.append(f"- ⚠️ **Top warning:** {warning_grouping.display_why(wn)}.")
             elif _kind == "regime":
-                lines.append(f"- ⚠️ **Regime:** {wn['why']}")
+                lines.append(f"- ⚠️ **Regime:** {warning_grouping.display_why(wn)}")
             elif _kind == "divergence":
-                lines.append(f"- ⚠️ **Divergence:** {wn['why']}.")
+                lines.append(f"- ⚠️ **Divergence:** {warning_grouping.display_why(wn)}.")
         fa = r.get("fundamentals")
         lines.append(mark(
             f"- Fundamentals: {fa['note'] if fa else 'no dashboard row available'}",
@@ -5402,6 +6560,9 @@ def analyze_lookup(tk):
         fund_row = load_lookup_row(tk)
     fa = fund_assessment(fund_row, r["call"])
     r["fundamentals"] = fa
+    attach_insider_avg(r, fund_row)
+    attach_sector_rs(r, fund_row, _daily_df,
+                     region="cn" if tk.endswith((".SS", ".SZ")) else "us")
     if fa and fa["sharp_conflict"]:
         r["rationale"] += (f" ⚠ FUNDAMENTALS CONFLICT: {fa['conflict_reason']}"
                            " against the TA call")
@@ -5478,6 +6639,7 @@ def analyze_lookup(tk):
                        _mc)
     r["changes"] = _lookup_changes(tk, r)
     r["ok"] = True
+    r.pop("_daily_close_tail", None)
     with open(out_path, "w") as f:
         json.dump(r, f, indent=1, default=str)
     print(json.dumps({"ticker": tk, "ok": True, "call": r["call"],
@@ -5485,9 +6647,72 @@ def analyze_lookup(tk):
     return 0
 
 
+USAGE = """Usage:
+  python3 ta_watchlist.py              full US watchlist TA edition
+  python3 ta_watchlist.py --cn         full China watchlist TA edition
+  python3 ta_watchlist.py --ticker TK  single-ticker lookup (no state writes)
+  python3 ta_watchlist.py --help       this text
+
+Any other argument is an error (exit 2) and runs nothing — a CLI
+probe must never fall through to a full edition (2026-12-11 incident:
+`--help` ran the whole US edition and duplicated ledger rows)."""
+
+
+def parse_cli(argv):
+    """Strict CLI parse (spec §40). Returns ("run", cn_bool),
+    ("ticker", TK) or ("help", None); raises ValueError on anything
+    unrecognized so the caller exits nonzero WITHOUT running."""
+    if not argv:
+        return ("run", False)
+    if argv in (["--help"], ["-h"]):
+        return ("help", None)
+    if argv == ["--cn"]:
+        return ("run", True)
+    if len(argv) == 2 and argv[0] == "--ticker" and argv[1].strip():
+        return ("ticker", argv[1])
+    raise ValueError(f"unrecognized arguments: {' '.join(argv)}")
+
+
+def ledger_row_key(row):
+    """Idempotency key for prediction-ledger rows (spec §40): one
+    call per ticker per data session. Keyed on as_of, NOT run_date —
+    a re-run on a later calendar day over the same close must refresh
+    the existing row, never append a duplicate."""
+    return (row.get("as_of") or row.get("date"), row.get("ticker"))
+
+
+def select_prev_editions(editions, latest_as_of):
+    """(prev, prevprev) stored feed editions for diff/confirmation:
+    the newest editions whose as_of differs from this run's — a
+    same-as_of re-run compares against the prior session, not
+    against its own earlier copy (spec §40)."""
+    others = [e for e in editions or []
+              if e.get("as_of") != latest_as_of]
+    prev = others[0] if others else None
+    prevprev = others[1] if len(others) > 1 else None
+    return prev, prevprev
+
+
+def merge_edition(editions, edition, keep=3):
+    """Feed editions after inserting `edition`: any stored edition
+    with the same as_of is replaced, never duplicated (spec §40)."""
+    rest = [e for e in editions or []
+            if e.get("as_of") != edition.get("as_of")]
+    return ([edition] + rest)[:keep]
+
+
 if __name__ == "__main__":
-    if len(sys.argv) >= 3 and sys.argv[1] == "--ticker":
-        sys.exit(analyze_lookup(sys.argv[2]))
-    if len(sys.argv) >= 2 and sys.argv[1] == "--cn":
-        CN_MODE = True
-    sys.exit(main())
+    try:
+        _action, _arg = parse_cli(sys.argv[1:])
+    except ValueError as _e:
+        print(f"error: {_e}\n\n{USAGE}", file=sys.stderr)
+        sys.exit(2)
+    if _action == "help":
+        print(USAGE)
+        sys.exit(0)
+    if _action == "ticker":
+        sys.exit(analyze_lookup(_arg))
+    CN_MODE = _arg
+    _rc = main()
+    print(errcount.summary_line(), file=sys.stderr)
+    sys.exit(_rc)

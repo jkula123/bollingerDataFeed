@@ -41,12 +41,15 @@ in history_cache/, {ticker: flat OHLCV frame}. Pruned to ~2 weeks.
 """
 import os
 import pickle
+import tempfile
 from datetime import datetime, time, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pandas as pd
 import yfinance as yf
+
+from state_io import file_lock
 
 BASE = Path(__file__).resolve().parent
 CACHE_DIR = BASE / "history_cache"
@@ -93,15 +96,29 @@ def _load(path):
 
 
 def _save(path, data):
+    """Store merged under flock (audit item 1): overlapping scans
+    each hold a partial ticker set; merge with disk so neither
+    process's tickers are lost. Returns the merged dict."""
     try:
         CACHE_DIR.mkdir(exist_ok=True)
-        tmp = path.with_suffix(".tmp")
-        with open(tmp, "wb") as f:
-            pickle.dump(data, f)
-        os.replace(tmp, path)
+        with file_lock(path):
+            merged = {**_load(path), **data}
+            fd, tmp = tempfile.mkstemp(dir=CACHE_DIR, prefix=".tmp-",
+                                       suffix=".pkl")
+            try:
+                with os.fdopen(fd, "wb") as f:
+                    pickle.dump(merged, f)
+                os.replace(tmp, path)
+            except BaseException:
+                try:
+                    os.unlink(tmp)
+                except OSError:
+                    pass
+                raise
         _prune()
+        return merged
     except Exception:
-        pass  # cache is an optimization; never break a scan for it
+        return data  # cache is an optimization; never break a scan
 
 
 def _prune():
@@ -199,7 +216,7 @@ def cached_download(tickers, period, interval, auto_adjust=False,
             # direct full download exactly as before the cache.
             return fn(tickers) if len(missing) < len(tickers) else data
         cached.update(_split_frame(data, missing))
-        _save(path, cached)
+        cached = _save(path, cached)
     try:
         return _assemble(cached, tickers)
     except Exception:
