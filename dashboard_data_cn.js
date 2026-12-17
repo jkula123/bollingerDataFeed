@@ -5169,6 +5169,6 @@ window.__BOLLINGER_CN_WEEKLY__ = {
   ]
  ],
  "developing_count": 0,
- "developing_as_of": "2026-12-16",
+ "developing_as_of": "2026-12-18",
  "developing_tickers": []
 };
