@@ -9,12 +9,12 @@
    "ticker": "000807.SZ",
    "status": "watch",
    "close": 19.9,
-   "latest": 20.17,
+   "latest": 20.26,
    "week_of": "2026-12-07",
    "mid": 24.95,
    "lower": 20.03,
    "upper": 29.88,
-   "dist_to_lower_pct": 0.7,
+   "dist_to_lower_pct": 1.2,
    "weeks_touching": 0,
    "rsi": 29.6,
    "rsi_prev": 30.5,
@@ -71,7 +71,7 @@
     21.36,
     20.28,
     19.9,
-    20.17
+    20.26
    ],
    "earn_surprise": [
     18.9,
@@ -84,7 +84,7 @@
    "est_rev_state": "up",
    "int_coverage": 127.7,
    "margin_trend": null,
-   "day_change_pct": 0.35,
+   "day_change_pct": 0.75,
    "cn_holders": [
     {
      "name": "中国铝业股份有限公司",
@@ -173,7 +173,7 @@
     "change_shares": -50577861,
     "change_pct": -17.4
    },
-   "cn_inst_net_value": -489382552,
+   "cn_inst_net_value": -491566212,
    "trap_count": 1,
    "opp_count": 4,
    "trap_flag": false,
@@ -353,12 +353,12 @@
    "ticker": "601600.SS",
    "status": "watch",
    "close": 7.75,
-   "latest": 7.77,
+   "latest": 7.78,
    "week_of": "2026-12-07",
    "mid": 8.83,
    "lower": 7.35,
    "upper": 10.31,
-   "dist_to_lower_pct": 5.7,
+   "dist_to_lower_pct": 5.8,
    "weeks_touching": 0,
    "rsi": 33.5,
    "rsi_prev": 30.8,
@@ -403,7 +403,7 @@
    "ttm_high": 15.85,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -51,
-   "pe_ttm_high": 13.7,
+   "pe_ttm_high": 13.6,
    "spark": [
     8.65,
     8.78,
@@ -416,7 +416,7 @@
     7.8,
     7.59,
     7.75,
-    7.76
+    7.78
    ],
    "earn_surprise": [
     4.6,
@@ -429,7 +429,7 @@
    "est_rev_state": "up",
    "int_coverage": 12.0,
    "margin_trend": null,
-   "day_change_pct": -0.13,
+   "day_change_pct": 0.13,
    "cn_holders": [
     {
      "name": "中国铝业集团有限公司",
@@ -518,7 +518,7 @@
     "change_shares": -18447996,
     "change_pct": -2.4
    },
-   "cn_inst_net_value": -23347607,
+   "cn_inst_net_value": -23377655,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -710,12 +710,12 @@
    "ticker": "300390.SZ",
    "status": "watch",
    "close": 32.65,
-   "latest": 35.28,
+   "latest": 34.23,
    "week_of": "2026-12-07",
    "mid": 47.36,
    "lower": 23.04,
    "upper": 71.68,
-   "dist_to_lower_pct": 53.2,
+   "dist_to_lower_pct": 48.6,
    "weeks_touching": 0,
    "rsi": 34.4,
    "rsi_prev": 34.5,
@@ -750,8 +750,8 @@
    "fcf_yoy": 38.4,
    "ttm_high": 119.06,
    "ttm_high_date": "2026-05-01",
-   "vs_ttm_high": -70,
-   "pe_ttm_high": 33.4,
+   "vs_ttm_high": -71,
+   "pe_ttm_high": 34.4,
    "spark": [
     49.09,
     49.85,
@@ -764,7 +764,7 @@
     32.7,
     32.8,
     32.65,
-    35.23
+    34.23
    ],
    "est_rev_pct": null,
    "est_rev_up": null,
@@ -772,7 +772,7 @@
    "est_rev_state": null,
    "int_coverage": 7.0,
    "margin_trend": null,
-   "day_change_pct": 1.64,
+   "day_change_pct": -1.24,
    "cn_insider_net": 115680,
    "cn_insider_net_shares": 3000,
    "cn_insider_buys": 1,
@@ -881,7 +881,7 @@
     "change_shares": -2611726,
     "change_pct": -12.6
    },
-   "cn_inst_net_value": 468082939,
+   "cn_inst_net_value": 454151899,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -939,12 +939,12 @@
    "ticker": "688825.SS",
    "status": "watch",
    "close": 40.3,
-   "latest": 40.4,
+   "latest": 40.52,
    "week_of": "2026-12-14",
    "mid": 48.44,
    "lower": 31.56,
    "upper": 65.31,
-   "dist_to_lower_pct": 28.0,
+   "dist_to_lower_pct": 28.4,
    "weeks_touching": 0,
    "rsi": 62.9,
    "rsi_prev": 61.9,
@@ -976,8 +976,8 @@
    "ccy": "CNY",
    "ttm_high": 61.8,
    "ttm_high_date": "2026-08-01",
-   "vs_ttm_high": -35,
-   "pe_ttm_high": 27.4,
+   "vs_ttm_high": -34,
+   "pe_ttm_high": 27.3,
    "spark": [
     54.79,
     51.0,
@@ -990,7 +990,7 @@
     36.93,
     39.3,
     39.77,
-    40.38
+    40.52
    ],
    "earn_surprise": [
     -21.9,
@@ -1001,7 +1001,7 @@
    "est_rev_down": 3,
    "est_rev_state": "down",
    "margin_trend": null,
-   "day_change_pct": 0.4,
+   "day_change_pct": 0.72,
    "cn_insider_net": 113161,
    "cn_insider_net_shares": 2256,
    "cn_insider_buys": 1,
@@ -1105,7 +1105,7 @@
     }
    ],
    "cn_holders_period": "2026-11-19",
-   "cn_inst_net_value": 2380584948,
+   "cn_inst_net_value": 2387655992,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -1164,12 +1164,12 @@
    "ticker": "300450.SZ",
    "status": "watch",
    "close": 27.5,
-   "latest": 29.8,
+   "latest": 29.88,
    "week_of": "2026-12-07",
    "mid": 31.59,
    "lower": 25.8,
    "upper": 37.39,
-   "dist_to_lower_pct": 15.5,
+   "dist_to_lower_pct": 15.8,
    "weeks_touching": 0,
    "rsi": 36.2,
    "rsi_prev": 34.6,
@@ -1214,7 +1214,7 @@
    "ttm_high": 67.48,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -56,
-   "pe_ttm_high": 54.6,
+   "pe_ttm_high": 54.4,
    "spark": [
     34.94,
     36.73,
@@ -1227,7 +1227,7 @@
     27.24,
     26.86,
     27.5,
-    29.8
+    29.88
    ],
    "earn_surprise": [
     -25.8,
@@ -1240,7 +1240,7 @@
    "est_rev_state": "down",
    "int_coverage": 15.0,
    "margin_trend": null,
-   "day_change_pct": 0.07,
+   "day_change_pct": 0.27,
    "cn_holders": [
     {
      "name": "拉萨欣导创业投资有限公司",
@@ -1329,7 +1329,7 @@
     "change_shares": -13848331,
     "change_pct": -27.7
    },
-   "cn_inst_net_value": 90964321,
+   "cn_inst_net_value": 91208521,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -1510,12 +1510,12 @@
    "ticker": "601888.SS",
    "status": "watch",
    "close": 53.4,
-   "latest": 52.25,
+   "latest": 51.64,
    "week_of": "2026-12-07",
    "mid": 52.19,
    "lower": 47.58,
    "upper": 56.81,
-   "dist_to_lower_pct": 9.8,
+   "dist_to_lower_pct": 8.5,
    "weeks_touching": 0,
    "rsi": 47.6,
    "rsi_prev": 38.3,
@@ -1559,7 +1559,7 @@
    "ttm_high": 99.81,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -48,
-   "pe_ttm_high": 49.1,
+   "pe_ttm_high": 49.7,
    "spark": [
     51.04,
     50.48,
@@ -1572,7 +1572,7 @@
     49.53,
     49.86,
     53.4,
-    52.25
+    51.64
    ],
    "earn_surprise": [
     -27.5,
@@ -1585,7 +1585,7 @@
    "est_rev_state": "down",
    "int_coverage": 30.7,
    "margin_trend": null,
-   "day_change_pct": 0.48,
+   "day_change_pct": -0.69,
    "cn_holders": [
     {
      "name": "中国旅游集团有限公司",
@@ -1674,7 +1674,7 @@
     "change_shares": -121012,
     "change_pct": -0.2
    },
-   "cn_inst_net_value": 376224662,
+   "cn_inst_net_value": 371832374,
    "trap_count": 2,
    "opp_count": 3,
    "trap_flag": false,
@@ -1854,7 +1854,7 @@
    "ticker": "002049.SZ",
    "status": "watch",
    "close": 52.86,
-   "latest": 51.67,
+   "latest": 51.64,
    "week_of": "2026-12-07",
    "mid": 57.25,
    "lower": 44.49,
@@ -1902,7 +1902,7 @@
    "ttm_high": 91.99,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -44,
-   "pe_ttm_high": 63.9,
+   "pe_ttm_high": 64.0,
    "spark": [
     57.88,
     56.59,
@@ -1915,7 +1915,7 @@
     49.3,
     53.65,
     52.86,
-    51.68
+    51.64
    ],
    "earn_surprise": [
     -59.1,
@@ -1928,7 +1928,7 @@
    "est_rev_state": "down",
    "int_coverage": 20.8,
    "margin_trend": null,
-   "day_change_pct": 0.56,
+   "day_change_pct": 0.55,
    "cn_holders": [
     {
      "name": "西藏紫光春华科技有限公司",
@@ -2017,7 +2017,7 @@
     "change_shares": -363698,
     "change_pct": -2.0
    },
-   "cn_inst_net_value": 439323038,
+   "cn_inst_net_value": 439067964,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -2208,12 +2208,12 @@
    "ticker": "300458.SZ",
    "status": "watch",
    "close": 26.04,
-   "latest": 28.43,
+   "latest": 27.87,
    "week_of": "2026-12-07",
    "mid": 29.67,
    "lower": 23.24,
    "upper": 36.09,
-   "dist_to_lower_pct": 22.3,
+   "dist_to_lower_pct": 19.9,
    "weeks_touching": 0,
    "rsi": 43.1,
    "rsi_prev": 43.9,
@@ -2248,8 +2248,8 @@
    "fcf_yoy": -456.5,
    "ttm_high": 43.13,
    "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -34,
-   "pe_ttm_high": 67.4,
+   "vs_ttm_high": -35,
+   "pe_ttm_high": 68.7,
    "spark": [
     32.18,
     30.61,
@@ -2262,7 +2262,7 @@
     26.83,
     26.65,
     26.04,
-    28.43
+    27.87
    ],
    "est_rev_pct": null,
    "est_rev_up": 0,
@@ -2270,7 +2270,7 @@
    "est_rev_state": null,
    "int_coverage": 51.7,
    "margin_trend": null,
-   "day_change_pct": 4.41,
+   "day_change_pct": 2.35,
    "cn_holders": [
     {
      "name": "龚晖",
@@ -2359,7 +2359,7 @@
     "change_shares": -2675921,
     "change_pct": -11.2
    },
-   "cn_inst_net_value": 438986777,
+   "cn_inst_net_value": 430339834,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -2551,12 +2551,12 @@
    "ticker": "001280.SZ",
    "status": "watch",
    "close": 50.58,
-   "latest": 51.48,
+   "latest": 51.38,
    "week_of": "2026-12-07",
    "mid": 59.08,
    "lower": 45.58,
    "upper": 72.58,
-   "dist_to_lower_pct": 13.0,
+   "dist_to_lower_pct": 12.7,
    "weeks_touching": 0,
    "rsi": 36.3,
    "rsi_prev": 30.2,
@@ -2598,7 +2598,7 @@
    "ttm_high": 104.87,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -51,
-   "pe_ttm_high": 115.3,
+   "pe_ttm_high": 115.5,
    "spark": [
     60.22,
     60.96,
@@ -2611,7 +2611,7 @@
     46.21,
     47.53,
     50.58,
-    51.49
+    51.38
    ],
    "est_rev_pct": 1.9,
    "est_rev_up": 0,
@@ -2619,7 +2619,7 @@
    "est_rev_state": "flat",
    "int_coverage": 13.0,
    "margin_trend": null,
-   "day_change_pct": -0.64,
+   "day_change_pct": -0.87,
    "cn_holders": [
     {
      "name": "香港中央结算有限公司",
@@ -2708,7 +2708,7 @@
     "change_shares": -1191348,
     "change_pct": -23.6
    },
-   "cn_inst_net_value": 34447893,
+   "cn_inst_net_value": 34380978,
    "trap_count": 1,
    "opp_count": 0,
    "trap_flag": false,
@@ -2900,20 +2900,20 @@
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3628.06,
-   "change_pct": 0.01,
-   "week_change_pct": -0.03
+   "value": 3616.04,
+   "change_pct": -0.17,
+   "week_change_pct": -0.36
   },
   {
    "name": "CSI 300",
-   "value": 4005.51,
-   "change_pct": 0.29
+   "value": 3992.54,
+   "change_pct": -0.04
   },
   {
    "name": "Shenzhen Component",
-   "value": 10881.31,
-   "change_pct": 1.02,
-   "week_change_pct": 1.84
+   "value": 10813.23,
+   "change_pct": 0.07,
+   "week_change_pct": 1.21
   }
  ],
  "regime": {
