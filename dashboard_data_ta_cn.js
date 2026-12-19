@@ -787,14 +787,14 @@ window.__BOLLINGER_TA_CN__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "lower-band curl at major support $38.75 (violent prior bounce +60% in 4w): daily lower band slope +2.4%/wk pointing up (was +0.7% -> +1.1%/wk), daily KDJ K 66 turning up (D 65)",
-       "daily double bottom at support, neckline $44.95",
+       "lower-band curl at major support \u00a538.75 (violent prior bounce +60% in 4w): daily lower band slope +2.4%/wk pointing up (was +0.7% -> +1.1%/wk), daily KDJ K 66 turning up (D 65)",
+       "daily double bottom at support, neckline \u00a544.95",
        "Score 3/10 Weak",
        "Value Cheap",
-       "support $38.75",
-       "resistance $42.79",
+       "support \u00a538.75",
+       "resistance \u00a542.79",
        "daily RSI 55",
-       "decent S/R area: +6.8% above support $38.75 (key strong score 6.0)",
+       "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0)",
        "timeframes bullish 1/2",
        "daily CMF accumulation +0.07",
        "P/E cheap vs own history",
@@ -1073,7 +1073,31 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "weekly CMF distribution -0.05"
+      "counter_evidence": "weekly CMF distribution -0.05",
+      "why_zh": [
+       "lower-band curl at major support \u4e3b\u8981\u652f\u6491\u5904\u4e0b\u8f68\u4e0a\u5377 \u00a538.75 (violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +60% in 4w 4\u5468\u5185): daily lower band slope \u65e5\u7ebf\u4e0b\u8f68\u659c\u7387 +2.4%/wk pointing up \u6307\u5411\u5411\u4e0a (was +0.7% -> +1.1%/wk), daily KDJ \u65e5\u7ebfKDJ K 66 turning up \u8f6c\u5347 (D 65)",
+       "daily double bottom at support, neckline \u00a544.95 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a544.95",
+       "Score \u8bc4\u5206 3/10 Weak \u5f31",
+       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+       "support \u652f\u6491 \u00a538.75",
+       "resistance \u963b\u529b \u00a542.79",
+       "daily \u65e5\u7ebf RSI 55",
+       "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a538.75 +6.8%",
+       "timeframes \u5468\u671f bullish \u504f\u591a 1/2",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.07",
+       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
+      ],
+      "risks_zh": [
+       "against market regime \u4e0e\u5e02\u573a\u673a\u5236\u76f8\u6096",
+       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.05",
+       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -12%",
+       "RS 3m \u76f8\u5bf9\u5f3a\u5ea6 -17% laggard \u843d\u540e"
+      ],
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+      "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.05",
+      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +60% in 4w 4\u5468\u5185",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
       "Call Down \u2192 Up",
@@ -1740,11 +1764,11 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly EMA10 reclaim (+0.5% vs EMA10, weekly middle slope -8.7%/5w)",
        "Score 4/10 Mixed",
        "Value Expensive",
-       "support $27.18",
-       "resistance $29.05",
+       "support \u00a527.18",
+       "resistance \u00a529.05",
        "daily RSI 53",
        "monthly trend up",
-       "decent S/R area: +1.6% above support $27.18 (key strong score 8.3)",
+       "decent S/R area: +1.6% above support \u00a527.18 (key strong score 8.3)",
        "unfilled bullish FVG below",
        "daily MACD positive",
        "RS 20d +11% leader",
@@ -2016,7 +2040,33 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "weekly CMF distribution -0.11"
+      "counter_evidence": "weekly CMF distribution -0.11",
+      "why_zh": [
+       "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.5% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -8.7%/5w)",
+       "Score \u8bc4\u5206 4/10 Mixed \u6df7\u5408",
+       "Value \u4f30\u503c Expensive \u6602\u8d35",
+       "support \u652f\u6491 \u00a527.18",
+       "resistance \u963b\u529b \u00a529.05",
+       "daily \u65e5\u7ebf RSI 53",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
+       "decent S/R area: +1.6% above support \u00a527.18 (key strong score 8.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a527.18 +1.6%",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63",
+       "RS 20d \u76f8\u5bf9\u5f3a\u5ea6 +11% leader \u9886\u5148",
+       "momentum \u52a8\u91cf up \u4e0a 15d"
+      ],
+      "risks_zh": [
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+       "weekly middle band falling steep (-1.74%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.74%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.15",
+       "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2"
+      ],
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+      "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11",
+      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +38% in 4w 4\u5468\u5185",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": []
     },
@@ -2686,21 +2736,21 @@ window.__BOLLINGER_TA_CN__ = {
       "label": "SELL",
       "conviction": "low-medium",
       "why": [
-       "daily double bottom at support, neckline $9.15",
+       "daily double bottom at support, neckline \u00a59.15",
        "Score 3/10 Weak",
        "Value Cheap",
        "\ud83d\udc8e undervalued",
-       "support $7.66",
-       "resistance $7.95",
+       "support \u00a57.66",
+       "resistance \u00a57.95",
        "daily RSI 47",
        "monthly trend mixed",
-       "decent S/R area: +2.4% above support $7.66 (key strong score 12.7)",
+       "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7)",
        "daily CMF accumulation +0.22",
        "P/E cheap vs own history",
        "estimates 90d +7%",
        "daily MACD positive"
       ],
-      "plan": "sell/avoid \u00b7 target $7.66 \u00b7 invalidation close above $8.03",
+      "plan": "sell/avoid \u00b7 target \u00a57.66 \u00b7 invalidation close above \u00a58.03",
       "risks": [
        "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
        "daily Bollinger compression forming (bounce risk): bandwidth 6.7% (was 7.2% 5 bars ago), +1.1% vs middle band, %B 0.66",
@@ -2995,7 +3045,36 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "counter_evidence": "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
       "stage": null,
-      "next_trigger": "reclaim above invalidation"
+      "next_trigger": "reclaim above invalidation",
+      "why_zh": [
+       "daily double bottom at support, neckline \u00a59.15 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a59.15",
+       "Score \u8bc4\u5206 3/10 Weak \u5f31",
+       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+       "\ud83d\udc8e undervalued \u4f4e\u4f30",
+       "support \u652f\u6491 \u00a57.66",
+       "resistance \u963b\u529b \u00a57.95",
+       "daily \u65e5\u7ebf RSI 47",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
+       "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a57.66 +2.4%",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.22",
+       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 +7%",
+       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
+      ],
+      "risks_zh": [
+       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
+       "daily Bollinger compression forming (bounce risk): bandwidth 6.7% (was 7.2% 5 bars ago), +1.1% vs middle band, %B 0.66 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd6.7%",
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "weekly middle band falling moderate (-0.60%/wk) \u2014 buy conviction -0.5 \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-0.5",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
+       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.06"
+      ],
+      "plan_zh": "sell/avoid \u5356\u51fa/\u56de\u907f \u00b7 target \u76ee\u6807 \u00a57.66 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a58.03",
+      "next_trigger_zh": "reclaim above invalidation \u6536\u590d\u5931\u6548\u4f4d\u4e0a\u65b9",
+      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
+      "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-04-08",
+      "label_zh": "SELL \u5356\u51fa"
      },
      "changes": [
       "Now within 0.5x ATR of the exit trigger"
@@ -3705,11 +3784,11 @@ window.__BOLLINGER_TA_CN__ = {
       "why": [
        "Score 1/10 Weak",
        "Value Shrinking",
-       "support $50.21",
-       "resistance $54.59",
+       "support \u00a550.21",
+       "resistance \u00a554.59",
        "daily RSI 54",
        "monthly trend down",
-       "decent S/R area: +4.1% above support $50.21 (key strong score 7.3)",
+       "decent S/R area: +4.1% above support \u00a550.21 (key strong score 7.3)",
        "timeframes bullish 2/3",
        "in reclaim/reclaim scan",
        "weekly MACD positive",
@@ -4014,7 +4093,32 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "health dots 3/7 red"
+      "counter_evidence": "health dots 3/7 red",
+      "why_zh": [
+       "Score \u8bc4\u5206 1/10 Weak \u5f31",
+       "Value \u4f30\u503c Shrinking \u840e\u7f29",
+       "support \u652f\u6491 \u00a550.21",
+       "resistance \u963b\u529b \u00a554.59",
+       "daily \u65e5\u7ebf RSI 54",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+       "decent S/R area: +4.1% above support \u00a550.21 (key strong score 7.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a550.21 +4.1%",
+       "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
+       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
+       "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
+      ],
+      "risks_zh": [
+       "weekly \u5468\u7ebf shooting star at resistance \u963b\u529b\u5904\u5c04\u51fb\u4e4b\u661f, 2.0\u00d7 volume \u6210\u4ea4\u91cf",
+       "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd14.0%",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+       "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
+       "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2",
+       "revenue growth \u8425\u6536\u589e\u957f -5%"
+      ],
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+      "counter_evidence_zh": "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
       "2H bias Neutral \u2192 Bullish"
@@ -4746,20 +4850,20 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly EMA10 reclaim (+0.1% vs EMA10, weekly middle slope -5.1%/5w)",
        "Score 6/10 Mixed",
        "Value Cheap",
-       "support $29.02",
-       "resistance $35.08",
+       "support \u00a529.02",
+       "resistance \u00a535.08",
        "daily RSI 55",
        "turnaround signs",
        "in buy area",
        "monthly trend mixed",
        "daily compression breakout, light volume: bandwidth 18.3% (was 18.3% 5 bars ago), +6.3% vs middle band, %B 0.85",
-       "decent S/R area: +1.7% above support $29.02 (key strong score 6.3)",
+       "decent S/R area: +1.7% above support \u00a529.02 (key strong score 6.3)",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan",
        "weekly MACD positive",
        "unfilled bullish FVG below"
       ],
-      "plan": "add zone $29.02\u2013$30.09 \u00b7 invalidation close below $28.07 (support \u22120.75\u00d7ATR) \u00b7 target $35.08 \u00b7 RR 3.9\u00d7",
+      "plan": "add zone \u00a529.02\u2013\u00a530.09 \u00b7 invalidation close below \u00a528.07 (support \u22120.75\u00d7ATR) \u00b7 target \u00a535.08 \u00b7 RR 3.9\u00d7",
       "risks": [
        "trend still Down",
        "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0",
@@ -5060,7 +5164,36 @@ window.__BOLLINGER_TA_CN__ = {
       "counter_evidence": "timeframes bearish 2/3",
       "add_blocked": null,
       "stage": 2,
-      "next_trigger": "weekly bias + monthly trend align, RR\u22652"
+      "next_trigger": "weekly bias + monthly trend align, RR\u22652",
+      "why_zh": [
+       "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.1% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -5.1%/5w)",
+       "Score \u8bc4\u5206 6/10 Mixed \u6df7\u5408",
+       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+       "support \u652f\u6491 \u00a529.02",
+       "resistance \u963b\u529b \u00a535.08",
+       "daily \u65e5\u7ebf RSI 55",
+       "turnaround signs \u53cd\u8f6c\u4fe1\u53f7",
+       "in buy area \u4f4d\u4e8e\u4e70\u5165\u533a\u57df",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
+       "daily compression breakout, light volume: bandwidth 18.3% (was 18.3% 5 bars ago), +6.3% vs middle band, %B 0.85 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd18.3%",
+       "decent S/R area: +1.7% above support \u00a529.02 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a529.02 +1.7%",
+       "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
+       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
+       "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
+      ],
+      "risks_zh": [
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.03%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
+       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.10"
+      ],
+      "plan_zh": "add zone \u52a0\u4ed3\u533a \u00a529.02\u2013\u00a530.09 \u00b7 invalidation close below \u5931\u6548\uff1a\u6536\u76d8\u8dcc\u7834 \u00a528.07 (support \u22120.75\u00d7ATR \u652f\u6491\u22120.75\u00d7ATR) \u00b7 target \u76ee\u6807 \u00a535.08 \u00b7 RR \u76c8\u4e8f\u6bd4 3.9\u00d7",
+      "next_trigger_zh": "weekly bias + monthly trend align, RR\u22652 \u5468\u7ebf\u504f\u5411+\u6708\u7ebf\u8d8b\u52bf\u4e00\u81f4\uff0c\u76c8\u4e8f\u6bd4\u22652",
+      "counter_evidence_zh": "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +34% in 4w 4\u5468\u5185",
+      "label_zh": "ADD \u52a0\u4ed3"
      },
      "changes": [
       "Daily bias Neutral \u2192 Bearish",
@@ -5684,8 +5817,8 @@ window.__BOLLINGER_TA_CN__ = {
       "why": [
        "Score 4/10 Mixed",
        "Value Fair",
-       "support $42.89",
-       "resistance $55.46",
+       "support \u00a542.89",
+       "resistance \u00a555.46",
        "daily RSI 54",
        "daily compression breakout, light volume: bandwidth 22.3% (was 21.4% 5 bars ago), +7.7% vs middle band, %B 0.84",
        "in reclaim/reclaim scan",
@@ -5698,7 +5831,7 @@ window.__BOLLINGER_TA_CN__ = {
        "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)",
        "trend still Down",
        "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +22.8% vs support $42.89 (strong shelf score 10.0)",
+       "not at decent S/R area: +22.8% vs support \u00a542.89 (strong shelf score 10.0)",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.11",
        "P/E expensive vs own history"
@@ -5974,7 +6107,31 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)"
+      "counter_evidence": "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)",
+      "why_zh": [
+       "Score \u8bc4\u5206 4/10 Mixed \u6df7\u5408",
+       "Value \u4f30\u503c Fair \u5408\u7406",
+       "support \u652f\u6491 \u00a542.89",
+       "resistance \u963b\u529b \u00a555.46",
+       "daily \u65e5\u7ebf RSI 54",
+       "daily compression breakout, light volume: bandwidth 22.3% (was 21.4% 5 bars ago), +7.7% vs middle band, %B 0.84 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd22.3%",
+       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.07",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+       "revenue growth \u8425\u6536\u589e\u957f +24%"
+      ],
+      "risks_zh": [
+       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -0.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.04%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09",
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "not at decent S/R area: +22.8% vs support \u00a542.89 (strong shelf score 10.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a542.89 +22.8%",
+       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
+       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11",
+       "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2"
+      ],
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -0.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.04%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
@@ -6666,8 +6823,8 @@ window.__BOLLINGER_TA_CN__ = {
        "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 19.5% 5 bars ago), +1.2% vs middle band, %B 0.57",
        "Score 6/10 Mixed",
        "Value Fair",
-       "support $29.41",
-       "resistance $43.16",
+       "support \u00a529.41",
+       "resistance \u00a543.16",
        "daily RSI 46",
        "monthly trend mixed",
        "unfilled bullish FVG below",
@@ -6681,7 +6838,7 @@ window.__BOLLINGER_TA_CN__ = {
        "trend still Down",
        "money flow distribution",
        "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +13.9% vs support $29.41 (weak shelf score 7.0)",
+       "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0)",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.16",
        "daily CMF distribution -0.11"
@@ -6956,7 +7113,33 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -9.8% vs weekly EMA10, weekly middle band falling steep (-2.99%/wk)"
+      "counter_evidence": "no weekly stabilization: price -9.8% vs weekly EMA10, weekly middle band falling steep (-2.99%/wk)",
+      "why_zh": [
+       "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 19.5% 5 bars ago), +1.2% vs middle band, %B 0.57 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd18.0%",
+       "Score \u8bc4\u5206 6/10 Mixed \u6df7\u5408",
+       "Value \u4f30\u503c Fair \u5408\u7406",
+       "support \u652f\u6491 \u00a529.41",
+       "resistance \u963b\u529b \u00a543.16",
+       "daily \u65e5\u7ebf RSI 46",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+       "revenue growth \u8425\u6536\u589e\u957f +68%",
+       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63",
+       "ROIC \u6295\u5165\u8d44\u672c\u56de\u62a5\u7387 +19%"
+      ],
+      "risks_zh": [
+       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -9.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-2.99%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09",
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+       "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a529.41 +13.9%",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.16",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11"
+      ],
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -9.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-2.99%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
       "Daily bias Neutral \u2192 Bearish",
@@ -7648,8 +7831,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Value Cheap",
        "\ud83c\udfaf opportunity flag",
        "\ud83d\udc8e undervalued",
-       "support $16.97",
-       "resistance $21.19",
+       "support \u00a516.97",
+       "resistance \u00a521.19",
        "daily RSI 36",
        "monthly trend up",
        "bullish RSI divergence",
@@ -7657,13 +7840,13 @@ window.__BOLLINGER_TA_CN__ = {
        "P/E cheap vs own history",
        "estimates 90d +20%"
       ],
-      "plan": "not at this price \u00b7 watch $16.97\u2013$17.48 (support)",
+      "plan": "not at this price \u00b7 watch \u00a516.97\u2013\u00a517.48 (support)",
       "risks": [
        "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling steep (-0.78%/wk)",
        "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 15.1% 5 bars ago), -1.6% vs middle band, %B 0.32",
        "trend still Down",
        "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +19.2% vs support $16.97 (medium shelf score 9.0)",
+       "not at decent S/R area: +19.2% vs support \u00a516.97 (medium shelf score 9.0)",
        "weekly sticking to lower Bollinger band, bands sloping down",
        "timeframes bearish 3/3",
        "fresh weekly break of structure down"
@@ -7949,7 +8132,36 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "counter_evidence": "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling steep (-0.78%/wk)",
       "stage": 0,
-      "next_trigger": "washout at watch price $16.97 (RSI/KDJ extreme, divergence, engulfing+volume)"
+      "next_trigger": "washout at watch price \u00a516.97 (RSI/KDJ extreme, divergence, engulfing+volume)",
+      "why_zh": [
+       "bullish daily RSI divergence at support \u652f\u6491\u5904\u65e5\u7ebf\u770b\u6da8RSI\u80cc\u79bb",
+       "Score \u8bc4\u5206 5/10 Mixed \u6df7\u5408",
+       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+       "\ud83c\udfaf opportunity flag \u673a\u4f1a\u6807\u8bb0",
+       "\ud83d\udc8e undervalued \u4f4e\u4f30",
+       "support \u652f\u6491 \u00a516.97",
+       "resistance \u963b\u529b \u00a521.19",
+       "daily \u65e5\u7ebf RSI 36",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
+       "bullish RSI divergence \u770b\u6da8RSI\u80cc\u79bb",
+       "in reclaim/divergence scan \u5728reclaim/divergence\u626b\u63cf\u540d\u5355\u4e2d",
+       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 +20%"
+      ],
+      "risks_zh": [
+       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -8.9% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-0.78%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09",
+       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 15.1% 5 bars ago), -1.6% vs middle band, %B 0.32 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd8.9%",
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "not at decent S/R area: +19.2% vs support \u00a516.97 (medium shelf score 9.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a516.97 +19.2%",
+       "weekly sticking to lower Bollinger band, bands sloping down \u5468\u7ebf\u8d34\u7740\u5e03\u6797\u4e0b\u8f68\uff0c\u8f68\u9053\u5411\u4e0b\u503e\u659c",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b"
+      ],
+      "plan_zh": "not at this price \u6b64\u4ef7\u4e0d\u4e70 \u00b7 watch \u89c2\u5bdf \u00a516.97\u2013\u00a517.48 (support \u652f\u6491)",
+      "next_trigger_zh": "washout at watch price \u89c2\u5bdf\u4ef7\u5904\u6d17\u76d8 \u00a516.97 (RSI/KDJ extreme, divergence, engulfing+volume RSI/KDJ\u6781\u7aef\u3001\u80cc\u79bb\u3001\u541e\u6ca1+\u653e\u91cf)",
+      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -8.9% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-0.78%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09",
+      "label_zh": "WATCH \u89c2\u5bdf"
      },
      "changes": []
     },
@@ -8623,8 +8835,8 @@ window.__BOLLINGER_TA_CN__ = {
       "why": [
        "Score 2/10 Weak",
        "Value Shrinking",
-       "support $46.40",
-       "resistance $52.70",
+       "support \u00a546.40",
+       "resistance \u00a552.70",
        "daily RSI 49",
        "monthly trend down",
        "P/E cheap vs own history",
@@ -8634,13 +8846,13 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "failed high $91.79 (2026-06-29), lower high $68.48 (2026-08-17, 25.4% below), daily MACD hist shrinking 3+ bars +0.30 -> +0.17 -> +0.10 -> +0.03, daily KDJ K 28 < D 35 falling \u2014 failed-high rollover, no buy (major support does not override)",
+       "failed high \u00a591.79 (2026-06-29), lower high \u00a568.48 (2026-08-17, 25.4% below), daily MACD hist shrinking 3+ bars +0.30 -> +0.17 -> +0.10 -> +0.03, daily KDJ K 28 < D 35 falling \u2014 failed-high rollover, no buy (major support does not override)",
        "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
        "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +10.6% vs support $46.40 (key strong score 8.7)",
+       "not at decent S/R area: +10.6% vs support \u00a546.40 (key strong score 8.7)",
        "timeframes bearish 2/3",
        "revenue growth -24%",
        "estimates 90d -19%"
@@ -8908,7 +9120,35 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)"
+      "counter_evidence": "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
+      "why_zh": [
+       "Score \u8bc4\u5206 2/10 Weak \u5f31",
+       "Value \u4f30\u503c Shrinking \u840e\u7f29",
+       "support \u652f\u6491 \u00a546.40",
+       "resistance \u963b\u529b \u00a552.70",
+       "daily \u65e5\u7ebf RSI 49",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+       "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
+      ],
+      "risks_zh": [
+       "failed high \u9ad8\u70b9\u5931\u8d25 \u00a591.79 (2026-06-29), lower high \u66f4\u4f4e\u9ad8\u70b9 \u00a568.48 (2026-08-17, 25.4% below \u4e0b\u65b9), daily MACD hist \u65e5\u7ebfMACD\u67f1 shrinking 3+ bars \u6536\u7f293\u6839\u4ee5\u4e0aK\u7ebf +0.30 -> +0.17 -> +0.10 -> +0.03, daily KDJ \u65e5\u7ebfKDJ K 28 < D 35 falling \u4e0b\u964d \u2014 failed-high rollover, no buy \u9ad8\u70b9\u5931\u8d25\u6389\u5934\uff0c\u4e0d\u4e70 (major support does not override \u4e3b\u8981\u652f\u6491\u4e0d\u80fd\u63a8\u7ffb\u6b64\u89c4\u5219)",
+       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+       "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "not at decent S/R area: +10.6% vs support \u00a546.40 (key strong score 8.7) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a546.40 +10.6%",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+       "revenue growth \u8425\u6536\u589e\u957f -24%",
+       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -19%"
+      ],
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
+      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +67% in 4w 4\u5468\u5185",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": []
     },
@@ -9580,7 +9820,11 @@ window.__BOLLINGER_TA_CN__ = {
       "setup": "none",
       "trend": "Down",
       "index": true,
-      "name_cn": "\u4e0a\u8bc1\u7efc\u6307"
+      "name_cn": "\u4e0a\u8bc1\u7efc\u6307",
+      "why_zh": [],
+      "risks_zh": [],
+      "plan_zh": "No recommendation \u2014 index / no data. \u65e0\u63a8\u8350\u2014\u2014\u6307\u6570/\u65e0\u6570\u636e\u3002",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": []
     },
@@ -10277,7 +10521,11 @@ window.__BOLLINGER_TA_CN__ = {
       "setup": "none",
       "trend": "Down",
       "index": true,
-      "name_cn": "\u6df1\u8bc1\u6210\u6307"
+      "name_cn": "\u6df1\u8bc1\u6210\u6307",
+      "why_zh": [],
+      "risks_zh": [],
+      "plan_zh": "No recommendation \u2014 index / no data. \u65e0\u63a8\u8350\u2014\u2014\u6307\u6570/\u65e0\u6570\u636e\u3002",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
       "Call Conflict \u2192 Down",
@@ -10312,14 +10560,14 @@ window.__BOLLINGER_TA_CN__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "lower-band curl at major support $38.75 (violent prior bounce +60% in 4w): daily lower band slope +2.4%/wk pointing up (was +0.7% -> +1.1%/wk), daily KDJ K 66 turning up (D 65)",
-      "daily double bottom at support, neckline $44.95",
+      "lower-band curl at major support \u00a538.75 (violent prior bounce +60% in 4w): daily lower band slope +2.4%/wk pointing up (was +0.7% -> +1.1%/wk), daily KDJ K 66 turning up (D 65)",
+      "daily double bottom at support, neckline \u00a544.95",
       "Score 3/10 Weak",
       "Value Cheap",
-      "support $38.75",
-      "resistance $42.79",
+      "support \u00a538.75",
+      "resistance \u00a542.79",
       "daily RSI 55",
-      "decent S/R area: +6.8% above support $38.75 (key strong score 6.0)",
+      "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0)",
       "timeframes bullish 1/2",
       "daily CMF accumulation +0.07",
       "P/E cheap vs own history",
@@ -10598,7 +10846,31 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "weekly CMF distribution -0.05"
+     "counter_evidence": "weekly CMF distribution -0.05",
+     "why_zh": [
+      "lower-band curl at major support \u4e3b\u8981\u652f\u6491\u5904\u4e0b\u8f68\u4e0a\u5377 \u00a538.75 (violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +60% in 4w 4\u5468\u5185): daily lower band slope \u65e5\u7ebf\u4e0b\u8f68\u659c\u7387 +2.4%/wk pointing up \u6307\u5411\u5411\u4e0a (was +0.7% -> +1.1%/wk), daily KDJ \u65e5\u7ebfKDJ K 66 turning up \u8f6c\u5347 (D 65)",
+      "daily double bottom at support, neckline \u00a544.95 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a544.95",
+      "Score \u8bc4\u5206 3/10 Weak \u5f31",
+      "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+      "support \u652f\u6491 \u00a538.75",
+      "resistance \u963b\u529b \u00a542.79",
+      "daily \u65e5\u7ebf RSI 55",
+      "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a538.75 +6.8%",
+      "timeframes \u5468\u671f bullish \u504f\u591a 1/2",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.07",
+      "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
+     ],
+     "risks_zh": [
+      "against market regime \u4e0e\u5e02\u573a\u673a\u5236\u76f8\u6096",
+      "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.05",
+      "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -12%",
+      "RS 3m \u76f8\u5bf9\u5f3a\u5ea6 -17% laggard \u843d\u540e"
+     ],
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+     "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.05",
+     "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +60% in 4w 4\u5468\u5185",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "300458.SZ",
@@ -10610,11 +10882,11 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly EMA10 reclaim (+0.5% vs EMA10, weekly middle slope -8.7%/5w)",
       "Score 4/10 Mixed",
       "Value Expensive",
-      "support $27.18",
-      "resistance $29.05",
+      "support \u00a527.18",
+      "resistance \u00a529.05",
       "daily RSI 53",
       "monthly trend up",
-      "decent S/R area: +1.6% above support $27.18 (key strong score 8.3)",
+      "decent S/R area: +1.6% above support \u00a527.18 (key strong score 8.3)",
       "unfilled bullish FVG below",
       "daily MACD positive",
       "RS 20d +11% leader",
@@ -10886,7 +11158,33 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "weekly CMF distribution -0.11"
+     "counter_evidence": "weekly CMF distribution -0.11",
+     "why_zh": [
+      "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.5% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -8.7%/5w)",
+      "Score \u8bc4\u5206 4/10 Mixed \u6df7\u5408",
+      "Value \u4f30\u503c Expensive \u6602\u8d35",
+      "support \u652f\u6491 \u00a527.18",
+      "resistance \u963b\u529b \u00a529.05",
+      "daily \u65e5\u7ebf RSI 53",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
+      "decent S/R area: +1.6% above support \u00a527.18 (key strong score 8.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a527.18 +1.6%",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63",
+      "RS 20d \u76f8\u5bf9\u5f3a\u5ea6 +11% leader \u9886\u5148",
+      "momentum \u52a8\u91cf up \u4e0a 15d"
+     ],
+     "risks_zh": [
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+      "weekly middle band falling steep (-1.74%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.74%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.15",
+      "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2"
+     ],
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+     "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11",
+     "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +38% in 4w 4\u5468\u5185",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "601600.SS",
@@ -10895,21 +11193,21 @@ window.__BOLLINGER_TA_CN__ = {
      "label": "SELL",
      "conviction": "low-medium",
      "why": [
-      "daily double bottom at support, neckline $9.15",
+      "daily double bottom at support, neckline \u00a59.15",
       "Score 3/10 Weak",
       "Value Cheap",
       "\ud83d\udc8e undervalued",
-      "support $7.66",
-      "resistance $7.95",
+      "support \u00a57.66",
+      "resistance \u00a57.95",
       "daily RSI 47",
       "monthly trend mixed",
-      "decent S/R area: +2.4% above support $7.66 (key strong score 12.7)",
+      "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7)",
       "daily CMF accumulation +0.22",
       "P/E cheap vs own history",
       "estimates 90d +7%",
       "daily MACD positive"
      ],
-     "plan": "sell/avoid \u00b7 target $7.66 \u00b7 invalidation close above $8.03",
+     "plan": "sell/avoid \u00b7 target \u00a57.66 \u00b7 invalidation close above \u00a58.03",
      "risks": [
       "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
       "daily Bollinger compression forming (bounce risk): bandwidth 6.7% (was 7.2% 5 bars ago), +1.1% vs middle band, %B 0.66",
@@ -11204,7 +11502,36 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "counter_evidence": "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
      "stage": null,
-     "next_trigger": "reclaim above invalidation"
+     "next_trigger": "reclaim above invalidation",
+     "why_zh": [
+      "daily double bottom at support, neckline \u00a59.15 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a59.15",
+      "Score \u8bc4\u5206 3/10 Weak \u5f31",
+      "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+      "\ud83d\udc8e undervalued \u4f4e\u4f30",
+      "support \u652f\u6491 \u00a57.66",
+      "resistance \u963b\u529b \u00a57.95",
+      "daily \u65e5\u7ebf RSI 47",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
+      "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a57.66 +2.4%",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.22",
+      "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+      "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 +7%",
+      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
+     ],
+     "risks_zh": [
+      "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
+      "daily Bollinger compression forming (bounce risk): bandwidth 6.7% (was 7.2% 5 bars ago), +1.1% vs middle band, %B 0.66 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd6.7%",
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "weekly middle band falling moderate (-0.60%/wk) \u2014 buy conviction -0.5 \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-0.5",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+      "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
+      "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.06"
+     ],
+     "plan_zh": "sell/avoid \u5356\u51fa/\u56de\u907f \u00b7 target \u76ee\u6807 \u00a57.66 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a58.03",
+     "next_trigger_zh": "reclaim above invalidation \u6536\u590d\u5931\u6548\u4f4d\u4e0a\u65b9",
+     "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
+     "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-04-08",
+     "label_zh": "SELL \u5356\u51fa"
     },
     {
      "ticker": "601888.SS",
@@ -11215,11 +11542,11 @@ window.__BOLLINGER_TA_CN__ = {
      "why": [
       "Score 1/10 Weak",
       "Value Shrinking",
-      "support $50.21",
-      "resistance $54.59",
+      "support \u00a550.21",
+      "resistance \u00a554.59",
       "daily RSI 54",
       "monthly trend down",
-      "decent S/R area: +4.1% above support $50.21 (key strong score 7.3)",
+      "decent S/R area: +4.1% above support \u00a550.21 (key strong score 7.3)",
       "timeframes bullish 2/3",
       "in reclaim/reclaim scan",
       "weekly MACD positive",
@@ -11524,7 +11851,32 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "health dots 3/7 red"
+     "counter_evidence": "health dots 3/7 red",
+     "why_zh": [
+      "Score \u8bc4\u5206 1/10 Weak \u5f31",
+      "Value \u4f30\u503c Shrinking \u840e\u7f29",
+      "support \u652f\u6491 \u00a550.21",
+      "resistance \u963b\u529b \u00a554.59",
+      "daily \u65e5\u7ebf RSI 54",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+      "decent S/R area: +4.1% above support \u00a550.21 (key strong score 7.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a550.21 +4.1%",
+      "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
+      "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
+      "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
+     ],
+     "risks_zh": [
+      "weekly \u5468\u7ebf shooting star at resistance \u963b\u529b\u5904\u5c04\u51fb\u4e4b\u661f, 2.0\u00d7 volume \u6210\u4ea4\u91cf",
+      "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd14.0%",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+      "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+      "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
+      "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2",
+      "revenue growth \u8425\u6536\u589e\u957f -5%"
+     ],
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+     "counter_evidence_zh": "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "300450.SZ",
@@ -11536,20 +11888,20 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly EMA10 reclaim (+0.1% vs EMA10, weekly middle slope -5.1%/5w)",
       "Score 6/10 Mixed",
       "Value Cheap",
-      "support $29.02",
-      "resistance $35.08",
+      "support \u00a529.02",
+      "resistance \u00a535.08",
       "daily RSI 55",
       "turnaround signs",
       "in buy area",
       "monthly trend mixed",
       "daily compression breakout, light volume: bandwidth 18.3% (was 18.3% 5 bars ago), +6.3% vs middle band, %B 0.85",
-      "decent S/R area: +1.7% above support $29.02 (key strong score 6.3)",
+      "decent S/R area: +1.7% above support \u00a529.02 (key strong score 6.3)",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan",
       "weekly MACD positive",
       "unfilled bullish FVG below"
      ],
-     "plan": "add zone $29.02\u2013$30.09 \u00b7 invalidation close below $28.07 (support \u22120.75\u00d7ATR) \u00b7 target $35.08 \u00b7 RR 3.9\u00d7",
+     "plan": "add zone \u00a529.02\u2013\u00a530.09 \u00b7 invalidation close below \u00a528.07 (support \u22120.75\u00d7ATR) \u00b7 target \u00a535.08 \u00b7 RR 3.9\u00d7",
      "risks": [
       "trend still Down",
       "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0",
@@ -11850,7 +12202,36 @@ window.__BOLLINGER_TA_CN__ = {
      "counter_evidence": "timeframes bearish 2/3",
      "add_blocked": null,
      "stage": 2,
-     "next_trigger": "weekly bias + monthly trend align, RR\u22652"
+     "next_trigger": "weekly bias + monthly trend align, RR\u22652",
+     "why_zh": [
+      "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.1% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -5.1%/5w)",
+      "Score \u8bc4\u5206 6/10 Mixed \u6df7\u5408",
+      "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+      "support \u652f\u6491 \u00a529.02",
+      "resistance \u963b\u529b \u00a535.08",
+      "daily \u65e5\u7ebf RSI 55",
+      "turnaround signs \u53cd\u8f6c\u4fe1\u53f7",
+      "in buy area \u4f4d\u4e8e\u4e70\u5165\u533a\u57df",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
+      "daily compression breakout, light volume: bandwidth 18.3% (was 18.3% 5 bars ago), +6.3% vs middle band, %B 0.85 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd18.3%",
+      "decent S/R area: +1.7% above support \u00a529.02 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a529.02 +1.7%",
+      "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
+      "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
+      "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
+     ],
+     "risks_zh": [
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.03%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+      "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
+      "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.10"
+     ],
+     "plan_zh": "add zone \u52a0\u4ed3\u533a \u00a529.02\u2013\u00a530.09 \u00b7 invalidation close below \u5931\u6548\uff1a\u6536\u76d8\u8dcc\u7834 \u00a528.07 (support \u22120.75\u00d7ATR \u652f\u6491\u22120.75\u00d7ATR) \u00b7 target \u76ee\u6807 \u00a535.08 \u00b7 RR \u76c8\u4e8f\u6bd4 3.9\u00d7",
+     "next_trigger_zh": "weekly bias + monthly trend align, RR\u22652 \u5468\u7ebf\u504f\u5411+\u6708\u7ebf\u8d8b\u52bf\u4e00\u81f4\uff0c\u76c8\u4e8f\u6bd4\u22652",
+     "counter_evidence_zh": "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+     "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +34% in 4w 4\u5468\u5185",
+     "label_zh": "ADD \u52a0\u4ed3"
     },
     {
      "ticker": "001280.SZ",
@@ -11861,8 +12242,8 @@ window.__BOLLINGER_TA_CN__ = {
      "why": [
       "Score 4/10 Mixed",
       "Value Fair",
-      "support $42.89",
-      "resistance $55.46",
+      "support \u00a542.89",
+      "resistance \u00a555.46",
       "daily RSI 54",
       "daily compression breakout, light volume: bandwidth 22.3% (was 21.4% 5 bars ago), +7.7% vs middle band, %B 0.84",
       "in reclaim/reclaim scan",
@@ -11875,7 +12256,7 @@ window.__BOLLINGER_TA_CN__ = {
       "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)",
       "trend still Down",
       "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +22.8% vs support $42.89 (strong shelf score 10.0)",
+      "not at decent S/R area: +22.8% vs support \u00a542.89 (strong shelf score 10.0)",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.11",
       "P/E expensive vs own history"
@@ -12151,7 +12532,31 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)"
+     "counter_evidence": "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)",
+     "why_zh": [
+      "Score \u8bc4\u5206 4/10 Mixed \u6df7\u5408",
+      "Value \u4f30\u503c Fair \u5408\u7406",
+      "support \u652f\u6491 \u00a542.89",
+      "resistance \u963b\u529b \u00a555.46",
+      "daily \u65e5\u7ebf RSI 54",
+      "daily compression breakout, light volume: bandwidth 22.3% (was 21.4% 5 bars ago), +7.7% vs middle band, %B 0.84 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd22.3%",
+      "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.07",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+      "revenue growth \u8425\u6536\u589e\u957f +24%"
+     ],
+     "risks_zh": [
+      "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -0.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.04%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09",
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "not at decent S/R area: +22.8% vs support \u00a542.89 (strong shelf score 10.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a542.89 +22.8%",
+      "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
+      "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11",
+      "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2"
+     ],
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+     "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -0.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.04%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "300390.SZ",
@@ -12163,8 +12568,8 @@ window.__BOLLINGER_TA_CN__ = {
       "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 19.5% 5 bars ago), +1.2% vs middle band, %B 0.57",
       "Score 6/10 Mixed",
       "Value Fair",
-      "support $29.41",
-      "resistance $43.16",
+      "support \u00a529.41",
+      "resistance \u00a543.16",
       "daily RSI 46",
       "monthly trend mixed",
       "unfilled bullish FVG below",
@@ -12178,7 +12583,7 @@ window.__BOLLINGER_TA_CN__ = {
       "trend still Down",
       "money flow distribution",
       "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +13.9% vs support $29.41 (weak shelf score 7.0)",
+      "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0)",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.16",
       "daily CMF distribution -0.11"
@@ -12453,7 +12858,33 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -9.8% vs weekly EMA10, weekly middle band falling steep (-2.99%/wk)"
+     "counter_evidence": "no weekly stabilization: price -9.8% vs weekly EMA10, weekly middle band falling steep (-2.99%/wk)",
+     "why_zh": [
+      "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 19.5% 5 bars ago), +1.2% vs middle band, %B 0.57 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd18.0%",
+      "Score \u8bc4\u5206 6/10 Mixed \u6df7\u5408",
+      "Value \u4f30\u503c Fair \u5408\u7406",
+      "support \u652f\u6491 \u00a529.41",
+      "resistance \u963b\u529b \u00a543.16",
+      "daily \u65e5\u7ebf RSI 46",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+      "revenue growth \u8425\u6536\u589e\u957f +68%",
+      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63",
+      "ROIC \u6295\u5165\u8d44\u672c\u56de\u62a5\u7387 +19%"
+     ],
+     "risks_zh": [
+      "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -9.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-2.99%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09",
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+      "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a529.41 +13.9%",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+      "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.16",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11"
+     ],
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+     "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -9.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-2.99%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "000807.SZ",
@@ -12467,8 +12898,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Value Cheap",
       "\ud83c\udfaf opportunity flag",
       "\ud83d\udc8e undervalued",
-      "support $16.97",
-      "resistance $21.19",
+      "support \u00a516.97",
+      "resistance \u00a521.19",
       "daily RSI 36",
       "monthly trend up",
       "bullish RSI divergence",
@@ -12476,13 +12907,13 @@ window.__BOLLINGER_TA_CN__ = {
       "P/E cheap vs own history",
       "estimates 90d +20%"
      ],
-     "plan": "not at this price \u00b7 watch $16.97\u2013$17.48 (support)",
+     "plan": "not at this price \u00b7 watch \u00a516.97\u2013\u00a517.48 (support)",
      "risks": [
       "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling steep (-0.78%/wk)",
       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 15.1% 5 bars ago), -1.6% vs middle band, %B 0.32",
       "trend still Down",
       "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +19.2% vs support $16.97 (medium shelf score 9.0)",
+      "not at decent S/R area: +19.2% vs support \u00a516.97 (medium shelf score 9.0)",
       "weekly sticking to lower Bollinger band, bands sloping down",
       "timeframes bearish 3/3",
       "fresh weekly break of structure down"
@@ -12768,7 +13199,36 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "counter_evidence": "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling steep (-0.78%/wk)",
      "stage": 0,
-     "next_trigger": "washout at watch price $16.97 (RSI/KDJ extreme, divergence, engulfing+volume)"
+     "next_trigger": "washout at watch price \u00a516.97 (RSI/KDJ extreme, divergence, engulfing+volume)",
+     "why_zh": [
+      "bullish daily RSI divergence at support \u652f\u6491\u5904\u65e5\u7ebf\u770b\u6da8RSI\u80cc\u79bb",
+      "Score \u8bc4\u5206 5/10 Mixed \u6df7\u5408",
+      "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
+      "\ud83c\udfaf opportunity flag \u673a\u4f1a\u6807\u8bb0",
+      "\ud83d\udc8e undervalued \u4f4e\u4f30",
+      "support \u652f\u6491 \u00a516.97",
+      "resistance \u963b\u529b \u00a521.19",
+      "daily \u65e5\u7ebf RSI 36",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
+      "bullish RSI divergence \u770b\u6da8RSI\u80cc\u79bb",
+      "in reclaim/divergence scan \u5728reclaim/divergence\u626b\u63cf\u540d\u5355\u4e2d",
+      "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+      "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 +20%"
+     ],
+     "risks_zh": [
+      "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -8.9% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-0.78%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09",
+      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 15.1% 5 bars ago), -1.6% vs middle band, %B 0.32 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd8.9%",
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "not at decent S/R area: +19.2% vs support \u00a516.97 (medium shelf score 9.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a516.97 +19.2%",
+      "weekly sticking to lower Bollinger band, bands sloping down \u5468\u7ebf\u8d34\u7740\u5e03\u6797\u4e0b\u8f68\uff0c\u8f68\u9053\u5411\u4e0b\u503e\u659c",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+      "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b"
+     ],
+     "plan_zh": "not at this price \u6b64\u4ef7\u4e0d\u4e70 \u00b7 watch \u89c2\u5bdf \u00a516.97\u2013\u00a517.48 (support \u652f\u6491)",
+     "next_trigger_zh": "washout at watch price \u89c2\u5bdf\u4ef7\u5904\u6d17\u76d8 \u00a516.97 (RSI/KDJ extreme, divergence, engulfing+volume RSI/KDJ\u6781\u7aef\u3001\u80cc\u79bb\u3001\u541e\u6ca1+\u653e\u91cf)",
+     "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -8.9% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-0.78%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09",
+     "label_zh": "WATCH \u89c2\u5bdf"
     },
     {
      "ticker": "002049.SZ",
@@ -12779,8 +13239,8 @@ window.__BOLLINGER_TA_CN__ = {
      "why": [
       "Score 2/10 Weak",
       "Value Shrinking",
-      "support $46.40",
-      "resistance $52.70",
+      "support \u00a546.40",
+      "resistance \u00a552.70",
       "daily RSI 49",
       "monthly trend down",
       "P/E cheap vs own history",
@@ -12790,13 +13250,13 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "failed high $91.79 (2026-06-29), lower high $68.48 (2026-08-17, 25.4% below), daily MACD hist shrinking 3+ bars +0.30 -> +0.17 -> +0.10 -> +0.03, daily KDJ K 28 < D 35 falling \u2014 failed-high rollover, no buy (major support does not override)",
+      "failed high \u00a591.79 (2026-06-29), lower high \u00a568.48 (2026-08-17, 25.4% below), daily MACD hist shrinking 3+ bars +0.30 -> +0.17 -> +0.10 -> +0.03, daily KDJ K 28 < D 35 falling \u2014 failed-high rollover, no buy (major support does not override)",
       "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
       "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +10.6% vs support $46.40 (key strong score 8.7)",
+      "not at decent S/R area: +10.6% vs support \u00a546.40 (key strong score 8.7)",
       "timeframes bearish 2/3",
       "revenue growth -24%",
       "estimates 90d -19%"
@@ -13064,7 +13524,35 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)"
+     "counter_evidence": "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
+     "why_zh": [
+      "Score \u8bc4\u5206 2/10 Weak \u5f31",
+      "Value \u4f30\u503c Shrinking \u840e\u7f29",
+      "support \u652f\u6491 \u00a546.40",
+      "resistance \u963b\u529b \u00a552.70",
+      "daily \u65e5\u7ebf RSI 49",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+      "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
+      "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
+      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
+     ],
+     "risks_zh": [
+      "failed high \u9ad8\u70b9\u5931\u8d25 \u00a591.79 (2026-06-29), lower high \u66f4\u4f4e\u9ad8\u70b9 \u00a568.48 (2026-08-17, 25.4% below \u4e0b\u65b9), daily MACD hist \u65e5\u7ebfMACD\u67f1 shrinking 3+ bars \u6536\u7f293\u6839\u4ee5\u4e0aK\u7ebf +0.30 -> +0.17 -> +0.10 -> +0.03, daily KDJ \u65e5\u7ebfKDJ K 28 < D 35 falling \u4e0b\u964d \u2014 failed-high rollover, no buy \u9ad8\u70b9\u5931\u8d25\u6389\u5934\uff0c\u4e0d\u4e70 (major support does not override \u4e3b\u8981\u652f\u6491\u4e0d\u80fd\u63a8\u7ffb\u6b64\u89c4\u5219)",
+      "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+      "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+      "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "not at decent S/R area: +10.6% vs support \u00a546.40 (key strong score 8.7) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a546.40 +10.6%",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+      "revenue growth \u8425\u6536\u589e\u957f -24%",
+      "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -19%"
+     ],
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
+     "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
+     "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +67% in 4w 4\u5468\u5185",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "000001.SS",
@@ -13085,7 +13573,11 @@ window.__BOLLINGER_TA_CN__ = {
      "setup": "none",
      "trend": "Down",
      "index": true,
-     "name_cn": "\u4e0a\u8bc1\u7efc\u6307"
+     "name_cn": "\u4e0a\u8bc1\u7efc\u6307",
+     "why_zh": [],
+     "risks_zh": [],
+     "plan_zh": "No recommendation \u2014 index / no data. \u65e0\u63a8\u8350\u2014\u2014\u6307\u6570/\u65e0\u6570\u636e\u3002",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "399001.SZ",
@@ -13106,7 +13598,11 @@ window.__BOLLINGER_TA_CN__ = {
      "setup": "none",
      "trend": "Down",
      "index": true,
-     "name_cn": "\u6df1\u8bc1\u6210\u6307"
+     "name_cn": "\u6df1\u8bc1\u6210\u6307",
+     "why_zh": [],
+     "risks_zh": [],
+     "plan_zh": "No recommendation \u2014 index / no data. \u65e0\u63a8\u8350\u2014\u2014\u6307\u6570/\u65e0\u6570\u636e\u3002",
+     "label_zh": "HOLD \u6301\u6709"
     }
    ],
    "reco_record": {
