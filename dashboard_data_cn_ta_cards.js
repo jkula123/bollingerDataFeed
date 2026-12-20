@@ -3733,7 +3733,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": null
+      "last_test": null,
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": false,
      "key_reason": null,
@@ -3771,7 +3772,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": false,
      "key_reason": null,
@@ -3807,7 +3809,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": null
+      "last_test": null,
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "heavy consolidation + 3+ bounces",
@@ -3835,20 +3838,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2026-10-19",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       11.9,
-       18.9
+       11.9
       ],
-      "gaps_bars": [
-       20
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-09"
+      "last_test": "2026-07-06",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -3920,7 +3921,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": null
+      "last_test": null,
+      "excluded_wrong_side_bars": 0
      }
     },
     "resistance": {
@@ -3953,7 +3955,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 2
      }
     }
    },
@@ -4581,6 +4584,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": false,
       "last_test": null,
+      "excluded_wrong_side_bars": 0,
       "key_strong": false,
       "key_reason": null,
       "active": false
@@ -4598,6 +4602,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 2,
       "key_strong": false,
       "key_reason": null,
       "active": false
@@ -7467,7 +7472,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": false,
      "key_reason": null,
@@ -7497,17 +7503,16 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2026-07-20",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       22.7
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
       "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-16"
+      "last_test": null,
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": false,
      "key_reason": null,
@@ -7536,20 +7541,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2025-12-29",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       7.4,
        28.4
       ],
-      "gaps_bars": [
-       13
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-09"
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": false,
      "key_reason": null,
@@ -7625,7 +7628,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      }
     },
     "resistance": {
@@ -7648,17 +7652,16 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "violent_bounce_episodes": null,
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       22.7
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
       "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-16"
+      "last_test": null,
+      "excluded_wrong_side_bars": 1
      }
     }
    },
@@ -8243,23 +8246,23 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": false,
       "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0,
       "key_strong": false,
       "key_reason": null,
       "active": false
      },
      "resistance": {
       "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       22.7
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
       "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-16",
+      "last_test": null,
+      "excluded_wrong_side_bars": 1,
       "key_strong": false,
       "key_reason": null,
       "active": false
@@ -9373,7 +9376,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -9407,20 +9411,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2024-05-27",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       13.9,
-       null
+       13.9
       ],
-      "gaps_bars": [
-       7
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14"
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -9458,7 +9460,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -9495,14 +9498,15 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        11.3
       ],
       "gaps_bars": [
-       7
+       6
       ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -9585,7 +9589,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      }
     },
     "resistance": {
@@ -9608,20 +9613,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "violent_bounce_episodes": null,
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       13.9,
-       null
+       13.9
       ],
-      "gaps_bars": [
-       7
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14"
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2
      }
     }
    },
@@ -10195,26 +10198,25 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": false,
       "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
      },
      "resistance": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       13.9,
-       null
+       13.9
       ],
-      "gaps_bars": [
-       7
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -13301,7 +13303,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": false,
      "key_reason": null,
@@ -13331,20 +13334,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2026-02-09",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       22.1,
        32.4
       ],
-      "gaps_bars": [
-       3
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-02"
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": false,
      "key_reason": null,
@@ -13380,7 +13381,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": null
+      "last_test": null,
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "heavy consolidation",
@@ -13421,7 +13423,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-10-05"
+      "last_test": "2026-10-05",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -13497,7 +13500,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      }
     },
     "resistance": {
@@ -13520,20 +13524,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "violent_bounce_episodes": null,
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       22.1,
        32.4
       ],
-      "gaps_bars": [
-       3
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-02"
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
      }
     }
    },
@@ -14147,26 +14149,25 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": false,
       "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0,
       "key_strong": false,
       "key_reason": null,
       "active": false
      },
      "resistance": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       22.1,
        32.4
       ],
-      "gaps_bars": [
-       3
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
       "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1,
       "key_strong": false,
       "key_reason": null,
       "active": false
@@ -14325,22 +14326,21 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2026-09-07",
      "fatigue": {
       "side": "support",
-      "tests_6m": 3,
+      "tests_6m": 2,
       "bounces_pct": [
        34.4,
-       20.9,
-       null
+       20.9
       ],
       "gaps_bars": [
-       6,
-       8
+       6
       ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14"
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -14378,7 +14378,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        30.6
       ],
       "gaps_bars": [
-       11,
+       9,
        5
       ],
       "shrinking": false,
@@ -14386,7 +14386,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-02"
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -14426,8 +14427,9 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07"
+      "current_test": false,
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -14457,14 +14459,12 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2026-08-10",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 3,
+      "tests_6m": 2,
       "bounces_pct": [
-       15.0,
        19.1,
        24.5
       ],
       "gaps_bars": [
-       3,
        8
       ],
       "shrinking": false,
@@ -14472,7 +14472,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-10-12"
+      "last_test": "2026-09-28",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -14563,22 +14564,21 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      ],
      "fatigue": {
       "side": "support",
-      "tests_6m": 3,
+      "tests_6m": 2,
       "bounces_pct": [
        34.4,
-       20.9,
-       null
+       20.9
       ],
       "gaps_bars": [
-       6,
-       8
+       6
       ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14"
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
      }
     },
     "resistance": {
@@ -14608,7 +14608,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        30.6
       ],
       "gaps_bars": [
-       11,
+       9,
        5
       ],
       "shrinking": false,
@@ -14616,7 +14616,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-02"
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 2
      }
     }
    },
@@ -15216,22 +15217,21 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "sr_fatigue": {
      "support": {
       "side": "support",
-      "tests_6m": 3,
+      "tests_6m": 2,
       "bounces_pct": [
        34.4,
-       20.9,
-       null
+       20.9
       ],
       "gaps_bars": [
-       6,
-       8
+       6
       ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -15245,7 +15245,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        30.6
       ],
       "gaps_bars": [
-       11,
+       9,
        5
       ],
       "shrinking": false,
@@ -15254,6 +15254,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": false,
       "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 2,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -15428,22 +15429,16 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2024-11-11",
      "fatigue": {
       "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       11.0,
-       13.0,
-       null
-      ],
-      "gaps_bars": [
-       3,
-       5
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14"
+      "current_test": false,
+      "last_test": null,
+      "excluded_wrong_side_bars": 3
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -15486,7 +15481,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -15524,7 +15520,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -15557,20 +15554,18 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2024-10-21",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 2,
+      "tests_6m": 1,
       "bounces_pct": [
-       3.6,
        23.0
       ],
-      "gaps_bars": [
-       5
-      ],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-09"
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 3
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -15639,22 +15634,16 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      ],
      "fatigue": {
       "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       11.0,
-       13.0,
-       null
-      ],
-      "gaps_bars": [
-       3,
-       5
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14"
+      "current_test": false,
+      "last_test": null,
+      "excluded_wrong_side_bars": 3
      }
     },
     "resistance": {
@@ -15687,7 +15676,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2
      }
     }
    },
@@ -16235,22 +16225,16 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "sr_fatigue": {
      "support": {
       "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       11.0,
-       13.0,
-       null
-      ],
-      "gaps_bars": [
-       3,
-       5
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
+      "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
+      "current_test": false,
+      "last_test": null,
+      "excluded_wrong_side_bars": 3,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -16268,6 +16252,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -45682,17 +45667,21 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2024-04-08",
      "fatigue": {
       "side": "support",
-      "tests_6m": 1,
+      "tests_6m": 2,
       "bounces_pct": [
+       3.9,
        null
       ],
-      "gaps_bars": [],
+      "gaps_bars": [
+       4
+      ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "heavy consolidation + 3+ bounces",
@@ -45732,7 +45721,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "heavy consolidation + 3+ bounces",
@@ -45770,7 +45760,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "heavy consolidation + 3+ bounces",
@@ -45802,17 +45793,16 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "formed": "2024-07-08",
      "fatigue": {
       "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       10.6
-      ],
+      "tests_6m": 0,
+      "bounces_pct": [],
       "gaps_bars": [],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-09"
+      "last_test": null,
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -45878,17 +45868,21 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      ],
      "fatigue": {
       "side": "support",
-      "tests_6m": 1,
+      "tests_6m": 2,
       "bounces_pct": [
+       3.9,
        null
       ],
-      "gaps_bars": [],
+      "gaps_bars": [
+       4
+      ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
      }
     },
     "resistance": {
@@ -45921,7 +45915,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
      }
     }
    },
@@ -46521,17 +46516,21 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "sr_fatigue": {
      "support": {
       "side": "support",
-      "tests_6m": 1,
+      "tests_6m": 2,
       "bounces_pct": [
+       3.9,
        null
       ],
-      "gaps_bars": [],
+      "gaps_bars": [
+       4
+      ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1,
       "key_strong": true,
       "key_reason": "heavy consolidation + 3+ bounces",
       "active": false
@@ -46549,6 +46548,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1,
       "key_strong": true,
       "key_reason": "heavy consolidation + 3+ bounces",
       "active": false
@@ -55041,19 +55041,20 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "tests_6m": 3,
       "bounces_pct": [
        18.5,
-       8.1,
-       11.5
+       2.4,
+       8.1
       ],
       "gaps_bars": [
        10,
-       13
+       8
       ],
       "shrinking": true,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07"
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -55087,13 +55088,13 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "tests_6m": 4,
       "bounces_pct": [
        4.0,
-       8.0,
+       7.3,
        13.3,
        null
       ],
       "gaps_bars": [
        7,
-       12,
+       11,
        5
       ],
       "shrinking": false,
@@ -55101,7 +55102,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 3
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -55142,7 +55144,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": false,
      "key_reason": null,
@@ -55182,7 +55185,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-08-03"
+      "last_test": "2026-08-03",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -55252,19 +55256,20 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "tests_6m": 3,
       "bounces_pct": [
        18.5,
-       8.1,
-       11.5
+       2.4,
+       8.1
       ],
       "gaps_bars": [
        10,
-       13
+       8
       ],
       "shrinking": true,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07"
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2
      }
     },
     "resistance": {
@@ -55290,13 +55295,13 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "tests_6m": 4,
       "bounces_pct": [
        4.0,
-       8.0,
+       7.3,
        13.3,
        null
       ],
       "gaps_bars": [
        7,
-       12,
+       11,
        5
       ],
       "shrinking": false,
@@ -55304,7 +55309,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-14"
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 3
      }
     }
    },
@@ -55713,9 +55719,11 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
      "weekly shooting star at resistance, 2.0\u00d7 volume",
+     "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required",
      "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55",
      "monthly trend down",
      "money flow distribution",
+     "4th test of key resistance \u00a554.59 in 6m, rejections still strong 4%\u219213% \u2014 no fatigue yet, rejection risk",
      "health dots 3/7 red",
      "P/E expensive vs own history",
      "revenue growth -5%"
@@ -55740,8 +55748,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "key_strong": true,
      "add_exception": true
     },
-    "invalidation_atr_widened": false,
-    "invalidation_atr_capped": false,
+    "invalidation_atr_widened": true,
+    "invalidation_atr_capped": true,
     "atr_daily": 1.53,
     "compression": {
      "tf": "weekly",
@@ -55909,35 +55917,36 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "tests_6m": 3,
       "bounces_pct": [
        18.5,
-       8.1,
-       11.5
+       2.4,
+       8.1
       ],
       "gaps_bars": [
        10,
-       13
+       8
       ],
       "shrinking": true,
       "faster": false,
       "fatigue": false,
       "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 2,
       "key_strong": true,
       "key_reason": "3+ bounces",
-      "active": false
+      "active": true
      },
      "resistance": {
       "side": "resistance",
       "tests_6m": 4,
       "bounces_pct": [
        4.0,
-       8.0,
+       7.3,
        13.3,
        null
       ],
       "gaps_bars": [
        7,
-       12,
+       11,
        5
       ],
       "shrinking": false,
@@ -55946,6 +55955,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 3,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -55955,6 +55965,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "reclaim_ema20",
      "above_ema20_sma50",
      "compression_forming_upper",
+     "sr_fatigue_support",
      "weekly_mid_slope_flat",
      "shooting_resistance",
      "sr_area"
@@ -56009,7 +56020,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
      "vix_level",
      "vol_ratio"
     ],
-    "counter_evidence": "health dots 3/7 red",
+    "counter_evidence": "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required",
     "why_zh": [
      "Score \u8bc4\u5206 1/10 Weak \u5f31",
      "Value \u4f30\u503c Shrinking \u840e\u7f29",
@@ -56025,15 +56036,17 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
     ],
     "risks_zh": [
      "weekly \u5468\u7ebf shooting star at resistance \u963b\u529b\u5904\u5c04\u51fb\u4e4b\u661f, 2.0\u00d7 volume \u6210\u4ea4\u91cf",
+     "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u652f\u6491\uff0c\u8dcc\u7834\u98ce\u9669\u66f4\u9ad8\uff0c\u9700\u8981\u786e\u8ba4",
      "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd14.0%",
      "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
      "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
+     "4th test of key resistance \u00a554.59 in 6m, rejections still strong 4%\u219213% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u62d2\u7edd\u4ecd\u5f3a",
      "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
      "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2",
      "revenue growth \u8425\u6536\u589e\u957f -5%"
     ],
     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
-    "counter_evidence_zh": "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
+    "counter_evidence_zh": "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u652f\u6491\uff0c\u8dcc\u7834\u98ce\u9669\u66f4\u9ad8\uff0c\u9700\u8981\u786e\u8ba4",
     "label_zh": "HOLD \u6301\u6709"
    },
    "changes": [],
@@ -63572,14 +63585,15 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       ],
       "gaps_bars": [
        12,
-       6
+       7
       ],
       "shrinking": true,
       "faster": true,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -63616,14 +63630,15 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        12.4
       ],
       "gaps_bars": [
-       6
+       5
       ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1
      },
      "key_strong": false,
      "key_reason": null,
@@ -63661,7 +63676,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-11-23"
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": false,
      "key_reason": null,
@@ -63704,7 +63720,8 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "fatigue": false,
       "strength": "none",
       "current_test": false,
-      "last_test": "2026-09-21"
+      "last_test": "2026-09-21",
+      "excluded_wrong_side_bars": 0
      },
      "key_strong": true,
      "key_reason": "3+ bounces",
@@ -63770,14 +63787,15 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       ],
       "gaps_bars": [
        12,
-       6
+       7
       ],
       "shrinking": true,
       "faster": true,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1
      }
     },
     "resistance": {
@@ -63806,14 +63824,15 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        12.4
       ],
       "gaps_bars": [
-       6
+       5
       ],
       "shrinking": false,
       "faster": false,
       "fatigue": false,
       "strength": "none",
       "current_test": true,
-      "last_test": "2026-12-07"
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1
      }
     }
    },
@@ -64349,7 +64368,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       ],
       "gaps_bars": [
        12,
-       6
+       7
       ],
       "shrinking": true,
       "faster": true,
@@ -64357,6 +64376,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1,
       "key_strong": true,
       "key_reason": "3+ bounces",
       "active": false
@@ -64369,7 +64389,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
        12.4
       ],
       "gaps_bars": [
-       6
+       5
       ],
       "shrinking": false,
       "faster": false,
@@ -64377,6 +64397,7 @@ window.__BOLLINGER_CN_TA_CARDS__ = {
       "strength": "none",
       "current_test": true,
       "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 1,
       "key_strong": false,
       "key_reason": null,
       "active": false
