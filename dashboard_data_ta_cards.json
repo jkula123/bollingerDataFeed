@@ -1972,7 +1972,7 @@
    },
    "rsi_w": 38.43238352836339,
    "rsi_d": 37.62254288518812,
-   "rsi_4h": 42.37438680411762,
+   "rsi_4h": 42.37766519262827,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -3995,7 +3995,7 @@
    },
    "rsi_w": 53.594457653910794,
    "rsi_d": 57.64039493549181,
-   "rsi_4h": 67.50336589590847,
+   "rsi_4h": 67.49597966071556,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -4331,7 +4331,7 @@
    "cmf_streak_prev_state": null,
    "cmf_streak_prev_days": null,
    "cmf_streak_quiet": false,
-   "momentum_norm": 0.5708,
+   "momentum_norm": 0.5707,
    "momentum_icons": 4,
    "momentum_streak_state": "up",
    "momentum_streak_days": 3,
@@ -4378,8 +4378,8 @@
      "j": 113.0
     },
     "4h": {
-     "k": 90.3,
-     "d": 76.5,
+     "k": 90.4,
+     "d": 76.6,
      "j": 118.0
     }
    },
@@ -4714,6 +4714,7 @@
      "resistance $589.37",
      "daily RSI 58",
      "monthly trend up",
+     "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
      "timeframes bullish 3/3",
      "fresh daily break of structure up",
      "in reclaim/reclaim scan",
@@ -7001,7 +7002,7 @@
    },
    "rsi_w": 55.39322086846913,
    "rsi_d": 57.079372273492545,
-   "rsi_4h": 61.36824209654209,
+   "rsi_4h": 61.30651701451742,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -7433,7 +7434,7 @@
     "4h": {
      "k": 81.0,
      "d": 63.8,
-     "j": 115.5
+     "j": 115.4
     }
    },
    "structure": {
@@ -7750,6 +7751,7 @@
     "plan": "trim here \u00b7 rebuy zone $258.60 \u00b7 invalidation close above $272.80",
     "risks": [
      "daily Bollinger lower -0.1%/wk + middle -0.6%/wk sloping down, weekly middle +0.13%/wk \u2014 no buy unless major support",
+     "3rd test of key resistance $272.80 in 6m, rejections still strong 17%\u219214% \u2014 no fatigue yet, rejection risk",
      "daily at upper Bollinger band",
      "weekly CMF distribution -0.10",
      "weekly MACD negative"
@@ -11007,7 +11009,7 @@
    },
    "rsi_w": 45.958248764230326,
    "rsi_d": 57.77349361587915,
-   "rsi_4h": 67.7890176494046,
+   "rsi_4h": 67.81983360895609,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -12048,7 +12050,7 @@
    },
    "rsi_w": 45.00402987921743,
    "rsi_d": 55.69243127081606,
-   "rsi_4h": 65.52078455436626,
+   "rsi_4h": 65.52173832929756,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -13141,7 +13143,7 @@
    },
    "rsi_w": 57.34958712930988,
    "rsi_d": 67.47688217425139,
-   "rsi_4h": 74.0876013081637,
+   "rsi_4h": 74.06669796471564,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
@@ -13509,7 +13511,7 @@
    "cmf_streak_prev_state": "dist",
    "cmf_streak_prev_days": 3,
    "cmf_streak_quiet": false,
-   "momentum_norm": 0.6495,
+   "momentum_norm": 0.6494,
    "momentum_icons": 4,
    "momentum_streak_state": "up",
    "momentum_streak_days": 6,
@@ -13851,6 +13853,7 @@
      "resistance $414.62",
      "daily RSI 67",
      "monthly trend up",
+     "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
      "timeframes bullish 2/3",
      "fresh weekly break of structure up",
      "fresh daily break of structure up",
@@ -15028,7 +15031,7 @@
    },
    "rsi_w": 41.484794097111894,
    "rsi_d": 45.07907486324607,
-   "rsi_4h": 48.84868112706804,
+   "rsi_4h": 48.848678879637696,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -16015,7 +16018,7 @@
    },
    "rsi_w": 31.205731806448085,
    "rsi_d": 39.9370044385742,
-   "rsi_4h": 45.35743216664877,
+   "rsi_4h": 45.35777372384279,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -18051,7 +18054,7 @@
    },
    "rsi_w": 50.268509879596955,
    "rsi_d": 56.47685214410646,
-   "rsi_4h": 63.13396278640116,
+   "rsi_4h": 63.133304296998986,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -18795,6 +18798,7 @@
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
      "high volatility (ATR 8.2%)",
+     "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
      "weekly middle band falling steep (-0.92%/wk) \u2014 buy conviction -1.0",
      "not at decent S/R area: +20.9% vs support $176.04 (strong shelf score 12.0)",
      "fresh weekly break of structure down",
@@ -21057,7 +21061,7 @@
    },
    "rsi_w": 35.69967607810561,
    "rsi_d": 42.74000824142781,
-   "rsi_4h": 53.38978854920896,
+   "rsi_4h": 53.39149796556368,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -21753,20 +21757,26 @@
       "rsi": 34.3,
       "kdj_k": 18.5,
       "kdj_d": 20.3,
-      "kdj_j": 15.0,
-      "macd_hist": -97.1117,
+      "kdj_j": 14.8,
+      "macd_hist": -97.2419,
       "pct_b": 0.14,
-      "boll_mid": 2152.15,
-      "mid_slope5_pct": -3.29,
-      "boll_lower_slope5_pct": -16.88,
-      "bounce_20d_low_pct": 24.78,
-      "ema20": 1980.2,
-      "ema50": 2228.93,
+      "boll_mid": 2152.04,
+      "mid_slope5_pct": -3.3,
+      "boll_lower_slope5_pct": -16.91,
+      "bounce_20d_low_pct": 24.61,
+      "ema20": 1980.01,
+      "ema50": 2228.85,
       "support": 1245.52,
       "resistance": 2805.5,
       "structure": "mixed",
       "divergence": null,
-      "candle_pattern": null,
+      "candle_pattern": {
+       "kind": "hammer",
+       "dir": 1,
+       "vol_ratio": 0.68,
+       "vol_ratio_backing": 0.68,
+       "scored": false
+      },
       "chart_pattern": null,
       "compression": null,
       "bos": {
@@ -21779,8 +21789,8 @@
        "dist_pct": 6.04,
        "fresh": true
       },
-      "vol_ratio": 0.69,
-      "vol_ratio_backing": 0.69,
+      "vol_ratio": 0.68,
+      "vol_ratio_backing": 0.68,
       "atr_pct": 17.6
      },
      "daily": {
@@ -21828,27 +21838,27 @@
       "bias": "Bullish",
       "bars": 348,
       "rsi": 63.9,
-      "kdj_k": 80.7,
-      "kdj_d": 75.2,
-      "kdj_j": 91.8,
-      "macd_hist": 13.3241,
-      "pct_b": 0.96,
-      "boll_mid": 1420.16,
+      "kdj_k": 80.0,
+      "kdj_d": 75.0,
+      "kdj_j": 89.9,
+      "macd_hist": 13.359,
+      "pct_b": 0.95,
+      "boll_mid": 1420.15,
       "mid_slope5_pct": 1.72,
-      "boll_lower_slope5_pct": -0.18,
-      "bounce_20d_low_pct": 16.26,
-      "ema20": 1441.88,
-      "ema50": 1442.03,
-      "support": 1303.0,
-      "resistance": 1508.04,
+      "boll_lower_slope5_pct": -0.19,
+      "bounce_20d_low_pct": 16.24,
+      "ema20": 1441.92,
+      "ema50": 1442.04,
+      "support": 1303.25,
+      "resistance": 1508.27,
       "structure": "mixed",
       "divergence": null,
       "candle_pattern": null,
       "chart_pattern": null,
       "compression": null,
       "bos": null,
-      "vol_ratio": 1.47,
-      "vol_ratio_backing": 10.26,
+      "vol_ratio": 1.41,
+      "vol_ratio_backing": 13.05,
       "atr_pct": 2.6
      }
     },
@@ -22004,7 +22014,7 @@
     "ret20_pct": -8.0,
     "cmf_daily": -0.045,
     "cmf_weekly": -0.03,
-    "momentum_norm": 0.282,
+    "momentum_norm": 0.2832,
     "momentum_icons": 2,
     "corr_bmnr": 0.73,
     "beta_bmnr": 1.17,
@@ -22341,20 +22351,26 @@
        "rsi": 34.3,
        "kdj_k": 18.5,
        "kdj_d": 20.3,
-       "kdj_j": 15.0,
-       "macd_hist": -97.1117,
+       "kdj_j": 14.8,
+       "macd_hist": -97.2419,
        "pct_b": 0.14,
-       "boll_mid": 2152.15,
-       "mid_slope5_pct": -3.29,
-       "boll_lower_slope5_pct": -16.88,
-       "bounce_20d_low_pct": 24.78,
-       "ema20": 1980.2,
-       "ema50": 2228.93,
+       "boll_mid": 2152.04,
+       "mid_slope5_pct": -3.3,
+       "boll_lower_slope5_pct": -16.91,
+       "bounce_20d_low_pct": 24.61,
+       "ema20": 1980.01,
+       "ema50": 2228.85,
        "support": 1245.52,
        "resistance": 2805.5,
        "structure": "mixed",
        "divergence": null,
-       "candle_pattern": null,
+       "candle_pattern": {
+        "kind": "hammer",
+        "dir": 1,
+        "vol_ratio": 0.68,
+        "vol_ratio_backing": 0.68,
+        "scored": false
+       },
        "chart_pattern": null,
        "compression": null,
        "bos": {
@@ -22367,8 +22383,8 @@
         "dist_pct": 6.04,
         "fresh": true
        },
-       "vol_ratio": 0.69,
-       "vol_ratio_backing": 0.69,
+       "vol_ratio": 0.68,
+       "vol_ratio_backing": 0.68,
        "atr_pct": 17.6
       },
       "daily": {
@@ -22416,27 +22432,27 @@
        "bias": "Bullish",
        "bars": 348,
        "rsi": 63.9,
-       "kdj_k": 80.7,
-       "kdj_d": 75.2,
-       "kdj_j": 91.8,
-       "macd_hist": 13.3241,
-       "pct_b": 0.96,
-       "boll_mid": 1420.16,
+       "kdj_k": 80.0,
+       "kdj_d": 75.0,
+       "kdj_j": 89.9,
+       "macd_hist": 13.359,
+       "pct_b": 0.95,
+       "boll_mid": 1420.15,
        "mid_slope5_pct": 1.72,
-       "boll_lower_slope5_pct": -0.18,
-       "bounce_20d_low_pct": 16.26,
-       "ema20": 1441.88,
-       "ema50": 1442.03,
-       "support": 1303.0,
-       "resistance": 1508.04,
+       "boll_lower_slope5_pct": -0.19,
+       "bounce_20d_low_pct": 16.24,
+       "ema20": 1441.92,
+       "ema50": 1442.04,
+       "support": 1303.25,
+       "resistance": 1508.27,
        "structure": "mixed",
        "divergence": null,
        "candle_pattern": null,
        "chart_pattern": null,
        "compression": null,
        "bos": null,
-       "vol_ratio": 1.47,
-       "vol_ratio_backing": 10.26,
+       "vol_ratio": 1.41,
+       "vol_ratio_backing": 13.05,
        "atr_pct": 2.6
       }
      },
@@ -22592,7 +22608,7 @@
      "ret20_pct": -8.0,
      "cmf_daily": -0.045,
      "cmf_weekly": -0.03,
-     "momentum_norm": 0.282,
+     "momentum_norm": 0.2832,
      "momentum_icons": 2,
      "corr_bmnr": 0.73,
      "beta_bmnr": 1.17,
@@ -25552,7 +25568,7 @@
    },
    "rsi_w": 37.74674449863011,
    "rsi_d": 48.91428671534831,
-   "rsi_4h": 56.972793125215304,
+   "rsi_4h": 56.972629087317316,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -29287,7 +29303,7 @@
    },
    "rsi_w": 51.64106296357487,
    "rsi_d": 60.239358249973456,
-   "rsi_4h": 67.27668053005237,
+   "rsi_4h": 67.27742066450332,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -30334,7 +30350,7 @@
    },
    "rsi_w": 58.24001038760462,
    "rsi_d": 61.805523610703204,
-   "rsi_4h": 58.091288700699856,
+   "rsi_4h": 58.090801783995744,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
@@ -31028,6 +31044,7 @@
      "daily RSI 62",
      "monthly trend down",
      "weekly compression breakout, light volume: bandwidth 36.1% (was 28.4% 5 bars ago), +18.1% vs middle band, %B 1.00",
+     "3rd test of key support $26.85 in 6m, bounces still strong 35%\u219226% \u2014 no fatigue yet",
      "weekly middle band turning up (+0.49%/wk)",
      "timeframes bullish 3/3",
      "fresh weekly break of structure up",
@@ -39004,7 +39021,7 @@
    },
    "rsi_w": 36.3197344138154,
    "rsi_d": 23.8486130521066,
-   "rsi_4h": 27.36008967571705,
+   "rsi_4h": 27.362814163955917,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -59118,6 +59135,7 @@
      "resistance $46.09",
      "daily RSI 50",
      "monthly trend down",
+     "3rd test of key support $39.64 in 6m, bounces still strong 29%\u219217% \u2014 no fatigue yet",
      "decent S/R area: +3.4% above support $39.64 (key strong score 11.3)",
      "weekly CMF accumulation +0.10",
      "weekly MACD positive",
@@ -59129,6 +59147,7 @@
      "no weekly stabilization: price -2.0% vs weekly EMA10, weekly middle band falling steep (-1.01%/wk)",
      "trend still Down",
      "monthly trend down",
+     "3rd test of key resistance $46.09 in 6m, rejections still strong 13%\u219220% \u2014 no fatigue yet, rejection risk",
      "weekly middle band falling steep (-1.01%/wk) \u2014 buy conviction -1.0",
      "timeframes bearish 2/3",
      "health dots 3/7 red",
@@ -62406,7 +62425,7 @@
    },
    "rsi_w": 40.370843717881115,
    "rsi_d": 49.06265355800155,
-   "rsi_4h": 56.433436956575,
+   "rsi_4h": 56.433168262282024,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -64585,7 +64604,7 @@
    },
    "rsi_w": 40.301610541451936,
    "rsi_d": 39.72069666924792,
-   "rsi_4h": 42.109852049421406,
+   "rsi_4h": 42.12752762405252,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -64937,7 +64956,7 @@
    "cmf_streak_prev_state": null,
    "cmf_streak_prev_days": null,
    "cmf_streak_quiet": false,
-   "momentum_norm": 0.6446,
+   "momentum_norm": 0.6445,
    "momentum_icons": 4,
    "momentum_streak_state": "down",
    "momentum_streak_days": 21,
@@ -83138,7 +83157,7 @@
    },
    "rsi_w": 57.67517706112835,
    "rsi_d": 64.84420633029558,
-   "rsi_4h": 67.42295166545435,
+   "rsi_4h": 67.4204157965091,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
@@ -83822,6 +83841,7 @@
      "daily RSI 65",
      "in sell area",
      "monthly trend up",
+     "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
      "weekly middle band turning up (+0.26%/wk)",
      "timeframes bullish 3/3",
      "in reclaim/reclaim scan",
@@ -86986,7 +87006,7 @@
    },
    "rsi_w": 47.43710440557153,
    "rsi_d": 57.792283259105226,
-   "rsi_4h": 67.08355807043887,
+   "rsi_4h": 67.08194986341826,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -87719,6 +87739,7 @@
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
      "high volatility (ATR 7.1%)",
+     "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
      "weekly middle band falling steep (-1.42%/wk) \u2014 buy conviction -1.0",
      "daily at upper Bollinger band",
      "weekly CMF distribution -0.06",
@@ -92782,7 +92803,7 @@
    },
    "rsi_w": 39.85935972734618,
    "rsi_d": 49.70105198066096,
-   "rsi_4h": 60.34929354425582,
+   "rsi_4h": 60.353836865035234,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -94781,7 +94802,7 @@
    },
    "rsi_w": 46.0688160239724,
    "rsi_d": 51.190867659844436,
-   "rsi_4h": 55.819204366073244,
+   "rsi_4h": 55.79805487897197,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -95146,7 +95167,7 @@
    "cmf_streak_prev_state": null,
    "cmf_streak_prev_days": null,
    "cmf_streak_quiet": true,
-   "momentum_norm": 0.4061,
+   "momentum_norm": 0.4062,
    "momentum_icons": 3,
    "momentum_streak_state": "down",
    "momentum_streak_days": 6,
@@ -95194,8 +95215,8 @@
     },
     "4h": {
      "k": 72.9,
-     "d": 51.8,
-     "j": 115.0
+     "d": 51.9,
+     "j": 114.9
     }
    },
    "structure": {
@@ -95860,7 +95881,7 @@
    },
    "rsi_w": 38.69955937029281,
    "rsi_d": 52.404709462089755,
-   "rsi_4h": 58.46875297557892,
+   "rsi_4h": 58.47132785480726,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -96258,8 +96279,8 @@
      "j": 66.4
     },
     "4h": {
-     "k": 66.1,
-     "d": 50.1,
+     "k": 66.0,
+     "d": 50.0,
      "j": 98.0
     }
    },
@@ -97929,7 +97950,7 @@
    },
    "rsi_w": 36.246941554450636,
    "rsi_d": 33.34219077759447,
-   "rsi_4h": 42.27891192713889,
+   "rsi_4h": 42.311216461528865,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -98249,7 +98270,7 @@
    "cmf_streak_prev_state": null,
    "cmf_streak_prev_days": null,
    "cmf_streak_quiet": false,
-   "momentum_norm": 0.4922,
+   "momentum_norm": 0.492,
    "momentum_icons": 4,
    "momentum_streak_state": "up",
    "momentum_streak_days": 2,
@@ -98306,9 +98327,9 @@
      "j": 42.1
     },
     "4h": {
-     "k": 68.2,
+     "k": 68.3,
      "d": 50.8,
-     "j": 103.0
+     "j": 103.1
     }
    },
    "structure": {
@@ -99997,7 +100018,7 @@
    },
    "rsi_w": 36.55293480584163,
    "rsi_d": 46.08119820624565,
-   "rsi_4h": 57.11071621535876,
+   "rsi_4h": 57.113377197449864,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -101103,7 +101124,7 @@
    },
    "rsi_w": 41.05442378020782,
    "rsi_d": 39.529936699027644,
-   "rsi_4h": 33.99539797920252,
+   "rsi_4h": 33.995370235597846,
    "macd_sign": {
     "weekly": 1,
     "daily": -1,
@@ -106030,7 +106051,7 @@
    },
    "rsi_w": 45.01439141273065,
    "rsi_d": 59.311664029155374,
-   "rsi_4h": 69.2574120821455,
+   "rsi_4h": 69.2569614087574,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -110056,7 +110077,7 @@
    },
    "rsi_w": 38.2330515416883,
    "rsi_d": 27.14155895747531,
-   "rsi_4h": 29.728379625425006,
+   "rsi_4h": 29.73539413465555,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -110390,7 +110411,7 @@
    "cmf_streak_prev_state": null,
    "cmf_streak_prev_days": null,
    "cmf_streak_quiet": false,
-   "momentum_norm": 0.6936,
+   "momentum_norm": 0.6935,
    "momentum_icons": 5,
    "momentum_streak_state": "down",
    "momentum_streak_days": 12,
@@ -114002,7 +114023,7 @@
    },
    "rsi_w": 59.85217671093023,
    "rsi_d": 67.59890299886925,
-   "rsi_4h": 73.80563189924162,
+   "rsi_4h": 73.81361445376419,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
@@ -118918,7 +118939,7 @@
    },
    "rsi_w": 41.51716110570189,
    "rsi_d": 60.3241019700916,
-   "rsi_4h": 70.37693998350179,
+   "rsi_4h": 70.37693753623172,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -124675,7 +124696,7 @@
    },
    "rsi_w": 59.06051554633148,
    "rsi_d": 61.99249518625603,
-   "rsi_4h": 62.63617779464499,
+   "rsi_4h": 62.63349445256696,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
@@ -125749,7 +125770,7 @@
    },
    "rsi_w": 43.901351486696434,
    "rsi_d": 53.20936622343456,
-   "rsi_4h": 64.0933790343227,
+   "rsi_4h": 64.09332279156743,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -127714,7 +127735,7 @@
    },
    "rsi_w": 37.87787955709876,
    "rsi_d": 46.570999733085976,
-   "rsi_4h": 54.04521579499386,
+   "rsi_4h": 54.04622070535883,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -128810,7 +128831,7 @@
    },
    "rsi_w": null,
    "rsi_d": 62.7077469651691,
-   "rsi_4h": 68.40568373262083,
+   "rsi_4h": 68.40635179373396,
    "macd_sign": {
     "daily": 1,
     "4h": 1
@@ -129016,7 +129037,7 @@
    "cmf_streak_prev_state": null,
    "cmf_streak_prev_days": null,
    "cmf_streak_quiet": false,
-   "momentum_norm": 0.7405,
+   "momentum_norm": 0.7409,
    "momentum_icons": 5,
    "momentum_streak_state": "up",
    "momentum_streak_days": 15,
@@ -129059,7 +129080,7 @@
     },
     "4h": {
      "k": 84.1,
-     "d": 84.0,
+     "d": 83.9,
      "j": 84.5
     }
    },
@@ -136243,7 +136264,7 @@
    },
    "rsi_w": 36.12837741453122,
    "rsi_d": 35.17069091237953,
-   "rsi_4h": 41.95627680835418,
+   "rsi_4h": 41.95625951058615,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -139189,7 +139210,7 @@
    },
    "rsi_w": 53.882383749993984,
    "rsi_d": 44.91035190731803,
-   "rsi_4h": 50.343221240309326,
+   "rsi_4h": 50.34337533324051,
    "macd_sign": {
     "weekly": -1,
     "daily": 1,
@@ -140306,7 +140327,7 @@
    },
    "rsi_w": 44.18412930826706,
    "rsi_d": 44.61586437446618,
-   "rsi_4h": 50.71923035912212,
+   "rsi_4h": 50.719232288426944,
    "macd_sign": {
     "weekly": -1,
     "daily": -1,
@@ -143273,7 +143294,7 @@
    },
    "rsi_w": 60.32654566091862,
    "rsi_d": 67.82528492118618,
-   "rsi_4h": 67.04526623965188,
+   "rsi_4h": 67.04518892010034,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
@@ -150198,7 +150219,7 @@
    },
    "rsi_w": 64.72940269414573,
    "rsi_d": 64.4005833509982,
-   "rsi_4h": 70.6672002905301,
+   "rsi_4h": 70.66774438076071,
    "macd_sign": {
     "weekly": 1,
     "daily": 1,
