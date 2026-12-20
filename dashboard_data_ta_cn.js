@@ -522,7 +522,7 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": false,
-     "momentum_norm": 0.4192,
+     "momentum_norm": 0.4229,
      "momentum_icons": 3,
      "momentum_streak_state": "up",
      "momentum_streak_days": 15,
@@ -564,9 +564,9 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 69.0
       },
       "4h": {
-       "k": 77.7,
-       "d": 71.7,
-       "j": 89.8
+       "k": 75.7,
+       "d": 68.6,
+       "j": 90.1
       }
      },
      "structure": {
@@ -800,6 +800,7 @@ window.__BOLLINGER_TA_CN__ = {
        "support \u00a538.75",
        "resistance \u00a542.79",
        "daily RSI 55",
+       "3rd test of key support \u00a538.75 in 6m, bounces 60%\u219210% shrinking \u2014 no fatigue yet",
        "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0)",
        "timeframes bullish 1/2",
        "daily CMF accumulation +0.07",
@@ -1090,6 +1091,7 @@ window.__BOLLINGER_TA_CN__ = {
        "support \u652f\u6491 \u00a538.75",
        "resistance \u963b\u529b \u00a542.79",
        "daily \u65e5\u7ebf RSI 55",
+       "3rd test of key support \u00a538.75 in 6m, bounces 60%\u219210% shrinking \u2014 no fatigue yet 6\u4e2a\u6708\u5185\u7b2c3\u6b21\u6d4b\u8bd5\u5173\u952e\u652f\u6491\uff0c\u5c1a\u672a\u75b2\u52b3",
        "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a538.75 +6.8%",
        "timeframes \u5468\u671f bullish \u504f\u591a 1/2",
        "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.07",
@@ -4886,6 +4888,7 @@ window.__BOLLINGER_TA_CN__ = {
       "plan": "add zone \u00a529.02\u2013\u00a530.09 \u00b7 invalidation close below \u00a528.07 (support \u22120.75\u00d7ATR) \u00b7 target \u00a535.08 \u00b7 RR 3.9\u00d7",
       "risks": [
        "trend still Down",
+       "3rd test of key resistance \u00a535.08 in 6m, rejections still strong 17%\u219231% \u2014 no fatigue yet, rejection risk",
        "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0",
        "timeframes bearish 2/3",
        "fresh weekly break of structure down",
@@ -5204,6 +5207,7 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "risks_zh": [
        "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+       "3rd test of key resistance \u00a535.08 in 6m, rejections still strong 17%\u219231% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c3\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u62d2\u7edd\u4ecd\u5f3a",
        "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.03%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
        "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
        "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
@@ -10595,6 +10599,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support \u00a538.75",
       "resistance \u00a542.79",
       "daily RSI 55",
+      "3rd test of key support \u00a538.75 in 6m, bounces 60%\u219210% shrinking \u2014 no fatigue yet",
       "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0)",
       "timeframes bullish 1/2",
       "daily CMF accumulation +0.07",
@@ -10885,6 +10890,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support \u652f\u6491 \u00a538.75",
       "resistance \u963b\u529b \u00a542.79",
       "daily \u65e5\u7ebf RSI 55",
+      "3rd test of key support \u00a538.75 in 6m, bounces 60%\u219210% shrinking \u2014 no fatigue yet 6\u4e2a\u6708\u5185\u7b2c3\u6b21\u6d4b\u8bd5\u5173\u952e\u652f\u6491\uff0c\u5c1a\u672a\u75b2\u52b3",
       "decent S/R area: +6.8% above support \u00a538.75 (key strong score 6.0) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a538.75 +6.8%",
       "timeframes \u5468\u671f bullish \u504f\u591a 1/2",
       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.07",
@@ -11941,6 +11947,7 @@ window.__BOLLINGER_TA_CN__ = {
      "plan": "add zone \u00a529.02\u2013\u00a530.09 \u00b7 invalidation close below \u00a528.07 (support \u22120.75\u00d7ATR) \u00b7 target \u00a535.08 \u00b7 RR 3.9\u00d7",
      "risks": [
       "trend still Down",
+      "3rd test of key resistance \u00a535.08 in 6m, rejections still strong 17%\u219231% \u2014 no fatigue yet, rejection risk",
       "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0",
       "timeframes bearish 2/3",
       "fresh weekly break of structure down",
@@ -12259,6 +12266,7 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "risks_zh": [
       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
+      "3rd test of key resistance \u00a535.08 in 6m, rejections still strong 17%\u219231% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c3\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u62d2\u7edd\u4ecd\u5f3a",
       "weekly middle band falling steep (-1.03%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.03%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
       "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
