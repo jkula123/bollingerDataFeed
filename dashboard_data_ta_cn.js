@@ -12,7 +12,7 @@ window.__BOLLINGER_TA_CN__ = {
     "cn10y": "Falling",
     "cn10y_value": 1.51,
     "usdcny": "Up",
-    "usdcny_value": 6.7,
+    "usdcny_value": 6.71,
     "dollar": "Up",
     "vix": "Mixed",
     "vix_level": 17.4,
@@ -21,17 +21,17 @@ window.__BOLLINGER_TA_CN__ = {
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: CN 10Y Falling 1.51% \u00b7 USD/CNY Up 6.70 \u00b7 DXY Up \u00b7 US VIX Mixed 17.4 calm \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: CN 10Y Falling 1.51% \u00b7 USD/CNY Up 6.71 \u00b7 DXY Up \u00b7 US VIX Mixed 17.4 calm \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
    },
    "warnings": [
     {
-     "ticker": "300390.SZ",
+     "ticker": "601600.SS",
      "kind": "downside",
      "risk_score": 6,
      "fund_boost": 0,
      "vote": -6,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 33.13,
+     "confirm_level": 7.57,
      "grouped_lines": [
       "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
      ],
@@ -51,45 +51,6 @@ window.__BOLLINGER_TA_CN__ = {
      "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
-     "ticker": "399001.SZ",
-     "kind": "downside",
-     "risk_score": 6,
-     "fund_boost": 0,
-     "vote": -3,
-     "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 10677.84,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    },
-    {
-     "ticker": "601600.SS",
-     "kind": "downside",
-     "risk_score": 3,
-     "fund_boost": 0,
-     "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 7.81,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    },
-    {
-     "ticker": "000001.SS",
-     "kind": "downside",
-     "risk_score": 3,
-     "fund_boost": 0,
-     "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 3580.38,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    },
-    {
      "ticker": "001280.SZ",
      "kind": "downside",
      "risk_score": 3,
@@ -103,13 +64,26 @@ window.__BOLLINGER_TA_CN__ = {
      "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
-     "ticker": "300458.SZ",
+     "ticker": "300390.SZ",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
-     "vote": -2,
+     "vote": -4,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 27.18,
+     "confirm_level": 33.13,
+     "grouped_lines": [
+      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     ],
+     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+    },
+    {
+     "ticker": "000001.SS",
+     "kind": "downside",
+     "risk_score": 3,
+     "fund_boost": 0,
+     "vote": -4,
+     "why": "weekly bearish; daily EMA50 rolling over",
+     "confirm_level": 3580.38,
      "grouped_lines": [
       "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
      ],
@@ -129,13 +103,13 @@ window.__BOLLINGER_TA_CN__ = {
      "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     },
     {
-     "ticker": "002049.SZ",
+     "ticker": "002001.SZ",
      "kind": "downside",
      "risk_score": 3,
      "fund_boost": 0,
      "vote": -2,
      "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 51.69,
+     "confirm_level": 26.0,
      "grouped_lines": [
       "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
      ],
@@ -144,18 +118,6 @@ window.__BOLLINGER_TA_CN__ = {
    ],
    "squeeze_up": [],
    "turnarounds": [
-    {
-     "ticker": "002001.SZ",
-     "signs": [
-      "MACD flipped up (2H)",
-      "RSI recovering from <35"
-     ],
-     "quality": true,
-     "bounce_risk": false,
-     "confirmed": false,
-     "days": 1,
-     "confirm_note": null
-    },
     {
      "ticker": "001280.SZ",
      "signs": [
@@ -169,29 +131,29 @@ window.__BOLLINGER_TA_CN__ = {
      "confirm_note": null
     }
    ],
-   "buy_areas": [
+   "buy_areas": [],
+   "sell_areas": [
     {
      "ticker": "002001.SZ",
      "reasons": [
-      "quality turnaround"
+      "KDJ stretched (J 92 D)"
      ]
     }
    ],
-   "sell_areas": [],
    "stocks": [
     {
      "ticker": "688825.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 40.5099983215332,
+     "price": 40.5,
      "call": "Up",
      "biases": {
       "daily": "Neutral",
       "4h": "Bullish"
      },
      "rsi_w": null,
-     "rsi_d": 51.721776730996176,
-     "rsi_4h": 52.15538844016045,
+     "rsi_d": 51.684655281819715,
+     "rsi_4h": 52.15648488192937,
      "macd_sign": {
       "daily": 1,
       "4h": -1
@@ -256,7 +218,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "gap",
        "score": 10.0,
        "evidence": "unfilled weekly gap -5.0% 2026-10-19",
-       "dist_pct": 5.6,
+       "dist_pct": 5.7,
        "touches": null,
        "weeks_in": null,
        "tests": 0,
@@ -378,7 +340,7 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 61.79999923706055,
       "ath_week": "2026-08-17",
-      "ath_dist_pct": -34.4,
+      "ath_dist_pct": -34.5,
       "atl": 32.16999816894531,
       "atl_week": "2026-11-23",
       "atl_dist_pct": 25.9,
@@ -449,7 +411,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": null,
        "tests": 0,
        "last_touch": null,
-       "dist_pct": 5.6,
+       "dist_pct": 5.7,
        "evidence": "unfilled weekly gap -5.0% 2026-10-19",
        "key_strong": false,
        "key_reason": null,
@@ -491,17 +453,16 @@ window.__BOLLINGER_TA_CN__ = {
      "align_down": 1,
      "align_detail": {
       "momentum_turn": {
-       "down": [
-        "2H",
+       "up": [
         "D"
        ],
-       "up": [
+       "down": [
         "D"
        ]
       }
      },
      "align_breadth_up": 0,
-     "align_breadth_down": 1,
+     "align_breadth_down": 0,
      "monthly_trend": null,
      "monthly_macd_up": null,
      "bearish_fade": false,
@@ -528,7 +489,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.022214434403778974,
+     "cmf_daily": 0.025891998790536355,
      "cmf_weekly": -0.060938769918196974,
      "cmf_state": "neutral",
      "cmf_accumulating": false,
@@ -538,8 +499,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": false,
-     "momentum_norm": 0.1606,
-     "momentum_icons": 2,
+     "momentum_norm": 0.1447,
+     "momentum_icons": 1,
      "momentum_streak_state": "up",
      "momentum_streak_days": 16,
      "momentum_streak_prev_state": null,
@@ -575,19 +536,19 @@ window.__BOLLINGER_TA_CN__ = {
      "sell_trigger": 38.8,
      "kdj": {
       "daily": {
-       "k": 57.7,
+       "k": 57.6,
        "d": 62.3,
-       "j": 48.4
+       "j": 48.2
       },
       "4h": {
-       "k": 61.1,
-       "d": 68.2,
-       "j": 47.1
+       "k": 45.7,
+       "d": 57.3,
+       "j": 22.4
       }
      },
      "structure": {
       "daily": "mixed",
-      "4h": "HH/HL"
+      "4h": "mixed"
      },
      "fvg": {
       "daily": {
@@ -646,7 +607,7 @@ window.__BOLLINGER_TA_CN__ = {
       "macd_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "fund_conflict": false,
       "structure_flip": {
@@ -741,20 +702,20 @@ window.__BOLLINGER_TA_CN__ = {
       "trigger_danger_raw": false
      },
      "options": null,
-     "vol_ratio": 0.10387547641866761,
+     "vol_ratio": 0.628889723817454,
      "blowoff": {
       "bars": 100,
       "day_chg_pct": -2.1,
       "ret5_pct": 0.5,
-      "vol_vs_prior": 0.13,
-      "vol_vs_med5": 0.24,
-      "vol_backing": 0.24,
+      "vol_vs_prior": 0.77,
+      "vol_vs_med5": 1.46,
+      "vol_backing": 1.46,
       "climax_high": 41.0,
       "close_vs_high_pct": -1.2,
       "base_high": 42.46
      },
-     "atr_pct": 4.371852422222963,
-     "atr_pct_rank": 0.0,
+     "atr_pct": 4.432896464314273,
+     "atr_pct_rank": 1.0101010101010102,
      "weekly_ema10_dist_pct": null,
      "weekly_ema10_dist_prev_pct": null,
      "weekly_mid_slope5_pct": null,
@@ -772,7 +733,7 @@ window.__BOLLINGER_TA_CN__ = {
      "major_reason": "violent prior bounce +60% in 4w",
      "next_major_support": true,
      "next_major_reason": "violent prior bounce +32% in 4w",
-     "drawdown_60d_pct": -32.29,
+     "drawdown_60d_pct": -32.31,
      "weekly_mid_down_weeks": null,
      "weekly_macd_cross_down_bars_ago": null,
      "weekly_macd_cross_down_date": null,
@@ -786,16 +747,16 @@ window.__BOLLINGER_TA_CN__ = {
      "weekly_kdj_d_prev": null,
      "weekly_macd_hist_prev2": null,
      "weekly_failed_high": null,
-     "daily_macd_hist": 0.39276554381649276,
+     "daily_macd_hist": 0.39212747429414574,
      "daily_macd_hist_prev": 0.46531815240066016,
      "daily_macd_hist_prev2": 0.4586602243774842,
      "daily_macd_hist_prev3": 0.5040201929164773,
-     "daily_kdj_k": 57.7,
+     "daily_kdj_k": 57.6,
      "daily_kdj_d": 62.3,
      "daily_kdj_k_prev": 66.1,
      "daily_kdj_d_prev": 64.6,
-     "daily_boll_mid": 39.037499809265135,
-     "daily_bounce_20d_low_pct": 25.92,
+     "daily_boll_mid": 39.03699989318848,
+     "daily_bounce_20d_low_pct": 25.89,
      "name": "CXMT Corporation",
      "name_cn": "\u957f\u946b\u79d1\u6280",
      "trader_flag": null,
@@ -804,7 +765,7 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_shadow": null,
      "reco": {
       "ticker": "688825.SS",
-      "price": 40.5099983215332,
+      "price": 40.5,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
@@ -851,7 +812,7 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": false,
       "invalidation_atr_capped": false,
-      "atr_daily": 1.77,
+      "atr_daily": 1.8,
       "double_pattern": {
        "kind": "double_bottom",
        "tf": "daily",
@@ -903,7 +864,7 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_small_starter": false,
        "prior_downtrend": true,
        "prior_downtrend_txt": "-32% below 60d high",
-       "drawdown_60d_pct": -32.29,
+       "drawdown_60d_pct": -32.31,
        "weekly_mid_down_weeks": null,
        "blocked": false
       },
@@ -918,8 +879,8 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_leg": true,
        "macd_leg": false,
        "kdj_leg": false,
-       "daily_macd_hist": 0.39276554381649276,
-       "daily_kdj_k": 57.7,
+       "daily_macd_hist": 0.39212747429414574,
+       "daily_kdj_k": 57.6,
        "daily_kdj_d": 62.3
       },
       "weekly_macd_kdj": {
@@ -951,11 +912,11 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.39276554381649276,
+       "daily_hist": 0.39212747429414574,
        "daily_hist_prev": 0.46531815240066016,
        "daily_hist_prev2": 0.4586602243774842,
        "daily_hist_prev3": 0.5040201929164773,
-       "daily_kdj_k": 57.7,
+       "daily_kdj_k": 57.6,
        "daily_kdj_d": 62.3,
        "daily_kdj_k_prev": 66.1,
        "down": false,
@@ -964,14 +925,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.39276554381649276,
+       "hist": 0.39212747429414574,
        "hist_prev": 0.46531815240066016,
        "hist_prev2": 0.4586602243774842,
        "hist_prev3": 0.5040201929164773,
        "hist_shrinking_3plus": false,
-       "k": 57.7,
+       "k": 57.6,
        "d": 62.3,
-       "j": 48.4,
+       "j": 48.2,
        "k_prev": 66.1,
        "down": false,
        "weekly_kdj_down": false,
@@ -982,15 +943,15 @@ window.__BOLLINGER_TA_CN__ = {
       "resistance_checkpoint": {
        "checkpoint": 42.79,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 5.33,
-       "daily_boll_mid": 39.037499809265135,
-       "bounce_20d_low_pct": 25.92,
+       "dist_below_pct": 5.35,
+       "daily_boll_mid": 39.03699989318848,
+       "bounce_20d_low_pct": 25.89,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.6577115582070233,
+       "pct_b_d": 0.656715341064282,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -1126,23 +1087,23 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "300458.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 27.889999389648438,
-     "call": "Down",
+     "price": 29.1200008392334,
+     "call": "Sideways",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Neutral",
+      "daily": "Bullish",
       "4h": "Bullish"
      },
      "rsi_w": 45.9329916481445,
-     "rsi_d": 54.421556728300345,
-     "rsi_4h": 59.38964548769082,
+     "rsi_d": 59.11561582793942,
+     "rsi_4h": 65.0972293319185,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
       "4h": 1
      },
      "support": 27.175,
-     "resistance": 29.0476,
+     "resistance": 29.9615,
      "support_tactical": 23.079999923706055,
      "resistance_tactical": 29.18000030517578,
      "sr": {
@@ -1154,7 +1115,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 8.3,
        "evidence": "t2 (H1/L1) w4 last 2026-03-30",
-       "dist_pct": -2.6,
+       "dist_pct": -6.7,
        "touches": 2,
        "weeks_in": 4,
        "tests": 5,
@@ -1190,34 +1151,34 @@ window.__BOLLINGER_TA_CN__ = {
        "heavy_consolidation": false
       },
       "resistance": {
-       "lo": 28.7571,
-       "hi": 29.338,
-       "center": 29.0476,
+       "lo": 29.6619,
+       "hi": 30.2612,
+       "center": 29.9615,
        "kind": "shelf",
-       "score": 8.3,
-       "evidence": "t2 (H1/L1) w1 last 2026-09-14",
-       "dist_pct": 4.2,
+       "score": 8.0,
+       "evidence": "t2 (H1/L1) w3 last 2026-06-08",
+       "dist_pct": 2.9,
        "touches": 2,
-       "weeks_in": 1,
+       "weeks_in": 3,
        "tests": 4,
-       "last_touch": "2026-09-14",
+       "last_touch": "2026-06-08",
        "monthly": false,
        "age_years": null,
-       "formed": "2024-12-16",
+       "formed": "2024-10-21",
        "fatigue": {
         "side": "resistance",
         "tests_6m": 1,
         "bounces_pct": [
-         null
+         23.0
         ],
         "gaps_bars": [],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 2
+        "current_test": false,
+        "last_test": "2026-11-09",
+        "excluded_wrong_side_bars": 3
        },
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -1235,7 +1196,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 6.3,
        "evidence": "t1 (H0/L1) w1 last 2026-11-02",
-       "dist_pct": -12.9,
+       "dist_pct": -16.6,
        "touches": 1,
        "weeks_in": 1,
        "tests": 5,
@@ -1273,34 +1234,37 @@ window.__BOLLINGER_TA_CN__ = {
        "heavy_consolidation": false
       },
       "next_resistance": {
-       "lo": 29.6619,
-       "hi": 30.2612,
-       "center": 29.9615,
+       "lo": 30.4177,
+       "hi": 31.0322,
+       "center": 30.725,
        "kind": "shelf",
-       "score": 8.0,
-       "evidence": "t2 (H1/L1) w3 last 2026-06-08",
-       "dist_pct": 7.4,
-       "touches": 2,
-       "weeks_in": 3,
-       "tests": 4,
-       "last_touch": "2026-06-08",
+       "score": 11.7,
+       "evidence": "t3 (H1/L2) w5 last 2026-11-09",
+       "dist_pct": 5.5,
+       "touches": 3,
+       "weeks_in": 5,
+       "tests": 3,
+       "last_touch": "2026-11-09",
        "monthly": false,
        "age_years": null,
-       "formed": "2024-10-21",
+       "formed": "2025-06-02",
        "fatigue": {
         "side": "resistance",
-        "tests_6m": 1,
+        "tests_6m": 2,
         "bounces_pct": [
-         23.0
+         20.9,
+         24.9
         ],
-        "gaps_bars": [],
+        "gaps_bars": [
+         4
+        ],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
         "current_test": false,
         "last_test": "2026-11-09",
-        "excluded_wrong_side_bars": 3
+        "excluded_wrong_side_bars": 2
        },
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -1315,10 +1279,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 46.58333206176758,
       "ath_week": "2025-09-01",
-      "ath_dist_pct": -40.1,
+      "ath_dist_pct": -37.5,
       "atl": 2.5730979442596436,
       "atl_week": "2015-05-11",
-      "atl_dist_pct": 983.9,
+      "atl_dist_pct": 1031.7,
       "first_bar": "2015-05-11"
      },
      "bos": {
@@ -1333,14 +1297,14 @@ window.__BOLLINGER_TA_CN__ = {
        "fresh": false
       },
       "daily": {
-       "dir": "down",
+       "dir": "up",
        "kind": "break",
-       "level": 24.3,
-       "bars_ago": 18,
-       "close": 23.78,
-       "volume_confirmed": false,
-       "dist_pct": 2.14,
-       "fresh": false
+       "level": 28.79,
+       "bars_ago": 0,
+       "close": 29.12,
+       "volume_confirmed": true,
+       "dist_pct": 1.15,
+       "fresh": true
       }
      },
      "level_strength": {
@@ -1353,7 +1317,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 4,
        "tests": 5,
        "last_touch": "2026-03-30",
-       "dist_pct": -2.6,
+       "dist_pct": -6.7,
        "evidence": "t2 (H1/L1) w4 last 2026-03-30",
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -1383,15 +1347,15 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "resistance": {
        "label": "medium",
-       "score": 8.3,
+       "score": 8.0,
        "kind": "shelf",
        "monthly": false,
        "touches": 2,
-       "weeks_in": 1,
+       "weeks_in": 3,
        "tests": 4,
-       "last_touch": "2026-09-14",
-       "dist_pct": 4.2,
-       "evidence": "t2 (H1/L1) w1 last 2026-09-14",
+       "last_touch": "2026-06-08",
+       "dist_pct": 2.9,
+       "evidence": "t2 (H1/L1) w3 last 2026-06-08",
        "key_strong": true,
        "key_reason": "3+ bounces",
        "major_support": false,
@@ -1403,24 +1367,24 @@ window.__BOLLINGER_TA_CN__ = {
         "side": "resistance",
         "tests_6m": 1,
         "bounces_pct": [
-         null
+         23.0
         ],
         "gaps_bars": [],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 2
+        "current_test": false,
+        "last_test": "2026-11-09",
+        "excluded_wrong_side_bars": 3
        }
       }
      },
      "sr_near": {
-      "support": true,
+      "support": false,
       "resistance": false
      },
-     "rs20": 5.5,
+     "rs20": 10.2,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -1433,7 +1397,7 @@ window.__BOLLINGER_TA_CN__ = {
      "monthly_trend": "up",
      "monthly_macd_up": false,
      "bearish_fade": false,
-     "monthly_conviction": "against",
+     "monthly_conviction": null,
      "fib": {
       "weekly": {
        "level": 35.4709,
@@ -1456,7 +1420,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.19044705749567936,
+     "cmf_daily": -0.14499693586929002,
      "cmf_weekly": -0.11577222454949189,
      "cmf_state": "dist",
      "cmf_accumulating": false,
@@ -1466,8 +1430,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": true,
-     "momentum_norm": 0.0775,
-     "momentum_icons": 1,
+     "momentum_norm": null,
+     "momentum_icons": null,
      "momentum_streak_state": "up",
      "momentum_streak_days": 16,
      "momentum_streak_prev_state": null,
@@ -1480,13 +1444,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": 1.2,
+     "rs_3m_pct": 5.5,
      "rs_dir": "rising",
      "rs_state": "leader",
-     "rs_3m": 1.2,
+     "rs_3m": 5.5,
      "rs_3m_trend": "rising",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 54 mid-range, daily MACD turning up",
+     "rationale": "weekly downtrend, daily RSI 59 firm, daily MACD turning up, 2H MACD positive and rising",
      "fundamentals_note": "mixed \u2014 top-10 holders net buying $426M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
@@ -1496,11 +1460,11 @@ window.__BOLLINGER_TA_CN__ = {
       "sell_reasons": []
      },
      "sell_zone": {
-      "low": 28.76,
-      "high": 29.34,
+      "low": 29.66,
+      "high": 30.26,
       "extension": false
      },
-     "sell_trigger": 27.18,
+     "sell_trigger": 28.89,
      "kdj": {
       "weekly": {
        "k": 41.4,
@@ -1508,14 +1472,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 59.8
       },
       "daily": {
-       "k": 60.5,
-       "d": 55.0,
-       "j": 71.6
+       "k": 67.6,
+       "d": 57.3,
+       "j": 88.2
       },
       "4h": {
-       "k": 46.8,
-       "d": 56.4,
-       "j": 27.7
+       "k": 68.3,
+       "d": 64.6,
+       "j": 75.5
       }
      },
      "structure": {
@@ -1544,13 +1508,7 @@ window.__BOLLINGER_TA_CN__ = {
         "filled_pct": 54,
         "bars_ago": 15
        },
-       "above": {
-        "low": 32.63,
-        "high": 33.39,
-        "partial": true,
-        "filled_pct": 22,
-        "bars_ago": 54
-       },
+       "above": null,
        "below_virgin": null,
        "above_virgin": null
       },
@@ -1579,7 +1537,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 2.6,
+      "trigger_proximity_pct": 0.8,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -1604,13 +1562,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "state": "compression_breakout_up",
         "context": "down",
-        "bw_pct": 18.4,
+        "bw_pct": 19.7,
         "bw_5ago_pct": 18.5,
-        "bw_rank": 39,
-        "dist_mid_pct": 4.7,
-        "pct_b": 0.76,
-        "mid_slope5_pct": 1.29,
-        "vol_backing": 0.13
+        "bw_rank": 48,
+        "dist_mid_pct": 9.1,
+        "pct_b": 0.96,
+        "mid_slope5_pct": 1.52,
+        "vol_backing": 1.47
        },
        "4h": null
       },
@@ -1646,14 +1604,14 @@ window.__BOLLINGER_TA_CN__ = {
         "fresh": false
        },
        "daily": {
-        "dir": "down",
+        "dir": "up",
         "kind": "break",
-        "level": 24.3,
-        "bars_ago": 18,
-        "close": 23.78,
-        "volume_confirmed": false,
-        "dist_pct": 2.14,
-        "fresh": false
+        "level": 28.79,
+        "bars_ago": 0,
+        "close": 29.12,
+        "volume_confirmed": true,
+        "dist_pct": 1.15,
+        "fresh": true
        },
        "4h": null
       },
@@ -1678,13 +1636,7 @@ window.__BOLLINGER_TA_CN__ = {
          "filled_pct": 54,
          "bars_ago": 15
         },
-        "above": {
-         "low": 32.63,
-         "high": 33.39,
-         "partial": true,
-         "filled_pct": 22,
-         "bars_ago": 54
-        },
+        "above": null,
         "below_virgin": null,
         "above_virgin": null
        },
@@ -1700,43 +1652,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": 5.5,
+      "rs20": 10.2,
       "earnings": null,
       "trigger_danger_raw": true
      },
      "options": null,
-     "vol_ratio": 0.12246398868735509,
+     "vol_ratio": 1.4231223204893642,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 1.0,
-      "ret5_pct": 7.7,
-      "vol_vs_prior": 0.13,
-      "vol_vs_med5": 0.13,
-      "vol_backing": 0.13,
-      "climax_high": 28.32,
-      "close_vs_high_pct": -1.5,
+      "day_chg_pct": 5.5,
+      "ret5_pct": 12.5,
+      "vol_vs_prior": 1.47,
+      "vol_vs_med5": 1.47,
+      "vol_backing": 1.47,
+      "climax_high": 29.66,
+      "close_vs_high_pct": -1.8,
       "base_high": 29.18
      },
-     "atr_pct": 5.407297710330808,
-     "atr_pct_rank": 59.36254980079681,
+     "atr_pct": 5.507587736262504,
+     "atr_pct_rank": 60.55776892430279,
      "weekly_ema10_dist_pct": 0.47,
      "weekly_ema10_dist_prev_pct": -5.14,
      "weekly_mid_slope5_pct": -8.68,
      "weekly_mid_slope5_prev_pct": -8.32,
      "weekly_mid_slope_pct_wk": -1.74,
-     "daily_mid_slope_pct_wk": 1.29,
-     "daily_boll_lower_slope_pct_wk": 1.35,
+     "daily_mid_slope_pct_wk": 1.52,
+     "daily_boll_lower_slope_pct_wk": 0.85,
      "daily_boll_lower_slope_prev_pct_wk": 1.03,
      "daily_boll_lower_slope_prev2_pct_wk": -0.05,
      "daily_boll_lower_slope_prev3_pct_wk": 0.38,
-     "daily_boll_mid_slope_pct_wk": 1.29,
+     "daily_boll_mid_slope_pct_wk": 1.52,
      "weekly_boll_lower_slope_pct_wk": -0.48,
      "weekly_boll_mid_slope_pct_wk": -1.74,
      "major_support": true,
      "major_reason": "violent prior bounce +38% in 4w",
      "next_major_support": true,
      "next_major_reason": "violent prior bounce +45% in 4w",
-     "drawdown_60d_pct": -19.09,
+     "drawdown_60d_pct": -15.52,
      "weekly_mid_down_weeks": 14,
      "weekly_macd_cross_down_bars_ago": 18,
      "weekly_macd_cross_down_date": "2026-08-10",
@@ -1759,16 +1711,16 @@ window.__BOLLINGER_TA_CN__ = {
       "trough_price": 29.75,
       "trough_date": "2026-08-24"
      },
-     "daily_macd_hist": 0.22679036888697632,
+     "daily_macd_hist": 0.30528618789182765,
      "daily_macd_hist_prev": 0.20528989000378825,
      "daily_macd_hist_prev2": 0.18542395719866456,
      "daily_macd_hist_prev3": 0.11559217423815132,
-     "daily_kdj_k": 60.5,
-     "daily_kdj_d": 55.0,
+     "daily_kdj_k": 67.6,
+     "daily_kdj_d": 57.3,
      "daily_kdj_k_prev": 57.8,
      "daily_kdj_d_prev": 52.2,
-     "daily_boll_mid": 26.626999950408937,
-     "daily_bounce_20d_low_pct": 20.84,
+     "daily_boll_mid": 26.688500022888185,
+     "daily_bounce_20d_low_pct": 26.17,
      "macro_notes": [
       "Rates tailwind (China 10Y falling)"
      ],
@@ -1777,40 +1729,35 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "trader_shadow": {
-      "target": 23.079999923706055,
-      "rr": 3.32,
-      "would_flag": true
-     },
+     "trader_shadow": null,
      "reco": {
       "ticker": "300458.SZ",
-      "price": 27.889999389648438,
+      "price": 29.1200008392334,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "lower-band curl at major support \u00a527.18 (violent prior bounce +38% in 4w): daily lower band slope +1.4%/wk pointing up (was -0.1% -> +1.0%/wk), daily MACD hist +0.23 turning up, daily KDJ K 60 turning up (D 55)",
        "weekly EMA10 reclaim (+0.5% vs EMA10, weekly middle slope -8.7%/5w)",
+       "daily Bollinger compression breakout: bandwidth 19.7% (was 18.5% 5 bars ago), +9.1% vs middle band, %B 0.96",
        "Score 4/10 Mixed",
        "Value Expensive",
        "support \u00a527.18",
-       "resistance \u00a529.05",
-       "daily RSI 54",
+       "resistance \u00a529.96",
+       "daily RSI 59",
        "monthly trend up",
-       "daily compression breakout, light volume: bandwidth 18.4% (was 18.5% 5 bars ago), +4.7% vs middle band, %B 0.76",
-       "decent S/R area: +2.6% above support \u00a527.18 (key strong score 8.3)",
+       "decent S/R area: +7.2% above support \u00a527.18 (key strong score 8.3)",
+       "timeframes bullish 2/3",
+       "fresh daily break of structure up",
        "unfilled bullish FVG below",
-       "daily MACD positive",
-       "momentum up 16d"
+       "daily MACD positive"
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "trend still Down",
        "money flow distribution",
        "weekly middle band falling steep (-1.74%/wk) \u2014 buy conviction -1.0",
+       "daily at upper Bollinger band",
        "weekly CMF distribution -0.12",
-       "daily CMF distribution -0.19",
-       "P/E expensive vs own history"
+       "daily CMF distribution -0.14"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -1820,13 +1767,13 @@ window.__BOLLINGER_TA_CN__ = {
       "rr": null,
       "watch_price": null,
       "setup": "none",
-      "trend": "Down",
+      "trend": "Sideways",
       "index": false,
       "name_cn": "\u5168\u5fd7\u79d1\u6280",
       "sr_area": {
        "decent": true,
        "support": 27.175,
-       "dist_pct": 2.6,
+       "dist_pct": 7.2,
        "strength_label": "medium",
        "score": 8.3,
        "key_strong": true,
@@ -1834,18 +1781,18 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": false,
       "invalidation_atr_capped": false,
-      "atr_daily": 1.51,
+      "atr_daily": 1.6,
       "compression": {
        "tf": "daily",
        "state": "compression_breakout_up",
        "context": "down",
-       "bw_pct": 18.4,
+       "bw_pct": 19.7,
        "bw_5ago_pct": 18.5,
-       "bw_rank": 39,
-       "dist_mid_pct": 4.7,
-       "pct_b": 0.76,
-       "mid_slope5_pct": 1.29,
-       "vol_backing": 0.13
+       "bw_rank": 48,
+       "dist_mid_pct": 9.1,
+       "pct_b": 0.96,
+       "mid_slope5_pct": 1.52,
+       "vol_backing": 1.47
       },
       "weekly_guard": {
        "ema10_dist_pct": 0.47,
@@ -1862,27 +1809,27 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -1.74,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": 1.29,
+      "daily_mid_slope_pct_wk": 1.52,
       "boll_slopes": {
-       "daily_lower_pct_wk": 1.35,
-       "daily_mid_pct_wk": 1.29,
+       "daily_lower_pct_wk": 0.85,
+       "daily_mid_pct_wk": 1.52,
        "weekly_lower_pct_wk": -0.48,
        "weekly_mid_pct_wk": -1.74
       },
       "boll_lower_slope": {
-       "daily_pct_wk": 1.35,
+       "daily_pct_wk": 0.85,
        "weekly_pct_wk": -0.48
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 1.29,
+       "daily_pct_wk": 1.52,
        "weekly_pct_wk": -1.74
       },
       "major_support": true,
       "major_reason": "violent prior bounce +38% in 4w",
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": 1.35,
-       "daily_mid_slope_pct_wk": 1.29,
+       "daily_lower_slope_pct_wk": 0.85,
+       "daily_mid_slope_pct_wk": 1.52,
        "weekly_mid_slope_pct_wk": -1.74,
        "at_major_support": true,
        "major_support": true,
@@ -1891,25 +1838,25 @@ window.__BOLLINGER_TA_CN__ = {
        "major_below": 24.3,
        "capitulation_small_starter": false,
        "prior_downtrend": true,
-       "prior_downtrend_txt": "-19% below 60d high",
-       "drawdown_60d_pct": -19.09,
+       "prior_downtrend_txt": "-16% below 60d high",
+       "drawdown_60d_pct": -15.52,
        "weekly_mid_down_weeks": 14.0,
        "blocked": false
       },
       "size_cap_pct": null,
       "lower_band_curl": {
-       "present": true,
+       "present": false,
        "at_major_support": true,
-       "slope_pct_wk": 1.35,
+       "slope_pct_wk": 0.85,
        "slope_prev_pct_wk": 1.03,
        "slope_prev2_pct_wk": -0.05,
        "slope_prev3_pct_wk": 0.38,
-       "slope_leg": true,
+       "slope_leg": false,
        "macd_leg": true,
        "kdj_leg": true,
-       "daily_macd_hist": 0.22679036888697632,
-       "daily_kdj_k": 60.5,
-       "daily_kdj_d": 55.0
+       "daily_macd_hist": 0.30528618789182765,
+       "daily_kdj_k": 67.6,
+       "daily_kdj_d": 57.3
       },
       "weekly_macd_kdj": {
        "hist": -0.1471644766294009,
@@ -1940,12 +1887,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.22679036888697632,
+       "daily_hist": 0.30528618789182765,
        "daily_hist_prev": 0.20528989000378825,
        "daily_hist_prev2": 0.18542395719866456,
        "daily_hist_prev3": 0.11559217423815132,
-       "daily_kdj_k": 60.5,
-       "daily_kdj_d": 55.0,
+       "daily_kdj_k": 67.6,
+       "daily_kdj_d": 57.3,
        "daily_kdj_k_prev": 57.8,
        "down": false,
        "blocked": false,
@@ -1953,14 +1900,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.22679036888697632,
+       "hist": 0.30528618789182765,
        "hist_prev": 0.20528989000378825,
        "hist_prev2": 0.18542395719866456,
        "hist_prev3": 0.11559217423815132,
        "hist_shrinking_3plus": false,
-       "k": 60.5,
-       "d": 55.0,
-       "j": 71.6,
+       "k": 67.6,
+       "d": 57.3,
+       "j": 88.2,
        "k_prev": 57.8,
        "down": false,
        "weekly_kdj_down": false,
@@ -1969,17 +1916,17 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "resistance_checkpoint": {
-       "checkpoint": 29.0476,
+       "checkpoint": 29.9615,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 3.99,
-       "daily_boll_mid": 26.626999950408937,
-       "bounce_20d_low_pct": 20.84,
+       "dist_below_pct": 2.81,
+       "daily_boll_mid": 26.688500022888185,
+       "bounce_20d_low_pct": 26.17,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.7581452789908043,
+       "pct_b_d": 0.9630561158112679,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -2015,31 +1962,33 @@ window.__BOLLINGER_TA_CN__ = {
         "side": "resistance",
         "tests_6m": 1,
         "bounces_pct": [
-         null
+         23.0
         ],
         "gaps_bars": [],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 2,
+        "current_test": false,
+        "last_test": "2026-11-09",
+        "excluded_wrong_side_bars": 3,
         "key_strong": true,
         "key_reason": "3+ bounces",
         "active": false
        }
       },
       "confirmation_types": [
+       "bos_up",
        "above_ema20_sma50",
+       "compression_breakout_up",
        "weekly_ema10_reclaim",
        "weekly_mid_slope_steep_down",
        "major_support_bounce",
-       "lower_band_curl",
        "sr_area"
       ],
       "confirmation_families": [
-       "lower_band_curl",
+       "bos",
+       "compression",
        "reclaim"
       ],
       "data_used": [
@@ -2047,6 +1996,7 @@ window.__BOLLINGER_TA_CN__ = {
        "atr_pct",
        "beta",
        "biases",
+       "bos",
        "bw_pct_rank",
        "chart",
        "cmf_daily",
@@ -2056,13 +2006,11 @@ window.__BOLLINGER_TA_CN__ = {
        "fcf_yield",
        "fcf_yoy",
        "forward_pe",
-       "fvg_above",
        "fvg_below",
        "health_dots",
        "int_coverage",
        "macd_d",
        "macd_w",
-       "momentum_icons",
        "momentum_streak",
        "monthly_trend",
        "pct_b_d",
@@ -2085,153 +2033,73 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "weekly CMF distribution -0.12",
+      "counter_evidence": "daily at upper Bollinger band",
       "why_zh": [
-       "lower-band curl at major support \u4e3b\u8981\u652f\u6491\u5904\u4e0b\u8f68\u4e0a\u5377 \u00a527.18 (violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +38% in 4w 4\u5468\u5185): daily lower band slope \u65e5\u7ebf\u4e0b\u8f68\u659c\u7387 +1.4%/wk pointing up \u6307\u5411\u5411\u4e0a (was -0.1% -> +1.0%/wk), daily MACD hist \u65e5\u7ebfMACD\u67f1 +0.23 turning up \u8f6c\u5347, daily KDJ \u65e5\u7ebfKDJ K 60 turning up \u8f6c\u5347 (D 55)",
        "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.5% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -8.7%/5w)",
+       "daily Bollinger compression breakout: bandwidth 19.7% (was 18.5% 5 bars ago), +9.1% vs middle band, %B 0.96 \u5e03\u6797\u538b\u7f29\u7a81\u7834\uff0c\u5e26\u5bbd19.7%",
        "Score \u8bc4\u5206 4/10 Mixed \u6df7\u5408",
        "Value \u4f30\u503c Expensive \u6602\u8d35",
        "support \u652f\u6491 \u00a527.18",
-       "resistance \u963b\u529b \u00a529.05",
-       "daily \u65e5\u7ebf RSI 54",
+       "resistance \u963b\u529b \u00a529.96",
+       "daily \u65e5\u7ebf RSI 59",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
-       "daily compression breakout, light volume: bandwidth 18.4% (was 18.5% 5 bars ago), +4.7% vs middle band, %B 0.76 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd18.4%",
-       "decent S/R area: +2.6% above support \u00a527.18 (key strong score 8.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a527.18 +2.6%",
+       "decent S/R area: +7.2% above support \u00a527.18 (key strong score 8.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a527.18 +7.2%",
+       "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
+       "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
        "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
-       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63",
-       "momentum \u52a8\u91cf up \u4e0a 16d"
+       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
       ],
       "risks_zh": [
-       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
        "weekly middle band falling steep (-1.74%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.74%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
        "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
-       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.19",
-       "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2"
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.14"
       ],
       "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
-      "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
+      "counter_evidence_zh": "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
       "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +38% in 4w 4\u5468\u5185",
       "label_zh": "HOLD \u6301\u6709"
      },
-     "changes": []
+     "changes": [
+      "Call Down \u2192 Conflict",
+      "Daily bias Neutral \u2192 Bullish",
+      "Downside warning cleared"
+     ]
     },
     {
      "ticker": "601600.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 7.840000152587891,
+     "price": 7.730000019073486,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Neutral"
+      "4h": "Bearish"
      },
      "rsi_w": 35.06594788762453,
-     "rsi_d": 46.83114173834286,
-     "rsi_4h": 54.568595935457196,
+     "rsi_d": 42.95644574008704,
+     "rsi_4h": 45.260114492192024,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
       "4h": -1
      },
-     "support": 7.655,
+     "support": 7.3633,
      "resistance": 7.954,
      "support_tactical": 7.389999866485596,
      "resistance_tactical": 7.949999809265137,
      "sr": {
       "mode": "nearest-strong",
       "support": {
-       "lo": 7.5784,
-       "hi": 7.7315,
-       "center": 7.655,
-       "kind": "shelf",
-       "score": 12.7,
-       "evidence": "t2 (H1/L1) w17 last 2024-10-28",
-       "dist_pct": -2.4,
-       "touches": 2,
-       "weeks_in": 17,
-       "tests": 7,
-       "last_touch": "2024-10-28",
-       "monthly": false,
-       "age_years": null,
-       "formed": "2024-04-08",
-       "fatigue": {
-        "side": "support",
-        "tests_6m": 2,
-        "bounces_pct": [
-         3.9,
-         null
-        ],
-        "gaps_bars": [
-         4
-        ],
-        "shrinking": false,
-        "faster": false,
-        "fatigue": false,
-        "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 1
-       },
-       "key_strong": true,
-       "key_reason": "heavy consolidation + 3+ bounces",
-       "major_support": true,
-       "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
-       "major_kind": "consolidation",
-       "violent_bounce_pct": 15.0,
-       "violent_bounce_episodes": [
-        15.0
-       ],
-       "heavy_consolidation": true
-      },
-      "resistance": {
-       "lo": 7.8745,
-       "hi": 8.0335,
-       "center": 7.954,
-       "kind": "shelf",
-       "score": 16.3,
-       "evidence": "t5 (H4/L1) w7 last 2026-07-06",
-       "dist_pct": 1.5,
-       "touches": 5,
-       "weeks_in": 7,
-       "tests": 12,
-       "last_touch": "2026-07-06",
-       "monthly": false,
-       "age_years": null,
-       "formed": "2024-12-09",
-       "fatigue": {
-        "side": "resistance",
-        "tests_6m": 1,
-        "bounces_pct": [
-         null
-        ],
-        "gaps_bars": [],
-        "shrinking": false,
-        "faster": false,
-        "fatigue": false,
-        "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 1
-       },
-       "key_strong": true,
-       "key_reason": "heavy consolidation + 3+ bounces",
-       "major_support": false,
-       "major_reason": null,
-       "major_kind": null,
-       "violent_bounce_pct": null,
-       "violent_bounce_episodes": null,
-       "heavy_consolidation": true
-      },
-      "next_support": {
        "lo": 7.2897,
        "hi": 7.437,
        "center": 7.3633,
        "kind": "shelf",
        "score": 18.0,
        "evidence": "t6 (H0/L6) w6 last 2026-11-23",
-       "dist_pct": -6.1,
+       "dist_pct": -4.7,
        "touches": 6,
        "weeks_in": 6,
        "tests": 10,
@@ -2267,6 +2135,85 @@ window.__BOLLINGER_TA_CN__ = {
        ],
        "heavy_consolidation": true
       },
+      "resistance": {
+       "lo": 7.8745,
+       "hi": 8.0335,
+       "center": 7.954,
+       "kind": "shelf",
+       "score": 16.3,
+       "evidence": "t5 (H4/L1) w7 last 2026-07-06",
+       "dist_pct": 2.9,
+       "touches": 5,
+       "weeks_in": 7,
+       "tests": 12,
+       "last_touch": "2026-07-06",
+       "monthly": false,
+       "age_years": null,
+       "formed": "2024-12-09",
+       "fatigue": {
+        "side": "resistance",
+        "tests_6m": 1,
+        "bounces_pct": [
+         null
+        ],
+        "gaps_bars": [],
+        "shrinking": false,
+        "faster": false,
+        "fatigue": false,
+        "strength": "none",
+        "current_test": true,
+        "last_test": "2026-12-14",
+        "excluded_wrong_side_bars": 1
+       },
+       "key_strong": true,
+       "key_reason": "heavy consolidation + 3+ bounces",
+       "major_support": false,
+       "major_reason": null,
+       "major_kind": null,
+       "violent_bounce_pct": null,
+       "violent_bounce_episodes": null,
+       "heavy_consolidation": true
+      },
+      "next_support": {
+       "lo": 6.9102,
+       "hi": 7.0498,
+       "center": 6.98,
+       "kind": "shelf",
+       "score": 7.0,
+       "evidence": "t2 (H1/L1) w0 last 2025-01-06",
+       "dist_pct": -9.7,
+       "touches": 2,
+       "weeks_in": 0,
+       "tests": 5,
+       "last_touch": "2025-01-06",
+       "monthly": false,
+       "age_years": null,
+       "formed": "2024-08-26",
+       "fatigue": {
+        "side": "support",
+        "tests_6m": 0,
+        "bounces_pct": [],
+        "gaps_bars": [],
+        "shrinking": false,
+        "faster": false,
+        "fatigue": false,
+        "strength": "none",
+        "current_test": false,
+        "last_test": null,
+        "excluded_wrong_side_bars": 0
+       },
+       "key_strong": true,
+       "key_reason": "3+ bounces",
+       "major_support": false,
+       "major_reason": null,
+       "major_kind": null,
+       "violent_bounce_pct": 17.5,
+       "violent_bounce_episodes": [
+        17.5,
+        13.6
+       ],
+       "heavy_consolidation": false
+      },
       "next_resistance": {
        "lo": 8.1807,
        "hi": 8.346,
@@ -2274,7 +2221,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 11.0,
        "evidence": "t3 (H2/L1) w3 last 2026-10-19",
-       "dist_pct": 5.4,
+       "dist_pct": 6.9,
        "touches": 3,
        "weeks_in": 3,
        "tests": 5,
@@ -2308,10 +2255,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 60.599998474121094,
       "ath_week": "2007-10-15",
-      "ath_dist_pct": -87.1,
+      "ath_dist_pct": -87.2,
       "atl": 2.740000009536743,
       "atl_week": "2020-04-27",
-      "atl_dist_pct": 186.1,
+      "atl_dist_pct": 182.1,
       "first_bar": "2000-01-03"
      },
      "bos": {
@@ -2339,41 +2286,40 @@ window.__BOLLINGER_TA_CN__ = {
      "level_strength": {
       "support": {
        "label": "strong",
-       "score": 12.7,
+       "score": 18.0,
        "kind": "shelf",
        "monthly": false,
-       "touches": 2,
-       "weeks_in": 17,
-       "tests": 7,
-       "last_touch": "2024-10-28",
-       "dist_pct": -2.4,
-       "evidence": "t2 (H1/L1) w17 last 2024-10-28",
+       "touches": 6,
+       "weeks_in": 6,
+       "tests": 10,
+       "last_touch": "2026-11-23",
+       "dist_pct": -4.7,
+       "evidence": "t6 (H0/L6) w6 last 2026-11-23",
        "key_strong": true,
        "key_reason": "heavy consolidation + 3+ bounces",
        "major_support": true,
-       "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
+       "major_reason": "long weekly consolidation",
        "major_kind": "consolidation",
-       "violent_bounce_pct": 15.0,
+       "violent_bounce_pct": 12.7,
        "violent_bounce_episodes": [
-        15.0
+        12.7,
+        8.5,
+        8.0
        ],
        "fatigue": {
         "side": "support",
-        "tests_6m": 2,
+        "tests_6m": 1,
         "bounces_pct": [
-         3.9,
-         null
+         8.0
         ],
-        "gaps_bars": [
-         4
-        ],
+        "gaps_bars": [],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 1
+        "current_test": false,
+        "last_test": "2026-11-23",
+        "excluded_wrong_side_bars": 0
        }
       },
       "resistance": {
@@ -2385,7 +2331,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 7,
        "tests": 12,
        "last_touch": "2026-07-06",
-       "dist_pct": 1.5,
+       "dist_pct": 2.9,
        "evidence": "t5 (H4/L1) w7 last 2026-07-06",
        "key_strong": true,
        "key_reason": "heavy consolidation + 3+ bounces",
@@ -2415,13 +2361,13 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -1.8,
+     "rs20": -3.2,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 0,
+     "align_down": 1,
      "align_detail": {
       "momentum_turn": {
        "up": [
@@ -2432,10 +2378,17 @@ window.__BOLLINGER_TA_CN__ = {
        "up": [
         "W"
        ]
+      },
+      "tf_align": {
+       "down": [
+        "W",
+        "D",
+        "2H"
+       ]
       }
      },
      "align_breadth_up": 0,
-     "align_breadth_down": 0,
+     "align_breadth_down": 1,
      "monthly_trend": "mixed",
      "monthly_macd_up": false,
      "bearish_fade": false,
@@ -2462,18 +2415,18 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.19264995840349372,
+     "cmf_daily": 0.15671982095075038,
      "cmf_weekly": -0.06101664892988265,
      "cmf_state": "acc",
-     "cmf_accumulating": false,
+     "cmf_accumulating": true,
      "cmf_distributing": false,
      "cmf_streak_state": "acc",
      "cmf_streak_days": 17,
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
-     "cmf_streak_quiet": false,
-     "momentum_norm": 0.4413,
-     "momentum_icons": 3,
+     "cmf_streak_quiet": true,
+     "momentum_norm": 0.5952,
+     "momentum_icons": 4,
      "momentum_streak_state": "up",
      "momentum_streak_days": 16,
      "momentum_streak_prev_state": null,
@@ -2486,13 +2439,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -8.6,
+     "rs_3m_pct": -9.8,
      "rs_dir": "falling",
      "rs_state": "neutral",
-     "rs_3m": -8.6,
+     "rs_3m": -9.8,
      "rs_3m_trend": "falling",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 47 mid-range, pressing shelf resistance",
+     "rationale": "weekly downtrend, daily RSI 43 weak, 2H MACD negative and falling",
      "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
@@ -2506,7 +2459,7 @@ window.__BOLLINGER_TA_CN__ = {
       "high": 8.03,
       "extension": false
      },
-     "sell_trigger": 7.81,
+     "sell_trigger": 7.57,
      "kdj": {
       "weekly": {
        "k": 21.2,
@@ -2514,14 +2467,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 26.5
       },
       "daily": {
-       "k": 61.1,
-       "d": 64.8,
-       "j": 53.6
+       "k": 46.4,
+       "d": 59.9,
+       "j": 19.4
       },
       "4h": {
-       "k": 62.5,
-       "d": 50.7,
-       "j": 86.1
+       "k": 28.6,
+       "d": 35.9,
+       "j": 13.9
       }
      },
      "structure": {
@@ -2572,15 +2525,15 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "aligned": null,
+      "aligned": "down",
       "vol_tier": 0,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 0.4,
-      "trigger_danger": true,
+      "trigger_proximity_pct": 2.1,
+      "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -2604,13 +2557,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "state": "compression_forming",
         "context": "down",
-        "bw_pct": 6.8,
+        "bw_pct": 6.7,
         "bw_5ago_pct": 7.1,
-        "bw_rank": 2,
-        "dist_mid_pct": 1.1,
-        "pct_b": 0.66,
-        "mid_slope5_pct": 0.0,
-        "vol_backing": 0.09
+        "bw_rank": 1,
+        "dist_mid_pct": -0.3,
+        "pct_b": 0.46,
+        "mid_slope5_pct": -0.07,
+        "vol_backing": 1.2
        },
        "4h": null
       },
@@ -2699,43 +2652,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -1.8,
+      "rs20": -3.2,
       "earnings": null,
-      "trigger_danger_raw": true
+      "trigger_danger_raw": false
      },
      "options": null,
-     "vol_ratio": 0.055436632752157135,
+     "vol_ratio": 0.7566034491856856,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 0.0,
-      "ret5_pct": -0.9,
-      "vol_vs_prior": 0.09,
-      "vol_vs_med5": 0.09,
-      "vol_backing": 0.09,
+      "day_chg_pct": -1.4,
+      "ret5_pct": -2.3,
+      "vol_vs_prior": 1.17,
+      "vol_vs_med5": 1.2,
+      "vol_backing": 1.2,
       "climax_high": 7.86,
-      "close_vs_high_pct": -0.3,
+      "close_vs_high_pct": -1.7,
       "base_high": 7.95
      },
-     "atr_pct": 2.24511560954334,
-     "atr_pct_rank": 0.0,
+     "atr_pct": 2.35098767180175,
+     "atr_pct_rank": 0.398406374501992,
      "weekly_ema10_dist_pct": -3.39,
      "weekly_ema10_dist_prev_pct": -5.22,
      "weekly_mid_slope5_pct": -2.99,
      "weekly_mid_slope5_prev_pct": -1.77,
      "weekly_mid_slope_pct_wk": -0.6,
-     "daily_mid_slope_pct_wk": 0.0,
-     "daily_boll_lower_slope_pct_wk": 0.17,
+     "daily_mid_slope_pct_wk": -0.07,
+     "daily_boll_lower_slope_pct_wk": 0.13,
      "daily_boll_lower_slope_prev_pct_wk": 0.19,
      "daily_boll_lower_slope_prev2_pct_wk": 0.21,
      "daily_boll_lower_slope_prev3_pct_wk": 0.35,
-     "daily_boll_mid_slope_pct_wk": 0.0,
+     "daily_boll_mid_slope_pct_wk": -0.07,
      "weekly_boll_lower_slope_pct_wk": -1.66,
      "weekly_boll_mid_slope_pct_wk": -0.6,
      "major_support": true,
-     "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
-     "next_major_support": true,
-     "next_major_reason": "long weekly consolidation",
-     "drawdown_60d_pct": -16.86,
+     "major_reason": "long weekly consolidation",
+     "next_major_support": false,
+     "next_major_reason": null,
+     "drawdown_60d_pct": -18.03,
      "weekly_mid_down_weeks": 30,
      "weekly_macd_cross_down_bars_ago": 8,
      "weekly_macd_cross_down_date": "2026-10-19",
@@ -2758,82 +2711,76 @@ window.__BOLLINGER_TA_CN__ = {
       "trough_price": 8.62,
       "trough_date": "2026-09-28"
      },
-     "daily_macd_hist": 0.042227770044059115,
+     "daily_macd_hist": 0.03520781850353841,
      "daily_macd_hist_prev": 0.04333066447708356,
      "daily_macd_hist_prev2": 0.04349407834044758,
      "daily_macd_hist_prev3": 0.0484115774529347,
-     "daily_kdj_k": 61.1,
-     "daily_kdj_d": 64.8,
+     "daily_kdj_k": 46.4,
+     "daily_kdj_d": 59.9,
      "daily_kdj_k_prev": 63.6,
      "daily_kdj_d_prev": 66.7,
-     "daily_boll_mid": 7.757500052452087,
-     "daily_bounce_20d_low_pct": 6.09,
+     "daily_boll_mid": 7.752000045776367,
+     "daily_bounce_20d_low_pct": 4.6,
      "name": "Aluminum Corporation of China Limited",
      "name_cn": "\u4e2d\u56fd\u94dd\u4e1a",
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "trader_shadow": {
-      "target": 7.389999866485596,
-      "rr": 2.37,
-      "would_flag": true
-     },
+     "trader_shadow": null,
      "reco": {
       "ticker": "601600.SS",
-      "price": 7.840000152587891,
-      "verdict": "sell",
-      "label": "SELL",
-      "conviction": "low-medium",
+      "price": 7.730000019073486,
+      "verdict": "hold",
+      "label": "HOLD",
+      "conviction": "low",
       "why": [
        "daily double bottom at support, neckline \u00a59.15",
        "Score 3/10 Weak",
        "Value Cheap",
        "\ud83d\udc8e undervalued",
-       "support \u00a57.66",
+       "support \u00a57.36",
        "resistance \u00a57.95",
-       "daily RSI 47",
+       "daily RSI 43",
        "monthly trend mixed",
-       "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7)",
-       "daily CMF accumulation +0.19",
+       "decent S/R area: +5.0% above support \u00a57.36 (key strong score 18.0)",
+       "daily CMF accumulation +0.16",
        "P/E cheap vs own history",
        "estimates 90d +7%",
        "daily MACD positive"
       ],
-      "plan": "sell/avoid \u00b7 target \u00a57.66 \u00b7 invalidation close above \u00a58.03",
+      "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "failed high \u00a510.40 (2026-08-10), lower high \u00a59.15 (2026-10-12, 12.0% below), daily MACD hist shrinking 3+ bars +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ K 61 < D 65 falling \u2014 failed-high rollover, no buy (major support does not override)",
+       "failed high \u00a510.40 (2026-08-10), lower high \u00a59.15 (2026-10-12, 12.0% below), daily MACD hist shrinking 3+ bars +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ K 46 < D 60 falling \u2014 failed-high rollover, no buy (major support does not override)",
        "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
-       "daily Bollinger compression forming (bounce risk): bandwidth 6.8% (was 7.1% 5 bars ago), +1.1% vs middle band, %B 0.66",
+       "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 6.7% (was 7.1% 5 bars ago), -0.3% vs middle band, %B 0.46",
        "trend still Down",
        "weekly middle band falling moderate (-0.60%/wk) \u2014 buy conviction -0.5",
-       "timeframes bearish 2/3",
+       "timeframes bearish 3/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.06"
       ],
       "zone_low": null,
       "zone_high": null,
-      "invalidation": 8.03,
-      "target": 7.66,
-      "targets": [
-       7.66
-      ],
-      "rr": 0.97,
+      "invalidation": null,
+      "target": null,
+      "targets": [],
+      "rr": null,
       "watch_price": null,
-      "setup": "weak_extended",
+      "setup": "none",
       "trend": "Down",
       "index": false,
       "name_cn": "\u4e2d\u56fd\u94dd\u4e1a",
       "sr_area": {
        "decent": true,
-       "support": 7.655,
-       "dist_pct": 2.4,
+       "support": 7.3633,
+       "dist_pct": 5.0,
        "strength_label": "strong",
-       "score": 12.7,
+       "score": 18.0,
        "key_strong": true,
        "add_exception": false
       },
-      "invalidation_atr_widened": true,
-      "invalidation_atr_capped": true,
+      "invalidation_atr_widened": false,
+      "invalidation_atr_capped": false,
       "atr_daily": 0.18,
       "double_pattern": {
        "kind": "double_bottom",
@@ -2845,13 +2792,13 @@ window.__BOLLINGER_TA_CN__ = {
        "tf": "daily",
        "state": "compression_forming",
        "context": "down",
-       "bw_pct": 6.8,
+       "bw_pct": 6.7,
        "bw_5ago_pct": 7.1,
-       "bw_rank": 2,
-       "dist_mid_pct": 1.1,
-       "pct_b": 0.66,
-       "mid_slope5_pct": 0.0,
-       "vol_backing": 0.09
+       "bw_rank": 1,
+       "dist_mid_pct": -0.3,
+       "pct_b": 0.46,
+       "mid_slope5_pct": -0.07,
+       "vol_backing": 1.2
       },
       "weekly_guard": {
        "ema10_dist_pct": -3.39,
@@ -2868,37 +2815,37 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -0.6,
        "angle_bucket": "moderate"
       },
-      "daily_mid_slope_pct_wk": 0.0,
+      "daily_mid_slope_pct_wk": -0.07,
       "boll_slopes": {
-       "daily_lower_pct_wk": 0.17,
-       "daily_mid_pct_wk": 0.0,
+       "daily_lower_pct_wk": 0.13,
+       "daily_mid_pct_wk": -0.07,
        "weekly_lower_pct_wk": -1.66,
        "weekly_mid_pct_wk": -0.6
       },
       "boll_lower_slope": {
-       "daily_pct_wk": 0.17,
+       "daily_pct_wk": 0.13,
        "weekly_pct_wk": -1.66
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 0.0,
+       "daily_pct_wk": -0.07,
        "weekly_pct_wk": -0.6
       },
       "major_support": true,
-      "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
+      "major_reason": "long weekly consolidation",
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": 0.17,
-       "daily_mid_slope_pct_wk": 0.0,
+       "daily_lower_slope_pct_wk": 0.13,
+       "daily_mid_slope_pct_wk": -0.07,
        "weekly_mid_slope_pct_wk": -0.6,
        "at_major_support": true,
        "major_support": true,
-       "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
+       "major_reason": "long weekly consolidation",
        "major_kind": "consolidation",
        "major_below": 7.3633,
        "capitulation_small_starter": false,
        "prior_downtrend": true,
-       "prior_downtrend_txt": "-17% below 60d high",
-       "drawdown_60d_pct": -16.86,
+       "prior_downtrend_txt": "-18% below 60d high",
+       "drawdown_60d_pct": -18.03,
        "weekly_mid_down_weeks": 30.0,
        "blocked": false
       },
@@ -2906,16 +2853,16 @@ window.__BOLLINGER_TA_CN__ = {
       "lower_band_curl": {
        "present": false,
        "at_major_support": true,
-       "slope_pct_wk": 0.17,
+       "slope_pct_wk": 0.13,
        "slope_prev_pct_wk": 0.19,
        "slope_prev2_pct_wk": 0.21,
        "slope_prev3_pct_wk": 0.35,
        "slope_leg": false,
        "macd_leg": false,
        "kdj_leg": false,
-       "daily_macd_hist": 0.042227770044059115,
-       "daily_kdj_k": 61.1,
-       "daily_kdj_d": 64.8
+       "daily_macd_hist": 0.03520781850353841,
+       "daily_kdj_k": 46.4,
+       "daily_kdj_d": 59.9
       },
       "weekly_macd_kdj": {
        "hist": -0.04500835711354745,
@@ -2946,12 +2893,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": true,
        "daily_hist_shrinking": true,
-       "daily_hist": 0.042227770044059115,
+       "daily_hist": 0.03520781850353841,
        "daily_hist_prev": 0.04333066447708356,
        "daily_hist_prev2": 0.04349407834044758,
        "daily_hist_prev3": 0.0484115774529347,
-       "daily_kdj_k": 61.1,
-       "daily_kdj_d": 64.8,
+       "daily_kdj_k": 46.4,
+       "daily_kdj_d": 59.9,
        "daily_kdj_k_prev": 63.6,
        "down": true,
        "blocked": true,
@@ -2959,14 +2906,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.042227770044059115,
+       "hist": 0.03520781850353841,
        "hist_prev": 0.04333066447708356,
        "hist_prev2": 0.04349407834044758,
        "hist_prev3": 0.0484115774529347,
        "hist_shrinking_3plus": true,
-       "k": 61.1,
-       "d": 64.8,
-       "j": 53.6,
+       "k": 46.4,
+       "d": 59.9,
+       "j": 19.4,
        "k_prev": 63.6,
        "down": false,
        "weekly_kdj_down": false,
@@ -2975,17 +2922,17 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "resistance_checkpoint": {
-       "checkpoint": 7.954,
-       "checkpoint_kind": "resistance",
-       "dist_below_pct": 1.43,
-       "daily_boll_mid": 7.757500052452087,
-       "bounce_20d_low_pct": 6.09,
+       "checkpoint": 7.752000045776367,
+       "checkpoint_kind": "daily Bollinger middle band",
+       "dist_below_pct": 0.28,
+       "daily_boll_mid": 7.752000045776367,
+       "bounce_20d_low_pct": 4.6,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.6569964144387801,
+       "pct_b_d": 0.4577247703395075,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -3003,21 +2950,18 @@ window.__BOLLINGER_TA_CN__ = {
       "sr_fatigue": {
        "support": {
         "side": "support",
-        "tests_6m": 2,
+        "tests_6m": 1,
         "bounces_pct": [
-         3.9,
-         null
+         8.0
         ],
-        "gaps_bars": [
-         4
-        ],
+        "gaps_bars": [],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 1,
+        "current_test": false,
+        "last_test": "2026-11-23",
+        "excluded_wrong_side_bars": 0,
         "key_strong": true,
         "key_reason": "heavy consolidation + 3+ bounces",
         "active": false
@@ -3044,7 +2988,7 @@ window.__BOLLINGER_TA_CN__ = {
       "confirmation_types": [
        "cmf_accumulation",
        "double_bottom_sr",
-       "compression_forming_upper",
+       "compression_forming_lower",
        "weekly_no_stabilization",
        "weekly_mid_slope_down",
        "major_support_consolidation",
@@ -3102,49 +3046,45 @@ window.__BOLLINGER_TA_CN__ = {
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
-      "stage": null,
-      "next_trigger": "reclaim above invalidation",
       "why_zh": [
        "daily double bottom at support, neckline \u00a59.15 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a59.15",
        "Score \u8bc4\u5206 3/10 Weak \u5f31",
        "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
        "\ud83d\udc8e undervalued \u4f4e\u4f30",
-       "support \u652f\u6491 \u00a57.66",
+       "support \u652f\u6491 \u00a57.36",
        "resistance \u963b\u529b \u00a57.95",
-       "daily \u65e5\u7ebf RSI 47",
+       "daily \u65e5\u7ebf RSI 43",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
-       "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a57.66 +2.4%",
-       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.19",
+       "decent S/R area: +5.0% above support \u00a57.36 (key strong score 18.0) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a57.36 +5.0%",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.16",
        "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
        "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 +7%",
        "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
       ],
       "risks_zh": [
-       "failed high \u9ad8\u70b9\u5931\u8d25 \u00a510.40 (2026-08-10), lower high \u66f4\u4f4e\u9ad8\u70b9 \u00a59.15 (2026-10-12, 12.0% below \u4e0b\u65b9), daily MACD hist \u65e5\u7ebfMACD\u67f1 shrinking 3+ bars \u6536\u7f293\u6839\u4ee5\u4e0aK\u7ebf +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ \u65e5\u7ebfKDJ K 61 < D 65 falling \u4e0b\u964d \u2014 failed-high rollover, no buy \u9ad8\u70b9\u5931\u8d25\u6389\u5934\uff0c\u4e0d\u4e70 (major support does not override \u4e3b\u8981\u652f\u6491\u4e0d\u80fd\u63a8\u7ffb\u6b64\u89c4\u5219)",
+       "failed high \u9ad8\u70b9\u5931\u8d25 \u00a510.40 (2026-08-10), lower high \u66f4\u4f4e\u9ad8\u70b9 \u00a59.15 (2026-10-12, 12.0% below \u4e0b\u65b9), daily MACD hist \u65e5\u7ebfMACD\u67f1 shrinking 3+ bars \u6536\u7f293\u6839\u4ee5\u4e0aK\u7ebf +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ \u65e5\u7ebfKDJ K 46 < D 60 falling \u4e0b\u964d \u2014 failed-high rollover, no buy \u9ad8\u70b9\u5931\u8d25\u6389\u5934\uff0c\u4e0d\u4e70 (major support does not override \u4e3b\u8981\u652f\u6491\u4e0d\u80fd\u63a8\u7ffb\u6b64\u89c4\u5219)",
        "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
-       "daily Bollinger compression forming (bounce risk): bandwidth 6.8% (was 7.1% 5 bars ago), +1.1% vs middle band, %B 0.66 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd6.8%",
+       "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 6.7% (was 7.1% 5 bars ago), -0.3% vs middle band, %B 0.46 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd6.7%",
        "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "weekly middle band falling moderate (-0.60%/wk) \u2014 buy conviction -0.5 \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-0.5",
-       "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
        "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
        "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.06"
       ],
-      "plan_zh": "sell/avoid \u5356\u51fa/\u56de\u907f \u00b7 target \u76ee\u6807 \u00a57.66 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a58.03",
-      "next_trigger_zh": "reclaim above invalidation \u6536\u590d\u5931\u6548\u4f4d\u4e0a\u65b9",
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
       "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
-      "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-04-08",
-      "label_zh": "SELL \u5356\u51fa"
+      "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
-      "2H bias Bearish \u2192 Neutral",
-      "No longer aligned"
+      "No longer near the exit trigger"
      ]
     },
     {
      "ticker": "601888.SS",
      "index": null,
      "tf_short": "2H",
-     "price": 51.9900016784668,
+     "price": 52.18000030517578,
      "call": "Sideways",
      "biases": {
       "weekly": "Bearish",
@@ -3152,8 +3092,8 @@ window.__BOLLINGER_TA_CN__ = {
       "4h": "Bullish"
      },
      "rsi_w": 45.24334981190647,
-     "rsi_d": 52.42263867418713,
-     "rsi_4h": 48.49189397390578,
+     "rsi_d": 53.479270441389566,
+     "rsi_4h": 50.79587263973041,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -3172,7 +3112,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 7.3,
        "evidence": "t1 (H0/L1) w4 last 2026-07-13",
-       "dist_pct": -3.4,
+       "dist_pct": -3.8,
        "touches": 1,
        "weeks_in": 4,
        "tests": 5,
@@ -3219,7 +3159,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 15.7,
        "evidence": "t5 (H2/L3) w5 last 2026-11-02",
-       "dist_pct": 5.0,
+       "dist_pct": 4.6,
        "touches": 5,
        "weeks_in": 5,
        "tests": 5,
@@ -3265,7 +3205,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 7.0,
        "evidence": "t2 (H0/L2) w0 last 2026-11-23",
-       "dist_pct": -8.3,
+       "dist_pct": -8.6,
        "touches": 2,
        "weeks_in": 0,
        "tests": 2,
@@ -3309,7 +3249,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 17.0,
        "evidence": "t6 (H2/L4) w3 last 2026-07-27",
-       "dist_pct": 14.4,
+       "dist_pct": 14.0,
        "touches": 6,
        "weeks_in": 3,
        "tests": 4,
@@ -3348,7 +3288,7 @@ window.__BOLLINGER_TA_CN__ = {
       "ath_dist_pct": -87.1,
       "atl": 7.474999904632568,
       "atl_week": "2009-11-02",
-      "atl_dist_pct": 595.5,
+      "atl_dist_pct": 598.1,
       "first_bar": "2009-10-12"
      },
      "bos": {
@@ -3383,7 +3323,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 4,
        "tests": 5,
        "last_touch": "2026-07-13",
-       "dist_pct": -3.4,
+       "dist_pct": -3.8,
        "evidence": "t1 (H0/L1) w4 last 2026-07-13",
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -3425,7 +3365,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 5,
        "tests": 5,
        "last_touch": "2026-11-02",
-       "dist_pct": 5.0,
+       "dist_pct": 4.6,
        "evidence": "t5 (H2/L3) w5 last 2026-11-02",
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -3462,7 +3402,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 2.3,
+     "rs20": 2.7,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -3514,16 +3454,16 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": true,
-     "cmf_daily": -0.008552943706239356,
+     "cmf_daily": 0.007629635108841019,
      "cmf_weekly": -0.012446779331697504,
      "cmf_state": "neutral",
      "cmf_accumulating": false,
-     "cmf_distributing": true,
-     "cmf_streak_state": "dist",
-     "cmf_streak_days": 2,
-     "cmf_streak_prev_state": null,
-     "cmf_streak_prev_days": null,
-     "cmf_streak_quiet": true,
+     "cmf_distributing": false,
+     "cmf_streak_state": "acc",
+     "cmf_streak_days": 1,
+     "cmf_streak_prev_state": "dist",
+     "cmf_streak_prev_days": 1,
+     "cmf_streak_quiet": false,
      "momentum_norm": null,
      "momentum_icons": null,
      "momentum_streak_state": "up",
@@ -3538,13 +3478,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": 8.0,
+     "rs_3m_pct": 8.4,
      "rs_dir": "rising",
      "rs_state": "leader",
-     "rs_3m": 8.0,
+     "rs_3m": 8.4,
      "rs_3m_trend": "rising",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 52 mid-range",
+     "rationale": "weekly downtrend, daily RSI 53 mid-range",
      "fundamentals_note": "mixed \u2014 top-10 holders net buying $376M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
@@ -3566,20 +3506,20 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 69.1
       },
       "daily": {
-       "k": 40.3,
-       "d": 53.4,
-       "j": 14.3
+       "k": 41.5,
+       "d": 53.7,
+       "j": 17.0
       },
       "4h": {
-       "k": 25.5,
-       "d": 20.9,
-       "j": 34.8
+       "k": 34.3,
+       "d": 27.8,
+       "j": 47.3
       }
      },
      "structure": {
       "weekly": "LH/LL",
       "daily": "mixed",
-      "4h": "HH/HL"
+      "4h": "mixed"
      },
      "fvg": {
       "weekly": {
@@ -3637,7 +3577,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 0.3,
+      "trigger_proximity_pct": 0.7,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -3650,7 +3590,7 @@ window.__BOLLINGER_TA_CN__ = {
       "structure_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "candle_pattern": {
        "weekly": {
@@ -3769,43 +3709,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": true,
        "4h": false
       },
-      "rs20": 2.3,
+      "rs20": 2.7,
       "earnings": null,
       "trigger_danger_raw": true
      },
      "options": null,
-     "vol_ratio": 0.09301334020958892,
+     "vol_ratio": 0.665385689219144,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": -0.5,
-      "ret5_pct": -3.8,
-      "vol_vs_prior": 0.08,
-      "vol_vs_med5": 0.08,
-      "vol_backing": 0.09,
-      "climax_high": 52.22,
-      "close_vs_high_pct": -0.4,
+      "day_chg_pct": -0.2,
+      "ret5_pct": -3.4,
+      "vol_vs_prior": 0.6,
+      "vol_vs_med5": 0.58,
+      "vol_backing": 0.67,
+      "climax_high": 52.33,
+      "close_vs_high_pct": -0.3,
       "base_high": 55.99
      },
-     "atr_pct": 2.8097150193357256,
+     "atr_pct": 2.807697756846097,
      "atr_pct_rank": 36.65338645418327,
      "weekly_ema10_dist_pct": 1.39,
      "weekly_ema10_dist_prev_pct": 3.91,
      "weekly_mid_slope5_pct": -1.41,
      "weekly_mid_slope5_prev_pct": -1.13,
      "weekly_mid_slope_pct_wk": -0.28,
-     "daily_mid_slope_pct_wk": 0.71,
+     "daily_mid_slope_pct_wk": 0.73,
      "daily_boll_lower_slope_pct_wk": 0.26,
      "daily_boll_lower_slope_prev_pct_wk": -0.55,
      "daily_boll_lower_slope_prev2_pct_wk": -1.08,
      "daily_boll_lower_slope_prev3_pct_wk": -1.78,
-     "daily_boll_mid_slope_pct_wk": 0.71,
+     "daily_boll_mid_slope_pct_wk": 0.73,
      "weekly_boll_lower_slope_pct_wk": -0.14,
      "weekly_boll_mid_slope_pct_wk": -0.28,
      "major_support": false,
      "major_reason": null,
      "next_major_support": false,
      "next_major_reason": null,
-     "drawdown_60d_pct": -7.14,
+     "drawdown_60d_pct": -6.8,
      "weekly_mid_down_weeks": 38,
      "weekly_macd_cross_down_bars_ago": 42,
      "weekly_macd_cross_down_date": "2026-02-23",
@@ -3819,16 +3759,16 @@ window.__BOLLINGER_TA_CN__ = {
      "weekly_kdj_d_prev": 41.7,
      "weekly_macd_hist_prev2": 0.5640002031109392,
      "weekly_failed_high": null,
-     "daily_macd_hist": 0.11896429949192189,
+     "daily_macd_hist": 0.13108956797704613,
      "daily_macd_hist_prev": 0.18044022466525533,
      "daily_macd_hist_prev2": 0.23113153177835905,
      "daily_macd_hist_prev3": 0.3536875105811775,
-     "daily_kdj_k": 40.3,
-     "daily_kdj_d": 53.4,
+     "daily_kdj_k": 41.5,
+     "daily_kdj_d": 53.7,
      "daily_kdj_k_prev": 47.0,
      "daily_kdj_d_prev": 59.9,
-     "daily_boll_mid": 51.08099994659424,
-     "daily_bounce_20d_low_pct": 9.89,
+     "daily_boll_mid": 51.09049987792969,
+     "daily_bounce_20d_low_pct": 10.29,
      "name": "China Tourism Group Duty Free Corporation Limited",
      "name_cn": "\u4e2d\u56fd\u4e2d\u514d",
      "trader_flag": null,
@@ -3837,7 +3777,7 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_shadow": null,
      "reco": {
       "ticker": "601888.SS",
-      "price": 51.9900016784668,
+      "price": 52.18000030517578,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
@@ -3846,9 +3786,9 @@ window.__BOLLINGER_TA_CN__ = {
        "Value Shrinking",
        "support \u00a550.21",
        "resistance \u00a554.59",
-       "daily RSI 52",
+       "daily RSI 53",
        "monthly trend down",
-       "decent S/R area: +3.5% above support \u00a550.21 (key strong score 7.3)",
+       "decent S/R area: +3.9% above support \u00a550.21 (key strong score 7.3)",
        "timeframes bullish 2/3",
        "in reclaim/reclaim scan",
        "weekly MACD positive",
@@ -3860,7 +3800,6 @@ window.__BOLLINGER_TA_CN__ = {
        "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required",
        "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55",
        "monthly trend down",
-       "money flow distribution",
        "4th test of key resistance \u00a554.59 in 6m, rejections still strong 4%\u219213% \u2014 no fatigue yet, rejection risk",
        "health dots 3/7 red",
        "P/E expensive vs own history",
@@ -3880,7 +3819,7 @@ window.__BOLLINGER_TA_CN__ = {
       "sr_area": {
        "decent": true,
        "support": 50.21,
-       "dist_pct": 3.5,
+       "dist_pct": 3.9,
        "strength_label": "weak",
        "score": 7.3,
        "key_strong": true,
@@ -3888,7 +3827,7 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": true,
       "invalidation_atr_capped": true,
-      "atr_daily": 1.46,
+      "atr_daily": 1.47,
       "compression": {
        "tf": "weekly",
        "state": "compression_forming",
@@ -3916,10 +3855,10 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -0.28,
        "angle_bucket": "shallow/flat"
       },
-      "daily_mid_slope_pct_wk": 0.71,
+      "daily_mid_slope_pct_wk": 0.73,
       "boll_slopes": {
        "daily_lower_pct_wk": 0.26,
-       "daily_mid_pct_wk": 0.71,
+       "daily_mid_pct_wk": 0.73,
        "weekly_lower_pct_wk": -0.14,
        "weekly_mid_pct_wk": -0.28
       },
@@ -3928,7 +3867,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_pct_wk": -0.14
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 0.71,
+       "daily_pct_wk": 0.73,
        "weekly_pct_wk": -0.28
       },
       "major_support": false,
@@ -3936,7 +3875,7 @@ window.__BOLLINGER_TA_CN__ = {
       "boll_guard": {
        "daily_bands_down": false,
        "daily_lower_slope_pct_wk": 0.26,
-       "daily_mid_slope_pct_wk": 0.71,
+       "daily_mid_slope_pct_wk": 0.73,
        "weekly_mid_slope_pct_wk": -0.28,
        "at_major_support": false,
        "major_support": false,
@@ -3946,7 +3885,7 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_small_starter": false,
        "prior_downtrend": true,
        "prior_downtrend_txt": "weekly middle angle down 38 weeks",
-       "drawdown_60d_pct": -7.14,
+       "drawdown_60d_pct": -6.8,
        "weekly_mid_down_weeks": 38.0,
        "blocked": false
       },
@@ -3961,9 +3900,9 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_leg": true,
        "macd_leg": false,
        "kdj_leg": false,
-       "daily_macd_hist": 0.11896429949192189,
-       "daily_kdj_k": 40.3,
-       "daily_kdj_d": 53.4
+       "daily_macd_hist": 0.13108956797704613,
+       "daily_kdj_k": 41.5,
+       "daily_kdj_d": 53.7
       },
       "weekly_macd_kdj": {
        "hist": 0.8218258671062886,
@@ -3994,12 +3933,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": true,
        "daily_hist_shrinking": true,
-       "daily_hist": 0.11896429949192189,
+       "daily_hist": 0.13108956797704613,
        "daily_hist_prev": 0.18044022466525533,
        "daily_hist_prev2": 0.23113153177835905,
        "daily_hist_prev3": 0.3536875105811775,
-       "daily_kdj_k": 40.3,
-       "daily_kdj_d": 53.4,
+       "daily_kdj_k": 41.5,
+       "daily_kdj_d": 53.7,
        "daily_kdj_k_prev": 47.0,
        "down": false,
        "blocked": false,
@@ -4007,14 +3946,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.11896429949192189,
+       "hist": 0.13108956797704613,
        "hist_prev": 0.18044022466525533,
        "hist_prev2": 0.23113153177835905,
        "hist_prev3": 0.3536875105811775,
        "hist_shrinking_3plus": true,
-       "k": 40.3,
-       "d": 53.4,
-       "j": 14.3,
+       "k": 41.5,
+       "d": 53.7,
+       "j": 17.0,
        "k_prev": 47.0,
        "down": false,
        "weekly_kdj_down": false,
@@ -4025,15 +3964,15 @@ window.__BOLLINGER_TA_CN__ = {
       "resistance_checkpoint": {
        "checkpoint": 54.594,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 4.77,
-       "daily_boll_mid": 51.08099994659424,
-       "bounce_20d_low_pct": 9.89,
+       "dist_below_pct": 4.42,
+       "daily_boll_mid": 51.09049987792969,
+       "bounce_20d_low_pct": 10.29,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.6395633155688459,
+       "pct_b_d": 0.6666804166350924,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -4166,9 +4105,9 @@ window.__BOLLINGER_TA_CN__ = {
        "Value \u4f30\u503c Shrinking \u840e\u7f29",
        "support \u652f\u6491 \u00a550.21",
        "resistance \u963b\u529b \u00a554.59",
-       "daily \u65e5\u7ebf RSI 52",
+       "daily \u65e5\u7ebf RSI 53",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
-       "decent S/R area: +3.5% above support \u00a550.21 (key strong score 7.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a550.21 +3.5%",
+       "decent S/R area: +3.9% above support \u00a550.21 (key strong score 7.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a550.21 +3.9%",
        "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
        "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
        "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
@@ -4179,7 +4118,6 @@ window.__BOLLINGER_TA_CN__ = {
        "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u652f\u6491\uff0c\u8dcc\u7834\u98ce\u9669\u66f4\u9ad8\uff0c\u9700\u8981\u786e\u8ba4",
        "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd14.0%",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
-       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
        "4th test of key resistance \u00a554.59 in 6m, rejections still strong 4%\u219213% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u62d2\u7edd\u4ecd\u5f3a",
        "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
        "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2",
@@ -4195,7 +4133,7 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "300450.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 29.729999542236328,
+     "price": 30.0,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
@@ -4203,8 +4141,8 @@ window.__BOLLINGER_TA_CN__ = {
       "4h": "Bullish"
      },
      "rsi_w": 41.173380237221224,
-     "rsi_d": 55.93199864191101,
-     "rsi_4h": 63.58450828497172,
+     "rsi_d": 57.286225236896115,
+     "rsi_4h": 64.68372820343696,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -4223,7 +4161,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 6.3,
        "evidence": "t1 (H0/L1) w1 last 2026-09-07",
-       "dist_pct": -2.4,
+       "dist_pct": -3.3,
        "touches": 1,
        "weeks_in": 1,
        "tests": 3,
@@ -4268,7 +4206,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 7.0,
        "evidence": "t1 (H1/L0) w3 last 2026-11-02",
-       "dist_pct": 18.0,
+       "dist_pct": 16.9,
        "touches": 1,
        "weeks_in": 3,
        "tests": 4,
@@ -4312,7 +4250,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 10.7,
        "evidence": "t3 (H2/L1) w2 last 2026-10-19",
-       "dist_pct": -9.2,
+       "dist_pct": -10.0,
        "touches": 3,
        "weeks_in": 2,
        "tests": 3,
@@ -4356,7 +4294,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 6.0,
        "evidence": "t1 (H1/L0) w0 last 2026-08-10",
-       "dist_pct": 20.7,
+       "dist_pct": 19.6,
        "touches": 1,
        "weeks_in": 0,
        "tests": 3,
@@ -4399,7 +4337,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "broken resistance",
        "score": 2.0,
        "evidence": "t1 (H1/L0) w0 last 2024-11-18",
-       "dist_pct": -5.3,
+       "dist_pct": -6.1,
        "touches": null,
        "weeks_in": null,
        "tests": null,
@@ -4419,10 +4357,10 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "ath": 88.80000305175781,
       "ath_week": "2021-11-08",
-      "ath_dist_pct": -66.5,
+      "ath_dist_pct": -66.2,
       "atl": 1.4606239795684814,
       "atl_week": "2015-05-18",
-      "atl_dist_pct": 1935.4,
+      "atl_dist_pct": 1953.9,
       "first_bar": "2015-05-18"
      },
      "bos": {
@@ -4457,7 +4395,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 1,
        "tests": 3,
        "last_touch": "2026-09-07",
-       "dist_pct": -2.4,
+       "dist_pct": -3.3,
        "evidence": "t1 (H0/L1) w1 last 2026-09-07",
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -4497,7 +4435,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 3,
        "tests": 4,
        "last_touch": "2026-11-02",
-       "dist_pct": 18.0,
+       "dist_pct": 16.9,
        "evidence": "t1 (H1/L0) w3 last 2026-11-02",
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -4532,7 +4470,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 4.0,
+     "rs20": 5.0,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -4579,7 +4517,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.00990719915145608,
+     "cmf_daily": 0.02157769336218155,
      "cmf_weekly": -0.10556987268880562,
      "cmf_state": "neutral",
      "cmf_accumulating": false,
@@ -4589,7 +4527,7 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": false,
-     "momentum_norm": -0.0671,
+     "momentum_norm": -0.0927,
      "momentum_icons": 1,
      "momentum_streak_state": "up",
      "momentum_streak_days": 13,
@@ -4603,13 +4541,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": 0.5,
+     "rs_3m_pct": 1.3,
      "rs_dir": "rising",
      "rs_state": "leader",
-     "rs_3m": 0.5,
+     "rs_3m": 1.3,
      "rs_3m_trend": "rising",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 56 firm",
+     "rationale": "weekly downtrend, daily RSI 57 firm, daily MACD turning up",
      "fundamentals_note": "conflict \u2014 top-10 holders net buying $90M",
      "turnaround": null,
      "area": {
@@ -4631,14 +4569,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 37.0
       },
       "daily": {
-       "k": 76.0,
-       "d": 73.4,
-       "j": 81.4
+       "k": 78.5,
+       "d": 74.2,
+       "j": 87.0
       },
       "4h": {
-       "k": 47.5,
-       "d": 61.8,
-       "j": 18.9
+       "k": 54.2,
+       "d": 59.6,
+       "j": 43.2
       }
      },
      "structure": {
@@ -4696,8 +4634,8 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 2.4,
-      "trigger_danger": true,
+      "trigger_proximity_pct": 3.4,
+      "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -4709,7 +4647,7 @@ window.__BOLLINGER_TA_CN__ = {
       "structure_flip": {
        "weekly": false,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "candle_pattern": {
        "weekly": null,
@@ -4721,13 +4659,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "state": "compression_breakout_up",
         "context": "down",
-        "bw_pct": 19.3,
+        "bw_pct": 19.5,
         "bw_5ago_pct": 17.0,
-        "bw_rank": 50,
-        "dist_mid_pct": 6.8,
-        "pct_b": 0.85,
-        "mid_slope5_pct": 0.76,
-        "vol_backing": 0.09
+        "bw_rank": 51,
+        "dist_mid_pct": 7.7,
+        "pct_b": 0.9,
+        "mid_slope5_pct": 0.81,
+        "vol_backing": 0.78
        },
        "4h": null
       },
@@ -4816,43 +4754,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": 4.0,
+      "rs20": 5.0,
       "earnings": null,
       "trigger_danger_raw": false
      },
      "options": null,
-     "vol_ratio": 0.08545353849710817,
+     "vol_ratio": 0.784742474720946,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 0.8,
-      "ret5_pct": 6.0,
-      "vol_vs_prior": 0.09,
-      "vol_vs_med5": 0.07,
-      "vol_backing": 0.09,
-      "climax_high": 29.74,
-      "close_vs_high_pct": -0.0,
+      "day_chg_pct": 1.7,
+      "ret5_pct": 7.0,
+      "vol_vs_prior": 0.83,
+      "vol_vs_med5": 0.63,
+      "vol_backing": 0.78,
+      "climax_high": 30.24,
+      "close_vs_high_pct": -0.8,
       "base_high": 30.6
      },
-     "atr_pct": 4.035249980978488,
-     "atr_pct_rank": 17.131474103585656,
+     "atr_pct": 4.117980288624272,
+     "atr_pct_rank": 20.717131474103585,
      "weekly_ema10_dist_pct": 0.1,
      "weekly_ema10_dist_prev_pct": -6.67,
      "weekly_mid_slope5_pct": -5.14,
      "weekly_mid_slope5_prev_pct": -7.29,
      "weekly_mid_slope_pct_wk": -1.03,
-     "daily_mid_slope_pct_wk": 0.76,
-     "daily_boll_lower_slope_pct_wk": -0.46,
+     "daily_mid_slope_pct_wk": 0.81,
+     "daily_boll_lower_slope_pct_wk": -0.56,
      "daily_boll_lower_slope_prev_pct_wk": 0.14,
      "daily_boll_lower_slope_prev2_pct_wk": 0.5,
      "daily_boll_lower_slope_prev3_pct_wk": 1.51,
-     "daily_boll_mid_slope_pct_wk": 0.76,
+     "daily_boll_mid_slope_pct_wk": 0.81,
      "weekly_boll_lower_slope_pct_wk": -1.7,
      "weekly_boll_mid_slope_pct_wk": -1.03,
      "major_support": true,
      "major_reason": "violent prior bounce +34% in 4w",
      "next_major_support": true,
      "next_major_reason": "violent prior bounce +30% in 4w",
-     "drawdown_60d_pct": -23.75,
+     "drawdown_60d_pct": -23.06,
      "weekly_mid_down_weeks": 29,
      "weekly_macd_cross_down_bars_ago": 2,
      "weekly_macd_cross_down_date": "2026-11-30",
@@ -4866,29 +4804,25 @@ window.__BOLLINGER_TA_CN__ = {
      "weekly_kdj_d_prev": 24.9,
      "weekly_macd_hist_prev2": -0.02743549093471298,
      "weekly_failed_high": null,
-     "daily_macd_hist": 0.4121938495456413,
+     "daily_macd_hist": 0.42942464798981855,
      "daily_macd_hist_prev": 0.41788628744324463,
      "daily_macd_hist_prev2": 0.42286594512196707,
      "daily_macd_hist_prev3": 0.36570254154874615,
-     "daily_kdj_k": 76.0,
-     "daily_kdj_d": 73.4,
+     "daily_kdj_k": 78.5,
+     "daily_kdj_d": 74.2,
      "daily_kdj_k_prev": 75.8,
      "daily_kdj_d_prev": 72.0,
-     "daily_boll_mid": 27.833999919891358,
-     "daily_bounce_20d_low_pct": 22.04,
+     "daily_boll_mid": 27.847499942779542,
+     "daily_bounce_20d_low_pct": 23.15,
      "name": "Wuxi Lead Intelligent Equipment CO.,LTD.",
      "name_cn": "\u5148\u5bfc\u667a\u80fd",
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "trader_shadow": {
-      "target": 24.360000610351562,
-      "rr": 0.94,
-      "would_flag": false
-     },
+     "trader_shadow": null,
      "reco": {
       "ticker": "300450.SZ",
-      "price": 29.729999542236328,
+      "price": 30.0,
       "verdict": "watch",
       "label": "WATCH",
       "conviction": "low",
@@ -4898,10 +4832,10 @@ window.__BOLLINGER_TA_CN__ = {
        "Value Cheap",
        "support \u00a529.02",
        "resistance \u00a535.08",
-       "daily RSI 56",
+       "daily RSI 57",
        "monthly trend mixed",
-       "daily compression breakout, light volume: bandwidth 19.3% (was 17.0% 5 bars ago), +6.8% vs middle band, %B 0.85",
-       "decent S/R area: +2.4% above support \u00a529.02 (key strong score 6.3)",
+       "daily compression breakout, light volume: bandwidth 19.5% (was 17.0% 5 bars ago), +7.7% vs middle band, %B 0.90",
+       "decent S/R area: +3.4% above support \u00a529.02 (key strong score 6.3)",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan",
        "weekly MACD positive",
@@ -4918,13 +4852,13 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "zone_low": 29.02,
       "zone_high": 29.89,
-      "invalidation": 28.12,
+      "invalidation": 28.09,
       "target": 35.08,
       "targets": [
        35.08,
        35.88
       ],
-      "rr": 3.32,
+      "rr": 2.66,
       "watch_price": 29.02,
       "setup": "quality_watch",
       "trend": "Down",
@@ -4933,7 +4867,7 @@ window.__BOLLINGER_TA_CN__ = {
       "sr_area": {
        "decent": true,
        "support": 29.02,
-       "dist_pct": 2.4,
+       "dist_pct": 3.4,
        "strength_label": "weak",
        "score": 6.3,
        "key_strong": true,
@@ -4941,18 +4875,18 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": true,
       "invalidation_atr_capped": false,
-      "atr_daily": 1.2,
+      "atr_daily": 1.24,
       "compression": {
        "tf": "daily",
        "state": "compression_breakout_up",
        "context": "down",
-       "bw_pct": 19.3,
+       "bw_pct": 19.5,
        "bw_5ago_pct": 17.0,
-       "bw_rank": 50,
-       "dist_mid_pct": 6.8,
-       "pct_b": 0.85,
-       "mid_slope5_pct": 0.76,
-       "vol_backing": 0.09
+       "bw_rank": 51,
+       "dist_mid_pct": 7.7,
+       "pct_b": 0.9,
+       "mid_slope5_pct": 0.81,
+       "vol_backing": 0.78
       },
       "weekly_guard": {
        "ema10_dist_pct": 0.1,
@@ -4969,27 +4903,27 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -1.03,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": 0.76,
+      "daily_mid_slope_pct_wk": 0.81,
       "boll_slopes": {
-       "daily_lower_pct_wk": -0.46,
-       "daily_mid_pct_wk": 0.76,
+       "daily_lower_pct_wk": -0.56,
+       "daily_mid_pct_wk": 0.81,
        "weekly_lower_pct_wk": -1.7,
        "weekly_mid_pct_wk": -1.03
       },
       "boll_lower_slope": {
-       "daily_pct_wk": -0.46,
+       "daily_pct_wk": -0.56,
        "weekly_pct_wk": -1.7
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 0.76,
+       "daily_pct_wk": 0.81,
        "weekly_pct_wk": -1.03
       },
       "major_support": true,
       "major_reason": "violent prior bounce +34% in 4w",
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": -0.46,
-       "daily_mid_slope_pct_wk": 0.76,
+       "daily_lower_slope_pct_wk": -0.56,
+       "daily_mid_slope_pct_wk": 0.81,
        "weekly_mid_slope_pct_wk": -1.03,
        "at_major_support": true,
        "major_support": true,
@@ -4998,8 +4932,8 @@ window.__BOLLINGER_TA_CN__ = {
        "major_below": 26.99,
        "capitulation_small_starter": false,
        "prior_downtrend": true,
-       "prior_downtrend_txt": "-24% below 60d high",
-       "drawdown_60d_pct": -23.75,
+       "prior_downtrend_txt": "-23% below 60d high",
+       "drawdown_60d_pct": -23.06,
        "weekly_mid_down_weeks": 29.0,
        "blocked": false
       },
@@ -5007,16 +4941,16 @@ window.__BOLLINGER_TA_CN__ = {
       "lower_band_curl": {
        "present": false,
        "at_major_support": true,
-       "slope_pct_wk": -0.46,
+       "slope_pct_wk": -0.56,
        "slope_prev_pct_wk": 0.14,
        "slope_prev2_pct_wk": 0.5,
        "slope_prev3_pct_wk": 1.51,
        "slope_leg": false,
        "macd_leg": false,
        "kdj_leg": true,
-       "daily_macd_hist": 0.4121938495456413,
-       "daily_kdj_k": 76.0,
-       "daily_kdj_d": 73.4
+       "daily_macd_hist": 0.42942464798981855,
+       "daily_kdj_k": 78.5,
+       "daily_kdj_d": 74.2
       },
       "weekly_macd_kdj": {
        "hist": 0.2093466752130455,
@@ -5047,12 +4981,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.4121938495456413,
+       "daily_hist": 0.42942464798981855,
        "daily_hist_prev": 0.41788628744324463,
        "daily_hist_prev2": 0.42286594512196707,
        "daily_hist_prev3": 0.36570254154874615,
-       "daily_kdj_k": 76.0,
-       "daily_kdj_d": 73.4,
+       "daily_kdj_k": 78.5,
+       "daily_kdj_d": 74.2,
        "daily_kdj_k_prev": 75.8,
        "down": false,
        "blocked": false,
@@ -5060,14 +4994,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.4121938495456413,
+       "hist": 0.42942464798981855,
        "hist_prev": 0.41788628744324463,
        "hist_prev2": 0.42286594512196707,
        "hist_prev3": 0.36570254154874615,
        "hist_shrinking_3plus": false,
-       "k": 76.0,
-       "d": 73.4,
-       "j": 81.4,
+       "k": 78.5,
+       "d": 74.2,
+       "j": 87.0,
        "k_prev": 75.8,
        "down": false,
        "weekly_kdj_down": false,
@@ -5078,15 +5012,15 @@ window.__BOLLINGER_TA_CN__ = {
       "resistance_checkpoint": {
        "checkpoint": 35.08,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 15.25,
-       "daily_boll_mid": 27.833999919891358,
-       "bounce_20d_low_pct": 22.04,
+       "dist_below_pct": 14.48,
+       "daily_boll_mid": 27.847499942779542,
+       "bounce_20d_low_pct": 23.15,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.8538008306034469,
+       "pct_b_d": 0.8956856264890696,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -5217,10 +5151,10 @@ window.__BOLLINGER_TA_CN__ = {
        "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
        "support \u652f\u6491 \u00a529.02",
        "resistance \u963b\u529b \u00a535.08",
-       "daily \u65e5\u7ebf RSI 56",
+       "daily \u65e5\u7ebf RSI 57",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
-       "daily compression breakout, light volume: bandwidth 19.3% (was 17.0% 5 bars ago), +6.8% vs middle band, %B 0.85 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd19.3%",
-       "decent S/R area: +2.4% above support \u00a529.02 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a529.02 +2.4%",
+       "daily compression breakout, light volume: bandwidth 19.5% (was 17.0% 5 bars ago), +7.7% vs middle band, %B 0.90 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd19.5%",
+       "decent S/R area: +3.4% above support \u00a529.02 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a529.02 +3.4%",
        "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
        "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
        "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
@@ -5243,14 +5177,15 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
       "Left turnaround watch",
-      "Buy area tag cleared"
+      "Buy area tag cleared",
+      "No longer near the exit trigger"
      ]
     },
     {
      "ticker": "001280.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 51.790000915527344,
+     "price": 52.58000183105469,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
@@ -5258,8 +5193,8 @@ window.__BOLLINGER_TA_CN__ = {
       "4h": "Bullish"
      },
      "rsi_w": 40.25578596276897,
-     "rsi_d": 51.50387514156056,
-     "rsi_4h": 54.971278205423644,
+     "rsi_d": 53.94115570826416,
+     "rsi_4h": 60.27865288315625,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5278,7 +5213,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "ATL",
        "score": 10.0,
        "evidence": "ATL week of 2026-11-23",
-       "dist_pct": -17.2,
+       "dist_pct": -18.4,
        "touches": null,
        "weeks_in": null,
        "tests": 0,
@@ -5319,7 +5254,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 6.3,
        "evidence": "t2 (H0/L2) w1 last 2026-10-12",
-       "dist_pct": 7.1,
+       "dist_pct": 5.5,
        "touches": 2,
        "weeks_in": 1,
        "tests": 1,
@@ -5357,7 +5292,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 7.3,
        "evidence": "t2 (H1/L1) w1 last 2026-11-02",
-       "dist_pct": 15.7,
+       "dist_pct": 14.0,
        "touches": 2,
        "weeks_in": 1,
        "tests": 2,
@@ -5393,10 +5328,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 104.87000274658203,
       "ath_week": "2026-01-26",
-      "ath_dist_pct": -50.6,
+      "ath_dist_pct": -49.9,
       "atl": 42.88999938964844,
       "atl_week": "2026-11-23",
-      "atl_dist_pct": 20.8,
+      "atl_dist_pct": 22.6,
       "first_bar": "2025-12-01"
      },
      "bos": {
@@ -5431,7 +5366,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": null,
        "tests": 0,
        "last_touch": null,
-       "dist_pct": -17.2,
+       "dist_pct": -18.4,
        "evidence": "ATL week of 2026-11-23",
        "key_strong": false,
        "key_reason": null,
@@ -5467,7 +5402,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 1,
        "tests": 1,
        "last_touch": "2026-10-12",
-       "dist_pct": 7.1,
+       "dist_pct": 5.5,
        "evidence": "t2 (H0/L2) w1 last 2026-10-12",
        "key_strong": false,
        "key_reason": null,
@@ -5495,19 +5430,14 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 6.4,
+     "rs20": 8.1,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 1,
-     "align_down": 1,
+     "align_down": 0,
      "align_detail": {
-      "momentum_turn": {
-       "down": [
-        "D"
-       ]
-      },
       "rsi_state": {
        "up": [
         "W"
@@ -5542,7 +5472,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.05452063131231477,
+     "cmf_daily": 0.08832707503801056,
      "cmf_weekly": -0.11863885395749632,
      "cmf_state": "acc",
      "cmf_accumulating": false,
@@ -5552,8 +5482,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": false,
-     "momentum_norm": 0.3192,
-     "momentum_icons": 3,
+     "momentum_norm": 0.2736,
+     "momentum_icons": 2,
      "momentum_streak_state": "up",
      "momentum_streak_days": 14,
      "momentum_streak_prev_state": null,
@@ -5566,13 +5496,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -10.5,
+     "rs_3m_pct": -9.2,
      "rs_dir": "falling",
-     "rs_state": "laggard",
-     "rs_3m": -10.5,
+     "rs_state": "neutral",
+     "rs_3m": -9.2,
      "rs_3m_trend": "falling",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 52 mid-range, 2H MACD negative and falling",
+     "rationale": "weekly downtrend, daily RSI 54 mid-range",
      "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
      "turnaround": {
       "signs": [
@@ -5604,20 +5534,20 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 58.1
       },
       "daily": {
-       "k": 74.7,
-       "d": 76.9,
-       "j": 70.2
+       "k": 81.1,
+       "d": 79.1,
+       "j": 85.3
       },
       "4h": {
-       "k": 42.5,
-       "d": 47.1,
-       "j": 33.2
+       "k": 56.8,
+       "d": 50.6,
+       "j": 69.4
       }
      },
      "structure": {
       "weekly": "LH/LL",
       "daily": "LH/LL",
-      "4h": "HH/HL"
+      "4h": "mixed"
      },
      "fvg": {
       "weekly": {
@@ -5675,7 +5605,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 20.8,
+      "trigger_proximity_pct": 22.6,
       "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -5692,18 +5622,22 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "candle_pattern": {
        "weekly": null,
-       "daily": {
-        "kind": "shooting_star",
-        "dir": -1,
-        "vol_ratio": 0.09,
-        "vol_ratio_backing": 0.12,
-        "scored": false
-       },
+       "daily": null,
        "4h": null
       },
       "compression": {
        "weekly": null,
-       "daily": null,
+       "daily": {
+        "state": "compression_breakout_up",
+        "context": "down",
+        "bw_pct": 23.0,
+        "bw_5ago_pct": 19.6,
+        "bw_rank": 74,
+        "dist_mid_pct": 6.9,
+        "pct_b": 0.8,
+        "mid_slope5_pct": 1.6,
+        "vol_backing": 0.98
+       },
        "4h": null
       },
       "chart_pattern": {
@@ -5789,46 +5723,46 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "fvg_near": {
        "weekly": true,
-       "daily": false,
+       "daily": true,
        "4h": false
       },
-      "rs20": 6.4,
+      "rs20": 8.1,
       "earnings": null,
       "trigger_danger_raw": false
      },
      "options": null,
-     "vol_ratio": 0.0902307977756706,
+     "vol_ratio": 0.7449132720340762,
      "blowoff": {
       "bars": 255,
-      "day_chg_pct": -1.7,
-      "ret5_pct": 2.9,
-      "vol_vs_prior": 0.12,
-      "vol_vs_med5": 0.12,
-      "vol_backing": 0.12,
-      "climax_high": 52.5,
-      "close_vs_high_pct": -1.4,
+      "day_chg_pct": -0.2,
+      "ret5_pct": 4.5,
+      "vol_vs_prior": 0.96,
+      "vol_vs_med5": 0.98,
+      "vol_backing": 0.98,
+      "climax_high": 52.66,
+      "close_vs_high_pct": -0.2,
       "base_high": 53.37
      },
-     "atr_pct": 4.0314596856495095,
-     "atr_pct_rank": 43.82470119521912,
+     "atr_pct": 4.008925675136308,
+     "atr_pct_rank": 42.23107569721115,
      "weekly_ema10_dist_pct": -0.84,
      "weekly_ema10_dist_prev_pct": -4.97,
      "weekly_mid_slope5_pct": -5.21,
      "weekly_mid_slope5_prev_pct": -5.63,
      "weekly_mid_slope_pct_wk": -1.04,
-     "daily_mid_slope_pct_wk": 1.52,
-     "daily_boll_lower_slope_pct_wk": -0.17,
+     "daily_mid_slope_pct_wk": 1.6,
+     "daily_boll_lower_slope_pct_wk": -0.27,
      "daily_boll_lower_slope_prev_pct_wk": 0.22,
      "daily_boll_lower_slope_prev2_pct_wk": 1.46,
      "daily_boll_lower_slope_prev3_pct_wk": 3.26,
-     "daily_boll_mid_slope_pct_wk": 1.52,
+     "daily_boll_mid_slope_pct_wk": 1.6,
      "weekly_boll_lower_slope_pct_wk": -3.36,
      "weekly_boll_mid_slope_pct_wk": -1.04,
      "major_support": false,
      "major_reason": null,
      "next_major_support": null,
      "next_major_reason": null,
-     "drawdown_60d_pct": -19.51,
+     "drawdown_60d_pct": -18.28,
      "weekly_mid_down_weeks": 27,
      "weekly_macd_cross_down_bars_ago": null,
      "weekly_macd_cross_down_date": null,
@@ -5842,16 +5776,16 @@ window.__BOLLINGER_TA_CN__ = {
      "weekly_kdj_d_prev": 17.9,
      "weekly_macd_hist_prev2": -1.1617274935212736,
      "weekly_failed_high": null,
-     "daily_macd_hist": 0.7134043047260676,
+     "daily_macd_hist": 0.763820317568839,
      "daily_macd_hist_prev": 0.795435976269518,
      "daily_macd_hist_prev2": 0.7852787812633246,
      "daily_macd_hist_prev3": 0.8547621237502598,
-     "daily_kdj_k": 74.7,
-     "daily_kdj_d": 76.9,
+     "daily_kdj_k": 81.1,
+     "daily_kdj_d": 79.1,
      "daily_kdj_k_prev": 81.4,
      "daily_kdj_d_prev": 78.0,
-     "daily_boll_mid": 49.144500160217284,
-     "daily_bounce_20d_low_pct": 20.75,
+     "daily_boll_mid": 49.184000205993655,
+     "daily_bounce_20d_low_pct": 22.59,
      "macro_notes": [
       "Rates tailwind (China 10Y falling)"
      ],
@@ -5863,7 +5797,7 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_shadow": null,
      "reco": {
       "ticker": "001280.SZ",
-      "price": 51.790000915527344,
+      "price": 52.58000183105469,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
@@ -5872,10 +5806,11 @@ window.__BOLLINGER_TA_CN__ = {
        "Value Fair",
        "support \u00a542.89",
        "resistance \u00a555.46",
-       "daily RSI 52",
+       "daily RSI 54",
        "turnaround signs",
+       "daily compression breakout, light volume: bandwidth 23.0% (was 19.6% 5 bars ago), +6.9% vs middle band, %B 0.80",
        "in reclaim/reclaim scan",
-       "daily CMF accumulation +0.05",
+       "daily CMF accumulation +0.09",
        "unfilled bullish FVG below",
        "revenue growth +24%"
       ],
@@ -5884,7 +5819,7 @@ window.__BOLLINGER_TA_CN__ = {
        "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)",
        "trend still Down",
        "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +20.8% vs support \u00a542.89 (strong shelf score 10.0)",
+       "not at decent S/R area: +22.6% vs support \u00a542.89 (strong shelf score 10.0)",
        "timeframes bearish 2/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.12"
@@ -5903,7 +5838,7 @@ window.__BOLLINGER_TA_CN__ = {
       "sr_area": {
        "decent": false,
        "support": 42.89,
-       "dist_pct": 20.8,
+       "dist_pct": 22.6,
        "strength_label": "strong",
        "score": 10.0,
        "key_strong": false,
@@ -5911,7 +5846,19 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": false,
       "invalidation_atr_capped": false,
-      "atr_daily": 2.09,
+      "atr_daily": 2.11,
+      "compression": {
+       "tf": "daily",
+       "state": "compression_breakout_up",
+       "context": "down",
+       "bw_pct": 23.0,
+       "bw_5ago_pct": 19.6,
+       "bw_rank": 74,
+       "dist_mid_pct": 6.9,
+       "pct_b": 0.8,
+       "mid_slope5_pct": 1.6,
+       "vol_backing": 0.98
+      },
       "weekly_guard": {
        "ema10_dist_pct": -0.84,
        "ema10_dist_prev_pct": -4.97,
@@ -5927,27 +5874,27 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -1.04,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": 1.52,
+      "daily_mid_slope_pct_wk": 1.6,
       "boll_slopes": {
-       "daily_lower_pct_wk": -0.17,
-       "daily_mid_pct_wk": 1.52,
+       "daily_lower_pct_wk": -0.27,
+       "daily_mid_pct_wk": 1.6,
        "weekly_lower_pct_wk": -3.36,
        "weekly_mid_pct_wk": -1.04
       },
       "boll_lower_slope": {
-       "daily_pct_wk": -0.17,
+       "daily_pct_wk": -0.27,
        "weekly_pct_wk": -3.36
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 1.52,
+       "daily_pct_wk": 1.6,
        "weekly_pct_wk": -1.04
       },
       "major_support": false,
       "major_reason": null,
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": -0.17,
-       "daily_mid_slope_pct_wk": 1.52,
+       "daily_lower_slope_pct_wk": -0.27,
+       "daily_mid_slope_pct_wk": 1.6,
        "weekly_mid_slope_pct_wk": -1.04,
        "at_major_support": false,
        "major_support": false,
@@ -5956,8 +5903,8 @@ window.__BOLLINGER_TA_CN__ = {
        "major_below": null,
        "capitulation_small_starter": false,
        "prior_downtrend": true,
-       "prior_downtrend_txt": "-20% below 60d high",
-       "drawdown_60d_pct": -19.51,
+       "prior_downtrend_txt": "-18% below 60d high",
+       "drawdown_60d_pct": -18.28,
        "weekly_mid_down_weeks": 27.0,
        "blocked": false
       },
@@ -5965,16 +5912,16 @@ window.__BOLLINGER_TA_CN__ = {
       "lower_band_curl": {
        "present": false,
        "at_major_support": false,
-       "slope_pct_wk": -0.17,
+       "slope_pct_wk": -0.27,
        "slope_prev_pct_wk": 0.22,
        "slope_prev2_pct_wk": 1.46,
        "slope_prev3_pct_wk": 3.26,
        "slope_leg": false,
        "macd_leg": false,
        "kdj_leg": false,
-       "daily_macd_hist": 0.7134043047260676,
-       "daily_kdj_k": 74.7,
-       "daily_kdj_d": 76.9
+       "daily_macd_hist": 0.763820317568839,
+       "daily_kdj_k": 81.1,
+       "daily_kdj_d": 79.1
       },
       "weekly_macd_kdj": {
        "hist": -0.4646012701839304,
@@ -6005,12 +5952,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.7134043047260676,
+       "daily_hist": 0.763820317568839,
        "daily_hist_prev": 0.795435976269518,
        "daily_hist_prev2": 0.7852787812633246,
        "daily_hist_prev3": 0.8547621237502598,
-       "daily_kdj_k": 74.7,
-       "daily_kdj_d": 76.9,
+       "daily_kdj_k": 81.1,
+       "daily_kdj_d": 79.1,
        "daily_kdj_k_prev": 81.4,
        "down": false,
        "blocked": false,
@@ -6018,14 +5965,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.7134043047260676,
+       "hist": 0.763820317568839,
        "hist_prev": 0.795435976269518,
        "hist_prev2": 0.7852787812633246,
        "hist_prev3": 0.8547621237502598,
        "hist_shrinking_3plus": false,
-       "k": 74.7,
-       "d": 76.9,
-       "j": 70.2,
+       "k": 81.1,
+       "d": 79.1,
+       "j": 85.3,
        "k_prev": 81.4,
        "down": false,
        "weekly_kdj_down": false,
@@ -6036,15 +5983,15 @@ window.__BOLLINGER_TA_CN__ = {
       "resistance_checkpoint": {
        "checkpoint": 55.46,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 6.62,
-       "daily_boll_mid": 49.144500160217284,
-       "bounce_20d_low_pct": 20.75,
+       "dist_below_pct": 5.19,
+       "daily_boll_mid": 49.184000205993655,
+       "bounce_20d_low_pct": 22.59,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.737923722518933,
+       "pct_b_d": 0.800810516489435,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -6113,11 +6060,11 @@ window.__BOLLINGER_TA_CN__ = {
        "biases",
        "bos",
        "bw_pct_rank",
-       "candle",
        "chart",
        "cmf_daily",
        "cmf_streak",
        "cmf_weekly",
+       "compression",
        "est_rev_pct",
        "fcf_yoy",
        "forward_pe",
@@ -6156,10 +6103,11 @@ window.__BOLLINGER_TA_CN__ = {
        "Value \u4f30\u503c Fair \u5408\u7406",
        "support \u652f\u6491 \u00a542.89",
        "resistance \u963b\u529b \u00a555.46",
-       "daily \u65e5\u7ebf RSI 52",
+       "daily \u65e5\u7ebf RSI 54",
        "turnaround signs \u53cd\u8f6c\u4fe1\u53f7",
+       "daily compression breakout, light volume: bandwidth 23.0% (was 19.6% 5 bars ago), +6.9% vs middle band, %B 0.80 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd23.0%",
        "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
-       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.05",
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.09",
        "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
        "revenue growth \u8425\u6536\u589e\u957f +24%"
       ],
@@ -6167,7 +6115,7 @@ window.__BOLLINGER_TA_CN__ = {
        "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -0.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.04%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09",
        "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-       "not at decent S/R area: +20.8% vs support \u00a542.89 (strong shelf score 10.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a542.89 +20.8%",
+       "not at decent S/R area: +22.6% vs support \u00a542.89 (strong shelf score 10.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a542.89 +22.6%",
        "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
        "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
        "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12"
@@ -6185,16 +6133,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "300390.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 33.4900016784668,
+     "price": 34.040000915527344,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Bearish"
+      "4h": "Bullish"
      },
      "rsi_w": 35.391416744195254,
-     "rsi_d": 46.015242228060416,
-     "rsi_4h": 48.81165247178553,
+     "rsi_d": 48.25963843015956,
+     "rsi_4h": 53.590433174954214,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -6213,7 +6161,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 7.0,
        "evidence": "t2 (H1/L1) w0 last 2026-11-23",
-       "dist_pct": -12.2,
+       "dist_pct": -13.6,
        "touches": 2,
        "weeks_in": 0,
        "tests": 2,
@@ -6254,7 +6202,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 8.0,
        "evidence": "t3 (H1/L2) w0 last 2026-11-02",
-       "dist_pct": 28.9,
+       "dist_pct": 26.8,
        "touches": 3,
        "weeks_in": 0,
        "tests": 1,
@@ -6293,7 +6241,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 8.3,
        "evidence": "t2 (H2/L0) w7 last 2025-09-08",
-       "dist_pct": -24.9,
+       "dist_pct": -26.1,
        "touches": 2,
        "weeks_in": 7,
        "tests": 2,
@@ -6333,7 +6281,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 7.0,
        "evidence": "t1 (H0/L1) w3 last 2026-07-20",
-       "dist_pct": 51.5,
+       "dist_pct": 49.1,
        "touches": 1,
        "weeks_in": 3,
        "tests": 4,
@@ -6369,10 +6317,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 119.05999755859375,
       "ath_week": "2026-05-04",
-      "ath_dist_pct": -71.9,
+      "ath_dist_pct": -71.4,
       "atl": 2.6009609699249268,
       "atl_week": "2018-02-05",
-      "atl_dist_pct": 1187.6,
+      "atl_dist_pct": 1208.7,
       "first_bar": "2014-08-11"
      },
      "bos": {
@@ -6407,7 +6355,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 0,
        "tests": 2,
        "last_touch": "2026-11-23",
-       "dist_pct": -12.2,
+       "dist_pct": -13.6,
        "evidence": "t2 (H1/L1) w0 last 2026-11-23",
        "key_strong": false,
        "key_reason": null,
@@ -6443,7 +6391,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 0,
        "tests": 1,
        "last_touch": "2026-11-02",
-       "dist_pct": 28.9,
+       "dist_pct": 26.8,
        "evidence": "t3 (H1/L2) w0 last 2026-11-02",
        "key_strong": false,
        "key_reason": null,
@@ -6473,29 +6421,16 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 0.2,
+     "rs20": 1.9,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 0,
-     "align_down": 2,
-     "align_detail": {
-      "momentum_turn": {
-       "down": [
-        "D"
-       ]
-      },
-      "tf_align": {
-       "down": [
-        "W",
-        "D",
-        "2H"
-       ]
-      }
-     },
+     "align_down": 0,
+     "align_detail": {},
      "align_breadth_up": 0,
-     "align_breadth_down": 1,
+     "align_breadth_down": 0,
      "monthly_trend": "mixed",
      "monthly_macd_up": false,
      "bearish_fade": false,
@@ -6522,7 +6457,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.14323242606836514,
+     "cmf_daily": -0.11230355615591203,
      "cmf_weekly": -0.15500509956640054,
      "cmf_state": "dist",
      "cmf_accumulating": false,
@@ -6532,8 +6467,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": true,
-     "momentum_norm": 0.535,
-     "momentum_icons": 4,
+     "momentum_norm": 0.362,
+     "momentum_icons": 3,
      "momentum_streak_state": "up",
      "momentum_streak_days": 16,
      "momentum_streak_prev_state": null,
@@ -6546,13 +6481,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": 115680,
      "insider_buy_shares_3m": 3000,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -29.8,
+     "rs_3m_pct": -28.7,
      "rs_dir": "falling",
      "rs_state": "laggard",
-     "rs_3m": -29.8,
+     "rs_3m": -28.7,
      "rs_3m_trend": "falling",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 46 mid-range, 2H MACD negative and falling",
+     "rationale": "weekly downtrend, daily RSI 48 mid-range",
      "fundamentals_note": "conflict \u2014 top-10 holders net buying $444M",
      "turnaround": null,
      "area": {
@@ -6574,14 +6509,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 29.7
       },
       "daily": {
-       "k": 50.8,
-       "d": 51.0,
-       "j": 50.5
+       "k": 55.5,
+       "d": 52.5,
+       "j": 61.4
       },
       "4h": {
-       "k": 27.3,
-       "d": 40.5,
-       "j": 1.0
+       "k": 35.2,
+       "d": 38.4,
+       "j": 28.7
       }
      },
      "structure": {
@@ -6644,14 +6579,14 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "aligned": "down",
+      "aligned": null,
       "vol_tier": 0,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 1.1,
+      "trigger_proximity_pct": 2.7,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -6676,13 +6611,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "state": "compression_forming",
         "context": "down",
-        "bw_pct": 18.0,
+        "bw_pct": 18.1,
         "bw_5ago_pct": 18.9,
         "bw_rank": 12,
-        "dist_mid_pct": 1.1,
-        "pct_b": 0.56,
-        "mid_slope5_pct": 0.21,
-        "vol_backing": 0.1
+        "dist_mid_pct": 2.7,
+        "pct_b": 0.65,
+        "mid_slope5_pct": 0.29,
+        "vol_backing": 0.82
        },
        "4h": null
       },
@@ -6778,43 +6713,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": 0.2,
+      "rs20": 1.9,
       "earnings": null,
       "trigger_danger_raw": true
      },
      "options": null,
-     "vol_ratio": 0.1005419679510894,
+     "vol_ratio": 0.8226847935954525,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 0.0,
-      "ret5_pct": -0.1,
-      "vol_vs_prior": 0.09,
-      "vol_vs_med5": 0.09,
-      "vol_backing": 0.1,
-      "climax_high": 33.67,
-      "close_vs_high_pct": -0.5,
+      "day_chg_pct": 1.7,
+      "ret5_pct": 1.5,
+      "vol_vs_prior": 0.74,
+      "vol_vs_med5": 0.74,
+      "vol_backing": 0.82,
+      "climax_high": 34.23,
+      "close_vs_high_pct": -0.6,
       "base_high": 35.65
      },
-     "atr_pct": 5.466281493531205,
+     "atr_pct": 5.495469482118126,
      "atr_pct_rank": 4.382470119521913,
      "weekly_ema10_dist_pct": -9.78,
      "weekly_ema10_dist_prev_pct": -13.89,
      "weekly_mid_slope5_pct": -14.95,
      "weekly_mid_slope5_prev_pct": -18.27,
      "weekly_mid_slope_pct_wk": -2.99,
-     "daily_mid_slope_pct_wk": 0.21,
-     "daily_boll_lower_slope_pct_wk": 0.75,
+     "daily_mid_slope_pct_wk": 0.29,
+     "daily_boll_lower_slope_pct_wk": 0.76,
      "daily_boll_lower_slope_prev_pct_wk": 0.68,
      "daily_boll_lower_slope_prev2_pct_wk": 0.68,
      "daily_boll_lower_slope_prev3_pct_wk": 1.53,
-     "daily_boll_mid_slope_pct_wk": 0.21,
+     "daily_boll_mid_slope_pct_wk": 0.29,
      "weekly_boll_lower_slope_pct_wk": -4.3,
      "weekly_boll_mid_slope_pct_wk": -2.99,
      "major_support": false,
      "major_reason": null,
      "next_major_support": true,
      "next_major_reason": "long weekly consolidation; old weekly base zone, origin 2025-03-03",
-     "drawdown_60d_pct": -39.06,
+     "drawdown_60d_pct": -38.06,
      "weekly_mid_down_weeks": 16,
      "weekly_macd_cross_down_bars_ago": 25,
      "weekly_macd_cross_down_date": "2026-06-22",
@@ -6837,37 +6772,37 @@ window.__BOLLINGER_TA_CN__ = {
       "trough_price": 50.74,
       "trough_date": "2026-07-20"
      },
-     "daily_macd_hist": 0.4002193261597511,
+     "daily_macd_hist": 0.43531899257045237,
      "daily_macd_hist_prev": 0.4438225468404755,
      "daily_macd_hist_prev2": 0.49588164677837754,
      "daily_macd_hist_prev3": 0.4813095483813681,
-     "daily_kdj_k": 50.8,
-     "daily_kdj_d": 51.0,
+     "daily_kdj_k": 55.5,
+     "daily_kdj_d": 52.5,
      "daily_kdj_k_prev": 53.7,
      "daily_kdj_d_prev": 51.1,
-     "daily_boll_mid": 33.13150033950806,
-     "daily_bounce_20d_low_pct": 14.73,
+     "daily_boll_mid": 33.15900030136108,
+     "daily_bounce_20d_low_pct": 16.62,
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
      "trader_shadow": {
       "target": 29.190000534057617,
-      "rr": 0.43,
+      "rr": 0.51,
       "would_flag": false
      },
      "reco": {
       "ticker": "300390.SZ",
-      "price": 33.4900016784668,
+      "price": 34.040000915527344,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 18.9% 5 bars ago), +1.1% vs middle band, %B 0.56",
+       "daily Bollinger compression forming (upper half): bandwidth 18.1% (was 18.9% 5 bars ago), +2.7% vs middle band, %B 0.65",
        "Score 6/10 Mixed",
        "Value Fair",
        "support \u00a529.41",
        "resistance \u00a543.16",
-       "daily RSI 46",
+       "daily RSI 48",
        "monthly trend mixed",
        "unfilled bullish FVG below",
        "revenue growth +68%",
@@ -6880,10 +6815,10 @@ window.__BOLLINGER_TA_CN__ = {
        "trend still Down",
        "money flow distribution",
        "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0)",
-       "timeframes bearish 3/3",
+       "not at decent S/R area: +15.8% vs support \u00a529.41 (weak shelf score 7.0)",
+       "timeframes bearish 2/3",
        "weekly CMF distribution -0.16",
-       "daily CMF distribution -0.14"
+       "daily CMF distribution -0.11"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -6899,7 +6834,7 @@ window.__BOLLINGER_TA_CN__ = {
       "sr_area": {
        "decent": false,
        "support": 29.405,
-       "dist_pct": 13.9,
+       "dist_pct": 15.8,
        "strength_label": "weak",
        "score": 7.0,
        "key_strong": false,
@@ -6907,18 +6842,18 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": true,
       "invalidation_atr_capped": false,
-      "atr_daily": 1.83,
+      "atr_daily": 1.87,
       "compression": {
        "tf": "daily",
        "state": "compression_forming",
        "context": "down",
-       "bw_pct": 18.0,
+       "bw_pct": 18.1,
        "bw_5ago_pct": 18.9,
        "bw_rank": 12,
-       "dist_mid_pct": 1.1,
-       "pct_b": 0.56,
-       "mid_slope5_pct": 0.21,
-       "vol_backing": 0.1
+       "dist_mid_pct": 2.7,
+       "pct_b": 0.65,
+       "mid_slope5_pct": 0.29,
+       "vol_backing": 0.82
       },
       "weekly_guard": {
        "ema10_dist_pct": -9.78,
@@ -6935,27 +6870,27 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -2.99,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": 0.21,
+      "daily_mid_slope_pct_wk": 0.29,
       "boll_slopes": {
-       "daily_lower_pct_wk": 0.75,
-       "daily_mid_pct_wk": 0.21,
+       "daily_lower_pct_wk": 0.76,
+       "daily_mid_pct_wk": 0.29,
        "weekly_lower_pct_wk": -4.3,
        "weekly_mid_pct_wk": -2.99
       },
       "boll_lower_slope": {
-       "daily_pct_wk": 0.75,
+       "daily_pct_wk": 0.76,
        "weekly_pct_wk": -4.3
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 0.21,
+       "daily_pct_wk": 0.29,
        "weekly_pct_wk": -2.99
       },
       "major_support": false,
       "major_reason": null,
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": 0.75,
-       "daily_mid_slope_pct_wk": 0.21,
+       "daily_lower_slope_pct_wk": 0.76,
+       "daily_mid_slope_pct_wk": 0.29,
        "weekly_mid_slope_pct_wk": -2.99,
        "at_major_support": false,
        "major_support": false,
@@ -6964,8 +6899,8 @@ window.__BOLLINGER_TA_CN__ = {
        "major_below": 25.15,
        "capitulation_small_starter": false,
        "prior_downtrend": true,
-       "prior_downtrend_txt": "-39% below 60d high",
-       "drawdown_60d_pct": -39.06,
+       "prior_downtrend_txt": "-38% below 60d high",
+       "drawdown_60d_pct": -38.06,
        "weekly_mid_down_weeks": 16.0,
        "blocked": false
       },
@@ -6973,16 +6908,16 @@ window.__BOLLINGER_TA_CN__ = {
       "lower_band_curl": {
        "present": false,
        "at_major_support": false,
-       "slope_pct_wk": 0.75,
+       "slope_pct_wk": 0.76,
        "slope_prev_pct_wk": 0.68,
        "slope_prev2_pct_wk": 0.68,
        "slope_prev3_pct_wk": 1.53,
        "slope_leg": false,
        "macd_leg": false,
-       "kdj_leg": false,
-       "daily_macd_hist": 0.4002193261597511,
-       "daily_kdj_k": 50.8,
-       "daily_kdj_d": 51.0
+       "kdj_leg": true,
+       "daily_macd_hist": 0.43531899257045237,
+       "daily_kdj_k": 55.5,
+       "daily_kdj_d": 52.5
       },
       "weekly_macd_kdj": {
        "hist": -1.0929020608660922,
@@ -7013,12 +6948,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.4002193261597511,
+       "daily_hist": 0.43531899257045237,
        "daily_hist_prev": 0.4438225468404755,
        "daily_hist_prev2": 0.49588164677837754,
        "daily_hist_prev3": 0.4813095483813681,
-       "daily_kdj_k": 50.8,
-       "daily_kdj_d": 51.0,
+       "daily_kdj_k": 55.5,
+       "daily_kdj_d": 52.5,
        "daily_kdj_k_prev": 53.7,
        "down": false,
        "blocked": false,
@@ -7026,14 +6961,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.4002193261597511,
+       "hist": 0.43531899257045237,
        "hist_prev": 0.4438225468404755,
        "hist_prev2": 0.49588164677837754,
        "hist_prev3": 0.4813095483813681,
        "hist_shrinking_3plus": false,
-       "k": 50.8,
-       "d": 51.0,
-       "j": 50.5,
+       "k": 55.5,
+       "d": 52.5,
+       "j": 61.4,
        "k_prev": 53.7,
        "down": false,
        "weekly_kdj_down": false,
@@ -7044,15 +6979,15 @@ window.__BOLLINGER_TA_CN__ = {
       "resistance_checkpoint": {
        "checkpoint": 43.1567,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 22.4,
-       "daily_boll_mid": 33.13150033950806,
-       "bounce_20d_low_pct": 14.73,
+       "dist_below_pct": 21.12,
+       "daily_boll_mid": 33.15900030136108,
+       "bounce_20d_low_pct": 16.62,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.5601926889871838,
+       "pct_b_d": 0.6467966064707134,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -7113,7 +7048,6 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "confirmation_families": [],
       "data_used": [
-       "align_down",
        "align_up",
        "atr_pct",
        "beta",
@@ -7158,12 +7092,12 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "counter_evidence": "no weekly stabilization: price -9.8% vs weekly EMA10, weekly middle band falling steep (-2.99%/wk)",
       "why_zh": [
-       "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 18.9% 5 bars ago), +1.1% vs middle band, %B 0.56 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd18.0%",
+       "daily Bollinger compression forming (upper half): bandwidth 18.1% (was 18.9% 5 bars ago), +2.7% vs middle band, %B 0.65 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd18.1%",
        "Score \u8bc4\u5206 6/10 Mixed \u6df7\u5408",
        "Value \u4f30\u503c Fair \u5408\u7406",
        "support \u652f\u6491 \u00a529.41",
        "resistance \u963b\u529b \u00a543.16",
-       "daily \u65e5\u7ebf RSI 46",
+       "daily \u65e5\u7ebf RSI 48",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
        "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
        "revenue growth \u8425\u6536\u589e\u957f +68%",
@@ -7175,22 +7109,26 @@ window.__BOLLINGER_TA_CN__ = {
        "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
        "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-       "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a529.41 +13.9%",
-       "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+       "not at decent S/R area: +15.8% vs support \u00a529.41 (weak shelf score 7.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a529.41 +15.8%",
+       "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
        "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.16",
-       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.14"
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11"
       ],
       "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
       "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -9.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-2.99%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09",
       "label_zh": "HOLD \u6301\u6709"
      },
-     "changes": []
+     "changes": [
+      "2H bias Bearish \u2192 Bullish",
+      "No longer aligned",
+      "\u25bc alignments 2\u21920"
+     ]
     },
     {
      "ticker": "000807.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 20.309999465942383,
+     "price": 20.170000076293945,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
@@ -7198,8 +7136,8 @@ window.__BOLLINGER_TA_CN__ = {
       "4h": "Bearish"
      },
      "rsi_w": 31.433257643893043,
-     "rsi_d": 37.414709869851336,
-     "rsi_4h": 49.674937005512675,
+     "rsi_d": 35.41573801413463,
+     "rsi_4h": 45.696880491842286,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -7218,7 +7156,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 9.0,
        "evidence": "t3 (H3/L0) w3 last 2025-07-21",
-       "dist_pct": -16.5,
+       "dist_pct": -15.9,
        "touches": 3,
        "weeks_in": 3,
        "tests": 2,
@@ -7255,7 +7193,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 8.0,
        "evidence": "t2 (H1/L1) w3 last 2026-07-06",
-       "dist_pct": 4.3,
+       "dist_pct": 5.1,
        "touches": 2,
        "weeks_in": 3,
        "tests": 2,
@@ -7294,7 +7232,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 11.0,
        "evidence": "t3 (H3/L0) w6 last 2025-05-12",
-       "dist_pct": -20.8,
+       "dist_pct": -20.2,
        "touches": 3,
        "weeks_in": 6,
        "tests": 4,
@@ -7331,7 +7269,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 6.3,
        "evidence": "t1 (H0/L1) w1 last 2026-10-19",
-       "dist_pct": 18.6,
+       "dist_pct": 19.4,
        "touches": 1,
        "weeks_in": 1,
        "tests": 3,
@@ -7367,10 +7305,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 38.22999954223633,
       "ath_week": "2026-01-26",
-      "ath_dist_pct": -46.9,
+      "ath_dist_pct": -47.2,
       "atl": 0.798114001750946,
       "atl_week": "2005-07-18",
-      "atl_dist_pct": 2444.7,
+      "atl_dist_pct": 2427.2,
       "first_bar": "1998-04-06"
      },
      "bos": {
@@ -7405,7 +7343,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 3,
        "tests": 2,
        "last_touch": "2025-07-21",
-       "dist_pct": -16.5,
+       "dist_pct": -15.9,
        "evidence": "t3 (H3/L0) w3 last 2025-07-21",
        "key_strong": false,
        "key_reason": null,
@@ -7437,7 +7375,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 3,
        "tests": 2,
        "last_touch": "2026-07-06",
-       "dist_pct": 4.3,
+       "dist_pct": 5.1,
        "evidence": "t2 (H1/L1) w3 last 2026-07-06",
        "key_strong": false,
        "key_reason": null,
@@ -7467,7 +7405,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -7.3,
+     "rs20": -7.9,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -7521,17 +7459,17 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.01079114303540861,
+     "cmf_daily": -0.007227129352568987,
      "cmf_weekly": -0.14327195310174987,
      "cmf_state": "neutral",
-     "cmf_accumulating": true,
+     "cmf_accumulating": false,
      "cmf_distributing": false,
-     "cmf_streak_state": "acc",
-     "cmf_streak_days": 7,
-     "cmf_streak_prev_state": null,
-     "cmf_streak_prev_days": null,
-     "cmf_streak_quiet": true,
-     "momentum_norm": 0.5068,
+     "cmf_streak_state": "dist",
+     "cmf_streak_days": 1,
+     "cmf_streak_prev_state": "acc",
+     "cmf_streak_prev_days": 6,
+     "cmf_streak_quiet": false,
+     "momentum_norm": 0.5372,
      "momentum_icons": 4,
      "momentum_streak_state": "up",
      "momentum_streak_days": 6,
@@ -7545,13 +7483,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -18.8,
+     "rs_3m_pct": -19.3,
      "rs_dir": "falling",
      "rs_state": "laggard",
-     "rs_3m": -18.8,
+     "rs_3m": -19.3,
      "rs_3m_trend": "falling",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 37 weak, daily MACD turning up \u26a0 FUNDAMENTALS CONFLICT: \ud83c\udfaf opportunity flag with fundamental buying support against the TA call",
+     "rationale": "weekly downtrend, daily RSI 35 weak, daily MACD turning up \u26a0 FUNDAMENTALS CONFLICT: \ud83c\udfaf opportunity flag with fundamental buying support against the TA call",
      "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; \ud83c\udfaf opportunity flag; P/E cheap vs own history/sector; top-10 holders net selling $491M (sharp conflict: \ud83c\udfaf opportunity flag with fundamental buying support)",
      "turnaround": null,
      "area": {
@@ -7573,14 +7511,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 3.8
       },
       "daily": {
-       "k": 50.9,
-       "d": 42.6,
-       "j": 67.5
+       "k": 47.0,
+       "d": 41.3,
+       "j": 58.5
       },
       "4h": {
-       "k": 57.3,
-       "d": 64.6,
-       "j": 42.8
+       "k": 31.0,
+       "d": 45.0,
+       "j": 3.0
       }
      },
      "structure": {
@@ -7644,7 +7582,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 1.5,
+      "trigger_proximity_pct": 0.8,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -7677,11 +7615,11 @@ window.__BOLLINGER_TA_CN__ = {
         "context": "down",
         "bw_pct": 8.3,
         "bw_5ago_pct": 13.4,
-        "bw_rank": 0,
-        "dist_mid_pct": -0.9,
-        "pct_b": 0.39,
-        "mid_slope5_pct": -1.8,
-        "vol_backing": 0.08
+        "bw_rank": 1,
+        "dist_mid_pct": -1.6,
+        "pct_b": 0.31,
+        "mid_slope5_pct": -1.83,
+        "vol_backing": 0.87
        },
        "4h": null
       },
@@ -7776,43 +7714,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -7.3,
+      "rs20": -7.9,
       "earnings": null,
-      "trigger_danger_raw": false
+      "trigger_danger_raw": true
      },
      "options": null,
-     "vol_ratio": 0.060348204611634836,
+     "vol_ratio": 0.6361590168501723,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 0.4,
-      "ret5_pct": 1.3,
-      "vol_vs_prior": 0.08,
-      "vol_vs_med5": 0.08,
-      "vol_backing": 0.08,
-      "climax_high": 20.38,
-      "close_vs_high_pct": -0.3,
+      "day_chg_pct": -0.2,
+      "ret5_pct": 0.6,
+      "vol_vs_prior": 0.87,
+      "vol_vs_med5": 0.87,
+      "vol_backing": 0.87,
+      "climax_high": 20.45,
+      "close_vs_high_pct": -1.4,
       "base_high": 20.9
      },
-     "atr_pct": 2.759787126737811,
+     "atr_pct": 2.832063179209417,
      "atr_pct_rank": 0.0,
      "weekly_ema10_dist_pct": -8.87,
      "weekly_ema10_dist_prev_pct": -12.05,
      "weekly_mid_slope5_pct": -3.89,
      "weekly_mid_slope5_prev_pct": -1.39,
      "weekly_mid_slope_pct_wk": -0.78,
-     "daily_mid_slope_pct_wk": -1.8,
-     "daily_boll_lower_slope_pct_wk": 0.9,
+     "daily_mid_slope_pct_wk": -1.83,
+     "daily_boll_lower_slope_pct_wk": 0.82,
      "daily_boll_lower_slope_prev_pct_wk": 1.03,
      "daily_boll_lower_slope_prev2_pct_wk": 1.12,
      "daily_boll_lower_slope_prev3_pct_wk": 1.4,
-     "daily_boll_mid_slope_pct_wk": -1.8,
+     "daily_boll_mid_slope_pct_wk": -1.83,
      "weekly_boll_lower_slope_pct_wk": -2.91,
      "weekly_boll_mid_slope_pct_wk": -0.78,
      "major_support": false,
      "major_reason": null,
      "next_major_support": true,
      "next_major_reason": "long weekly consolidation; old weekly base zone, origin 2024-05-20",
-     "drawdown_60d_pct": -25.63,
+     "drawdown_60d_pct": -26.14,
      "weekly_mid_down_weeks": 30,
      "weekly_macd_cross_down_bars_ago": 8,
      "weekly_macd_cross_down_date": "2026-10-19",
@@ -7835,29 +7773,29 @@ window.__BOLLINGER_TA_CN__ = {
       "trough_price": 24.08,
       "trough_date": "2026-10-19"
      },
-     "daily_macd_hist": 0.13740642934412928,
+     "daily_macd_hist": 0.1284719953608643,
      "daily_macd_hist_prev": 0.12219614432522419,
      "daily_macd_hist_prev2": 0.11008239437551404,
      "daily_macd_hist_prev3": 0.09113005259871199,
-     "daily_kdj_k": 50.9,
-     "daily_kdj_d": 42.6,
+     "daily_kdj_k": 47.0,
+     "daily_kdj_d": 41.3,
      "daily_kdj_k_prev": 43.7,
      "daily_kdj_d_prev": 38.4,
-     "daily_boll_mid": 20.504000091552733,
-     "daily_bounce_20d_low_pct": 4.05,
+     "daily_boll_mid": 20.49700012207031,
+     "daily_bounce_20d_low_pct": 3.33,
      "name": "Yunnan Aluminium Co., Ltd.",
      "name_cn": "\u4e91\u94dd\u80a1\u4efd",
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $20 \u00b7 exit above $21 \u00b7 target $17 \u00b7 RR 3.1\u00d7 \u00b7 US VIX 17.4 calm",
+     "trader_note": "SELL \u2014 entry $20 \u00b7 exit above $21 \u00b7 target $17 \u00b7 RR 2.6\u00d7 \u00b7 US VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 19.520000457763672,
-      "rr": 0.72,
+      "rr": 0.53,
       "would_flag": false
      },
      "reco": {
       "ticker": "000807.SZ",
-      "price": 20.309999465942383,
+      "price": 20.170000076293945,
       "verdict": "watch",
       "label": "WATCH",
       "conviction": "low-medium",
@@ -7869,7 +7807,7 @@ window.__BOLLINGER_TA_CN__ = {
        "\ud83d\udc8e undervalued",
        "support \u00a516.97",
        "resistance \u00a521.19",
-       "daily RSI 37",
+       "daily RSI 35",
        "monthly trend up",
        "bullish RSI divergence",
        "in reclaim/divergence scan",
@@ -7879,10 +7817,10 @@ window.__BOLLINGER_TA_CN__ = {
       "plan": "not at this price \u00b7 watch \u00a516.97\u2013\u00a517.48 (support)",
       "risks": [
        "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling steep (-0.78%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -0.9% vs middle band, %B 0.39",
+       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -1.6% vs middle band, %B 0.31",
        "trend still Down",
        "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +19.7% vs support \u00a516.97 (medium shelf score 9.0)",
+       "not at decent S/R area: +18.9% vs support \u00a516.97 (medium shelf score 9.0)",
        "weekly sticking to lower Bollinger band, bands sloping down",
        "timeframes bearish 3/3",
        "fresh weekly break of structure down"
@@ -7895,7 +7833,7 @@ window.__BOLLINGER_TA_CN__ = {
        21.19,
        24.08
       ],
-      "rr": 0.25,
+      "rr": 0.3,
       "watch_price": 16.97,
       "setup": "quality_watch",
       "trend": "Down",
@@ -7904,7 +7842,7 @@ window.__BOLLINGER_TA_CN__ = {
       "sr_area": {
        "decent": false,
        "support": 16.9667,
-       "dist_pct": 19.7,
+       "dist_pct": 18.9,
        "strength_label": "medium",
        "score": 9.0,
        "key_strong": false,
@@ -7912,18 +7850,18 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": false,
       "invalidation_atr_capped": false,
-      "atr_daily": 0.56,
+      "atr_daily": 0.57,
       "compression": {
        "tf": "daily",
        "state": "compression_forming",
        "context": "down",
        "bw_pct": 8.3,
        "bw_5ago_pct": 13.4,
-       "bw_rank": 0,
-       "dist_mid_pct": -0.9,
-       "pct_b": 0.39,
-       "mid_slope5_pct": -1.8,
-       "vol_backing": 0.08
+       "bw_rank": 1,
+       "dist_mid_pct": -1.6,
+       "pct_b": 0.31,
+       "mid_slope5_pct": -1.83,
+       "vol_backing": 0.87
       },
       "weekly_guard": {
        "ema10_dist_pct": -8.87,
@@ -7940,27 +7878,27 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -0.78,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": -1.8,
+      "daily_mid_slope_pct_wk": -1.83,
       "boll_slopes": {
-       "daily_lower_pct_wk": 0.9,
-       "daily_mid_pct_wk": -1.8,
+       "daily_lower_pct_wk": 0.82,
+       "daily_mid_pct_wk": -1.83,
        "weekly_lower_pct_wk": -2.91,
        "weekly_mid_pct_wk": -0.78
       },
       "boll_lower_slope": {
-       "daily_pct_wk": 0.9,
+       "daily_pct_wk": 0.82,
        "weekly_pct_wk": -2.91
       },
       "boll_mid_slope": {
-       "daily_pct_wk": -1.8,
+       "daily_pct_wk": -1.83,
        "weekly_pct_wk": -0.78
       },
       "major_support": false,
       "major_reason": null,
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": 0.9,
-       "daily_mid_slope_pct_wk": -1.8,
+       "daily_lower_slope_pct_wk": 0.82,
+       "daily_mid_slope_pct_wk": -1.83,
        "weekly_mid_slope_pct_wk": -0.78,
        "at_major_support": false,
        "major_support": false,
@@ -7970,7 +7908,7 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_small_starter": false,
        "prior_downtrend": true,
        "prior_downtrend_txt": "-26% below 60d high",
-       "drawdown_60d_pct": -25.63,
+       "drawdown_60d_pct": -26.14,
        "weekly_mid_down_weeks": 30.0,
        "blocked": false
       },
@@ -7978,16 +7916,16 @@ window.__BOLLINGER_TA_CN__ = {
       "lower_band_curl": {
        "present": false,
        "at_major_support": false,
-       "slope_pct_wk": 0.9,
+       "slope_pct_wk": 0.82,
        "slope_prev_pct_wk": 1.03,
        "slope_prev2_pct_wk": 1.12,
        "slope_prev3_pct_wk": 1.4,
        "slope_leg": false,
        "macd_leg": true,
        "kdj_leg": true,
-       "daily_macd_hist": 0.13740642934412928,
-       "daily_kdj_k": 50.9,
-       "daily_kdj_d": 42.6
+       "daily_macd_hist": 0.1284719953608643,
+       "daily_kdj_k": 47.0,
+       "daily_kdj_d": 41.3
       },
       "weekly_macd_kdj": {
        "hist": -0.5385546962163594,
@@ -8018,12 +7956,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.13740642934412928,
+       "daily_hist": 0.1284719953608643,
        "daily_hist_prev": 0.12219614432522419,
        "daily_hist_prev2": 0.11008239437551404,
        "daily_hist_prev3": 0.09113005259871199,
-       "daily_kdj_k": 50.9,
-       "daily_kdj_d": 42.6,
+       "daily_kdj_k": 47.0,
+       "daily_kdj_d": 41.3,
        "daily_kdj_k_prev": 43.7,
        "down": false,
        "blocked": false,
@@ -8031,14 +7969,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.13740642934412928,
+       "hist": 0.1284719953608643,
        "hist_prev": 0.12219614432522419,
        "hist_prev2": 0.11008239437551404,
        "hist_prev3": 0.09113005259871199,
        "hist_shrinking_3plus": false,
-       "k": 50.9,
-       "d": 42.6,
-       "j": 67.5,
+       "k": 47.0,
+       "d": 41.3,
+       "j": 58.5,
        "k_prev": 43.7,
        "down": false,
        "weekly_kdj_down": false,
@@ -8047,17 +7985,17 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "resistance_checkpoint": {
-       "checkpoint": 20.504000091552733,
+       "checkpoint": 20.49700012207031,
        "checkpoint_kind": "daily Bollinger middle band",
-       "dist_below_pct": 0.95,
-       "daily_boll_mid": 20.504000091552733,
-       "bounce_20d_low_pct": 4.05,
+       "dist_below_pct": 1.6,
+       "daily_boll_mid": 20.49700012207031,
+       "bounce_20d_low_pct": 3.33,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.3854943235954931,
+       "pct_b_d": 0.3089259442207081,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -8181,7 +8119,7 @@ window.__BOLLINGER_TA_CN__ = {
        "\ud83d\udc8e undervalued \u4f4e\u4f30",
        "support \u652f\u6491 \u00a516.97",
        "resistance \u963b\u529b \u00a521.19",
-       "daily \u65e5\u7ebf RSI 37",
+       "daily \u65e5\u7ebf RSI 35",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
        "bullish RSI divergence \u770b\u6da8RSI\u80cc\u79bb",
        "in reclaim/divergence scan \u5728reclaim/divergence\u626b\u63cf\u540d\u5355\u4e2d",
@@ -8190,10 +8128,10 @@ window.__BOLLINGER_TA_CN__ = {
       ],
       "risks_zh": [
        "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -8.9% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-0.78%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -0.9% vs middle band, %B 0.39 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd8.3%",
+       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -1.6% vs middle band, %B 0.31 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd8.3%",
        "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-       "not at decent S/R area: +19.7% vs support \u00a516.97 (medium shelf score 9.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a516.97 +19.7%",
+       "not at decent S/R area: +18.9% vs support \u00a516.97 (medium shelf score 9.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a516.97 +18.9%",
        "weekly sticking to lower Bollinger band, bands sloping down \u5468\u7ebf\u8d34\u7740\u5e03\u6797\u4e0b\u8f68\uff0c\u8f68\u9053\u5411\u4e0b\u503e\u659c",
        "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
        "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b"
@@ -8209,35 +8147,123 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "002049.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 52.68000030517578,
-     "call": "Down",
+     "price": 53.68000030517578,
+     "call": "Sideways",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Neutral",
+      "daily": "Bullish",
       "4h": "Bullish"
      },
      "rsi_w": 39.32353950547069,
-     "rsi_d": 53.862812448612274,
-     "rsi_4h": 55.52332157918635,
+     "rsi_d": 57.071009044370214,
+     "rsi_4h": 59.81610195724856,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
-      "4h": -1
+      "4h": 1
      },
-     "support": 46.4,
+     "support": 52.7,
      "resistance": 56.33,
      "support_tactical": 45.380001068115234,
      "resistance_tactical": 57.880001068115234,
      "sr": {
       "mode": "nearest-strong",
       "support": {
+       "lo": 52.173,
+       "hi": 53.227,
+       "center": 52.7,
+       "kind": "shelf",
+       "score": 6.3,
+       "evidence": "t1 (H0/L1) w4 last 2024-05-27",
+       "dist_pct": -1.8,
+       "touches": 1,
+       "weeks_in": 4,
+       "tests": 4,
+       "last_touch": "2024-05-27",
+       "monthly": false,
+       "age_years": null,
+       "formed": "2024-05-27",
+       "fatigue": {
+        "side": "support",
+        "tests_6m": 2,
+        "bounces_pct": [
+         7.4,
+         6.1
+        ],
+        "gaps_bars": [
+         8
+        ],
+        "shrinking": false,
+        "faster": false,
+        "fatigue": false,
+        "strength": "none",
+        "current_test": true,
+        "last_test": "2026-12-07",
+        "excluded_wrong_side_bars": 1
+       },
+       "key_strong": true,
+       "key_reason": "3+ bounces",
+       "major_support": true,
+       "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
+       "major_kind": "bounce",
+       "violent_bounce_pct": 47.3,
+       "violent_bounce_episodes": [
+        47.3,
+        13.8,
+        7.4
+       ],
+       "heavy_consolidation": false
+      },
+      "resistance": {
+       "lo": 55.7667,
+       "hi": 56.8933,
+       "center": 56.33,
+       "kind": "shelf",
+       "score": 8.3,
+       "evidence": "t2 (H1/L1) w4 last 2025-01-13",
+       "dist_pct": 4.9,
+       "touches": 2,
+       "weeks_in": 4,
+       "tests": 5,
+       "last_touch": "2025-01-13",
+       "monthly": false,
+       "age_years": null,
+       "formed": "2024-07-22",
+       "fatigue": {
+        "side": "resistance",
+        "tests_6m": 2,
+        "bounces_pct": [
+         19.4,
+         11.3
+        ],
+        "gaps_bars": [
+         6
+        ],
+        "shrinking": false,
+        "faster": false,
+        "fatigue": false,
+        "strength": "none",
+        "current_test": true,
+        "last_test": "2026-12-07",
+        "excluded_wrong_side_bars": 1
+       },
+       "key_strong": true,
+       "key_reason": "3+ bounces",
+       "major_support": false,
+       "major_reason": null,
+       "major_kind": null,
+       "violent_bounce_pct": null,
+       "violent_bounce_episodes": null,
+       "heavy_consolidation": false
+      },
+      "next_support": {
        "lo": 45.936,
        "hi": 46.864,
        "center": 46.4,
        "kind": "shelf",
        "score": 8.7,
        "evidence": "t2 (H0/L2) w2 last 2026-10-26",
-       "dist_pct": -11.9,
+       "dist_pct": -13.6,
        "touches": 2,
        "weeks_in": 2,
        "tests": 5,
@@ -8278,90 +8304,6 @@ window.__BOLLINGER_TA_CN__ = {
        ],
        "heavy_consolidation": false
       },
-      "resistance": {
-       "lo": 55.7667,
-       "hi": 56.8933,
-       "center": 56.33,
-       "kind": "shelf",
-       "score": 8.3,
-       "evidence": "t2 (H1/L1) w4 last 2025-01-13",
-       "dist_pct": 6.9,
-       "touches": 2,
-       "weeks_in": 4,
-       "tests": 5,
-       "last_touch": "2025-01-13",
-       "monthly": false,
-       "age_years": null,
-       "formed": "2024-07-22",
-       "fatigue": {
-        "side": "resistance",
-        "tests_6m": 2,
-        "bounces_pct": [
-         19.4,
-         11.3
-        ],
-        "gaps_bars": [
-         6
-        ],
-        "shrinking": false,
-        "faster": false,
-        "fatigue": false,
-        "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-07",
-        "excluded_wrong_side_bars": 1
-       },
-       "key_strong": true,
-       "key_reason": "3+ bounces",
-       "major_support": false,
-       "major_reason": null,
-       "major_kind": null,
-       "violent_bounce_pct": null,
-       "violent_bounce_episodes": null,
-       "heavy_consolidation": false
-      },
-      "next_support": {
-       "lo": 44.9262,
-       "hi": 45.8338,
-       "center": 45.38,
-       "kind": "shelf",
-       "score": 6.3,
-       "evidence": "t1 (H0/L1) w1 last 2026-11-23",
-       "dist_pct": -13.9,
-       "touches": 1,
-       "weeks_in": 1,
-       "tests": 3,
-       "last_touch": "2026-11-23",
-       "monthly": false,
-       "age_years": null,
-       "formed": "2026-11-23",
-       "fatigue": {
-        "side": "support",
-        "tests_6m": 1,
-        "bounces_pct": [
-         27.5
-        ],
-        "gaps_bars": [],
-        "shrinking": false,
-        "faster": false,
-        "fatigue": false,
-        "strength": "none",
-        "current_test": false,
-        "last_test": "2026-11-23",
-        "excluded_wrong_side_bars": 0
-       },
-       "key_strong": true,
-       "key_reason": "3+ bounces",
-       "major_support": true,
-       "major_reason": "violent prior bounce +69% in 4w",
-       "major_kind": "bounce",
-       "violent_bounce_pct": 69.2,
-       "violent_bounce_episodes": [
-        69.2,
-        27.5
-       ],
-       "heavy_consolidation": false
-      },
       "next_resistance": {
        "lo": 57.6081,
        "hi": 58.7719,
@@ -8369,7 +8311,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 10.7,
        "evidence": "t2 (H1/L1) w8 last 2026-11-30",
-       "dist_pct": 10.5,
+       "dist_pct": 8.4,
        "touches": 2,
        "weeks_in": 8,
        "tests": 6,
@@ -8408,10 +8350,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 178.9288787841797,
       "ath_week": "2022-08-08",
-      "ath_dist_pct": -70.6,
+      "ath_dist_pct": -70.0,
       "atl": 1.1111129522323608,
       "atl_week": "2005-06-06",
-      "atl_dist_pct": 4641.2,
+      "atl_dist_pct": 4731.2,
       "first_bar": "2005-06-06"
      },
      "bos": {
@@ -8438,46 +8380,44 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "level_strength": {
       "support": {
-       "label": "medium",
-       "score": 8.7,
+       "label": "weak",
+       "score": 6.3,
        "kind": "shelf",
        "monthly": false,
-       "touches": 2,
-       "weeks_in": 2,
-       "tests": 5,
-       "last_touch": "2026-10-26",
-       "dist_pct": -11.9,
-       "evidence": "t2 (H0/L2) w2 last 2026-10-26",
+       "touches": 1,
+       "weeks_in": 4,
+       "tests": 4,
+       "last_touch": "2024-05-27",
+       "dist_pct": -1.8,
+       "evidence": "t1 (H0/L1) w4 last 2024-05-27",
        "key_strong": true,
        "key_reason": "3+ bounces",
        "major_support": true,
-       "major_reason": "violent prior bounce +67% in 4w",
+       "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
        "major_kind": "bounce",
-       "violent_bounce_pct": 67.3,
+       "violent_bounce_pct": 47.3,
        "violent_bounce_episodes": [
-        67.3,
-        3.6,
-        65.5,
-        22.0,
-        24.7
+        47.3,
+        13.8,
+        7.4
        ],
        "fatigue": {
         "side": "support",
         "tests_6m": 2,
         "bounces_pct": [
-         22.0,
-         24.7
+         7.4,
+         6.1
         ],
         "gaps_bars": [
-         4
+         8
         ],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": false,
-        "last_test": "2026-11-23",
-        "excluded_wrong_side_bars": 0
+        "current_test": true,
+        "last_test": "2026-12-07",
+        "excluded_wrong_side_bars": 1
        }
       },
       "resistance": {
@@ -8489,7 +8429,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 4,
        "tests": 5,
        "last_touch": "2025-01-13",
-       "dist_pct": 6.9,
+       "dist_pct": 4.9,
        "evidence": "t2 (H1/L1) w4 last 2025-01-13",
        "key_strong": true,
        "key_reason": "3+ bounces",
@@ -8519,30 +8459,34 @@ window.__BOLLINGER_TA_CN__ = {
       }
      },
      "sr_near": {
-      "support": false,
+      "support": true,
       "resistance": false
      },
-     "rs20": 6.3,
+     "rs20": 8.4,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
-     "align_up": 1,
+     "align_up": 2,
      "align_down": 0,
      "align_detail": {
+      "momentum_turn": {
+       "up": [
+        "D"
+       ]
+      },
       "rsi_state": {
        "up": [
-        "D",
-        "2H"
+        "D"
        ]
       }
      },
-     "align_breadth_up": 1,
+     "align_breadth_up": 0,
      "align_breadth_down": 0,
      "monthly_trend": "down",
      "monthly_macd_up": false,
      "bearish_fade": false,
-     "monthly_conviction": "high",
+     "monthly_conviction": null,
      "fib": {
       "weekly": {
        "level": 74.185,
@@ -8565,9 +8509,9 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": -0.062003271939374924,
+     "cmf_daily": -0.041650573844618635,
      "cmf_weekly": -0.04290805799765207,
-     "cmf_state": "dist",
+     "cmf_state": "neutral",
      "cmf_accumulating": false,
      "cmf_distributing": true,
      "cmf_streak_state": "dist",
@@ -8575,8 +8519,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": true,
-     "momentum_norm": -0.0265,
-     "momentum_icons": 1,
+     "momentum_norm": null,
+     "momentum_icons": null,
      "momentum_streak_state": "up",
      "momentum_streak_days": 16,
      "momentum_streak_prev_state": null,
@@ -8589,14 +8533,14 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -4.8,
+     "rs_3m_pct": -3.1,
      "rs_dir": "rising",
      "rs_state": "neutral",
-     "rs_3m": -4.8,
+     "rs_3m": -3.1,
      "rs_3m_trend": "rising",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 54 mid-range, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 top-10 holders net buying $436M; P/E cheap vs own history/sector",
+     "rationale": "weekly downtrend, daily RSI 57 firm, daily MACD turning up, 2H MACD positive and rising, sitting on shelf support",
+     "fundamentals_note": "lean positive \u2014 top-10 holders net buying $436M; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -8617,14 +8561,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 63.5
       },
       "daily": {
-       "k": 31.8,
-       "d": 33.8,
-       "j": 27.9
+       "k": 38.4,
+       "d": 36.0,
+       "j": 43.2
       },
       "4h": {
-       "k": 47.5,
-       "d": 41.4,
-       "j": 59.7
+       "k": 58.8,
+       "d": 50.9,
+       "j": 74.4
       }
      },
      "structure": {
@@ -8653,13 +8597,7 @@ window.__BOLLINGER_TA_CN__ = {
         "filled_pct": 0,
         "bars_ago": 15
        },
-       "above": {
-        "low": 58.88,
-        "high": 60.6,
-        "partial": true,
-        "filled_pct": 1,
-        "bars_ago": 54
-       },
+       "above": null,
        "below_virgin": null,
        "above_virgin": null
       },
@@ -8686,10 +8624,10 @@ window.__BOLLINGER_TA_CN__ = {
       "band_break": {
        "weekly": null,
        "daily": null,
-       "4h": null
+       "4h": "up"
       },
-      "trigger_proximity_pct": 1.9,
-      "trigger_danger": true,
+      "trigger_proximity_pct": 3.8,
+      "trigger_danger": false,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
@@ -8782,13 +8720,7 @@ window.__BOLLINGER_TA_CN__ = {
          "filled_pct": 0,
          "bars_ago": 15
         },
-        "above": {
-         "low": 58.88,
-         "high": 60.6,
-         "partial": true,
-         "filled_pct": 1,
-         "bars_ago": 54
-        },
+        "above": null,
         "below_virgin": null,
         "above_virgin": null
        },
@@ -8804,43 +8736,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": 6.3,
+      "rs20": 8.4,
       "earnings": null,
-      "trigger_danger_raw": true
+      "trigger_danger_raw": false
      },
      "options": null,
-     "vol_ratio": 0.20756943984599002,
+     "vol_ratio": 1.463766120196985,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 2.7,
-      "ret5_pct": 1.3,
-      "vol_vs_prior": 0.32,
-      "vol_vs_med5": 0.31,
-      "vol_backing": 0.31,
-      "climax_high": 53.1,
-      "close_vs_high_pct": -0.8,
+      "day_chg_pct": 4.6,
+      "ret5_pct": 3.2,
+      "vol_vs_prior": 2.23,
+      "vol_vs_med5": 2.19,
+      "vol_backing": 2.19,
+      "climax_high": 54.99,
+      "close_vs_high_pct": -2.4,
       "base_high": 55.94
      },
-     "atr_pct": 4.116321551899293,
-     "atr_pct_rank": 71.31474103585657,
+     "atr_pct": 4.291129698004678,
+     "atr_pct_rank": 73.70517928286853,
      "weekly_ema10_dist_pct": -2.73,
      "weekly_ema10_dist_prev_pct": -0.38,
      "weekly_mid_slope5_pct": -8.58,
      "weekly_mid_slope5_prev_pct": -11.07,
      "weekly_mid_slope_pct_wk": -1.72,
-     "daily_mid_slope_pct_wk": 1.19,
-     "daily_boll_lower_slope_pct_wk": 2.02,
+     "daily_mid_slope_pct_wk": 1.29,
+     "daily_boll_lower_slope_pct_wk": 1.96,
      "daily_boll_lower_slope_prev_pct_wk": 1.54,
      "daily_boll_lower_slope_prev2_pct_wk": 0.7,
      "daily_boll_lower_slope_prev3_pct_wk": 0.14,
-     "daily_boll_mid_slope_pct_wk": 1.19,
+     "daily_boll_mid_slope_pct_wk": 1.29,
      "weekly_boll_lower_slope_pct_wk": 0.4,
      "weekly_boll_mid_slope_pct_wk": -1.72,
      "major_support": true,
-     "major_reason": "violent prior bounce +67% in 4w",
+     "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
      "next_major_support": true,
-     "next_major_reason": "violent prior bounce +69% in 4w",
-     "drawdown_60d_pct": -15.97,
+     "next_major_reason": "violent prior bounce +67% in 4w",
+     "drawdown_60d_pct": -14.37,
      "weekly_mid_down_weeks": 22,
      "weekly_macd_cross_down_bars_ago": 22,
      "weekly_macd_cross_down_date": "2026-07-13",
@@ -8863,81 +8795,75 @@ window.__BOLLINGER_TA_CN__ = {
       "trough_price": 59.81,
       "trough_date": "2026-07-20"
      },
-     "daily_macd_hist": 0.0722910990445553,
+     "daily_macd_hist": 0.13610876286221701,
      "daily_macd_hist_prev": 0.03198311938656109,
      "daily_macd_hist_prev2": 0.10355685131245812,
      "daily_macd_hist_prev3": 0.17263550710320805,
-     "daily_kdj_k": 31.8,
-     "daily_kdj_d": 33.8,
+     "daily_kdj_k": 38.4,
+     "daily_kdj_d": 36.0,
      "daily_kdj_k_prev": 27.6,
      "daily_kdj_d_prev": 34.8,
-     "daily_boll_mid": 51.3125,
-     "daily_bounce_20d_low_pct": 16.09,
+     "daily_boll_mid": 51.3625,
+     "daily_bounce_20d_low_pct": 18.29,
      "name": "Unigroup Guoxin Microelectronics Co., Ltd.",
      "name_cn": "\u7d2b\u5149\u56fd\u5fae",
-     "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $53 \u00b7 exit above $57 \u00b7 target $46 \u00b7 RR 1.5\u00d7 \u00b7 US VIX 17.4 calm",
+     "trader_flag": null,
+     "trader_note": null,
      "trader_lt": false,
-     "trader_shadow": {
-      "target": 45.380001068115234,
-      "rr": 1.73,
-      "would_flag": true
-     },
+     "trader_shadow": null,
      "reco": {
       "ticker": "002049.SZ",
-      "price": 52.68000030517578,
-      "verdict": "sell",
-      "label": "SELL",
-      "conviction": "low-medium",
+      "price": 53.68000030517578,
+      "verdict": "hold",
+      "label": "HOLD",
+      "conviction": "low",
       "why": [
+       "lower-band curl at major support \u00a552.70 (violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27): daily lower band slope +2.0%/wk pointing up (was +0.7% -> +1.5%/wk), daily KDJ K 38 turning up (D 36)",
        "Score 2/10 Weak",
        "Value Shrinking",
-       "support \u00a546.40",
+       "support \u00a552.70",
        "resistance \u00a556.33",
-       "daily RSI 54",
+       "daily RSI 57",
        "monthly trend down",
+       "decent S/R area: +1.9% above support \u00a552.70 (key strong score 6.3)",
+       "timeframes bullish 2/3",
        "P/E cheap vs own history",
        "weekly MACD positive",
-       "unfilled bullish FVG below",
-       "daily MACD positive"
+       "unfilled bullish FVG below"
       ],
-      "plan": "sell/avoid \u00b7 target \u00a546.40 \u00b7 invalidation close above \u00a556.89",
+      "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
-       "trend still Down",
        "monthly trend down",
        "money flow distribution",
        "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0",
-       "not at decent S/R area: +13.5% vs support \u00a546.40 (key strong score 8.7)",
-       "daily CMF distribution -0.06",
        "revenue growth -24%",
-       "estimates 90d -19%"
+       "estimates 90d -19%",
+       "flow out 4d (quiet)"
       ],
       "zone_low": null,
       "zone_high": null,
-      "invalidation": 56.89,
-      "target": 46.4,
-      "targets": [
-       46.4
-      ],
-      "rr": 1.49,
+      "invalidation": null,
+      "target": null,
+      "targets": [],
+      "rr": null,
       "watch_price": null,
-      "setup": "weak_extended",
-      "trend": "Down",
+      "setup": "none",
+      "trend": "Sideways",
       "index": false,
       "name_cn": "\u7d2b\u5149\u56fd\u5fae",
       "sr_area": {
-       "decent": false,
-       "support": 46.4,
-       "dist_pct": 13.5,
-       "strength_label": "medium",
-       "score": 8.7,
+       "decent": true,
+       "support": 52.7,
+       "dist_pct": 1.9,
+       "strength_label": "weak",
+       "score": 6.3,
        "key_strong": true,
-       "add_exception": false
+       "add_exception": true
       },
       "invalidation_atr_widened": false,
       "invalidation_atr_capped": false,
-      "atr_daily": 2.17,
+      "atr_daily": 2.3,
       "weekly_guard": {
        "ema10_dist_pct": -2.73,
        "ema10_dist_prev_pct": -0.38,
@@ -8953,54 +8879,54 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -1.72,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": 1.19,
+      "daily_mid_slope_pct_wk": 1.29,
       "boll_slopes": {
-       "daily_lower_pct_wk": 2.02,
-       "daily_mid_pct_wk": 1.19,
+       "daily_lower_pct_wk": 1.96,
+       "daily_mid_pct_wk": 1.29,
        "weekly_lower_pct_wk": 0.4,
        "weekly_mid_pct_wk": -1.72
       },
       "boll_lower_slope": {
-       "daily_pct_wk": 2.02,
+       "daily_pct_wk": 1.96,
        "weekly_pct_wk": 0.4
       },
       "boll_mid_slope": {
-       "daily_pct_wk": 1.19,
+       "daily_pct_wk": 1.29,
        "weekly_pct_wk": -1.72
       },
       "major_support": true,
-      "major_reason": "violent prior bounce +67% in 4w",
+      "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": 2.02,
-       "daily_mid_slope_pct_wk": 1.19,
+       "daily_lower_slope_pct_wk": 1.96,
+       "daily_mid_slope_pct_wk": 1.29,
        "weekly_mid_slope_pct_wk": -1.72,
-       "at_major_support": false,
+       "at_major_support": true,
        "major_support": true,
-       "major_reason": "violent prior bounce +67% in 4w",
+       "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
        "major_kind": "bounce",
-       "major_below": 45.38,
+       "major_below": 46.4,
        "capitulation_small_starter": false,
        "prior_downtrend": true,
-       "prior_downtrend_txt": "-16% below 60d high",
-       "drawdown_60d_pct": -15.97,
+       "prior_downtrend_txt": "weekly middle angle down 22 weeks",
+       "drawdown_60d_pct": -14.37,
        "weekly_mid_down_weeks": 22.0,
        "blocked": false
       },
       "size_cap_pct": null,
       "lower_band_curl": {
-       "present": false,
-       "at_major_support": false,
-       "slope_pct_wk": 2.02,
+       "present": true,
+       "at_major_support": true,
+       "slope_pct_wk": 1.96,
        "slope_prev_pct_wk": 1.54,
        "slope_prev2_pct_wk": 0.7,
        "slope_prev3_pct_wk": 0.14,
        "slope_leg": true,
        "macd_leg": false,
        "kdj_leg": true,
-       "daily_macd_hist": 0.0722910990445553,
-       "daily_kdj_k": 31.8,
-       "daily_kdj_d": 33.8
+       "daily_macd_hist": 0.13610876286221701,
+       "daily_kdj_k": 38.4,
+       "daily_kdj_d": 36.0
       },
       "weekly_macd_kdj": {
        "hist": 0.18130965821058354,
@@ -9031,12 +8957,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.0722910990445553,
+       "daily_hist": 0.13610876286221701,
        "daily_hist_prev": 0.03198311938656109,
        "daily_hist_prev2": 0.10355685131245812,
        "daily_hist_prev3": 0.17263550710320805,
-       "daily_kdj_k": 31.8,
-       "daily_kdj_d": 33.8,
+       "daily_kdj_k": 38.4,
+       "daily_kdj_d": 36.0,
        "daily_kdj_k_prev": 27.6,
        "down": false,
        "blocked": false,
@@ -9044,14 +8970,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.0722910990445553,
+       "hist": 0.13610876286221701,
        "hist_prev": 0.03198311938656109,
        "hist_prev2": 0.10355685131245812,
        "hist_prev3": 0.17263550710320805,
        "hist_shrinking_3plus": false,
-       "k": 31.8,
-       "d": 33.8,
-       "j": 27.9,
+       "k": 38.4,
+       "d": 36.0,
+       "j": 43.2,
        "k_prev": 27.6,
        "down": false,
        "weekly_kdj_down": false,
@@ -9062,15 +8988,15 @@ window.__BOLLINGER_TA_CN__ = {
       "resistance_checkpoint": {
        "checkpoint": 56.33,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 6.48,
-       "daily_boll_mid": 51.3125,
-       "bounce_20d_low_pct": 16.09,
+       "dist_below_pct": 4.7,
+       "daily_boll_mid": 51.3625,
+       "bounce_20d_low_pct": 18.29,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.6499913989685767,
+       "pct_b_d": 0.7497991285290672,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -9090,19 +9016,19 @@ window.__BOLLINGER_TA_CN__ = {
         "side": "support",
         "tests_6m": 2,
         "bounces_pct": [
-         22.0,
-         24.7
+         7.4,
+         6.1
         ],
         "gaps_bars": [
-         4
+         8
         ],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": false,
-        "last_test": "2026-11-23",
-        "excluded_wrong_side_bars": 0,
+        "current_test": true,
+        "last_test": "2026-12-07",
+        "excluded_wrong_side_bars": 1,
         "key_strong": true,
         "key_reason": "3+ bounces",
         "active": false
@@ -9130,11 +9056,17 @@ window.__BOLLINGER_TA_CN__ = {
        }
       },
       "confirmation_types": [
+       "above_ema20_sma50",
        "weekly_no_stabilization",
        "weekly_mid_slope_steep_down",
-       "no_sr_area"
+       "major_support_bounce",
+       "lower_band_curl",
+       "sr_area"
       ],
-      "confirmation_families": [],
+      "confirmation_families": [
+       "lower_band_curl",
+       "reclaim"
+      ],
       "data_used": [
        "align_up",
        "analyst_target",
@@ -9151,13 +9083,11 @@ window.__BOLLINGER_TA_CN__ = {
        "fcf_yield",
        "fcf_yoy",
        "forward_pe",
-       "fvg_above",
        "fvg_below",
        "health_dots",
        "int_coverage",
        "macd_d",
        "macd_w",
-       "momentum_icons",
        "momentum_streak",
        "monthly_trend",
        "pct_b_d",
@@ -9182,65 +9112,63 @@ window.__BOLLINGER_TA_CN__ = {
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
-      "stage": null,
-      "next_trigger": "reclaim above invalidation",
       "why_zh": [
+       "lower-band curl at major support \u4e3b\u8981\u652f\u6491\u5904\u4e0b\u8f68\u4e0a\u5377 \u00a552.70 (violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +47% in 4w 4\u5468\u5185; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-05-27): daily lower band slope \u65e5\u7ebf\u4e0b\u8f68\u659c\u7387 +2.0%/wk pointing up \u6307\u5411\u5411\u4e0a (was +0.7% -> +1.5%/wk), daily KDJ \u65e5\u7ebfKDJ K 38 turning up \u8f6c\u5347 (D 36)",
        "Score \u8bc4\u5206 2/10 Weak \u5f31",
        "Value \u4f30\u503c Shrinking \u840e\u7f29",
-       "support \u652f\u6491 \u00a546.40",
+       "support \u652f\u6491 \u00a552.70",
        "resistance \u963b\u529b \u00a556.33",
-       "daily \u65e5\u7ebf RSI 54",
+       "daily \u65e5\u7ebf RSI 57",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+       "decent S/R area: +1.9% above support \u00a552.70 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a552.70 +1.9%",
+       "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
        "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
        "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
-       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
-       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
+       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
       ],
       "risks_zh": [
        "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
-       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
        "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
        "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-       "not at decent S/R area: +13.5% vs support \u00a546.40 (key strong score 8.7) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a546.40 +13.5%",
-       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.06",
        "revenue growth \u8425\u6536\u589e\u957f -24%",
-       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -19%"
+       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -19%",
+       "flow \u8d44\u91d1\u6d41 out \u6d41\u51fa 4\u5929 (quiet \u6084\u6084)"
       ],
-      "plan_zh": "sell/avoid \u5356\u51fa/\u56de\u907f \u00b7 target \u76ee\u6807 \u00a546.40 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a556.89",
-      "next_trigger_zh": "reclaim above invalidation \u6536\u590d\u5931\u6548\u4f4d\u4e0a\u65b9",
+      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
       "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
-      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +67% in 4w 4\u5468\u5185",
-      "label_zh": "SELL \u5356\u51fa"
+      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +47% in 4w 4\u5468\u5185; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-05-27",
+      "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
-      "Daily bias Bearish \u2192 Neutral",
+      "Call Down \u2192 Conflict",
+      "Daily bias Bearish \u2192 Bullish",
       "2H bias Neutral \u2192 Bullish",
-      "Now within 0.5x ATR of the exit trigger",
-      "Trader flag set: SELL"
+      "\u25b2 alignments 0\u21922",
+      "Downside warning cleared"
      ]
     },
     {
      "ticker": "002001.SZ",
      "index": null,
      "tf_short": "2H",
-     "price": 25.860000610351562,
-     "call": "Sideways",
+     "price": 26.100000381469727,
+     "call": "Down",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Bullish",
+      "daily": "Neutral",
       "4h": "Bullish"
      },
      "rsi_w": 44.121332009457504,
-     "rsi_d": 55.485883768196956,
-     "rsi_4h": 63.30457837950387,
+     "rsi_d": 57.870880390313665,
+     "rsi_4h": 66.21169181962236,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
       "4h": 1
      },
      "support": 25.11,
-     "resistance": 26.19,
+     "resistance": 27.0533,
      "support_tactical": 23.959999084472656,
      "resistance_tactical": 26.030000686645508,
      "sr": {
@@ -9252,7 +9180,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 18.3,
        "evidence": "t6 (H4/L2) w7 last 2026-10-19",
-       "dist_pct": -2.9,
+       "dist_pct": -3.8,
        "touches": 6,
        "weeks_in": 7,
        "tests": 3,
@@ -9290,96 +9218,13 @@ window.__BOLLINGER_TA_CN__ = {
        "heavy_consolidation": true
       },
       "resistance": {
-       "lo": 25.9281,
-       "hi": 26.4519,
-       "center": 26.19,
-       "kind": "shelf",
-       "score": 9.0,
-       "evidence": "t2 (H1/L1) w3 last 2026-08-24",
-       "dist_pct": 1.3,
-       "touches": 2,
-       "weeks_in": 3,
-       "tests": 4,
-       "last_touch": "2026-08-24",
-       "monthly": false,
-       "age_years": null,
-       "formed": "2025-11-10",
-       "fatigue": {
-        "side": "resistance",
-        "tests_6m": 3,
-        "bounces_pct": [
-         4.3,
-         5.1,
-         null
-        ],
-        "gaps_bars": [
-         3,
-         4
-        ],
-        "shrinking": false,
-        "faster": false,
-        "fatigue": false,
-        "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 3
-       },
-       "key_strong": true,
-       "key_reason": "3+ bounces",
-       "major_support": false,
-       "major_reason": null,
-       "major_kind": null,
-       "violent_bounce_pct": null,
-       "violent_bounce_episodes": null,
-       "heavy_consolidation": false
-      },
-      "next_support": {
-       "lo": 23.6214,
-       "hi": 24.0986,
-       "center": 23.86,
-       "kind": "shelf",
-       "score": 11.3,
-       "evidence": "t3 (H0/L3) w4 last 2026-11-23",
-       "dist_pct": -7.7,
-       "touches": 3,
-       "weeks_in": 4,
-       "tests": 6,
-       "last_touch": "2026-11-23",
-       "monthly": false,
-       "age_years": null,
-       "formed": "2025-11-24",
-       "fatigue": {
-        "side": "support",
-        "tests_6m": 1,
-        "bounces_pct": [
-         9.1
-        ],
-        "gaps_bars": [],
-        "shrinking": false,
-        "faster": false,
-        "fatigue": false,
-        "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-07",
-        "excluded_wrong_side_bars": 0
-       },
-       "key_strong": true,
-       "key_reason": "3+ bounces",
-       "major_support": false,
-       "major_reason": null,
-       "major_kind": null,
-       "violent_bounce_pct": null,
-       "violent_bounce_episodes": [],
-       "heavy_consolidation": false
-      },
-      "next_resistance": {
        "lo": 26.7828,
        "hi": 27.3239,
        "center": 27.0533,
        "kind": "shelf",
        "score": 10.7,
        "evidence": "t3 (H2/L1) w2 last 2026-11-02",
-       "dist_pct": 4.6,
+       "dist_pct": 3.7,
        "touches": 3,
        "weeks_in": 2,
        "tests": 3,
@@ -9414,14 +9259,95 @@ window.__BOLLINGER_TA_CN__ = {
        "violent_bounce_episodes": null,
        "heavy_consolidation": false
       },
+      "next_support": {
+       "lo": 23.6214,
+       "hi": 24.0986,
+       "center": 23.86,
+       "kind": "shelf",
+       "score": 11.3,
+       "evidence": "t3 (H0/L3) w4 last 2026-11-23",
+       "dist_pct": -8.6,
+       "touches": 3,
+       "weeks_in": 4,
+       "tests": 6,
+       "last_touch": "2026-11-23",
+       "monthly": false,
+       "age_years": null,
+       "formed": "2025-11-24",
+       "fatigue": {
+        "side": "support",
+        "tests_6m": 1,
+        "bounces_pct": [
+         9.1
+        ],
+        "gaps_bars": [],
+        "shrinking": false,
+        "faster": false,
+        "fatigue": false,
+        "strength": "none",
+        "current_test": true,
+        "last_test": "2026-12-07",
+        "excluded_wrong_side_bars": 0
+       },
+       "key_strong": true,
+       "key_reason": "3+ bounces",
+       "major_support": false,
+       "major_reason": null,
+       "major_kind": null,
+       "violent_bounce_pct": null,
+       "violent_bounce_episodes": [],
+       "heavy_consolidation": false
+      },
+      "next_resistance": {
+       "lo": 31.4127,
+       "hi": 32.0473,
+       "center": 31.73,
+       "kind": "shelf",
+       "score": 9.0,
+       "evidence": "t2 (H2/L0) w3 last 2026-08-10",
+       "dist_pct": 21.6,
+       "touches": 2,
+       "weeks_in": 3,
+       "tests": 3,
+       "last_touch": "2026-08-10",
+       "monthly": false,
+       "age_years": null,
+       "formed": "2026-07-20",
+       "fatigue": {
+        "side": "resistance",
+        "tests_6m": 2,
+        "bounces_pct": [
+         10.5,
+         17.7
+        ],
+        "gaps_bars": [
+         7
+        ],
+        "shrinking": false,
+        "faster": false,
+        "fatigue": false,
+        "strength": "none",
+        "current_test": false,
+        "last_test": "2026-08-10",
+        "excluded_wrong_side_bars": 0
+       },
+       "key_strong": true,
+       "key_reason": "3+ bounces",
+       "major_support": false,
+       "major_reason": null,
+       "major_kind": null,
+       "violent_bounce_pct": null,
+       "violent_bounce_episodes": null,
+       "heavy_consolidation": false
+      },
       "broken_support": null,
       "broken_resistance": null,
       "ath": 40.189998626708984,
       "ath_week": "2026-03-09",
-      "ath_dist_pct": -35.7,
+      "ath_dist_pct": -35.1,
       "atl": 0.32276201248168945,
       "atl_week": "2005-05-30",
-      "atl_dist_pct": 7912.1,
+      "atl_dist_pct": 7986.5,
       "first_bar": "2004-06-21"
      },
      "bos": {
@@ -9440,9 +9366,9 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "break",
        "level": 25.8,
        "bars_ago": 0,
-       "close": 25.86,
+       "close": 26.1,
        "volume_confirmed": false,
-       "dist_pct": 0.23,
+       "dist_pct": 1.16,
        "fresh": true
       }
      },
@@ -9456,7 +9382,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 7,
        "tests": 3,
        "last_touch": "2026-10-19",
-       "dist_pct": -2.9,
+       "dist_pct": -3.8,
        "evidence": "t6 (H4/L2) w7 last 2026-10-19",
        "key_strong": true,
        "key_reason": "heavy consolidation + 3+ bounces",
@@ -9487,16 +9413,16 @@ window.__BOLLINGER_TA_CN__ = {
        }
       },
       "resistance": {
-       "label": "medium",
-       "score": 9.0,
+       "label": "strong",
+       "score": 10.7,
        "kind": "shelf",
        "monthly": false,
-       "touches": 2,
-       "weeks_in": 3,
-       "tests": 4,
-       "last_touch": "2026-08-24",
-       "dist_pct": 1.3,
-       "evidence": "t2 (H1/L1) w3 last 2026-08-24",
+       "touches": 3,
+       "weeks_in": 2,
+       "tests": 3,
+       "last_touch": "2026-11-02",
+       "dist_pct": 3.7,
+       "evidence": "t3 (H2/L1) w2 last 2026-11-02",
        "key_strong": true,
        "key_reason": "3+ bounces",
        "major_support": false,
@@ -9506,23 +9432,21 @@ window.__BOLLINGER_TA_CN__ = {
        "violent_bounce_episodes": null,
        "fatigue": {
         "side": "resistance",
-        "tests_6m": 3,
+        "tests_6m": 2,
         "bounces_pct": [
-         4.3,
-         5.1,
-         null
+         8.8,
+         11.4
         ],
         "gaps_bars": [
-         3,
-         4
+         8
         ],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 3
+        "current_test": false,
+        "last_test": "2026-11-09",
+        "excluded_wrong_side_bars": 1
        }
       }
      },
@@ -9530,24 +9454,28 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 0.1,
+     "rs20": 1.0,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
      "align_up": 2,
-     "align_down": 0,
+     "align_down": 1,
      "align_detail": {
       "momentum_turn": {
        "up": [
         "W",
-        "2H",
         "D"
        ]
       },
       "rsi_state": {
        "up": [
         "W"
+       ]
+      },
+      "band": {
+       "down": [
+        "2H"
        ]
       }
      },
@@ -9556,7 +9484,7 @@ window.__BOLLINGER_TA_CN__ = {
      "monthly_trend": "up",
      "monthly_macd_up": false,
      "bearish_fade": false,
-     "monthly_conviction": null,
+     "monthly_conviction": "against",
      "fib": {
       "weekly": {
        "level": 33.9901,
@@ -9579,7 +9507,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.18294212494665993,
+     "cmf_daily": 0.2010946094589441,
      "cmf_weekly": -0.11773549511936657,
      "cmf_state": "acc",
      "cmf_accumulating": false,
@@ -9589,8 +9517,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": null,
      "cmf_streak_prev_days": null,
      "cmf_streak_quiet": false,
-     "momentum_norm": null,
-     "momentum_icons": null,
+     "momentum_norm": -0.1623,
+     "momentum_icons": 1,
      "momentum_streak_state": "up",
      "momentum_streak_days": 9,
      "momentum_streak_prev_state": null,
@@ -9603,39 +9531,29 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": 2.9,
+     "rs_3m_pct": 3.8,
      "rs_dir": "rising",
      "rs_state": "leader",
-     "rs_3m": 2.9,
+     "rs_3m": 3.8,
      "rs_3m_trend": "rising",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 55 firm, daily MACD turning up, 2H MACD positive and rising, pressing shelf resistance",
-     "fundamentals_note": "mixed \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector; top-10 holders net selling $634M",
-     "turnaround": {
-      "signs": [
-       "MACD flipped up (2H)",
-       "RSI recovering from <35"
-      ],
-      "quality": true,
-      "bounce_risk": false,
-      "confirmed": false,
-      "days": 1,
-      "confirm_note": null
-     },
+     "rationale": "weekly downtrend, daily RSI 58 firm, daily MACD turning up, 2H MACD positive and rising, daily above upper Bollinger band (extended)",
+     "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector; top-10 holders net selling $634M",
+     "turnaround": null,
      "area": {
-      "buy": true,
-      "sell": false,
-      "buy_reasons": [
-       "quality turnaround"
-      ],
-      "sell_reasons": []
+      "buy": false,
+      "sell": true,
+      "buy_reasons": [],
+      "sell_reasons": [
+       "KDJ stretched (J 92 D)"
+      ]
      },
      "sell_zone": {
-      "low": 25.93,
-      "high": 26.45,
+      "low": 26.78,
+      "high": 27.32,
       "extension": false
      },
-     "sell_trigger": 25.8,
+     "sell_trigger": 26.0,
      "kdj": {
       "weekly": {
        "k": 41.1,
@@ -9643,19 +9561,19 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 55.1
       },
       "daily": {
-       "k": 76.9,
-       "d": 72.5,
-       "j": 85.7
+       "k": 79.4,
+       "d": 73.3,
+       "j": 91.5
       },
       "4h": {
-       "k": 78.8,
-       "d": 60.6,
-       "j": 115.3
+       "k": 87.0,
+       "d": 74.6,
+       "j": 111.8
       }
      },
      "structure": {
       "weekly": "mixed",
-      "daily": "HH/HL",
+      "daily": "mixed",
       "4h": "HH/HL"
      },
      "fvg": {
@@ -9699,23 +9617,23 @@ window.__BOLLINGER_TA_CN__ = {
       "vol_tier": 0,
       "band_break": {
        "weekly": null,
-       "daily": null,
+       "daily": "up",
        "4h": null
       },
-      "trigger_proximity_pct": 0.2,
+      "trigger_proximity_pct": 0.4,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
       "macd_flip": {
        "weekly": true,
        "daily": false,
-       "4h": true
+       "4h": false
       },
       "fund_conflict": false,
       "structure_flip": {
        "weekly": false,
-       "daily": true,
-       "4h": true
+       "daily": false,
+       "4h": false
       },
       "candle_pattern": {
        "weekly": null,
@@ -9727,13 +9645,13 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "state": "compression_breakout_up",
         "context": "down",
-        "bw_pct": 6.8,
+        "bw_pct": 7.1,
         "bw_5ago_pct": 7.1,
-        "bw_rank": 16,
-        "dist_mid_pct": 2.7,
-        "pct_b": 0.9,
-        "mid_slope5_pct": -0.04,
-        "vol_backing": 0.06
+        "bw_rank": 21,
+        "dist_mid_pct": 3.6,
+        "pct_b": 1.0,
+        "mid_slope5_pct": 0.01,
+        "vol_backing": 0.98
        },
        "4h": null
       },
@@ -9747,7 +9665,7 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": {
         "kind": "double_bottom",
         "neckline": 25.8,
-        "fresh_break": false,
+        "fresh_break": true,
         "scored": false
        },
        "4h": null
@@ -9778,9 +9696,9 @@ window.__BOLLINGER_TA_CN__ = {
         "kind": "break",
         "level": 25.8,
         "bars_ago": 0,
-        "close": 25.86,
+        "close": 26.1,
         "volume_confirmed": false,
-        "dist_pct": 0.23,
+        "dist_pct": 1.16,
         "fresh": true
        },
        "4h": null
@@ -9816,43 +9734,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": 0.1,
+      "rs20": 1.0,
       "earnings": null,
       "trigger_danger_raw": true
      },
      "options": null,
-     "vol_ratio": 0.053306471088648825,
+     "vol_ratio": 0.898137761694687,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 0.3,
-      "ret5_pct": 0.3,
-      "vol_vs_prior": 0.05,
-      "vol_vs_med5": 0.06,
-      "vol_backing": 0.06,
-      "climax_high": 25.9,
-      "close_vs_high_pct": -0.2,
+      "day_chg_pct": 1.2,
+      "ret5_pct": 1.3,
+      "vol_vs_prior": 0.82,
+      "vol_vs_med5": 0.98,
+      "vol_backing": 0.98,
+      "climax_high": 26.2,
+      "close_vs_high_pct": -0.4,
       "base_high": 26.03
      },
-     "atr_pct": 2.344984562127669,
-     "atr_pct_rank": 13.147410358565736,
+     "atr_pct": 2.4055236248069156,
+     "atr_pct_rank": 13.545816733067728,
      "weekly_ema10_dist_pct": 0.63,
      "weekly_ema10_dist_prev_pct": -0.44,
      "weekly_mid_slope5_pct": -3.99,
      "weekly_mid_slope5_prev_pct": -3.42,
      "weekly_mid_slope_pct_wk": -0.8,
-     "daily_mid_slope_pct_wk": -0.04,
-     "daily_boll_lower_slope_pct_wk": 0.13,
+     "daily_mid_slope_pct_wk": 0.01,
+     "daily_boll_lower_slope_pct_wk": -0.0,
      "daily_boll_lower_slope_prev_pct_wk": 0.21,
      "daily_boll_lower_slope_prev2_pct_wk": 0.32,
      "daily_boll_lower_slope_prev3_pct_wk": 0.24,
-     "daily_boll_mid_slope_pct_wk": -0.04,
+     "daily_boll_mid_slope_pct_wk": 0.01,
      "weekly_boll_lower_slope_pct_wk": -0.36,
      "weekly_boll_mid_slope_pct_wk": -0.8,
      "major_support": true,
      "major_reason": "long weekly consolidation",
      "next_major_support": false,
      "next_major_reason": null,
-     "drawdown_60d_pct": -4.61,
+     "drawdown_60d_pct": -3.73,
      "weekly_mid_down_weeks": 23,
      "weekly_macd_cross_down_bars_ago": 32,
      "weekly_macd_cross_down_date": "2026-05-04",
@@ -9866,28 +9784,32 @@ window.__BOLLINGER_TA_CN__ = {
      "weekly_kdj_d_prev": 30.5,
      "weekly_macd_hist_prev2": -0.1350358519244308,
      "weekly_failed_high": null,
-     "daily_macd_hist": 0.11082652799040194,
+     "daily_macd_hist": 0.12614275269993858,
      "daily_macd_hist_prev": 0.09788088977453867,
      "daily_macd_hist_prev2": 0.07786387591939528,
      "daily_macd_hist_prev3": 0.10561320606009691,
-     "daily_kdj_k": 76.9,
-     "daily_kdj_d": 72.5,
+     "daily_kdj_k": 79.4,
+     "daily_kdj_d": 73.3,
      "daily_kdj_k_prev": 73.0,
      "daily_kdj_d_prev": 70.3,
-     "daily_boll_mid": 25.181999683380127,
-     "daily_bounce_20d_low_pct": 7.93,
+     "daily_boll_mid": 25.193999671936034,
+     "daily_bounce_20d_low_pct": 8.93,
      "name": "Zhejiang NHU Company Ltd.",
      "name_cn": "\u65b0\u548c\u6210",
      "trader_flag": null,
      "trader_note": null,
      "trader_lt": false,
-     "trader_shadow": null,
+     "trader_shadow": {
+      "target": 23.959999084472656,
+      "rr": 1.75,
+      "would_flag": true
+     },
      "reco": {
       "ticker": "002001.SZ",
-      "price": 25.860000610351562,
-      "verdict": "watch",
-      "label": "WATCH",
-      "conviction": "low",
+      "price": 26.100000381469727,
+      "verdict": "trim",
+      "label": "TRIM",
+      "conviction": "low-medium",
       "why": [
        "weekly EMA10 reclaim (+0.6% vs EMA10, weekly middle slope -4.0%/5w)",
        "daily double bottom at support, neckline \u00a525.80",
@@ -9895,43 +9817,42 @@ window.__BOLLINGER_TA_CN__ = {
        "Value Cheap",
        "\ud83d\udc8e undervalued",
        "support \u00a525.11",
-       "resistance \u00a526.19",
-       "daily RSI 55",
-       "turnaround signs (quality)",
-       "in buy area",
+       "resistance \u00a527.05",
+       "daily RSI 58",
+       "in sell area",
        "monthly trend up",
-       "daily compression breakout, light volume: bandwidth 6.8% (was 7.1% 5 bars ago), +2.7% vs middle band, %B 0.90",
-       "decent S/R area: +3.0% above support \u00a525.11 (key strong score 18.3)",
-       "timeframes bullish 2/3",
+       "daily compression breakout, light volume: bandwidth 7.1% (was 7.1% 5 bars ago), +3.6% vs middle band, %B 1.00",
+       "decent S/R area: +3.9% above support \u00a525.11 (key strong score 18.3)",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan",
-       "daily CMF accumulation +0.18"
+       "daily CMF accumulation +0.20",
+       "P/E cheap vs own history"
       ],
-      "plan": "not at this price \u00b7 watch \u00a525.11\u2013\u00a525.86 (support)",
+      "plan": "trim here \u00b7 rebuy zone \u00a525.11 \u00b7 invalidation close above \u00a527.32",
       "risks": [
-       "3rd test of key resistance \u00a526.19 in 6m, rejections 4%\u21925% \u2014 no fatigue yet, rejection risk",
+       "trend still Down",
        "weekly middle band falling steep (-0.80%/wk) \u2014 buy conviction -1.0",
+       "daily at upper Bollinger band",
        "weekly CMF distribution -0.12",
-       "FCF YoY -26%",
-       "earnings misses avg -17%"
+       "FCF YoY -26%"
       ],
-      "zone_low": 25.11,
-      "zone_high": 25.86,
-      "invalidation": 24.86,
-      "target": 27.05,
+      "zone_low": null,
+      "zone_high": null,
+      "invalidation": 27.32,
+      "target": 25.11,
       "targets": [
-       27.05
+       25.11
       ],
-      "rr": 1.19,
+      "rr": 0.81,
       "watch_price": 25.11,
-      "setup": "quality_watch",
-      "trend": "Sideways",
+      "setup": "overbought_resistance",
+      "trend": "Down",
       "index": false,
       "name_cn": "\u65b0\u548c\u6210",
       "sr_area": {
        "decent": true,
        "support": 25.11,
-       "dist_pct": 3.0,
+       "dist_pct": 3.9,
        "strength_label": "strong",
        "score": 18.3,
        "key_strong": true,
@@ -9939,7 +9860,7 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "invalidation_atr_widened": false,
       "invalidation_atr_capped": false,
-      "atr_daily": 0.61,
+      "atr_daily": 0.63,
       "double_pattern": {
        "kind": "double_bottom",
        "tf": "daily",
@@ -9950,13 +9871,13 @@ window.__BOLLINGER_TA_CN__ = {
        "tf": "daily",
        "state": "compression_breakout_up",
        "context": "down",
-       "bw_pct": 6.8,
+       "bw_pct": 7.1,
        "bw_5ago_pct": 7.1,
-       "bw_rank": 16,
-       "dist_mid_pct": 2.7,
-       "pct_b": 0.9,
-       "mid_slope5_pct": -0.04,
-       "vol_backing": 0.06
+       "bw_rank": 21,
+       "dist_mid_pct": 3.6,
+       "pct_b": 1.0,
+       "mid_slope5_pct": 0.01,
+       "vol_backing": 0.98
       },
       "weekly_guard": {
        "ema10_dist_pct": 0.63,
@@ -9973,27 +9894,27 @@ window.__BOLLINGER_TA_CN__ = {
        "slope_pct_wk": -0.8,
        "angle_bucket": "steep"
       },
-      "daily_mid_slope_pct_wk": -0.04,
+      "daily_mid_slope_pct_wk": 0.01,
       "boll_slopes": {
-       "daily_lower_pct_wk": 0.13,
-       "daily_mid_pct_wk": -0.04,
+       "daily_lower_pct_wk": -0.0,
+       "daily_mid_pct_wk": 0.01,
        "weekly_lower_pct_wk": -0.36,
        "weekly_mid_pct_wk": -0.8
       },
       "boll_lower_slope": {
-       "daily_pct_wk": 0.13,
+       "daily_pct_wk": -0.0,
        "weekly_pct_wk": -0.36
       },
       "boll_mid_slope": {
-       "daily_pct_wk": -0.04,
+       "daily_pct_wk": 0.01,
        "weekly_pct_wk": -0.8
       },
       "major_support": true,
       "major_reason": "long weekly consolidation",
       "boll_guard": {
        "daily_bands_down": false,
-       "daily_lower_slope_pct_wk": 0.13,
-       "daily_mid_slope_pct_wk": -0.04,
+       "daily_lower_slope_pct_wk": -0.0,
+       "daily_mid_slope_pct_wk": 0.01,
        "weekly_mid_slope_pct_wk": -0.8,
        "at_major_support": true,
        "major_support": true,
@@ -10003,7 +9924,7 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_small_starter": false,
        "prior_downtrend": true,
        "prior_downtrend_txt": "weekly middle angle down 23 weeks",
-       "drawdown_60d_pct": -4.61,
+       "drawdown_60d_pct": -3.73,
        "weekly_mid_down_weeks": 23.0,
        "blocked": false
       },
@@ -10011,16 +9932,16 @@ window.__BOLLINGER_TA_CN__ = {
       "lower_band_curl": {
        "present": false,
        "at_major_support": true,
-       "slope_pct_wk": 0.13,
+       "slope_pct_wk": -0.0,
        "slope_prev_pct_wk": 0.21,
        "slope_prev2_pct_wk": 0.32,
        "slope_prev3_pct_wk": 0.24,
        "slope_leg": false,
        "macd_leg": true,
        "kdj_leg": true,
-       "daily_macd_hist": 0.11082652799040194,
-       "daily_kdj_k": 76.9,
-       "daily_kdj_d": 72.5
+       "daily_macd_hist": 0.12614275269993858,
+       "daily_kdj_k": 79.4,
+       "daily_kdj_d": 73.3
       },
       "weekly_macd_kdj": {
        "hist": 0.024740309544418082,
@@ -10051,12 +9972,12 @@ window.__BOLLINGER_TA_CN__ = {
        "weekly_path": false,
        "daily_path": false,
        "daily_hist_shrinking": false,
-       "daily_hist": 0.11082652799040194,
+       "daily_hist": 0.12614275269993858,
        "daily_hist_prev": 0.09788088977453867,
        "daily_hist_prev2": 0.07786387591939528,
        "daily_hist_prev3": 0.10561320606009691,
-       "daily_kdj_k": 76.9,
-       "daily_kdj_d": 72.5,
+       "daily_kdj_k": 79.4,
+       "daily_kdj_d": 73.3,
        "daily_kdj_k_prev": 73.0,
        "down": false,
        "blocked": false,
@@ -10064,14 +9985,14 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "daily_macd_kdj": {
-       "hist": 0.11082652799040194,
+       "hist": 0.12614275269993858,
        "hist_prev": 0.09788088977453867,
        "hist_prev2": 0.07786387591939528,
        "hist_prev3": 0.10561320606009691,
        "hist_shrinking_3plus": false,
-       "k": 76.9,
-       "d": 72.5,
-       "j": 85.7,
+       "k": 79.4,
+       "d": 73.3,
+       "j": 91.5,
        "k_prev": 73.0,
        "down": false,
        "weekly_kdj_down": false,
@@ -10080,17 +10001,17 @@ window.__BOLLINGER_TA_CN__ = {
        "capitulation_exception": false
       },
       "resistance_checkpoint": {
-       "checkpoint": 26.19,
+       "checkpoint": 27.0533,
        "checkpoint_kind": "resistance",
-       "dist_below_pct": 1.26,
-       "daily_boll_mid": 25.181999683380127,
-       "bounce_20d_low_pct": 7.93,
+       "dist_below_pct": 3.52,
+       "daily_boll_mid": 25.193999671936034,
+       "bounce_20d_low_pct": 8.93,
        "down": false,
        "blocked": false,
        "capitulation_exception": false
       },
       "lower_band_sticking": {
-       "pct_b_d": 0.8968611288337336,
+       "pct_b_d": 1.0046760477324297,
        "sticking": false,
        "eth_bands_down": false,
        "blocked": false,
@@ -10129,23 +10050,21 @@ window.__BOLLINGER_TA_CN__ = {
        },
        "resistance": {
         "side": "resistance",
-        "tests_6m": 3,
+        "tests_6m": 2,
         "bounces_pct": [
-         4.3,
-         5.1,
-         null
+         8.8,
+         11.4
         ],
         "gaps_bars": [
-         3,
-         4
+         8
         ],
         "shrinking": false,
         "faster": false,
         "fatigue": false,
         "strength": "none",
-        "current_test": true,
-        "last_test": "2026-12-14",
-        "excluded_wrong_side_bars": 3,
+        "current_test": false,
+        "last_test": "2026-11-09",
+        "excluded_wrong_side_bars": 1,
         "key_strong": true,
         "key_reason": "3+ bounces",
         "active": false
@@ -10189,6 +10108,7 @@ window.__BOLLINGER_TA_CN__ = {
        "int_coverage",
        "macd_d",
        "macd_w",
+       "momentum_icons",
        "momentum_streak",
        "monthly_trend",
        "pct_b_d",
@@ -10213,9 +10133,9 @@ window.__BOLLINGER_TA_CN__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "weekly CMF distribution -0.12",
-      "stage": 0,
-      "next_trigger": "washout at watch price \u00a525.11 (RSI/KDJ extreme, divergence, engulfing+volume)",
+      "counter_evidence": "daily at upper Bollinger band",
+      "stage": null,
+      "next_trigger": "rebuy at support zone",
       "why_zh": [
        "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.6% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -4.0%/5w)",
        "daily double bottom at support, neckline \u00a525.80 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a525.80",
@@ -10223,30 +10143,29 @@ window.__BOLLINGER_TA_CN__ = {
        "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
        "\ud83d\udc8e undervalued \u4f4e\u4f30",
        "support \u652f\u6491 \u00a525.11",
-       "resistance \u963b\u529b \u00a526.19",
-       "daily \u65e5\u7ebf RSI 55",
-       "turnaround signs (quality) \u53cd\u8f6c\u4fe1\u53f7\uff08\u4f18\u8d28\uff09",
-       "in buy area \u4f4d\u4e8e\u4e70\u5165\u533a\u57df",
+       "resistance \u963b\u529b \u00a527.05",
+       "daily \u65e5\u7ebf RSI 58",
+       "in sell area \u4f4d\u4e8e\u5356\u51fa\u533a\u57df",
        "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
-       "daily compression breakout, light volume: bandwidth 6.8% (was 7.1% 5 bars ago), +2.7% vs middle band, %B 0.90 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd6.8%",
-       "decent S/R area: +3.0% above support \u00a525.11 (key strong score 18.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a525.11 +3.0%",
-       "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
+       "daily compression breakout, light volume: bandwidth 7.1% (was 7.1% 5 bars ago), +3.6% vs middle band, %B 1.00 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd7.1%",
+       "decent S/R area: +3.9% above support \u00a525.11 (key strong score 18.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a525.11 +3.9%",
        "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
        "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
-       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.18"
+       "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.20",
+       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2"
       ],
       "risks_zh": [
-       "3rd test of key resistance \u00a526.19 in 6m, rejections 4%\u21925% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c3\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u4ecd\u6709\u88ab\u62d2\u7edd\u98ce\u9669",
+       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
        "weekly middle band falling steep (-0.80%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.80%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+       "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
        "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
-       "FCF YoY \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -26%",
-       "earnings misses avg \u8d22\u62a5\u5e73\u5747\u4e0d\u53ca\u9884\u671f -17%"
+       "FCF YoY \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -26%"
       ],
-      "plan_zh": "not at this price \u6b64\u4ef7\u4e0d\u4e70 \u00b7 watch \u89c2\u5bdf \u00a525.11\u2013\u00a525.86 (support \u652f\u6491)",
-      "next_trigger_zh": "washout at watch price \u89c2\u5bdf\u4ef7\u5904\u6d17\u76d8 \u00a525.11 (RSI/KDJ extreme, divergence, engulfing+volume RSI/KDJ\u6781\u7aef\u3001\u80cc\u79bb\u3001\u541e\u6ca1+\u653e\u91cf)",
-      "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
+      "plan_zh": "trim here \u5728\u6b64\u51cf\u4ed3 \u00b7 rebuy zone \u56de\u4e70\u533a \u00a525.11 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a527.32",
+      "next_trigger_zh": "rebuy at support zone \u5728\u652f\u6491\u533a\u56de\u4e70",
+      "counter_evidence_zh": "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
       "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574",
-      "label_zh": "WATCH \u89c2\u5bdf"
+      "label_zh": "TRIM \u51cf\u4ed3"
      },
      "changes": []
     },
@@ -10254,16 +10173,16 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000001.SS",
      "index": true,
      "tf_short": "2H",
-     "price": 3624.00048828125,
+     "price": 3624.26123046875,
      "call": "Down",
      "biases": {
       "weekly": "Bearish",
       "daily": "Bearish",
-      "4h": "Neutral"
+      "4h": "Bullish"
      },
      "rsi_w": 36.90797219554282,
-     "rsi_d": 48.97131097866515,
-     "rsi_4h": 49.91023743812875,
+     "rsi_d": 49.01997745251056,
+     "rsi_4h": 50.742281731903326,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -10439,7 +10358,7 @@ window.__BOLLINGER_TA_CN__ = {
       "ath_dist_pct": -40.8,
       "atl": 998.22802734375,
       "atl_week": "2005-06-06",
-      "atl_dist_pct": 263.0,
+      "atl_dist_pct": 263.1,
       "first_bar": "1997-06-30"
      },
      "bos": {
@@ -10541,7 +10460,7 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": -0.0,
+     "rs20": 0.0,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
@@ -10577,17 +10496,17 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": true,
-     "cmf_daily": 0.5811009999657393,
+     "cmf_daily": -0.037151780068669066,
      "cmf_weekly": -0.08952467048338802,
-     "cmf_state": "acc",
+     "cmf_state": "neutral",
      "cmf_accumulating": false,
-     "cmf_distributing": false,
-     "cmf_streak_state": "acc",
-     "cmf_streak_days": 36,
-     "cmf_streak_prev_state": null,
-     "cmf_streak_prev_days": null,
-     "cmf_streak_quiet": false,
-     "momentum_norm": 0.4317,
+     "cmf_distributing": true,
+     "cmf_streak_state": "dist",
+     "cmf_streak_days": 1,
+     "cmf_streak_prev_state": "acc",
+     "cmf_streak_prev_days": 35,
+     "cmf_streak_quiet": true,
+     "momentum_norm": 0.3553,
      "momentum_icons": 3,
      "momentum_streak_state": "up",
      "momentum_streak_days": 16,
@@ -10601,10 +10520,10 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -0.0,
+     "rs_3m_pct": 0.0,
      "rs_dir": "falling",
      "rs_state": "neutral",
-     "rs_3m": -0.0,
+     "rs_3m": 0.0,
      "rs_3m_trend": "falling",
      "rs_bench": "000001.SS",
      "rationale": "weekly downtrend, daily RSI 49 mid-range",
@@ -10629,14 +10548,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 61.3
       },
       "daily": {
-       "k": 38.0,
+       "k": 38.1,
        "d": 46.8,
-       "j": 20.4
+       "j": 20.7
       },
       "4h": {
-       "k": 39.9,
-       "d": 37.6,
-       "j": 44.7
+       "k": 55.1,
+       "d": 47.9,
+       "j": 69.6
       }
      },
      "structure": {
@@ -10828,25 +10747,25 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": false,
        "4h": false
       },
-      "rs20": -0.0,
+      "rs20": 0.0,
       "earnings": null,
       "trigger_danger_raw": false
      },
      "options": null,
-     "vol_ratio": 3807.6283455559415,
+     "vol_ratio": 5762.712471145793,
      "blowoff": {
       "bars": 484,
       "day_chg_pct": 0.1,
       "ret5_pct": -0.2,
-      "vol_vs_prior": 4406.5,
-      "vol_vs_med5": 4406.5,
-      "vol_backing": 4406.5,
-      "climax_high": 3626.7,
-      "close_vs_high_pct": -0.1,
+      "vol_vs_prior": 6669.08,
+      "vol_vs_med5": 6669.08,
+      "vol_backing": 6669.08,
+      "climax_high": 3635.61,
+      "close_vs_high_pct": -0.3,
       "base_high": 3679.27
      },
-     "atr_pct": 1.2052617260057872,
-     "atr_pct_rank": 42.62948207171315,
+     "atr_pct": 1.2227403637813585,
+     "atr_pct_rank": 43.82470119521912,
      "weekly_ema10_dist_pct": -0.98,
      "weekly_ema10_dist_prev_pct": -0.95,
      "weekly_mid_slope5_pct": -1.88,
@@ -10878,16 +10797,16 @@ window.__BOLLINGER_TA_CN__ = {
      "weekly_kdj_d_prev": 27.1,
      "weekly_macd_hist_prev2": -21.58918900244589,
      "weekly_failed_high": null,
-     "daily_macd_hist": 3.2654943960905927,
+     "daily_macd_hist": 3.282134353355808,
      "daily_macd_hist_prev": 3.7086689471595644,
      "daily_macd_hist_prev2": 4.662849731755292,
      "daily_macd_hist_prev3": 6.308726864939157,
-     "daily_kdj_k": 38.0,
+     "daily_kdj_k": 38.1,
      "daily_kdj_d": 46.8,
      "daily_kdj_k_prev": 43.6,
      "daily_kdj_d_prev": 51.2,
-     "daily_boll_mid": 3614.2775024414063,
-     "daily_bounce_20d_low_pct": 4.89,
+     "daily_boll_mid": 3614.2905395507814,
+     "daily_bounce_20d_low_pct": 4.9,
      "name": "SSE Composite Index",
      "name_cn": "\u4e0a\u8bc1\u7efc\u6307",
      "trader_flag": null,
@@ -10896,7 +10815,7 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_shadow": null,
      "reco": {
       "ticker": "000001.SS",
-      "price": 3624.00048828125,
+      "price": 3624.26123046875,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
@@ -10920,7 +10839,7 @@ window.__BOLLINGER_TA_CN__ = {
       "label_zh": "HOLD \u6301\u6709"
      },
      "changes": [
-      "2H bias Bearish \u2192 Neutral",
+      "2H bias Bearish \u2192 Bullish",
       "No longer aligned"
      ]
     },
@@ -10928,20 +10847,20 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "399001.SZ",
      "index": true,
      "tf_short": "2H",
-     "price": 10777.1728515625,
-     "call": "Down",
+     "price": 10833.033203125,
+     "call": "Sideways",
      "biases": {
       "weekly": "Bearish",
-      "daily": "Bearish",
-      "4h": "Bearish"
+      "daily": "Neutral",
+      "4h": "Bullish"
      },
      "rsi_w": 30.86462524959471,
-     "rsi_d": 47.41549247067498,
-     "rsi_4h": 50.37314079293056,
+     "rsi_d": 48.98999816234081,
+     "rsi_4h": 53.62654642795585,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
-      "4h": -1
+      "4h": 1
      },
      "support": 10479.4302,
      "resistance": 11100.0549,
@@ -10956,7 +10875,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 9.0,
        "evidence": "t2 (H1/L1) w6 last 2025-05-12",
-       "dist_pct": -2.8,
+       "dist_pct": -3.3,
        "touches": 2,
        "weeks_in": 6,
        "tests": 4,
@@ -10995,7 +10914,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 14.0,
        "evidence": "t4 (H4/L0) w6 last 2026-11-30",
-       "dist_pct": 3.0,
+       "dist_pct": 2.5,
        "touches": 4,
        "weeks_in": 6,
        "tests": 7,
@@ -11034,7 +10953,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 9.7,
        "evidence": "t2 (H0/L2) w8 last 2025-02-03",
-       "dist_pct": -5.7,
+       "dist_pct": -6.2,
        "touches": 2,
        "weeks_in": 8,
        "tests": 5,
@@ -11076,7 +10995,7 @@ window.__BOLLINGER_TA_CN__ = {
        "kind": "shelf",
        "score": 6.0,
        "evidence": "t2 (H0/L2) w3 last 2025-11-24",
-       "dist_pct": 16.6,
+       "dist_pct": 16.0,
        "touches": 2,
        "weeks_in": 3,
        "tests": 1,
@@ -11110,10 +11029,10 @@ window.__BOLLINGER_TA_CN__ = {
       "broken_resistance": null,
       "ath": 19600.029296875,
       "ath_week": "2007-10-08",
-      "ath_dist_pct": -45.0,
+      "ath_dist_pct": -44.7,
       "atl": 2521.080078125,
       "atl_week": "1999-05-17",
-      "atl_dist_pct": 327.5,
+      "atl_dist_pct": 329.7,
       "first_bar": "1997-08-18"
      },
      "bos": {
@@ -11148,7 +11067,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 6,
        "tests": 4,
        "last_touch": "2025-05-12",
-       "dist_pct": -2.8,
+       "dist_pct": -3.3,
        "evidence": "t2 (H1/L1) w6 last 2025-05-12",
        "key_strong": true,
        "key_reason": "heavy consolidation + 3+ bounces",
@@ -11182,7 +11101,7 @@ window.__BOLLINGER_TA_CN__ = {
        "weeks_in": 6,
        "tests": 7,
        "last_touch": "2026-11-30",
-       "dist_pct": 3.0,
+       "dist_pct": 2.5,
        "evidence": "t4 (H4/L0) w6 last 2026-11-30",
        "key_strong": true,
        "key_reason": "heavy consolidation + 3+ bounces",
@@ -11212,33 +11131,20 @@ window.__BOLLINGER_TA_CN__ = {
       "support": false,
       "resistance": false
      },
-     "rs20": 0.7,
+     "rs20": 1.2,
      "earnings_next": null,
      "earnings_in_days": null,
      "earn_suffix": null,
      "regime_conflict": false,
-     "align_up": 1,
-     "align_down": 1,
-     "align_detail": {
-      "rsi_state": {
-       "up": [
-        "2H"
-       ]
-      },
-      "tf_align": {
-       "down": [
-        "W",
-        "D",
-        "2H"
-       ]
-      }
-     },
+     "align_up": 0,
+     "align_down": 0,
+     "align_detail": {},
      "align_breadth_up": 0,
-     "align_breadth_down": 1,
+     "align_breadth_down": 0,
      "monthly_trend": "mixed",
      "monthly_macd_up": false,
      "bearish_fade": true,
-     "monthly_conviction": "high",
+     "monthly_conviction": null,
      "fib": {
       "weekly": {
        "level": 13931.1448,
@@ -11261,7 +11167,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "fib_near": false,
      "fib_confluent": false,
-     "cmf_daily": 0.3538521464103421,
+     "cmf_daily": 0.3201237174993539,
      "cmf_weekly": -0.2179561704117744,
      "cmf_state": "acc",
      "cmf_accumulating": false,
@@ -11271,8 +11177,8 @@ window.__BOLLINGER_TA_CN__ = {
      "cmf_streak_prev_state": "dist",
      "cmf_streak_prev_days": 58,
      "cmf_streak_quiet": false,
-     "momentum_norm": 0.5209,
-     "momentum_icons": 4,
+     "momentum_norm": null,
+     "momentum_icons": null,
      "momentum_streak_state": "up",
      "momentum_streak_days": 17,
      "momentum_streak_prev_state": null,
@@ -11285,13 +11191,13 @@ window.__BOLLINGER_TA_CN__ = {
      "insider_net_dollars_3m": null,
      "insider_buy_shares_3m": null,
      "insider_dollars_partial": false,
-     "rs_3m_pct": -12.7,
+     "rs_3m_pct": -12.3,
      "rs_dir": "falling",
      "rs_state": "laggard",
-     "rs_3m": -12.7,
+     "rs_3m": -12.3,
      "rs_3m_trend": "falling",
      "rs_bench": "000001.SS",
-     "rationale": "weekly downtrend, daily RSI 47 mid-range",
+     "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up, 2H MACD positive and rising",
      "fundamentals_note": null,
      "turnaround": null,
      "area": {
@@ -11305,7 +11211,7 @@ window.__BOLLINGER_TA_CN__ = {
       "high": 11211.06,
       "extension": false
      },
-     "sell_trigger": 10677.84,
+     "sell_trigger": 10810.42,
      "kdj": {
       "weekly": {
        "k": 25.7,
@@ -11313,14 +11219,14 @@ window.__BOLLINGER_TA_CN__ = {
        "j": 40.2
       },
       "daily": {
-       "k": 54.8,
-       "d": 51.9,
-       "j": 60.6
+       "k": 59.3,
+       "d": 53.4,
+       "j": 71.1
       },
       "4h": {
-       "k": 36.0,
-       "d": 46.2,
-       "j": 15.5
+       "k": 54.2,
+       "d": 51.8,
+       "j": 59.0
       }
      },
      "structure": {
@@ -11389,14 +11295,14 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": null,
        "4h": null
       },
-      "aligned": "down",
+      "aligned": null,
       "vol_tier": 2,
       "band_break": {
        "weekly": null,
        "daily": null,
        "4h": null
       },
-      "trigger_proximity_pct": 0.9,
+      "trigger_proximity_pct": 0.2,
       "trigger_danger": true,
       "in_sell_zone": false,
       "atr_extreme": false,
@@ -11524,43 +11430,43 @@ window.__BOLLINGER_TA_CN__ = {
        "daily": true,
        "4h": false
       },
-      "rs20": 0.7,
+      "rs20": 1.2,
       "earnings": null,
       "trigger_danger_raw": true
      },
      "options": null,
-     "vol_ratio": 1247.6880654743995,
+     "vol_ratio": 1883.6902784084382,
      "blowoff": {
       "bars": 484,
-      "day_chg_pct": 0.5,
-      "ret5_pct": 0.3,
-      "vol_vs_prior": 1578.08,
-      "vol_vs_med5": 1547.03,
-      "vol_backing": 1547.03,
-      "climax_high": 10794.58,
-      "close_vs_high_pct": -0.2,
+      "day_chg_pct": 1.0,
+      "ret5_pct": 0.8,
+      "vol_vs_prior": 2382.49,
+      "vol_vs_med5": 2335.63,
+      "vol_backing": 2335.63,
+      "climax_high": 10880.44,
+      "close_vs_high_pct": -0.4,
       "base_high": 10942.02
      },
-     "atr_pct": 2.3207004025588565,
-     "atr_pct_rank": 55.37848605577689,
+     "atr_pct": 2.3653452518016227,
+     "atr_pct_rank": 56.573705179282875,
      "weekly_ema10_dist_pct": -4.02,
      "weekly_ema10_dist_prev_pct": -5.2,
      "weekly_mid_slope5_pct": -7.01,
      "weekly_mid_slope5_prev_pct": -8.12,
      "weekly_mid_slope_pct_wk": -1.4,
-     "daily_mid_slope_pct_wk": 0.61,
-     "daily_boll_lower_slope_pct_wk": 1.04,
+     "daily_mid_slope_pct_wk": 0.64,
+     "daily_boll_lower_slope_pct_wk": 1.05,
      "daily_boll_lower_slope_prev_pct_wk": 0.78,
      "daily_boll_lower_slope_prev2_pct_wk": 0.22,
      "daily_boll_lower_slope_prev3_pct_wk": 0.33,
-     "daily_boll_mid_slope_pct_wk": 0.61,
+     "daily_boll_mid_slope_pct_wk": 0.64,
      "weekly_boll_lower_slope_pct_wk": -2.21,
      "weekly_boll_mid_slope_pct_wk": -1.4,
      "major_support": true,
      "major_reason": "long weekly consolidation; old weekly base zone, origin 2025-03-03",
      "next_major_support": true,
      "next_major_reason": "long weekly consolidation; old weekly base zone, origin 2024-11-25",
-     "drawdown_60d_pct": -22.55,
+     "drawdown_60d_pct": -22.14,
      "weekly_mid_down_weeks": 15,
      "weekly_macd_cross_down_bars_ago": 23,
      "weekly_macd_cross_down_date": "2026-07-06",
@@ -11583,16 +11489,16 @@ window.__BOLLINGER_TA_CN__ = {
       "trough_price": 13068.56,
       "trough_date": "2026-07-27"
      },
-     "daily_macd_hist": 43.22302411943315,
+     "daily_macd_hist": 46.78790125618619,
      "daily_macd_hist_prev": 45.60131570345314,
      "daily_macd_hist_prev2": 53.21022203654573,
      "daily_macd_hist_prev3": 53.899218496724615,
-     "daily_kdj_k": 54.8,
-     "daily_kdj_d": 51.9,
+     "daily_kdj_k": 59.3,
+     "daily_kdj_d": 53.4,
      "daily_kdj_k_prev": 52.2,
      "daily_kdj_d_prev": 50.4,
-     "daily_boll_mid": 10725.806640625,
-     "daily_bounce_20d_low_pct": 8.0,
+     "daily_boll_mid": 10728.599658203126,
+     "daily_bounce_20d_low_pct": 8.56,
      "name": "Shenzhen Component Index",
      "name_cn": "\u6df1\u8bc1\u6210\u6307",
      "trader_flag": null,
@@ -11601,7 +11507,7 @@ window.__BOLLINGER_TA_CN__ = {
      "trader_shadow": null,
      "reco": {
       "ticker": "399001.SZ",
-      "price": 10777.1728515625,
+      "price": 10833.033203125,
       "verdict": "hold",
       "label": "HOLD",
       "conviction": "low",
@@ -11616,7 +11522,7 @@ window.__BOLLINGER_TA_CN__ = {
       "rr": null,
       "watch_price": null,
       "setup": "none",
-      "trend": "Down",
+      "trend": "Sideways",
       "index": true,
       "name_cn": "\u6df1\u8bc1\u6210\u6307",
       "why_zh": [],
@@ -11624,7 +11530,14 @@ window.__BOLLINGER_TA_CN__ = {
       "plan_zh": "No recommendation \u2014 index / no data. \u65e0\u63a8\u8350\u2014\u2014\u6307\u6570/\u65e0\u6570\u636e\u3002",
       "label_zh": "HOLD \u6301\u6709"
      },
-     "changes": []
+     "changes": [
+      "Call Down \u2192 Conflict",
+      "Daily bias Bearish \u2192 Neutral",
+      "2H bias Bearish \u2192 Bullish",
+      "No longer aligned",
+      "\u25bc alignments 2\u21920",
+      "Downside warning cleared"
+     ]
     }
    ],
    "trader_flags": [
@@ -11632,35 +11545,21 @@ window.__BOLLINGER_TA_CN__ = {
      "ticker": "000807.SZ",
      "side": "sell",
      "lt": false,
-     "entry": 20.309999465942383,
+     "entry": 20.170000076293945,
      "trigger": 21.4,
      "target": 16.9667,
-     "rr": 3.07,
+     "rr": 2.6,
      "shadow_target": 19.520000457763672,
-     "shadow_rr": 0.72,
+     "shadow_rr": 0.53,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $20 \u00b7 exit above $21 \u00b7 target $17 \u00b7 RR 3.1\u00d7 \u00b7 US VIX 17.4 calm"
-    },
-    {
-     "ticker": "002049.SZ",
-     "side": "sell",
-     "lt": false,
-     "entry": 52.68000030517578,
-     "trigger": 56.89,
-     "target": 46.4,
-     "rr": 1.49,
-     "shadow_target": 45.380001068115234,
-     "shadow_rr": 1.73,
-     "vix_level": 17.4,
-     "vix_band": "calm",
-     "note": "SELL \u2014 entry $53 \u00b7 exit above $57 \u00b7 target $46 \u00b7 RR 1.5\u00d7 \u00b7 US VIX 17.4 calm"
+     "note": "SELL \u2014 entry $20 \u00b7 exit above $21 \u00b7 target $17 \u00b7 RR 2.6\u00d7 \u00b7 US VIX 17.4 calm"
     }
    ],
    "recos": [
     {
      "ticker": "688825.SS",
-     "price": 40.5099983215332,
+     "price": 40.5,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
@@ -11707,7 +11606,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": false,
      "invalidation_atr_capped": false,
-     "atr_daily": 1.77,
+     "atr_daily": 1.8,
      "double_pattern": {
       "kind": "double_bottom",
       "tf": "daily",
@@ -11759,7 +11658,7 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_small_starter": false,
       "prior_downtrend": true,
       "prior_downtrend_txt": "-32% below 60d high",
-      "drawdown_60d_pct": -32.29,
+      "drawdown_60d_pct": -32.31,
       "weekly_mid_down_weeks": null,
       "blocked": false
      },
@@ -11774,8 +11673,8 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_leg": true,
       "macd_leg": false,
       "kdj_leg": false,
-      "daily_macd_hist": 0.39276554381649276,
-      "daily_kdj_k": 57.7,
+      "daily_macd_hist": 0.39212747429414574,
+      "daily_kdj_k": 57.6,
       "daily_kdj_d": 62.3
      },
      "weekly_macd_kdj": {
@@ -11807,11 +11706,11 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.39276554381649276,
+      "daily_hist": 0.39212747429414574,
       "daily_hist_prev": 0.46531815240066016,
       "daily_hist_prev2": 0.4586602243774842,
       "daily_hist_prev3": 0.5040201929164773,
-      "daily_kdj_k": 57.7,
+      "daily_kdj_k": 57.6,
       "daily_kdj_d": 62.3,
       "daily_kdj_k_prev": 66.1,
       "down": false,
@@ -11820,14 +11719,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.39276554381649276,
+      "hist": 0.39212747429414574,
       "hist_prev": 0.46531815240066016,
       "hist_prev2": 0.4586602243774842,
       "hist_prev3": 0.5040201929164773,
       "hist_shrinking_3plus": false,
-      "k": 57.7,
+      "k": 57.6,
       "d": 62.3,
-      "j": 48.4,
+      "j": 48.2,
       "k_prev": 66.1,
       "down": false,
       "weekly_kdj_down": false,
@@ -11838,15 +11737,15 @@ window.__BOLLINGER_TA_CN__ = {
      "resistance_checkpoint": {
       "checkpoint": 42.79,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 5.33,
-      "daily_boll_mid": 39.037499809265135,
-      "bounce_20d_low_pct": 25.92,
+      "dist_below_pct": 5.35,
+      "daily_boll_mid": 39.03699989318848,
+      "bounce_20d_low_pct": 25.89,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.6577115582070233,
+      "pct_b_d": 0.656715341064282,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -11978,33 +11877,32 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "300458.SZ",
-     "price": 27.889999389648438,
+     "price": 29.1200008392334,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "lower-band curl at major support \u00a527.18 (violent prior bounce +38% in 4w): daily lower band slope +1.4%/wk pointing up (was -0.1% -> +1.0%/wk), daily MACD hist +0.23 turning up, daily KDJ K 60 turning up (D 55)",
       "weekly EMA10 reclaim (+0.5% vs EMA10, weekly middle slope -8.7%/5w)",
+      "daily Bollinger compression breakout: bandwidth 19.7% (was 18.5% 5 bars ago), +9.1% vs middle band, %B 0.96",
       "Score 4/10 Mixed",
       "Value Expensive",
       "support \u00a527.18",
-      "resistance \u00a529.05",
-      "daily RSI 54",
+      "resistance \u00a529.96",
+      "daily RSI 59",
       "monthly trend up",
-      "daily compression breakout, light volume: bandwidth 18.4% (was 18.5% 5 bars ago), +4.7% vs middle band, %B 0.76",
-      "decent S/R area: +2.6% above support \u00a527.18 (key strong score 8.3)",
+      "decent S/R area: +7.2% above support \u00a527.18 (key strong score 8.3)",
+      "timeframes bullish 2/3",
+      "fresh daily break of structure up",
       "unfilled bullish FVG below",
-      "daily MACD positive",
-      "momentum up 16d"
+      "daily MACD positive"
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "trend still Down",
       "money flow distribution",
       "weekly middle band falling steep (-1.74%/wk) \u2014 buy conviction -1.0",
+      "daily at upper Bollinger band",
       "weekly CMF distribution -0.12",
-      "daily CMF distribution -0.19",
-      "P/E expensive vs own history"
+      "daily CMF distribution -0.14"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -12014,13 +11912,13 @@ window.__BOLLINGER_TA_CN__ = {
      "rr": null,
      "watch_price": null,
      "setup": "none",
-     "trend": "Down",
+     "trend": "Sideways",
      "index": false,
      "name_cn": "\u5168\u5fd7\u79d1\u6280",
      "sr_area": {
       "decent": true,
       "support": 27.175,
-      "dist_pct": 2.6,
+      "dist_pct": 7.2,
       "strength_label": "medium",
       "score": 8.3,
       "key_strong": true,
@@ -12028,18 +11926,18 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": false,
      "invalidation_atr_capped": false,
-     "atr_daily": 1.51,
+     "atr_daily": 1.6,
      "compression": {
       "tf": "daily",
       "state": "compression_breakout_up",
       "context": "down",
-      "bw_pct": 18.4,
+      "bw_pct": 19.7,
       "bw_5ago_pct": 18.5,
-      "bw_rank": 39,
-      "dist_mid_pct": 4.7,
-      "pct_b": 0.76,
-      "mid_slope5_pct": 1.29,
-      "vol_backing": 0.13
+      "bw_rank": 48,
+      "dist_mid_pct": 9.1,
+      "pct_b": 0.96,
+      "mid_slope5_pct": 1.52,
+      "vol_backing": 1.47
      },
      "weekly_guard": {
       "ema10_dist_pct": 0.47,
@@ -12056,27 +11954,27 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -1.74,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": 1.29,
+     "daily_mid_slope_pct_wk": 1.52,
      "boll_slopes": {
-      "daily_lower_pct_wk": 1.35,
-      "daily_mid_pct_wk": 1.29,
+      "daily_lower_pct_wk": 0.85,
+      "daily_mid_pct_wk": 1.52,
       "weekly_lower_pct_wk": -0.48,
       "weekly_mid_pct_wk": -1.74
      },
      "boll_lower_slope": {
-      "daily_pct_wk": 1.35,
+      "daily_pct_wk": 0.85,
       "weekly_pct_wk": -0.48
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 1.29,
+      "daily_pct_wk": 1.52,
       "weekly_pct_wk": -1.74
      },
      "major_support": true,
      "major_reason": "violent prior bounce +38% in 4w",
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": 1.35,
-      "daily_mid_slope_pct_wk": 1.29,
+      "daily_lower_slope_pct_wk": 0.85,
+      "daily_mid_slope_pct_wk": 1.52,
       "weekly_mid_slope_pct_wk": -1.74,
       "at_major_support": true,
       "major_support": true,
@@ -12085,25 +11983,25 @@ window.__BOLLINGER_TA_CN__ = {
       "major_below": 24.3,
       "capitulation_small_starter": false,
       "prior_downtrend": true,
-      "prior_downtrend_txt": "-19% below 60d high",
-      "drawdown_60d_pct": -19.09,
+      "prior_downtrend_txt": "-16% below 60d high",
+      "drawdown_60d_pct": -15.52,
       "weekly_mid_down_weeks": 14.0,
       "blocked": false
      },
      "size_cap_pct": null,
      "lower_band_curl": {
-      "present": true,
+      "present": false,
       "at_major_support": true,
-      "slope_pct_wk": 1.35,
+      "slope_pct_wk": 0.85,
       "slope_prev_pct_wk": 1.03,
       "slope_prev2_pct_wk": -0.05,
       "slope_prev3_pct_wk": 0.38,
-      "slope_leg": true,
+      "slope_leg": false,
       "macd_leg": true,
       "kdj_leg": true,
-      "daily_macd_hist": 0.22679036888697632,
-      "daily_kdj_k": 60.5,
-      "daily_kdj_d": 55.0
+      "daily_macd_hist": 0.30528618789182765,
+      "daily_kdj_k": 67.6,
+      "daily_kdj_d": 57.3
      },
      "weekly_macd_kdj": {
       "hist": -0.1471644766294009,
@@ -12134,12 +12032,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.22679036888697632,
+      "daily_hist": 0.30528618789182765,
       "daily_hist_prev": 0.20528989000378825,
       "daily_hist_prev2": 0.18542395719866456,
       "daily_hist_prev3": 0.11559217423815132,
-      "daily_kdj_k": 60.5,
-      "daily_kdj_d": 55.0,
+      "daily_kdj_k": 67.6,
+      "daily_kdj_d": 57.3,
       "daily_kdj_k_prev": 57.8,
       "down": false,
       "blocked": false,
@@ -12147,14 +12045,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.22679036888697632,
+      "hist": 0.30528618789182765,
       "hist_prev": 0.20528989000378825,
       "hist_prev2": 0.18542395719866456,
       "hist_prev3": 0.11559217423815132,
       "hist_shrinking_3plus": false,
-      "k": 60.5,
-      "d": 55.0,
-      "j": 71.6,
+      "k": 67.6,
+      "d": 57.3,
+      "j": 88.2,
       "k_prev": 57.8,
       "down": false,
       "weekly_kdj_down": false,
@@ -12163,17 +12061,17 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "resistance_checkpoint": {
-      "checkpoint": 29.0476,
+      "checkpoint": 29.9615,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 3.99,
-      "daily_boll_mid": 26.626999950408937,
-      "bounce_20d_low_pct": 20.84,
+      "dist_below_pct": 2.81,
+      "daily_boll_mid": 26.688500022888185,
+      "bounce_20d_low_pct": 26.17,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.7581452789908043,
+      "pct_b_d": 0.9630561158112679,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -12209,31 +12107,33 @@ window.__BOLLINGER_TA_CN__ = {
        "side": "resistance",
        "tests_6m": 1,
        "bounces_pct": [
-        null
+        23.0
        ],
        "gaps_bars": [],
        "shrinking": false,
        "faster": false,
        "fatigue": false,
        "strength": "none",
-       "current_test": true,
-       "last_test": "2026-12-14",
-       "excluded_wrong_side_bars": 2,
+       "current_test": false,
+       "last_test": "2026-11-09",
+       "excluded_wrong_side_bars": 3,
        "key_strong": true,
        "key_reason": "3+ bounces",
        "active": false
       }
      },
      "confirmation_types": [
+      "bos_up",
       "above_ema20_sma50",
+      "compression_breakout_up",
       "weekly_ema10_reclaim",
       "weekly_mid_slope_steep_down",
       "major_support_bounce",
-      "lower_band_curl",
       "sr_area"
      ],
      "confirmation_families": [
-      "lower_band_curl",
+      "bos",
+      "compression",
       "reclaim"
      ],
      "data_used": [
@@ -12241,6 +12141,7 @@ window.__BOLLINGER_TA_CN__ = {
       "atr_pct",
       "beta",
       "biases",
+      "bos",
       "bw_pct_rank",
       "chart",
       "cmf_daily",
@@ -12250,13 +12151,11 @@ window.__BOLLINGER_TA_CN__ = {
       "fcf_yield",
       "fcf_yoy",
       "forward_pe",
-      "fvg_above",
       "fvg_below",
       "health_dots",
       "int_coverage",
       "macd_d",
       "macd_w",
-      "momentum_icons",
       "momentum_streak",
       "monthly_trend",
       "pct_b_d",
@@ -12279,91 +12178,88 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "weekly CMF distribution -0.12",
+     "counter_evidence": "daily at upper Bollinger band",
      "why_zh": [
-      "lower-band curl at major support \u4e3b\u8981\u652f\u6491\u5904\u4e0b\u8f68\u4e0a\u5377 \u00a527.18 (violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +38% in 4w 4\u5468\u5185): daily lower band slope \u65e5\u7ebf\u4e0b\u8f68\u659c\u7387 +1.4%/wk pointing up \u6307\u5411\u5411\u4e0a (was -0.1% -> +1.0%/wk), daily MACD hist \u65e5\u7ebfMACD\u67f1 +0.23 turning up \u8f6c\u5347, daily KDJ \u65e5\u7ebfKDJ K 60 turning up \u8f6c\u5347 (D 55)",
       "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.5% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -8.7%/5w)",
+      "daily Bollinger compression breakout: bandwidth 19.7% (was 18.5% 5 bars ago), +9.1% vs middle band, %B 0.96 \u5e03\u6797\u538b\u7f29\u7a81\u7834\uff0c\u5e26\u5bbd19.7%",
       "Score \u8bc4\u5206 4/10 Mixed \u6df7\u5408",
       "Value \u4f30\u503c Expensive \u6602\u8d35",
       "support \u652f\u6491 \u00a527.18",
-      "resistance \u963b\u529b \u00a529.05",
-      "daily \u65e5\u7ebf RSI 54",
+      "resistance \u963b\u529b \u00a529.96",
+      "daily \u65e5\u7ebf RSI 59",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
-      "daily compression breakout, light volume: bandwidth 18.4% (was 18.5% 5 bars ago), +4.7% vs middle band, %B 0.76 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd18.4%",
-      "decent S/R area: +2.6% above support \u00a527.18 (key strong score 8.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a527.18 +2.6%",
+      "decent S/R area: +7.2% above support \u00a527.18 (key strong score 8.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a527.18 +7.2%",
+      "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
+      "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
-      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63",
-      "momentum \u52a8\u91cf up \u4e0a 16d"
+      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
      ],
      "risks_zh": [
-      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
       "weekly middle band falling steep (-1.74%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.74%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
-      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.19",
-      "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2"
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.14"
      ],
      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
-     "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
+     "counter_evidence_zh": "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
      "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +38% in 4w 4\u5468\u5185",
      "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "601600.SS",
-     "price": 7.840000152587891,
-     "verdict": "sell",
-     "label": "SELL",
-     "conviction": "low-medium",
+     "price": 7.730000019073486,
+     "verdict": "hold",
+     "label": "HOLD",
+     "conviction": "low",
      "why": [
       "daily double bottom at support, neckline \u00a59.15",
       "Score 3/10 Weak",
       "Value Cheap",
       "\ud83d\udc8e undervalued",
-      "support \u00a57.66",
+      "support \u00a57.36",
       "resistance \u00a57.95",
-      "daily RSI 47",
+      "daily RSI 43",
       "monthly trend mixed",
-      "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7)",
-      "daily CMF accumulation +0.19",
+      "decent S/R area: +5.0% above support \u00a57.36 (key strong score 18.0)",
+      "daily CMF accumulation +0.16",
       "P/E cheap vs own history",
       "estimates 90d +7%",
       "daily MACD positive"
      ],
-     "plan": "sell/avoid \u00b7 target \u00a57.66 \u00b7 invalidation close above \u00a58.03",
+     "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "failed high \u00a510.40 (2026-08-10), lower high \u00a59.15 (2026-10-12, 12.0% below), daily MACD hist shrinking 3+ bars +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ K 61 < D 65 falling \u2014 failed-high rollover, no buy (major support does not override)",
+      "failed high \u00a510.40 (2026-08-10), lower high \u00a59.15 (2026-10-12, 12.0% below), daily MACD hist shrinking 3+ bars +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ K 46 < D 60 falling \u2014 failed-high rollover, no buy (major support does not override)",
       "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
-      "daily Bollinger compression forming (bounce risk): bandwidth 6.8% (was 7.1% 5 bars ago), +1.1% vs middle band, %B 0.66",
+      "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 6.7% (was 7.1% 5 bars ago), -0.3% vs middle band, %B 0.46",
       "trend still Down",
       "weekly middle band falling moderate (-0.60%/wk) \u2014 buy conviction -0.5",
-      "timeframes bearish 2/3",
+      "timeframes bearish 3/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.06"
      ],
      "zone_low": null,
      "zone_high": null,
-     "invalidation": 8.03,
-     "target": 7.66,
-     "targets": [
-      7.66
-     ],
-     "rr": 0.97,
+     "invalidation": null,
+     "target": null,
+     "targets": [],
+     "rr": null,
      "watch_price": null,
-     "setup": "weak_extended",
+     "setup": "none",
      "trend": "Down",
      "index": false,
      "name_cn": "\u4e2d\u56fd\u94dd\u4e1a",
      "sr_area": {
       "decent": true,
-      "support": 7.655,
-      "dist_pct": 2.4,
+      "support": 7.3633,
+      "dist_pct": 5.0,
       "strength_label": "strong",
-      "score": 12.7,
+      "score": 18.0,
       "key_strong": true,
       "add_exception": false
      },
-     "invalidation_atr_widened": true,
-     "invalidation_atr_capped": true,
+     "invalidation_atr_widened": false,
+     "invalidation_atr_capped": false,
      "atr_daily": 0.18,
      "double_pattern": {
       "kind": "double_bottom",
@@ -12375,13 +12271,13 @@ window.__BOLLINGER_TA_CN__ = {
       "tf": "daily",
       "state": "compression_forming",
       "context": "down",
-      "bw_pct": 6.8,
+      "bw_pct": 6.7,
       "bw_5ago_pct": 7.1,
-      "bw_rank": 2,
-      "dist_mid_pct": 1.1,
-      "pct_b": 0.66,
-      "mid_slope5_pct": 0.0,
-      "vol_backing": 0.09
+      "bw_rank": 1,
+      "dist_mid_pct": -0.3,
+      "pct_b": 0.46,
+      "mid_slope5_pct": -0.07,
+      "vol_backing": 1.2
      },
      "weekly_guard": {
       "ema10_dist_pct": -3.39,
@@ -12398,37 +12294,37 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -0.6,
       "angle_bucket": "moderate"
      },
-     "daily_mid_slope_pct_wk": 0.0,
+     "daily_mid_slope_pct_wk": -0.07,
      "boll_slopes": {
-      "daily_lower_pct_wk": 0.17,
-      "daily_mid_pct_wk": 0.0,
+      "daily_lower_pct_wk": 0.13,
+      "daily_mid_pct_wk": -0.07,
       "weekly_lower_pct_wk": -1.66,
       "weekly_mid_pct_wk": -0.6
      },
      "boll_lower_slope": {
-      "daily_pct_wk": 0.17,
+      "daily_pct_wk": 0.13,
       "weekly_pct_wk": -1.66
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 0.0,
+      "daily_pct_wk": -0.07,
       "weekly_pct_wk": -0.6
      },
      "major_support": true,
-     "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
+     "major_reason": "long weekly consolidation",
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": 0.17,
-      "daily_mid_slope_pct_wk": 0.0,
+      "daily_lower_slope_pct_wk": 0.13,
+      "daily_mid_slope_pct_wk": -0.07,
       "weekly_mid_slope_pct_wk": -0.6,
       "at_major_support": true,
       "major_support": true,
-      "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-04-08",
+      "major_reason": "long weekly consolidation",
       "major_kind": "consolidation",
       "major_below": 7.3633,
       "capitulation_small_starter": false,
       "prior_downtrend": true,
-      "prior_downtrend_txt": "-17% below 60d high",
-      "drawdown_60d_pct": -16.86,
+      "prior_downtrend_txt": "-18% below 60d high",
+      "drawdown_60d_pct": -18.03,
       "weekly_mid_down_weeks": 30.0,
       "blocked": false
      },
@@ -12436,16 +12332,16 @@ window.__BOLLINGER_TA_CN__ = {
      "lower_band_curl": {
       "present": false,
       "at_major_support": true,
-      "slope_pct_wk": 0.17,
+      "slope_pct_wk": 0.13,
       "slope_prev_pct_wk": 0.19,
       "slope_prev2_pct_wk": 0.21,
       "slope_prev3_pct_wk": 0.35,
       "slope_leg": false,
       "macd_leg": false,
       "kdj_leg": false,
-      "daily_macd_hist": 0.042227770044059115,
-      "daily_kdj_k": 61.1,
-      "daily_kdj_d": 64.8
+      "daily_macd_hist": 0.03520781850353841,
+      "daily_kdj_k": 46.4,
+      "daily_kdj_d": 59.9
      },
      "weekly_macd_kdj": {
       "hist": -0.04500835711354745,
@@ -12476,12 +12372,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": true,
       "daily_hist_shrinking": true,
-      "daily_hist": 0.042227770044059115,
+      "daily_hist": 0.03520781850353841,
       "daily_hist_prev": 0.04333066447708356,
       "daily_hist_prev2": 0.04349407834044758,
       "daily_hist_prev3": 0.0484115774529347,
-      "daily_kdj_k": 61.1,
-      "daily_kdj_d": 64.8,
+      "daily_kdj_k": 46.4,
+      "daily_kdj_d": 59.9,
       "daily_kdj_k_prev": 63.6,
       "down": true,
       "blocked": true,
@@ -12489,14 +12385,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.042227770044059115,
+      "hist": 0.03520781850353841,
       "hist_prev": 0.04333066447708356,
       "hist_prev2": 0.04349407834044758,
       "hist_prev3": 0.0484115774529347,
       "hist_shrinking_3plus": true,
-      "k": 61.1,
-      "d": 64.8,
-      "j": 53.6,
+      "k": 46.4,
+      "d": 59.9,
+      "j": 19.4,
       "k_prev": 63.6,
       "down": false,
       "weekly_kdj_down": false,
@@ -12505,17 +12401,17 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "resistance_checkpoint": {
-      "checkpoint": 7.954,
-      "checkpoint_kind": "resistance",
-      "dist_below_pct": 1.43,
-      "daily_boll_mid": 7.757500052452087,
-      "bounce_20d_low_pct": 6.09,
+      "checkpoint": 7.752000045776367,
+      "checkpoint_kind": "daily Bollinger middle band",
+      "dist_below_pct": 0.28,
+      "daily_boll_mid": 7.752000045776367,
+      "bounce_20d_low_pct": 4.6,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.6569964144387801,
+      "pct_b_d": 0.4577247703395075,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -12533,21 +12429,18 @@ window.__BOLLINGER_TA_CN__ = {
      "sr_fatigue": {
       "support": {
        "side": "support",
-       "tests_6m": 2,
+       "tests_6m": 1,
        "bounces_pct": [
-        3.9,
-        null
+        8.0
        ],
-       "gaps_bars": [
-        4
-       ],
+       "gaps_bars": [],
        "shrinking": false,
        "faster": false,
        "fatigue": false,
        "strength": "none",
-       "current_test": true,
-       "last_test": "2026-12-14",
-       "excluded_wrong_side_bars": 1,
+       "current_test": false,
+       "last_test": "2026-11-23",
+       "excluded_wrong_side_bars": 0,
        "key_strong": true,
        "key_reason": "heavy consolidation + 3+ bounces",
        "active": false
@@ -12574,7 +12467,7 @@ window.__BOLLINGER_TA_CN__ = {
      "confirmation_types": [
       "cmf_accumulation",
       "double_bottom_sr",
-      "compression_forming_upper",
+      "compression_forming_lower",
       "weekly_no_stabilization",
       "weekly_mid_slope_down",
       "major_support_consolidation",
@@ -12632,42 +12525,39 @@ window.__BOLLINGER_TA_CN__ = {
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling moderate (-0.60%/wk)",
-     "stage": null,
-     "next_trigger": "reclaim above invalidation",
      "why_zh": [
       "daily double bottom at support, neckline \u00a59.15 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a59.15",
       "Score \u8bc4\u5206 3/10 Weak \u5f31",
       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
       "\ud83d\udc8e undervalued \u4f4e\u4f30",
-      "support \u652f\u6491 \u00a57.66",
+      "support \u652f\u6491 \u00a57.36",
       "resistance \u963b\u529b \u00a57.95",
-      "daily \u65e5\u7ebf RSI 47",
+      "daily \u65e5\u7ebf RSI 43",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
-      "decent S/R area: +2.4% above support \u00a57.66 (key strong score 12.7) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a57.66 +2.4%",
-      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.19",
+      "decent S/R area: +5.0% above support \u00a57.36 (key strong score 18.0) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a57.36 +5.0%",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.16",
       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
       "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 +7%",
       "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
      ],
      "risks_zh": [
-      "failed high \u9ad8\u70b9\u5931\u8d25 \u00a510.40 (2026-08-10), lower high \u66f4\u4f4e\u9ad8\u70b9 \u00a59.15 (2026-10-12, 12.0% below \u4e0b\u65b9), daily MACD hist \u65e5\u7ebfMACD\u67f1 shrinking 3+ bars \u6536\u7f293\u6839\u4ee5\u4e0aK\u7ebf +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ \u65e5\u7ebfKDJ K 61 < D 65 falling \u4e0b\u964d \u2014 failed-high rollover, no buy \u9ad8\u70b9\u5931\u8d25\u6389\u5934\uff0c\u4e0d\u4e70 (major support does not override \u4e3b\u8981\u652f\u6491\u4e0d\u80fd\u63a8\u7ffb\u6b64\u89c4\u5219)",
+      "failed high \u9ad8\u70b9\u5931\u8d25 \u00a510.40 (2026-08-10), lower high \u66f4\u4f4e\u9ad8\u70b9 \u00a59.15 (2026-10-12, 12.0% below \u4e0b\u65b9), daily MACD hist \u65e5\u7ebfMACD\u67f1 shrinking 3+ bars \u6536\u7f293\u6839\u4ee5\u4e0aK\u7ebf +0.05 -> +0.04 -> +0.04 -> +0.04, daily KDJ \u65e5\u7ebfKDJ K 46 < D 60 falling \u4e0b\u964d \u2014 failed-high rollover, no buy \u9ad8\u70b9\u5931\u8d25\u6389\u5934\uff0c\u4e0d\u4e70 (major support does not override \u4e3b\u8981\u652f\u6491\u4e0d\u80fd\u63a8\u7ffb\u6b64\u89c4\u5219)",
       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
-      "daily Bollinger compression forming (bounce risk): bandwidth 6.8% (was 7.1% 5 bars ago), +1.1% vs middle band, %B 0.66 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd6.8%",
+      "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 6.7% (was 7.1% 5 bars ago), -0.3% vs middle band, %B 0.46 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd6.7%",
       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "weekly middle band falling moderate (-0.60%/wk) \u2014 buy conviction -0.5 \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-0.5",
-      "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.06"
      ],
-     "plan_zh": "sell/avoid \u5356\u51fa/\u56de\u907f \u00b7 target \u76ee\u6807 \u00a57.66 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a58.03",
-     "next_trigger_zh": "reclaim above invalidation \u6536\u590d\u5931\u6548\u4f4d\u4e0a\u65b9",
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -3.4% vs weekly \u5468\u7ebf EMA10, weekly middle band falling moderate (-0.60%/wk) \u5468\u7ebf\u4e2d\u8f68\u4e2d\u5ea6\u4e0b\u8dcc\uff08-0.60%/\u5468\uff09",
-     "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-04-08",
-     "label_zh": "SELL \u5356\u51fa"
+     "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "601888.SS",
-     "price": 51.9900016784668,
+     "price": 52.18000030517578,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
@@ -12676,9 +12566,9 @@ window.__BOLLINGER_TA_CN__ = {
       "Value Shrinking",
       "support \u00a550.21",
       "resistance \u00a554.59",
-      "daily RSI 52",
+      "daily RSI 53",
       "monthly trend down",
-      "decent S/R area: +3.5% above support \u00a550.21 (key strong score 7.3)",
+      "decent S/R area: +3.9% above support \u00a550.21 (key strong score 7.3)",
       "timeframes bullish 2/3",
       "in reclaim/reclaim scan",
       "weekly MACD positive",
@@ -12690,7 +12580,6 @@ window.__BOLLINGER_TA_CN__ = {
       "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required",
       "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55",
       "monthly trend down",
-      "money flow distribution",
       "4th test of key resistance \u00a554.59 in 6m, rejections still strong 4%\u219213% \u2014 no fatigue yet, rejection risk",
       "health dots 3/7 red",
       "P/E expensive vs own history",
@@ -12710,7 +12599,7 @@ window.__BOLLINGER_TA_CN__ = {
      "sr_area": {
       "decent": true,
       "support": 50.21,
-      "dist_pct": 3.5,
+      "dist_pct": 3.9,
       "strength_label": "weak",
       "score": 7.3,
       "key_strong": true,
@@ -12718,7 +12607,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": true,
      "invalidation_atr_capped": true,
-     "atr_daily": 1.46,
+     "atr_daily": 1.47,
      "compression": {
       "tf": "weekly",
       "state": "compression_forming",
@@ -12746,10 +12635,10 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -0.28,
       "angle_bucket": "shallow/flat"
      },
-     "daily_mid_slope_pct_wk": 0.71,
+     "daily_mid_slope_pct_wk": 0.73,
      "boll_slopes": {
       "daily_lower_pct_wk": 0.26,
-      "daily_mid_pct_wk": 0.71,
+      "daily_mid_pct_wk": 0.73,
       "weekly_lower_pct_wk": -0.14,
       "weekly_mid_pct_wk": -0.28
      },
@@ -12758,7 +12647,7 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_pct_wk": -0.14
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 0.71,
+      "daily_pct_wk": 0.73,
       "weekly_pct_wk": -0.28
      },
      "major_support": false,
@@ -12766,7 +12655,7 @@ window.__BOLLINGER_TA_CN__ = {
      "boll_guard": {
       "daily_bands_down": false,
       "daily_lower_slope_pct_wk": 0.26,
-      "daily_mid_slope_pct_wk": 0.71,
+      "daily_mid_slope_pct_wk": 0.73,
       "weekly_mid_slope_pct_wk": -0.28,
       "at_major_support": false,
       "major_support": false,
@@ -12776,7 +12665,7 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_small_starter": false,
       "prior_downtrend": true,
       "prior_downtrend_txt": "weekly middle angle down 38 weeks",
-      "drawdown_60d_pct": -7.14,
+      "drawdown_60d_pct": -6.8,
       "weekly_mid_down_weeks": 38.0,
       "blocked": false
      },
@@ -12791,9 +12680,9 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_leg": true,
       "macd_leg": false,
       "kdj_leg": false,
-      "daily_macd_hist": 0.11896429949192189,
-      "daily_kdj_k": 40.3,
-      "daily_kdj_d": 53.4
+      "daily_macd_hist": 0.13108956797704613,
+      "daily_kdj_k": 41.5,
+      "daily_kdj_d": 53.7
      },
      "weekly_macd_kdj": {
       "hist": 0.8218258671062886,
@@ -12824,12 +12713,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": true,
       "daily_hist_shrinking": true,
-      "daily_hist": 0.11896429949192189,
+      "daily_hist": 0.13108956797704613,
       "daily_hist_prev": 0.18044022466525533,
       "daily_hist_prev2": 0.23113153177835905,
       "daily_hist_prev3": 0.3536875105811775,
-      "daily_kdj_k": 40.3,
-      "daily_kdj_d": 53.4,
+      "daily_kdj_k": 41.5,
+      "daily_kdj_d": 53.7,
       "daily_kdj_k_prev": 47.0,
       "down": false,
       "blocked": false,
@@ -12837,14 +12726,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.11896429949192189,
+      "hist": 0.13108956797704613,
       "hist_prev": 0.18044022466525533,
       "hist_prev2": 0.23113153177835905,
       "hist_prev3": 0.3536875105811775,
       "hist_shrinking_3plus": true,
-      "k": 40.3,
-      "d": 53.4,
-      "j": 14.3,
+      "k": 41.5,
+      "d": 53.7,
+      "j": 17.0,
       "k_prev": 47.0,
       "down": false,
       "weekly_kdj_down": false,
@@ -12855,15 +12744,15 @@ window.__BOLLINGER_TA_CN__ = {
      "resistance_checkpoint": {
       "checkpoint": 54.594,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 4.77,
-      "daily_boll_mid": 51.08099994659424,
-      "bounce_20d_low_pct": 9.89,
+      "dist_below_pct": 4.42,
+      "daily_boll_mid": 51.09049987792969,
+      "bounce_20d_low_pct": 10.29,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.6395633155688459,
+      "pct_b_d": 0.6666804166350924,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -12996,9 +12885,9 @@ window.__BOLLINGER_TA_CN__ = {
       "Value \u4f30\u503c Shrinking \u840e\u7f29",
       "support \u652f\u6491 \u00a550.21",
       "resistance \u963b\u529b \u00a554.59",
-      "daily \u65e5\u7ebf RSI 52",
+      "daily \u65e5\u7ebf RSI 53",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
-      "decent S/R area: +3.5% above support \u00a550.21 (key strong score 7.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a550.21 +3.5%",
+      "decent S/R area: +3.9% above support \u00a550.21 (key strong score 7.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a550.21 +3.9%",
       "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
       "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
@@ -13009,7 +12898,6 @@ window.__BOLLINGER_TA_CN__ = {
       "4th test of key support \u00a550.21 in 6m, bounces 18%\u21928% shrinking \u2014 break risk higher, confirmation required 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u652f\u6491\uff0c\u8dcc\u7834\u98ce\u9669\u66f4\u9ad8\uff0c\u9700\u8981\u786e\u8ba4",
       "weekly Bollinger compression forming (bounce risk): bandwidth 14.0% (was 15.3% 5 bars ago), +0.7% vs middle band, %B 0.55 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd14.0%",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
-      "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
       "4th test of key resistance \u00a554.59 in 6m, rejections still strong 4%\u219213% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c4\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u62d2\u7edd\u4ecd\u5f3a",
       "health dots \u5065\u5eb7\u70b9 3/7 red \u7ea2",
       "P/E expensive vs own history \u5e02\u76c8\u7387\u9ad8\u4e8e\u81ea\u8eab\u5386\u53f2",
@@ -13021,7 +12909,7 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "300450.SZ",
-     "price": 29.729999542236328,
+     "price": 30.0,
      "verdict": "watch",
      "label": "WATCH",
      "conviction": "low",
@@ -13031,10 +12919,10 @@ window.__BOLLINGER_TA_CN__ = {
       "Value Cheap",
       "support \u00a529.02",
       "resistance \u00a535.08",
-      "daily RSI 56",
+      "daily RSI 57",
       "monthly trend mixed",
-      "daily compression breakout, light volume: bandwidth 19.3% (was 17.0% 5 bars ago), +6.8% vs middle band, %B 0.85",
-      "decent S/R area: +2.4% above support \u00a529.02 (key strong score 6.3)",
+      "daily compression breakout, light volume: bandwidth 19.5% (was 17.0% 5 bars ago), +7.7% vs middle band, %B 0.90",
+      "decent S/R area: +3.4% above support \u00a529.02 (key strong score 6.3)",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan",
       "weekly MACD positive",
@@ -13051,13 +12939,13 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "zone_low": 29.02,
      "zone_high": 29.89,
-     "invalidation": 28.12,
+     "invalidation": 28.09,
      "target": 35.08,
      "targets": [
       35.08,
       35.88
      ],
-     "rr": 3.32,
+     "rr": 2.66,
      "watch_price": 29.02,
      "setup": "quality_watch",
      "trend": "Down",
@@ -13066,7 +12954,7 @@ window.__BOLLINGER_TA_CN__ = {
      "sr_area": {
       "decent": true,
       "support": 29.02,
-      "dist_pct": 2.4,
+      "dist_pct": 3.4,
       "strength_label": "weak",
       "score": 6.3,
       "key_strong": true,
@@ -13074,18 +12962,18 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": true,
      "invalidation_atr_capped": false,
-     "atr_daily": 1.2,
+     "atr_daily": 1.24,
      "compression": {
       "tf": "daily",
       "state": "compression_breakout_up",
       "context": "down",
-      "bw_pct": 19.3,
+      "bw_pct": 19.5,
       "bw_5ago_pct": 17.0,
-      "bw_rank": 50,
-      "dist_mid_pct": 6.8,
-      "pct_b": 0.85,
-      "mid_slope5_pct": 0.76,
-      "vol_backing": 0.09
+      "bw_rank": 51,
+      "dist_mid_pct": 7.7,
+      "pct_b": 0.9,
+      "mid_slope5_pct": 0.81,
+      "vol_backing": 0.78
      },
      "weekly_guard": {
       "ema10_dist_pct": 0.1,
@@ -13102,27 +12990,27 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -1.03,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": 0.76,
+     "daily_mid_slope_pct_wk": 0.81,
      "boll_slopes": {
-      "daily_lower_pct_wk": -0.46,
-      "daily_mid_pct_wk": 0.76,
+      "daily_lower_pct_wk": -0.56,
+      "daily_mid_pct_wk": 0.81,
       "weekly_lower_pct_wk": -1.7,
       "weekly_mid_pct_wk": -1.03
      },
      "boll_lower_slope": {
-      "daily_pct_wk": -0.46,
+      "daily_pct_wk": -0.56,
       "weekly_pct_wk": -1.7
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 0.76,
+      "daily_pct_wk": 0.81,
       "weekly_pct_wk": -1.03
      },
      "major_support": true,
      "major_reason": "violent prior bounce +34% in 4w",
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": -0.46,
-      "daily_mid_slope_pct_wk": 0.76,
+      "daily_lower_slope_pct_wk": -0.56,
+      "daily_mid_slope_pct_wk": 0.81,
       "weekly_mid_slope_pct_wk": -1.03,
       "at_major_support": true,
       "major_support": true,
@@ -13131,8 +13019,8 @@ window.__BOLLINGER_TA_CN__ = {
       "major_below": 26.99,
       "capitulation_small_starter": false,
       "prior_downtrend": true,
-      "prior_downtrend_txt": "-24% below 60d high",
-      "drawdown_60d_pct": -23.75,
+      "prior_downtrend_txt": "-23% below 60d high",
+      "drawdown_60d_pct": -23.06,
       "weekly_mid_down_weeks": 29.0,
       "blocked": false
      },
@@ -13140,16 +13028,16 @@ window.__BOLLINGER_TA_CN__ = {
      "lower_band_curl": {
       "present": false,
       "at_major_support": true,
-      "slope_pct_wk": -0.46,
+      "slope_pct_wk": -0.56,
       "slope_prev_pct_wk": 0.14,
       "slope_prev2_pct_wk": 0.5,
       "slope_prev3_pct_wk": 1.51,
       "slope_leg": false,
       "macd_leg": false,
       "kdj_leg": true,
-      "daily_macd_hist": 0.4121938495456413,
-      "daily_kdj_k": 76.0,
-      "daily_kdj_d": 73.4
+      "daily_macd_hist": 0.42942464798981855,
+      "daily_kdj_k": 78.5,
+      "daily_kdj_d": 74.2
      },
      "weekly_macd_kdj": {
       "hist": 0.2093466752130455,
@@ -13180,12 +13068,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.4121938495456413,
+      "daily_hist": 0.42942464798981855,
       "daily_hist_prev": 0.41788628744324463,
       "daily_hist_prev2": 0.42286594512196707,
       "daily_hist_prev3": 0.36570254154874615,
-      "daily_kdj_k": 76.0,
-      "daily_kdj_d": 73.4,
+      "daily_kdj_k": 78.5,
+      "daily_kdj_d": 74.2,
       "daily_kdj_k_prev": 75.8,
       "down": false,
       "blocked": false,
@@ -13193,14 +13081,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.4121938495456413,
+      "hist": 0.42942464798981855,
       "hist_prev": 0.41788628744324463,
       "hist_prev2": 0.42286594512196707,
       "hist_prev3": 0.36570254154874615,
       "hist_shrinking_3plus": false,
-      "k": 76.0,
-      "d": 73.4,
-      "j": 81.4,
+      "k": 78.5,
+      "d": 74.2,
+      "j": 87.0,
       "k_prev": 75.8,
       "down": false,
       "weekly_kdj_down": false,
@@ -13211,15 +13099,15 @@ window.__BOLLINGER_TA_CN__ = {
      "resistance_checkpoint": {
       "checkpoint": 35.08,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 15.25,
-      "daily_boll_mid": 27.833999919891358,
-      "bounce_20d_low_pct": 22.04,
+      "dist_below_pct": 14.48,
+      "daily_boll_mid": 27.847499942779542,
+      "bounce_20d_low_pct": 23.15,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.8538008306034469,
+      "pct_b_d": 0.8956856264890696,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -13350,10 +13238,10 @@ window.__BOLLINGER_TA_CN__ = {
       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
       "support \u652f\u6491 \u00a529.02",
       "resistance \u963b\u529b \u00a535.08",
-      "daily \u65e5\u7ebf RSI 56",
+      "daily \u65e5\u7ebf RSI 57",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
-      "daily compression breakout, light volume: bandwidth 19.3% (was 17.0% 5 bars ago), +6.8% vs middle band, %B 0.85 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd19.3%",
-      "decent S/R area: +2.4% above support \u00a529.02 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a529.02 +2.4%",
+      "daily compression breakout, light volume: bandwidth 19.5% (was 17.0% 5 bars ago), +7.7% vs middle band, %B 0.90 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd19.5%",
+      "decent S/R area: +3.4% above support \u00a529.02 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a529.02 +3.4%",
       "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
       "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
@@ -13375,7 +13263,7 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "001280.SZ",
-     "price": 51.790000915527344,
+     "price": 52.58000183105469,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
@@ -13384,10 +13272,11 @@ window.__BOLLINGER_TA_CN__ = {
       "Value Fair",
       "support \u00a542.89",
       "resistance \u00a555.46",
-      "daily RSI 52",
+      "daily RSI 54",
       "turnaround signs",
+      "daily compression breakout, light volume: bandwidth 23.0% (was 19.6% 5 bars ago), +6.9% vs middle band, %B 0.80",
       "in reclaim/reclaim scan",
-      "daily CMF accumulation +0.05",
+      "daily CMF accumulation +0.09",
       "unfilled bullish FVG below",
       "revenue growth +24%"
      ],
@@ -13396,7 +13285,7 @@ window.__BOLLINGER_TA_CN__ = {
       "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.04%/wk)",
       "trend still Down",
       "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +20.8% vs support \u00a542.89 (strong shelf score 10.0)",
+      "not at decent S/R area: +22.6% vs support \u00a542.89 (strong shelf score 10.0)",
       "timeframes bearish 2/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.12"
@@ -13415,7 +13304,7 @@ window.__BOLLINGER_TA_CN__ = {
      "sr_area": {
       "decent": false,
       "support": 42.89,
-      "dist_pct": 20.8,
+      "dist_pct": 22.6,
       "strength_label": "strong",
       "score": 10.0,
       "key_strong": false,
@@ -13423,7 +13312,19 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": false,
      "invalidation_atr_capped": false,
-     "atr_daily": 2.09,
+     "atr_daily": 2.11,
+     "compression": {
+      "tf": "daily",
+      "state": "compression_breakout_up",
+      "context": "down",
+      "bw_pct": 23.0,
+      "bw_5ago_pct": 19.6,
+      "bw_rank": 74,
+      "dist_mid_pct": 6.9,
+      "pct_b": 0.8,
+      "mid_slope5_pct": 1.6,
+      "vol_backing": 0.98
+     },
      "weekly_guard": {
       "ema10_dist_pct": -0.84,
       "ema10_dist_prev_pct": -4.97,
@@ -13439,27 +13340,27 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -1.04,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": 1.52,
+     "daily_mid_slope_pct_wk": 1.6,
      "boll_slopes": {
-      "daily_lower_pct_wk": -0.17,
-      "daily_mid_pct_wk": 1.52,
+      "daily_lower_pct_wk": -0.27,
+      "daily_mid_pct_wk": 1.6,
       "weekly_lower_pct_wk": -3.36,
       "weekly_mid_pct_wk": -1.04
      },
      "boll_lower_slope": {
-      "daily_pct_wk": -0.17,
+      "daily_pct_wk": -0.27,
       "weekly_pct_wk": -3.36
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 1.52,
+      "daily_pct_wk": 1.6,
       "weekly_pct_wk": -1.04
      },
      "major_support": false,
      "major_reason": null,
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": -0.17,
-      "daily_mid_slope_pct_wk": 1.52,
+      "daily_lower_slope_pct_wk": -0.27,
+      "daily_mid_slope_pct_wk": 1.6,
       "weekly_mid_slope_pct_wk": -1.04,
       "at_major_support": false,
       "major_support": false,
@@ -13468,8 +13369,8 @@ window.__BOLLINGER_TA_CN__ = {
       "major_below": null,
       "capitulation_small_starter": false,
       "prior_downtrend": true,
-      "prior_downtrend_txt": "-20% below 60d high",
-      "drawdown_60d_pct": -19.51,
+      "prior_downtrend_txt": "-18% below 60d high",
+      "drawdown_60d_pct": -18.28,
       "weekly_mid_down_weeks": 27.0,
       "blocked": false
      },
@@ -13477,16 +13378,16 @@ window.__BOLLINGER_TA_CN__ = {
      "lower_band_curl": {
       "present": false,
       "at_major_support": false,
-      "slope_pct_wk": -0.17,
+      "slope_pct_wk": -0.27,
       "slope_prev_pct_wk": 0.22,
       "slope_prev2_pct_wk": 1.46,
       "slope_prev3_pct_wk": 3.26,
       "slope_leg": false,
       "macd_leg": false,
       "kdj_leg": false,
-      "daily_macd_hist": 0.7134043047260676,
-      "daily_kdj_k": 74.7,
-      "daily_kdj_d": 76.9
+      "daily_macd_hist": 0.763820317568839,
+      "daily_kdj_k": 81.1,
+      "daily_kdj_d": 79.1
      },
      "weekly_macd_kdj": {
       "hist": -0.4646012701839304,
@@ -13517,12 +13418,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.7134043047260676,
+      "daily_hist": 0.763820317568839,
       "daily_hist_prev": 0.795435976269518,
       "daily_hist_prev2": 0.7852787812633246,
       "daily_hist_prev3": 0.8547621237502598,
-      "daily_kdj_k": 74.7,
-      "daily_kdj_d": 76.9,
+      "daily_kdj_k": 81.1,
+      "daily_kdj_d": 79.1,
       "daily_kdj_k_prev": 81.4,
       "down": false,
       "blocked": false,
@@ -13530,14 +13431,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.7134043047260676,
+      "hist": 0.763820317568839,
       "hist_prev": 0.795435976269518,
       "hist_prev2": 0.7852787812633246,
       "hist_prev3": 0.8547621237502598,
       "hist_shrinking_3plus": false,
-      "k": 74.7,
-      "d": 76.9,
-      "j": 70.2,
+      "k": 81.1,
+      "d": 79.1,
+      "j": 85.3,
       "k_prev": 81.4,
       "down": false,
       "weekly_kdj_down": false,
@@ -13548,15 +13449,15 @@ window.__BOLLINGER_TA_CN__ = {
      "resistance_checkpoint": {
       "checkpoint": 55.46,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 6.62,
-      "daily_boll_mid": 49.144500160217284,
-      "bounce_20d_low_pct": 20.75,
+      "dist_below_pct": 5.19,
+      "daily_boll_mid": 49.184000205993655,
+      "bounce_20d_low_pct": 22.59,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.737923722518933,
+      "pct_b_d": 0.800810516489435,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -13625,11 +13526,11 @@ window.__BOLLINGER_TA_CN__ = {
       "biases",
       "bos",
       "bw_pct_rank",
-      "candle",
       "chart",
       "cmf_daily",
       "cmf_streak",
       "cmf_weekly",
+      "compression",
       "est_rev_pct",
       "fcf_yoy",
       "forward_pe",
@@ -13668,10 +13569,11 @@ window.__BOLLINGER_TA_CN__ = {
       "Value \u4f30\u503c Fair \u5408\u7406",
       "support \u652f\u6491 \u00a542.89",
       "resistance \u963b\u529b \u00a555.46",
-      "daily \u65e5\u7ebf RSI 52",
+      "daily \u65e5\u7ebf RSI 54",
       "turnaround signs \u53cd\u8f6c\u4fe1\u53f7",
+      "daily compression breakout, light volume: bandwidth 23.0% (was 19.6% 5 bars ago), +6.9% vs middle band, %B 0.80 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd23.0%",
       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
-      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.05",
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.09",
       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
       "revenue growth \u8425\u6536\u589e\u957f +24%"
      ],
@@ -13679,7 +13581,7 @@ window.__BOLLINGER_TA_CN__ = {
       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -0.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.04%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09",
       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.04%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-      "not at decent S/R area: +20.8% vs support \u00a542.89 (strong shelf score 10.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a542.89 +20.8%",
+      "not at decent S/R area: +22.6% vs support \u00a542.89 (strong shelf score 10.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a542.89 +22.6%",
       "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b",
       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12"
@@ -13690,17 +13592,17 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "300390.SZ",
-     "price": 33.4900016784668,
+     "price": 34.040000915527344,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 18.9% 5 bars ago), +1.1% vs middle band, %B 0.56",
+      "daily Bollinger compression forming (upper half): bandwidth 18.1% (was 18.9% 5 bars ago), +2.7% vs middle band, %B 0.65",
       "Score 6/10 Mixed",
       "Value Fair",
       "support \u00a529.41",
       "resistance \u00a543.16",
-      "daily RSI 46",
+      "daily RSI 48",
       "monthly trend mixed",
       "unfilled bullish FVG below",
       "revenue growth +68%",
@@ -13713,10 +13615,10 @@ window.__BOLLINGER_TA_CN__ = {
       "trend still Down",
       "money flow distribution",
       "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0)",
-      "timeframes bearish 3/3",
+      "not at decent S/R area: +15.8% vs support \u00a529.41 (weak shelf score 7.0)",
+      "timeframes bearish 2/3",
       "weekly CMF distribution -0.16",
-      "daily CMF distribution -0.14"
+      "daily CMF distribution -0.11"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -13732,7 +13634,7 @@ window.__BOLLINGER_TA_CN__ = {
      "sr_area": {
       "decent": false,
       "support": 29.405,
-      "dist_pct": 13.9,
+      "dist_pct": 15.8,
       "strength_label": "weak",
       "score": 7.0,
       "key_strong": false,
@@ -13740,18 +13642,18 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": true,
      "invalidation_atr_capped": false,
-     "atr_daily": 1.83,
+     "atr_daily": 1.87,
      "compression": {
       "tf": "daily",
       "state": "compression_forming",
       "context": "down",
-      "bw_pct": 18.0,
+      "bw_pct": 18.1,
       "bw_5ago_pct": 18.9,
       "bw_rank": 12,
-      "dist_mid_pct": 1.1,
-      "pct_b": 0.56,
-      "mid_slope5_pct": 0.21,
-      "vol_backing": 0.1
+      "dist_mid_pct": 2.7,
+      "pct_b": 0.65,
+      "mid_slope5_pct": 0.29,
+      "vol_backing": 0.82
      },
      "weekly_guard": {
       "ema10_dist_pct": -9.78,
@@ -13768,27 +13670,27 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -2.99,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": 0.21,
+     "daily_mid_slope_pct_wk": 0.29,
      "boll_slopes": {
-      "daily_lower_pct_wk": 0.75,
-      "daily_mid_pct_wk": 0.21,
+      "daily_lower_pct_wk": 0.76,
+      "daily_mid_pct_wk": 0.29,
       "weekly_lower_pct_wk": -4.3,
       "weekly_mid_pct_wk": -2.99
      },
      "boll_lower_slope": {
-      "daily_pct_wk": 0.75,
+      "daily_pct_wk": 0.76,
       "weekly_pct_wk": -4.3
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 0.21,
+      "daily_pct_wk": 0.29,
       "weekly_pct_wk": -2.99
      },
      "major_support": false,
      "major_reason": null,
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": 0.75,
-      "daily_mid_slope_pct_wk": 0.21,
+      "daily_lower_slope_pct_wk": 0.76,
+      "daily_mid_slope_pct_wk": 0.29,
       "weekly_mid_slope_pct_wk": -2.99,
       "at_major_support": false,
       "major_support": false,
@@ -13797,8 +13699,8 @@ window.__BOLLINGER_TA_CN__ = {
       "major_below": 25.15,
       "capitulation_small_starter": false,
       "prior_downtrend": true,
-      "prior_downtrend_txt": "-39% below 60d high",
-      "drawdown_60d_pct": -39.06,
+      "prior_downtrend_txt": "-38% below 60d high",
+      "drawdown_60d_pct": -38.06,
       "weekly_mid_down_weeks": 16.0,
       "blocked": false
      },
@@ -13806,16 +13708,16 @@ window.__BOLLINGER_TA_CN__ = {
      "lower_band_curl": {
       "present": false,
       "at_major_support": false,
-      "slope_pct_wk": 0.75,
+      "slope_pct_wk": 0.76,
       "slope_prev_pct_wk": 0.68,
       "slope_prev2_pct_wk": 0.68,
       "slope_prev3_pct_wk": 1.53,
       "slope_leg": false,
       "macd_leg": false,
-      "kdj_leg": false,
-      "daily_macd_hist": 0.4002193261597511,
-      "daily_kdj_k": 50.8,
-      "daily_kdj_d": 51.0
+      "kdj_leg": true,
+      "daily_macd_hist": 0.43531899257045237,
+      "daily_kdj_k": 55.5,
+      "daily_kdj_d": 52.5
      },
      "weekly_macd_kdj": {
       "hist": -1.0929020608660922,
@@ -13846,12 +13748,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.4002193261597511,
+      "daily_hist": 0.43531899257045237,
       "daily_hist_prev": 0.4438225468404755,
       "daily_hist_prev2": 0.49588164677837754,
       "daily_hist_prev3": 0.4813095483813681,
-      "daily_kdj_k": 50.8,
-      "daily_kdj_d": 51.0,
+      "daily_kdj_k": 55.5,
+      "daily_kdj_d": 52.5,
       "daily_kdj_k_prev": 53.7,
       "down": false,
       "blocked": false,
@@ -13859,14 +13761,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.4002193261597511,
+      "hist": 0.43531899257045237,
       "hist_prev": 0.4438225468404755,
       "hist_prev2": 0.49588164677837754,
       "hist_prev3": 0.4813095483813681,
       "hist_shrinking_3plus": false,
-      "k": 50.8,
-      "d": 51.0,
-      "j": 50.5,
+      "k": 55.5,
+      "d": 52.5,
+      "j": 61.4,
       "k_prev": 53.7,
       "down": false,
       "weekly_kdj_down": false,
@@ -13877,15 +13779,15 @@ window.__BOLLINGER_TA_CN__ = {
      "resistance_checkpoint": {
       "checkpoint": 43.1567,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 22.4,
-      "daily_boll_mid": 33.13150033950806,
-      "bounce_20d_low_pct": 14.73,
+      "dist_below_pct": 21.12,
+      "daily_boll_mid": 33.15900030136108,
+      "bounce_20d_low_pct": 16.62,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.5601926889871838,
+      "pct_b_d": 0.6467966064707134,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -13946,7 +13848,6 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "confirmation_families": [],
      "data_used": [
-      "align_down",
       "align_up",
       "atr_pct",
       "beta",
@@ -13991,12 +13892,12 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "counter_evidence": "no weekly stabilization: price -9.8% vs weekly EMA10, weekly middle band falling steep (-2.99%/wk)",
      "why_zh": [
-      "daily Bollinger compression forming (upper half): bandwidth 18.0% (was 18.9% 5 bars ago), +1.1% vs middle band, %B 0.56 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd18.0%",
+      "daily Bollinger compression forming (upper half): bandwidth 18.1% (was 18.9% 5 bars ago), +2.7% vs middle band, %B 0.65 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd18.1%",
       "Score \u8bc4\u5206 6/10 Mixed \u6df7\u5408",
       "Value \u4f30\u503c Fair \u5408\u7406",
       "support \u652f\u6491 \u00a529.41",
       "resistance \u963b\u529b \u00a543.16",
-      "daily \u65e5\u7ebf RSI 46",
+      "daily \u65e5\u7ebf RSI 48",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf mixed \u6df7\u5408",
       "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
       "revenue growth \u8425\u6536\u589e\u957f +68%",
@@ -14008,10 +13909,10 @@ window.__BOLLINGER_TA_CN__ = {
       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
       "weekly middle band falling steep (-2.99%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-      "not at decent S/R area: +13.9% vs support \u00a529.41 (weak shelf score 7.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a529.41 +13.9%",
-      "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
+      "not at decent S/R area: +15.8% vs support \u00a529.41 (weak shelf score 7.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a529.41 +15.8%",
+      "timeframes \u5468\u671f bearish \u504f\u7a7a 2/3",
       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.16",
-      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.14"
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.11"
      ],
      "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -9.8% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-2.99%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-2.99%/\u5468\uff09",
@@ -14019,7 +13920,7 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "000807.SZ",
-     "price": 20.309999465942383,
+     "price": 20.170000076293945,
      "verdict": "watch",
      "label": "WATCH",
      "conviction": "low-medium",
@@ -14031,7 +13932,7 @@ window.__BOLLINGER_TA_CN__ = {
       "\ud83d\udc8e undervalued",
       "support \u00a516.97",
       "resistance \u00a521.19",
-      "daily RSI 37",
+      "daily RSI 35",
       "monthly trend up",
       "bullish RSI divergence",
       "in reclaim/divergence scan",
@@ -14041,10 +13942,10 @@ window.__BOLLINGER_TA_CN__ = {
      "plan": "not at this price \u00b7 watch \u00a516.97\u2013\u00a517.48 (support)",
      "risks": [
       "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling steep (-0.78%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -0.9% vs middle band, %B 0.39",
+      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -1.6% vs middle band, %B 0.31",
       "trend still Down",
       "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +19.7% vs support \u00a516.97 (medium shelf score 9.0)",
+      "not at decent S/R area: +18.9% vs support \u00a516.97 (medium shelf score 9.0)",
       "weekly sticking to lower Bollinger band, bands sloping down",
       "timeframes bearish 3/3",
       "fresh weekly break of structure down"
@@ -14057,7 +13958,7 @@ window.__BOLLINGER_TA_CN__ = {
       21.19,
       24.08
      ],
-     "rr": 0.25,
+     "rr": 0.3,
      "watch_price": 16.97,
      "setup": "quality_watch",
      "trend": "Down",
@@ -14066,7 +13967,7 @@ window.__BOLLINGER_TA_CN__ = {
      "sr_area": {
       "decent": false,
       "support": 16.9667,
-      "dist_pct": 19.7,
+      "dist_pct": 18.9,
       "strength_label": "medium",
       "score": 9.0,
       "key_strong": false,
@@ -14074,18 +13975,18 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": false,
      "invalidation_atr_capped": false,
-     "atr_daily": 0.56,
+     "atr_daily": 0.57,
      "compression": {
       "tf": "daily",
       "state": "compression_forming",
       "context": "down",
       "bw_pct": 8.3,
       "bw_5ago_pct": 13.4,
-      "bw_rank": 0,
-      "dist_mid_pct": -0.9,
-      "pct_b": 0.39,
-      "mid_slope5_pct": -1.8,
-      "vol_backing": 0.08
+      "bw_rank": 1,
+      "dist_mid_pct": -1.6,
+      "pct_b": 0.31,
+      "mid_slope5_pct": -1.83,
+      "vol_backing": 0.87
      },
      "weekly_guard": {
       "ema10_dist_pct": -8.87,
@@ -14102,27 +14003,27 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -0.78,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": -1.8,
+     "daily_mid_slope_pct_wk": -1.83,
      "boll_slopes": {
-      "daily_lower_pct_wk": 0.9,
-      "daily_mid_pct_wk": -1.8,
+      "daily_lower_pct_wk": 0.82,
+      "daily_mid_pct_wk": -1.83,
       "weekly_lower_pct_wk": -2.91,
       "weekly_mid_pct_wk": -0.78
      },
      "boll_lower_slope": {
-      "daily_pct_wk": 0.9,
+      "daily_pct_wk": 0.82,
       "weekly_pct_wk": -2.91
      },
      "boll_mid_slope": {
-      "daily_pct_wk": -1.8,
+      "daily_pct_wk": -1.83,
       "weekly_pct_wk": -0.78
      },
      "major_support": false,
      "major_reason": null,
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": 0.9,
-      "daily_mid_slope_pct_wk": -1.8,
+      "daily_lower_slope_pct_wk": 0.82,
+      "daily_mid_slope_pct_wk": -1.83,
       "weekly_mid_slope_pct_wk": -0.78,
       "at_major_support": false,
       "major_support": false,
@@ -14132,7 +14033,7 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_small_starter": false,
       "prior_downtrend": true,
       "prior_downtrend_txt": "-26% below 60d high",
-      "drawdown_60d_pct": -25.63,
+      "drawdown_60d_pct": -26.14,
       "weekly_mid_down_weeks": 30.0,
       "blocked": false
      },
@@ -14140,16 +14041,16 @@ window.__BOLLINGER_TA_CN__ = {
      "lower_band_curl": {
       "present": false,
       "at_major_support": false,
-      "slope_pct_wk": 0.9,
+      "slope_pct_wk": 0.82,
       "slope_prev_pct_wk": 1.03,
       "slope_prev2_pct_wk": 1.12,
       "slope_prev3_pct_wk": 1.4,
       "slope_leg": false,
       "macd_leg": true,
       "kdj_leg": true,
-      "daily_macd_hist": 0.13740642934412928,
-      "daily_kdj_k": 50.9,
-      "daily_kdj_d": 42.6
+      "daily_macd_hist": 0.1284719953608643,
+      "daily_kdj_k": 47.0,
+      "daily_kdj_d": 41.3
      },
      "weekly_macd_kdj": {
       "hist": -0.5385546962163594,
@@ -14180,12 +14081,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.13740642934412928,
+      "daily_hist": 0.1284719953608643,
       "daily_hist_prev": 0.12219614432522419,
       "daily_hist_prev2": 0.11008239437551404,
       "daily_hist_prev3": 0.09113005259871199,
-      "daily_kdj_k": 50.9,
-      "daily_kdj_d": 42.6,
+      "daily_kdj_k": 47.0,
+      "daily_kdj_d": 41.3,
       "daily_kdj_k_prev": 43.7,
       "down": false,
       "blocked": false,
@@ -14193,14 +14094,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.13740642934412928,
+      "hist": 0.1284719953608643,
       "hist_prev": 0.12219614432522419,
       "hist_prev2": 0.11008239437551404,
       "hist_prev3": 0.09113005259871199,
       "hist_shrinking_3plus": false,
-      "k": 50.9,
-      "d": 42.6,
-      "j": 67.5,
+      "k": 47.0,
+      "d": 41.3,
+      "j": 58.5,
       "k_prev": 43.7,
       "down": false,
       "weekly_kdj_down": false,
@@ -14209,17 +14110,17 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "resistance_checkpoint": {
-      "checkpoint": 20.504000091552733,
+      "checkpoint": 20.49700012207031,
       "checkpoint_kind": "daily Bollinger middle band",
-      "dist_below_pct": 0.95,
-      "daily_boll_mid": 20.504000091552733,
-      "bounce_20d_low_pct": 4.05,
+      "dist_below_pct": 1.6,
+      "daily_boll_mid": 20.49700012207031,
+      "bounce_20d_low_pct": 3.33,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.3854943235954931,
+      "pct_b_d": 0.3089259442207081,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -14343,7 +14244,7 @@ window.__BOLLINGER_TA_CN__ = {
       "\ud83d\udc8e undervalued \u4f4e\u4f30",
       "support \u652f\u6491 \u00a516.97",
       "resistance \u963b\u529b \u00a521.19",
-      "daily \u65e5\u7ebf RSI 37",
+      "daily \u65e5\u7ebf RSI 35",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
       "bullish RSI divergence \u770b\u6da8RSI\u80cc\u79bb",
       "in reclaim/divergence scan \u5728reclaim/divergence\u626b\u63cf\u540d\u5355\u4e2d",
@@ -14352,10 +14253,10 @@ window.__BOLLINGER_TA_CN__ = {
      ],
      "risks_zh": [
       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -8.9% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-0.78%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -0.9% vs middle band, %B 0.39 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd8.3%",
+      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.3% (was 13.4% 5 bars ago), -1.6% vs middle band, %B 0.31 \u5e03\u6797\u538b\u7f29\u5f62\u6210\u4e2d\uff0c\u5e26\u5bbd8.3%",
       "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "weekly middle band falling steep (-0.78%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.78%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-      "not at decent S/R area: +19.7% vs support \u00a516.97 (medium shelf score 9.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a516.97 +19.7%",
+      "not at decent S/R area: +18.9% vs support \u00a516.97 (medium shelf score 9.0) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a516.97 +18.9%",
       "weekly sticking to lower Bollinger band, bands sloping down \u5468\u7ebf\u8d34\u7740\u5e03\u6797\u4e0b\u8f68\uff0c\u8f68\u9053\u5411\u4e0b\u503e\u659c",
       "timeframes \u5468\u671f bearish \u504f\u7a7a 3/3",
       "fresh weekly break of structure down \u5468\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0b"
@@ -14367,59 +14268,57 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "002049.SZ",
-     "price": 52.68000030517578,
-     "verdict": "sell",
-     "label": "SELL",
-     "conviction": "low-medium",
+     "price": 53.68000030517578,
+     "verdict": "hold",
+     "label": "HOLD",
+     "conviction": "low",
      "why": [
+      "lower-band curl at major support \u00a552.70 (violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27): daily lower band slope +2.0%/wk pointing up (was +0.7% -> +1.5%/wk), daily KDJ K 38 turning up (D 36)",
       "Score 2/10 Weak",
       "Value Shrinking",
-      "support \u00a546.40",
+      "support \u00a552.70",
       "resistance \u00a556.33",
-      "daily RSI 54",
+      "daily RSI 57",
       "monthly trend down",
+      "decent S/R area: +1.9% above support \u00a552.70 (key strong score 6.3)",
+      "timeframes bullish 2/3",
       "P/E cheap vs own history",
       "weekly MACD positive",
-      "unfilled bullish FVG below",
-      "daily MACD positive"
+      "unfilled bullish FVG below"
      ],
-     "plan": "sell/avoid \u00b7 target \u00a546.40 \u00b7 invalidation close above \u00a556.89",
+     "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
-      "trend still Down",
       "monthly trend down",
       "money flow distribution",
       "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0",
-      "not at decent S/R area: +13.5% vs support \u00a546.40 (key strong score 8.7)",
-      "daily CMF distribution -0.06",
       "revenue growth -24%",
-      "estimates 90d -19%"
+      "estimates 90d -19%",
+      "flow out 4d (quiet)"
      ],
      "zone_low": null,
      "zone_high": null,
-     "invalidation": 56.89,
-     "target": 46.4,
-     "targets": [
-      46.4
-     ],
-     "rr": 1.49,
+     "invalidation": null,
+     "target": null,
+     "targets": [],
+     "rr": null,
      "watch_price": null,
-     "setup": "weak_extended",
-     "trend": "Down",
+     "setup": "none",
+     "trend": "Sideways",
      "index": false,
      "name_cn": "\u7d2b\u5149\u56fd\u5fae",
      "sr_area": {
-      "decent": false,
-      "support": 46.4,
-      "dist_pct": 13.5,
-      "strength_label": "medium",
-      "score": 8.7,
+      "decent": true,
+      "support": 52.7,
+      "dist_pct": 1.9,
+      "strength_label": "weak",
+      "score": 6.3,
       "key_strong": true,
-      "add_exception": false
+      "add_exception": true
      },
      "invalidation_atr_widened": false,
      "invalidation_atr_capped": false,
-     "atr_daily": 2.17,
+     "atr_daily": 2.3,
      "weekly_guard": {
       "ema10_dist_pct": -2.73,
       "ema10_dist_prev_pct": -0.38,
@@ -14435,54 +14334,54 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -1.72,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": 1.19,
+     "daily_mid_slope_pct_wk": 1.29,
      "boll_slopes": {
-      "daily_lower_pct_wk": 2.02,
-      "daily_mid_pct_wk": 1.19,
+      "daily_lower_pct_wk": 1.96,
+      "daily_mid_pct_wk": 1.29,
       "weekly_lower_pct_wk": 0.4,
       "weekly_mid_pct_wk": -1.72
      },
      "boll_lower_slope": {
-      "daily_pct_wk": 2.02,
+      "daily_pct_wk": 1.96,
       "weekly_pct_wk": 0.4
      },
      "boll_mid_slope": {
-      "daily_pct_wk": 1.19,
+      "daily_pct_wk": 1.29,
       "weekly_pct_wk": -1.72
      },
      "major_support": true,
-     "major_reason": "violent prior bounce +67% in 4w",
+     "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": 2.02,
-      "daily_mid_slope_pct_wk": 1.19,
+      "daily_lower_slope_pct_wk": 1.96,
+      "daily_mid_slope_pct_wk": 1.29,
       "weekly_mid_slope_pct_wk": -1.72,
-      "at_major_support": false,
+      "at_major_support": true,
       "major_support": true,
-      "major_reason": "violent prior bounce +67% in 4w",
+      "major_reason": "violent prior bounce +47% in 4w; old weekly base zone, origin 2024-05-27",
       "major_kind": "bounce",
-      "major_below": 45.38,
+      "major_below": 46.4,
       "capitulation_small_starter": false,
       "prior_downtrend": true,
-      "prior_downtrend_txt": "-16% below 60d high",
-      "drawdown_60d_pct": -15.97,
+      "prior_downtrend_txt": "weekly middle angle down 22 weeks",
+      "drawdown_60d_pct": -14.37,
       "weekly_mid_down_weeks": 22.0,
       "blocked": false
      },
      "size_cap_pct": null,
      "lower_band_curl": {
-      "present": false,
-      "at_major_support": false,
-      "slope_pct_wk": 2.02,
+      "present": true,
+      "at_major_support": true,
+      "slope_pct_wk": 1.96,
       "slope_prev_pct_wk": 1.54,
       "slope_prev2_pct_wk": 0.7,
       "slope_prev3_pct_wk": 0.14,
       "slope_leg": true,
       "macd_leg": false,
       "kdj_leg": true,
-      "daily_macd_hist": 0.0722910990445553,
-      "daily_kdj_k": 31.8,
-      "daily_kdj_d": 33.8
+      "daily_macd_hist": 0.13610876286221701,
+      "daily_kdj_k": 38.4,
+      "daily_kdj_d": 36.0
      },
      "weekly_macd_kdj": {
       "hist": 0.18130965821058354,
@@ -14513,12 +14412,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.0722910990445553,
+      "daily_hist": 0.13610876286221701,
       "daily_hist_prev": 0.03198311938656109,
       "daily_hist_prev2": 0.10355685131245812,
       "daily_hist_prev3": 0.17263550710320805,
-      "daily_kdj_k": 31.8,
-      "daily_kdj_d": 33.8,
+      "daily_kdj_k": 38.4,
+      "daily_kdj_d": 36.0,
       "daily_kdj_k_prev": 27.6,
       "down": false,
       "blocked": false,
@@ -14526,14 +14425,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.0722910990445553,
+      "hist": 0.13610876286221701,
       "hist_prev": 0.03198311938656109,
       "hist_prev2": 0.10355685131245812,
       "hist_prev3": 0.17263550710320805,
       "hist_shrinking_3plus": false,
-      "k": 31.8,
-      "d": 33.8,
-      "j": 27.9,
+      "k": 38.4,
+      "d": 36.0,
+      "j": 43.2,
       "k_prev": 27.6,
       "down": false,
       "weekly_kdj_down": false,
@@ -14544,15 +14443,15 @@ window.__BOLLINGER_TA_CN__ = {
      "resistance_checkpoint": {
       "checkpoint": 56.33,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 6.48,
-      "daily_boll_mid": 51.3125,
-      "bounce_20d_low_pct": 16.09,
+      "dist_below_pct": 4.7,
+      "daily_boll_mid": 51.3625,
+      "bounce_20d_low_pct": 18.29,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.6499913989685767,
+      "pct_b_d": 0.7497991285290672,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -14572,19 +14471,19 @@ window.__BOLLINGER_TA_CN__ = {
        "side": "support",
        "tests_6m": 2,
        "bounces_pct": [
-        22.0,
-        24.7
+        7.4,
+        6.1
        ],
        "gaps_bars": [
-        4
+        8
        ],
        "shrinking": false,
        "faster": false,
        "fatigue": false,
        "strength": "none",
-       "current_test": false,
-       "last_test": "2026-11-23",
-       "excluded_wrong_side_bars": 0,
+       "current_test": true,
+       "last_test": "2026-12-07",
+       "excluded_wrong_side_bars": 1,
        "key_strong": true,
        "key_reason": "3+ bounces",
        "active": false
@@ -14612,11 +14511,17 @@ window.__BOLLINGER_TA_CN__ = {
       }
      },
      "confirmation_types": [
+      "above_ema20_sma50",
       "weekly_no_stabilization",
       "weekly_mid_slope_steep_down",
-      "no_sr_area"
+      "major_support_bounce",
+      "lower_band_curl",
+      "sr_area"
      ],
-     "confirmation_families": [],
+     "confirmation_families": [
+      "lower_band_curl",
+      "reclaim"
+     ],
      "data_used": [
       "align_up",
       "analyst_target",
@@ -14633,13 +14538,11 @@ window.__BOLLINGER_TA_CN__ = {
       "fcf_yield",
       "fcf_yoy",
       "forward_pe",
-      "fvg_above",
       "fvg_below",
       "health_dots",
       "int_coverage",
       "macd_d",
       "macd_w",
-      "momentum_icons",
       "momentum_streak",
       "monthly_trend",
       "pct_b_d",
@@ -14664,43 +14567,40 @@ window.__BOLLINGER_TA_CN__ = {
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -2.7% vs weekly EMA10, weekly middle band falling steep (-1.72%/wk)",
-     "stage": null,
-     "next_trigger": "reclaim above invalidation",
      "why_zh": [
+      "lower-band curl at major support \u4e3b\u8981\u652f\u6491\u5904\u4e0b\u8f68\u4e0a\u5377 \u00a552.70 (violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +47% in 4w 4\u5468\u5185; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-05-27): daily lower band slope \u65e5\u7ebf\u4e0b\u8f68\u659c\u7387 +2.0%/wk pointing up \u6307\u5411\u5411\u4e0a (was +0.7% -> +1.5%/wk), daily KDJ \u65e5\u7ebfKDJ K 38 turning up \u8f6c\u5347 (D 36)",
       "Score \u8bc4\u5206 2/10 Weak \u5f31",
       "Value \u4f30\u503c Shrinking \u840e\u7f29",
-      "support \u652f\u6491 \u00a546.40",
+      "support \u652f\u6491 \u00a552.70",
       "resistance \u963b\u529b \u00a556.33",
-      "daily \u65e5\u7ebf RSI 54",
+      "daily \u65e5\u7ebf RSI 57",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
+      "decent S/R area: +1.9% above support \u00a552.70 (key strong score 6.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a552.70 +1.9%",
+      "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
       "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2",
       "weekly MACD positive \u5468\u7ebfMACD\u4e3a\u6b63",
-      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG",
-      "daily MACD positive \u65e5\u7ebfMACD\u4e3a\u6b63"
+      "unfilled bullish FVG below \u4e0b\u65b9\u6709\u672a\u56de\u8865\u770b\u6da8FVG"
      ],
      "risks_zh": [
       "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
-      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf down \u4e0b\u8dcc",
       "money flow distribution \u8d44\u91d1\u6d41\u51fa/\u6d3e\u53d1",
       "weekly middle band falling steep (-1.72%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
-      "not at decent S/R area: +13.5% vs support \u00a546.40 (key strong score 8.7) \u4e0d\u5728\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u8ddd\u652f\u6491\u00a546.40 +13.5%",
-      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.06",
       "revenue growth \u8425\u6536\u589e\u957f -24%",
-      "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -19%"
+      "estimates 90d 90\u5929\u76c8\u5229\u9884\u6d4b\u4fee\u6b63 -19%",
+      "flow \u8d44\u91d1\u6d41 out \u6d41\u51fa 4\u5929 (quiet \u6084\u6084)"
      ],
-     "plan_zh": "sell/avoid \u5356\u51fa/\u56de\u907f \u00b7 target \u76ee\u6807 \u00a546.40 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a556.89",
-     "next_trigger_zh": "reclaim above invalidation \u6536\u590d\u5931\u6548\u4f4d\u4e0a\u65b9",
+     "plan_zh": "hold if owned; no buy/sell setup at this price \u82e5\u6301\u6709\u5219\u7ee7\u7eed\u6301\u6709\uff1b\u6b64\u4ef7\u65e0\u4e70\u5356\u5f62\u6001",
      "counter_evidence_zh": "no weekly stabilization \u5468\u7ebf\u672a\u4f01\u7a33: price \u4ef7\u683c -2.7% vs weekly \u5468\u7ebf EMA10, weekly middle band falling steep (-1.72%/wk) \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-1.72%/\u5468\uff09",
-     "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +67% in 4w 4\u5468\u5185",
-     "label_zh": "SELL \u5356\u51fa"
+     "major_reason_zh": "violent prior bounce \u6b64\u524d\u5267\u70c8\u53cd\u5f39 +47% in 4w 4\u5468\u5185; old weekly base zone, origin \u65e7\u5468\u7ebf\u5e95\u90e8\u533a\u57df\uff0c\u6e90\u4e8e 2024-05-27",
+     "label_zh": "HOLD \u6301\u6709"
     },
     {
      "ticker": "002001.SZ",
-     "price": 25.860000610351562,
-     "verdict": "watch",
-     "label": "WATCH",
-     "conviction": "low",
+     "price": 26.100000381469727,
+     "verdict": "trim",
+     "label": "TRIM",
+     "conviction": "low-medium",
      "why": [
       "weekly EMA10 reclaim (+0.6% vs EMA10, weekly middle slope -4.0%/5w)",
       "daily double bottom at support, neckline \u00a525.80",
@@ -14708,43 +14608,42 @@ window.__BOLLINGER_TA_CN__ = {
       "Value Cheap",
       "\ud83d\udc8e undervalued",
       "support \u00a525.11",
-      "resistance \u00a526.19",
-      "daily RSI 55",
-      "turnaround signs (quality)",
-      "in buy area",
+      "resistance \u00a527.05",
+      "daily RSI 58",
+      "in sell area",
       "monthly trend up",
-      "daily compression breakout, light volume: bandwidth 6.8% (was 7.1% 5 bars ago), +2.7% vs middle band, %B 0.90",
-      "decent S/R area: +3.0% above support \u00a525.11 (key strong score 18.3)",
-      "timeframes bullish 2/3",
+      "daily compression breakout, light volume: bandwidth 7.1% (was 7.1% 5 bars ago), +3.6% vs middle band, %B 1.00",
+      "decent S/R area: +3.9% above support \u00a525.11 (key strong score 18.3)",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan",
-      "daily CMF accumulation +0.18"
+      "daily CMF accumulation +0.20",
+      "P/E cheap vs own history"
      ],
-     "plan": "not at this price \u00b7 watch \u00a525.11\u2013\u00a525.86 (support)",
+     "plan": "trim here \u00b7 rebuy zone \u00a525.11 \u00b7 invalidation close above \u00a527.32",
      "risks": [
-      "3rd test of key resistance \u00a526.19 in 6m, rejections 4%\u21925% \u2014 no fatigue yet, rejection risk",
+      "trend still Down",
       "weekly middle band falling steep (-0.80%/wk) \u2014 buy conviction -1.0",
+      "daily at upper Bollinger band",
       "weekly CMF distribution -0.12",
-      "FCF YoY -26%",
-      "earnings misses avg -17%"
+      "FCF YoY -26%"
      ],
-     "zone_low": 25.11,
-     "zone_high": 25.86,
-     "invalidation": 24.86,
-     "target": 27.05,
+     "zone_low": null,
+     "zone_high": null,
+     "invalidation": 27.32,
+     "target": 25.11,
      "targets": [
-      27.05
+      25.11
      ],
-     "rr": 1.19,
+     "rr": 0.81,
      "watch_price": 25.11,
-     "setup": "quality_watch",
-     "trend": "Sideways",
+     "setup": "overbought_resistance",
+     "trend": "Down",
      "index": false,
      "name_cn": "\u65b0\u548c\u6210",
      "sr_area": {
       "decent": true,
       "support": 25.11,
-      "dist_pct": 3.0,
+      "dist_pct": 3.9,
       "strength_label": "strong",
       "score": 18.3,
       "key_strong": true,
@@ -14752,7 +14651,7 @@ window.__BOLLINGER_TA_CN__ = {
      },
      "invalidation_atr_widened": false,
      "invalidation_atr_capped": false,
-     "atr_daily": 0.61,
+     "atr_daily": 0.63,
      "double_pattern": {
       "kind": "double_bottom",
       "tf": "daily",
@@ -14763,13 +14662,13 @@ window.__BOLLINGER_TA_CN__ = {
       "tf": "daily",
       "state": "compression_breakout_up",
       "context": "down",
-      "bw_pct": 6.8,
+      "bw_pct": 7.1,
       "bw_5ago_pct": 7.1,
-      "bw_rank": 16,
-      "dist_mid_pct": 2.7,
-      "pct_b": 0.9,
-      "mid_slope5_pct": -0.04,
-      "vol_backing": 0.06
+      "bw_rank": 21,
+      "dist_mid_pct": 3.6,
+      "pct_b": 1.0,
+      "mid_slope5_pct": 0.01,
+      "vol_backing": 0.98
      },
      "weekly_guard": {
       "ema10_dist_pct": 0.63,
@@ -14786,27 +14685,27 @@ window.__BOLLINGER_TA_CN__ = {
       "slope_pct_wk": -0.8,
       "angle_bucket": "steep"
      },
-     "daily_mid_slope_pct_wk": -0.04,
+     "daily_mid_slope_pct_wk": 0.01,
      "boll_slopes": {
-      "daily_lower_pct_wk": 0.13,
-      "daily_mid_pct_wk": -0.04,
+      "daily_lower_pct_wk": -0.0,
+      "daily_mid_pct_wk": 0.01,
       "weekly_lower_pct_wk": -0.36,
       "weekly_mid_pct_wk": -0.8
      },
      "boll_lower_slope": {
-      "daily_pct_wk": 0.13,
+      "daily_pct_wk": -0.0,
       "weekly_pct_wk": -0.36
      },
      "boll_mid_slope": {
-      "daily_pct_wk": -0.04,
+      "daily_pct_wk": 0.01,
       "weekly_pct_wk": -0.8
      },
      "major_support": true,
      "major_reason": "long weekly consolidation",
      "boll_guard": {
       "daily_bands_down": false,
-      "daily_lower_slope_pct_wk": 0.13,
-      "daily_mid_slope_pct_wk": -0.04,
+      "daily_lower_slope_pct_wk": -0.0,
+      "daily_mid_slope_pct_wk": 0.01,
       "weekly_mid_slope_pct_wk": -0.8,
       "at_major_support": true,
       "major_support": true,
@@ -14816,7 +14715,7 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_small_starter": false,
       "prior_downtrend": true,
       "prior_downtrend_txt": "weekly middle angle down 23 weeks",
-      "drawdown_60d_pct": -4.61,
+      "drawdown_60d_pct": -3.73,
       "weekly_mid_down_weeks": 23.0,
       "blocked": false
      },
@@ -14824,16 +14723,16 @@ window.__BOLLINGER_TA_CN__ = {
      "lower_band_curl": {
       "present": false,
       "at_major_support": true,
-      "slope_pct_wk": 0.13,
+      "slope_pct_wk": -0.0,
       "slope_prev_pct_wk": 0.21,
       "slope_prev2_pct_wk": 0.32,
       "slope_prev3_pct_wk": 0.24,
       "slope_leg": false,
       "macd_leg": true,
       "kdj_leg": true,
-      "daily_macd_hist": 0.11082652799040194,
-      "daily_kdj_k": 76.9,
-      "daily_kdj_d": 72.5
+      "daily_macd_hist": 0.12614275269993858,
+      "daily_kdj_k": 79.4,
+      "daily_kdj_d": 73.3
      },
      "weekly_macd_kdj": {
       "hist": 0.024740309544418082,
@@ -14864,12 +14763,12 @@ window.__BOLLINGER_TA_CN__ = {
       "weekly_path": false,
       "daily_path": false,
       "daily_hist_shrinking": false,
-      "daily_hist": 0.11082652799040194,
+      "daily_hist": 0.12614275269993858,
       "daily_hist_prev": 0.09788088977453867,
       "daily_hist_prev2": 0.07786387591939528,
       "daily_hist_prev3": 0.10561320606009691,
-      "daily_kdj_k": 76.9,
-      "daily_kdj_d": 72.5,
+      "daily_kdj_k": 79.4,
+      "daily_kdj_d": 73.3,
       "daily_kdj_k_prev": 73.0,
       "down": false,
       "blocked": false,
@@ -14877,14 +14776,14 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "daily_macd_kdj": {
-      "hist": 0.11082652799040194,
+      "hist": 0.12614275269993858,
       "hist_prev": 0.09788088977453867,
       "hist_prev2": 0.07786387591939528,
       "hist_prev3": 0.10561320606009691,
       "hist_shrinking_3plus": false,
-      "k": 76.9,
-      "d": 72.5,
-      "j": 85.7,
+      "k": 79.4,
+      "d": 73.3,
+      "j": 91.5,
       "k_prev": 73.0,
       "down": false,
       "weekly_kdj_down": false,
@@ -14893,17 +14792,17 @@ window.__BOLLINGER_TA_CN__ = {
       "capitulation_exception": false
      },
      "resistance_checkpoint": {
-      "checkpoint": 26.19,
+      "checkpoint": 27.0533,
       "checkpoint_kind": "resistance",
-      "dist_below_pct": 1.26,
-      "daily_boll_mid": 25.181999683380127,
-      "bounce_20d_low_pct": 7.93,
+      "dist_below_pct": 3.52,
+      "daily_boll_mid": 25.193999671936034,
+      "bounce_20d_low_pct": 8.93,
       "down": false,
       "blocked": false,
       "capitulation_exception": false
      },
      "lower_band_sticking": {
-      "pct_b_d": 0.8968611288337336,
+      "pct_b_d": 1.0046760477324297,
       "sticking": false,
       "eth_bands_down": false,
       "blocked": false,
@@ -14942,23 +14841,21 @@ window.__BOLLINGER_TA_CN__ = {
       },
       "resistance": {
        "side": "resistance",
-       "tests_6m": 3,
+       "tests_6m": 2,
        "bounces_pct": [
-        4.3,
-        5.1,
-        null
+        8.8,
+        11.4
        ],
        "gaps_bars": [
-        3,
-        4
+        8
        ],
        "shrinking": false,
        "faster": false,
        "fatigue": false,
        "strength": "none",
-       "current_test": true,
-       "last_test": "2026-12-14",
-       "excluded_wrong_side_bars": 3,
+       "current_test": false,
+       "last_test": "2026-11-09",
+       "excluded_wrong_side_bars": 1,
        "key_strong": true,
        "key_reason": "3+ bounces",
        "active": false
@@ -15002,6 +14899,7 @@ window.__BOLLINGER_TA_CN__ = {
       "int_coverage",
       "macd_d",
       "macd_w",
+      "momentum_icons",
       "momentum_streak",
       "monthly_trend",
       "pct_b_d",
@@ -15026,9 +14924,9 @@ window.__BOLLINGER_TA_CN__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "weekly CMF distribution -0.12",
-     "stage": 0,
-     "next_trigger": "washout at watch price \u00a525.11 (RSI/KDJ extreme, divergence, engulfing+volume)",
+     "counter_evidence": "daily at upper Bollinger band",
+     "stage": null,
+     "next_trigger": "rebuy at support zone",
      "why_zh": [
       "weekly EMA10 reclaim \u6536\u590d\u5468\u7ebfEMA10 (+0.6% vs EMA10, weekly middle slope \u5468\u7ebf\u4e2d\u8f68\u659c\u7387 -4.0%/5w)",
       "daily double bottom at support, neckline \u00a525.80 \u53cc\u5e95\uff0c\u9888\u7ebf\u00a525.80",
@@ -15036,34 +14934,33 @@ window.__BOLLINGER_TA_CN__ = {
       "Value \u4f30\u503c Cheap \u4fbf\u5b9c",
       "\ud83d\udc8e undervalued \u4f4e\u4f30",
       "support \u652f\u6491 \u00a525.11",
-      "resistance \u963b\u529b \u00a526.19",
-      "daily \u65e5\u7ebf RSI 55",
-      "turnaround signs (quality) \u53cd\u8f6c\u4fe1\u53f7\uff08\u4f18\u8d28\uff09",
-      "in buy area \u4f4d\u4e8e\u4e70\u5165\u533a\u57df",
+      "resistance \u963b\u529b \u00a527.05",
+      "daily \u65e5\u7ebf RSI 58",
+      "in sell area \u4f4d\u4e8e\u5356\u51fa\u533a\u57df",
       "monthly trend \u6708\u7ebf\u8d8b\u52bf up \u4e0a\u6da8",
-      "daily compression breakout, light volume: bandwidth 6.8% (was 7.1% 5 bars ago), +2.7% vs middle band, %B 0.90 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd6.8%",
-      "decent S/R area: +3.0% above support \u00a525.11 (key strong score 18.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a525.11 +3.0%",
-      "timeframes \u5468\u671f bullish \u504f\u591a 2/3",
+      "daily compression breakout, light volume: bandwidth 7.1% (was 7.1% 5 bars ago), +3.6% vs middle band, %B 1.00 \u538b\u7f29\u7a81\u7834\uff0c\u8f7b\u91cf\uff0c\u5e26\u5bbd7.1%",
+      "decent S/R area: +3.9% above support \u00a525.11 (key strong score 18.3) \u4f4d\u4e8e\u4e0d\u9519\u7684\u652f\u6491\u533a\uff1a\u9ad8\u4e8e\u652f\u6491\u00a525.11 +3.9%",
       "fresh daily break of structure up \u65e5\u7ebf\u7ed3\u6784\u65b0\u7a81\u7834\u5411\u4e0a",
       "in reclaim/reclaim scan \u5728reclaim/reclaim\u626b\u63cf\u540d\u5355\u4e2d",
-      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.18"
+      "daily \u65e5\u7ebf CMF \u8d44\u91d1\u6d41 accumulation \u5438\u7b79 +0.20",
+      "P/E cheap vs own history \u5e02\u76c8\u7387\u4f4e\u4e8e\u81ea\u8eab\u5386\u53f2"
      ],
      "risks_zh": [
-      "3rd test of key resistance \u00a526.19 in 6m, rejections 4%\u21925% \u2014 no fatigue yet, rejection risk 6\u4e2a\u6708\u5185\u7b2c3\u6b21\u6d4b\u8bd5\u5173\u952e\u963b\u529b\uff0c\u5c1a\u672a\u75b2\u52b3\uff0c\u4ecd\u6709\u88ab\u62d2\u7edd\u98ce\u9669",
+      "trend still Down \u8d8b\u52bf\u4ecd\u4e0b\u8dcc",
       "weekly middle band falling steep (-0.80%/wk) \u2014 buy conviction -1.0 \u5468\u7ebf\u4e2d\u8f68\u9661\u5ced\u4e0b\u8dcc\uff08-0.80%/\u5468\uff09\uff0c\u4e70\u5165\u4fe1\u5fc3-1.0",
+      "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
       "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
-      "FCF YoY \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -26%",
-      "earnings misses avg \u8d22\u62a5\u5e73\u5747\u4e0d\u53ca\u9884\u671f -17%"
+      "FCF YoY \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -26%"
      ],
-     "plan_zh": "not at this price \u6b64\u4ef7\u4e0d\u4e70 \u00b7 watch \u89c2\u5bdf \u00a525.11\u2013\u00a525.86 (support \u652f\u6491)",
-     "next_trigger_zh": "washout at watch price \u89c2\u5bdf\u4ef7\u5904\u6d17\u76d8 \u00a525.11 (RSI/KDJ extreme, divergence, engulfing+volume RSI/KDJ\u6781\u7aef\u3001\u80cc\u79bb\u3001\u541e\u6ca1+\u653e\u91cf)",
-     "counter_evidence_zh": "weekly \u5468\u7ebf CMF \u8d44\u91d1\u6d41 distribution \u6d3e\u53d1 -0.12",
+     "plan_zh": "trim here \u5728\u6b64\u51cf\u4ed3 \u00b7 rebuy zone \u56de\u4e70\u533a \u00a525.11 \u00b7 invalidation close above \u5931\u6548\uff1a\u6536\u76d8\u7a81\u7834 \u00a527.32",
+     "next_trigger_zh": "rebuy at support zone \u5728\u652f\u6491\u533a\u56de\u4e70",
+     "counter_evidence_zh": "daily at upper Bollinger band \u65e5\u7ebf\u4f4d\u4e8e\u5e03\u6797\u4e0a\u8f68",
      "major_reason_zh": "long weekly consolidation \u5468\u7ebf\u957f\u671f\u76d8\u6574",
-     "label_zh": "WATCH \u89c2\u5bdf"
+     "label_zh": "TRIM \u51cf\u4ed3"
     },
     {
      "ticker": "000001.SS",
-     "price": 3624.00048828125,
+     "price": 3624.26123046875,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
@@ -15088,7 +14985,7 @@ window.__BOLLINGER_TA_CN__ = {
     },
     {
      "ticker": "399001.SZ",
-     "price": 10777.1728515625,
+     "price": 10833.033203125,
      "verdict": "hold",
      "label": "HOLD",
      "conviction": "low",
@@ -15103,7 +15000,7 @@ window.__BOLLINGER_TA_CN__ = {
      "rr": null,
      "watch_price": null,
      "setup": "none",
-     "trend": "Down",
+     "trend": "Sideways",
      "index": true,
      "name_cn": "\u6df1\u8bc1\u6210\u6307",
      "why_zh": [],
@@ -15116,14 +15013,14 @@ window.__BOLLINGER_TA_CN__ = {
     "buy_closed": 1,
     "buy_wins": 1,
     "buy_losses": 0,
-    "buy_total_r": 0.3,
-    "buy_avg_r": 0.3,
-    "sell_closed": 0,
-    "sell_wins": 0,
+    "buy_total_r": 0.65,
+    "buy_avg_r": 0.65,
+    "sell_closed": 1,
+    "sell_wins": 1,
     "sell_losses": 0,
-    "sell_total_r": null,
-    "sell_avg_r": null,
-    "open": 2
+    "sell_total_r": 0.58,
+    "sell_avg_r": 0.58,
+    "open": 1
    },
    "reco_stage_changes": [
     {
@@ -15136,9 +15033,38 @@ window.__BOLLINGER_TA_CN__ = {
    ],
    "major_changes": [
     {
+     "ticker": "002049.SZ",
+     "changes": [
+      "Call Down \u2192 Conflict",
+      "Daily bias Bearish \u2192 Bullish",
+      "2H bias Neutral \u2192 Bullish",
+      "\u25b2 alignments 0\u21922",
+      "Downside warning cleared"
+     ]
+    },
+    {
+     "ticker": "300458.SZ",
+     "changes": [
+      "Call Down \u2192 Conflict",
+      "Daily bias Neutral \u2192 Bullish",
+      "Downside warning cleared"
+     ]
+    },
+    {
+     "ticker": "399001.SZ",
+     "changes": [
+      "Call Down \u2192 Conflict",
+      "Daily bias Bearish \u2192 Neutral",
+      "2H bias Bearish \u2192 Bullish",
+      "No longer aligned",
+      "\u25bc alignments 2\u21920",
+      "Downside warning cleared"
+     ]
+    },
+    {
      "ticker": "000001.SS",
      "changes": [
-      "2H bias Bearish \u2192 Neutral",
+      "2H bias Bearish \u2192 Bullish",
       "No longer aligned"
      ]
     },
@@ -15150,12 +15076,11 @@ window.__BOLLINGER_TA_CN__ = {
      ]
     },
     {
-     "ticker": "002049.SZ",
+     "ticker": "300390.SZ",
      "changes": [
-      "Daily bias Bearish \u2192 Neutral",
-      "2H bias Neutral \u2192 Bullish",
-      "Now within 0.5x ATR of the exit trigger",
-      "Trader flag set: SELL"
+      "2H bias Bearish \u2192 Bullish",
+      "No longer aligned",
+      "\u25bc alignments 2\u21920"
      ]
     },
     {
@@ -15163,14 +15088,14 @@ window.__BOLLINGER_TA_CN__ = {
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
       "Left turnaround watch",
-      "Buy area tag cleared"
+      "Buy area tag cleared",
+      "No longer near the exit trigger"
      ]
     },
     {
      "ticker": "601600.SS",
      "changes": [
-      "2H bias Bearish \u2192 Neutral",
-      "No longer aligned"
+      "No longer near the exit trigger"
      ]
     }
    ],
