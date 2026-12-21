@@ -20,7 +20,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 29.6,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.01,
+   "vol_ratio": 0.1,
    "market_cap": 70434217984,
    "pe": 5.3,
    "forward_pe": 5.4,
@@ -84,7 +84,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "up",
    "int_coverage": 127.7,
    "margin_trend": null,
-   "day_change_pct": 0.45,
+   "day_change_pct": -0.25,
    "cn_holders": [
     {
      "name": "中国铝业股份有限公司",
@@ -364,7 +364,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 33.5,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.01,
+   "vol_ratio": 0.15,
    "market_cap": 140498010112,
    "pe": 6.8,
    "forward_pe": 6.7,
@@ -429,7 +429,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "up",
    "int_coverage": 12.0,
    "margin_trend": null,
-   "day_change_pct": -0.13,
+   "day_change_pct": -1.4,
    "cn_holders": [
     {
      "name": "中国铝业集团有限公司",
@@ -721,7 +721,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 34.4,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.02,
+   "vol_ratio": 0.18,
    "market_cap": 27846766592,
    "pe": 9.7,
    "forward_pe": 20.4,
@@ -772,7 +772,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": 7.0,
    "margin_trend": null,
-   "day_change_pct": 0.06,
+   "day_change_pct": 1.67,
    "cn_insider_net": 115680,
    "cn_insider_net_shares": 3000,
    "cn_insider_buys": 1,
@@ -950,7 +950,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 42.4,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.01,
+   "vol_ratio": 0.18,
    "market_cap": 79417212928,
    "pe": 10.6,
    "forward_pe": 9.7,
@@ -1014,7 +1014,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "flat",
    "int_coverage": 36.2,
    "margin_trend": null,
-   "day_change_pct": 0.16,
+   "day_change_pct": 1.2,
    "cn_holders": [
     {
      "name": "新和成控股集团有限公司",
@@ -1171,7 +1171,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 25.7,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.02,
+   "vol_ratio": 0.15,
    "market_cap": 2752700219392,
    "pe": 17.6,
    "forward_pe": 8.7,
@@ -1222,7 +1222,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_down": 3,
    "est_rev_state": "down",
    "margin_trend": null,
-   "day_change_pct": -2.05,
+   "day_change_pct": -2.13,
    "cn_insider_net": 113161,
    "cn_insider_net_shares": 2256,
    "cn_insider_buys": 1,
@@ -1396,7 +1396,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 36.2,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.02,
+   "vol_ratio": 0.15,
    "market_cap": 49724379136,
    "pe": 25.2,
    "forward_pe": 15.5,
@@ -1460,7 +1460,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "down",
    "int_coverage": 15.0,
    "margin_trend": null,
-   "day_change_pct": 0.54,
+   "day_change_pct": 1.69,
    "cn_holders": [
     {
      "name": "拉萨欣导创业投资有限公司",
@@ -1741,7 +1741,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 47.5,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.02,
+   "vol_ratio": 0.17,
    "market_cap": 108045426688,
    "pe": 25.6,
    "forward_pe": 20.5,
@@ -1806,7 +1806,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "down",
    "int_coverage": 30.7,
    "margin_trend": null,
-   "day_change_pct": -0.54,
+   "day_change_pct": -0.17,
    "cn_holders": [
     {
      "name": "中国旅游集团有限公司",
@@ -2086,7 +2086,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 40.9,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.06,
+   "vol_ratio": 0.4,
    "market_cap": 44573339648,
    "pe": 36.7,
    "forward_pe": 18.6,
@@ -2149,7 +2149,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "down",
    "int_coverage": 20.8,
    "margin_trend": null,
-   "day_change_pct": 2.92,
+   "day_change_pct": 4.64,
    "cn_holders": [
     {
      "name": "西藏紫光春华科技有限公司",
@@ -2440,7 +2440,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 43.0,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.03,
+   "vol_ratio": 0.31,
    "market_cap": 27847540736,
    "pe": 44.5,
    "forward_pe": 38.9,
@@ -2491,7 +2491,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": null,
    "int_coverage": 51.7,
    "margin_trend": null,
-   "day_change_pct": 1.23,
+   "day_change_pct": 5.47,
    "cn_holders": [
     {
      "name": "龚晖",
@@ -2783,7 +2783,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "rsi_prev": 36.3,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.03,
+   "vol_ratio": 0.25,
    "market_cap": 106945675264,
    "pe": 54.4,
    "forward_pe": 31.7,
@@ -2840,7 +2840,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "est_rev_state": "flat",
    "int_coverage": 13.0,
    "margin_trend": null,
-   "day_change_pct": -1.86,
+   "day_change_pct": -0.19,
    "cn_holders": [
     {
      "name": "香港中央结算有限公司",
@@ -3121,20 +3121,20 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3625.11,
-   "change_pct": 0.15,
-   "week_change_pct": 0.15
+   "value": 3624.26,
+   "change_pct": 0.12,
+   "week_change_pct": 0.12
   },
   {
    "name": "CSI 300",
-   "value": 3999.22,
-   "change_pct": 0.26
+   "value": 3987.46,
+   "change_pct": -0.03
   },
   {
    "name": "Shenzhen Component",
-   "value": 10778.07,
-   "change_pct": 0.52,
-   "week_change_pct": 0.52
+   "value": 10833.03,
+   "change_pct": 1.03,
+   "week_change_pct": 1.03
   }
  ],
  "regime": {
