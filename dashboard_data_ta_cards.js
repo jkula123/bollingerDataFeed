@@ -15680,7 +15680,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "conviction": "low",
     "why": [
      "daily double bottom at support, neckline $319.24",
-     "Score 3/10 Weak",
+     "Score n/a",
      "Value Fair",
      "support $299.86",
      "resistance $376.72",
@@ -22062,7 +22062,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "conviction": "low",
     "why": [
      "ETH $1,514.79 \u00b7 TA Down (W Bearish/D Bearish/4H Bullish) \u00b7 RSI d 46.4 w 33.7 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.17 \u00b7 ETH washout",
-     "Score 1/10 Weak",
+     "Score n/a",
      "Value Expensive",
      "support $3.92",
      "resistance $16.41",
@@ -95566,7 +95566,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "at major support $6.04 (violent prior bounce +33% in 4w) \u2014 daily Bollinger lower -4.5%/wk + middle -1.9%/wk sloping down, major support exception",
      "daily double bottom at support, neckline $6.65",
-     "Score 0/10 Weak",
+     "Score n/a",
      "\ud83e\udea4 trap flag",
      "\u26a0\ufe0f high debt",
      "\ud83d\udcb8 burning cash",
@@ -128538,7 +128538,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "label": "HOLD",
     "conviction": "low",
     "why": [
-     "Score 2/10 Weak",
+     "Score n/a",
      "Value Fair",
      "support $11.95",
      "resistance $13.79",
