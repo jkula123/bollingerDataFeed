@@ -1043,6 +1043,8 @@
      "weekly_ema10_dist_prev_pct": -9.52,
      "weekly_mid_slope5_pct": -2.67,
      "weekly_mid_slope5_prev_pct": 0.28,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.53,
      "daily_mid_slope_pct_wk": -3.1,
      "daily_boll_lower_slope_pct_wk": -4.11,
@@ -1417,6 +1419,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling moderate (-0.53%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (cmf) \u2014 need >=2 independent",
       "stage": 0,
       "demoted_from": "buy_starter",
@@ -2093,6 +2106,8 @@
      "weekly_ema10_dist_prev_pct": 6.92,
      "weekly_mid_slope5_pct": -2.13,
      "weekly_mid_slope5_prev_pct": -3.45,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": -0.43,
      "daily_mid_slope_pct_wk": -0.63,
      "daily_boll_lower_slope_pct_wk": 0.52,
@@ -2458,7 +2473,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "fresh weekly break of structure down"
+      "counter_evidence": "fresh weekly break of structure down",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "Daily bias Neutral \u2192 Bullish",
@@ -3147,6 +3173,8 @@
      "weekly_ema10_dist_prev_pct": 3.43,
      "weekly_mid_slope5_pct": 0.48,
      "weekly_mid_slope5_prev_pct": 1.47,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 0.1,
      "daily_mid_slope_pct_wk": 0.14,
      "daily_boll_lower_slope_pct_wk": -0.21,
@@ -3512,6 +3540,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "weekly at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "rebuy at support zone"
      },
@@ -3800,6 +3839,8 @@
      "weekly_ema10_dist_prev_pct": null,
      "weekly_mid_slope5_pct": null,
      "weekly_mid_slope5_prev_pct": null,
+     "weekly_higher_highs": null,
+     "monthly_up_10sma": null,
      "weekly_mid_slope_pct_wk": null,
      "daily_mid_slope_pct_wk": null,
      "daily_boll_lower_slope_pct_wk": null,
@@ -4049,7 +4090,18 @@
        "sr_fatigue",
        "vix_level"
       ],
-      "counter_evidence": "call wall 150 overhead"
+      "counter_evidence": "call wall 150 overhead",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": []
     },
@@ -4747,6 +4799,8 @@
      "weekly_ema10_dist_prev_pct": -0.52,
      "weekly_mid_slope5_pct": -5.58,
      "weekly_mid_slope5_prev_pct": -6.26,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.12,
      "daily_mid_slope_pct_wk": 0.12,
      "daily_boll_lower_slope_pct_wk": -0.51,
@@ -5135,6 +5189,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -1.9% vs weekly EMA10, weekly middle band falling steep (-1.12%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": 0,
       "next_trigger": "washout at watch price $1,404.93 (RSI/KDJ extreme, divergence, engulfing+volume)"
      },
@@ -5818,6 +5883,8 @@
      "weekly_ema10_dist_prev_pct": 14.25,
      "weekly_mid_slope5_pct": -2.77,
      "weekly_mid_slope5_prev_pct": -3.4,
+     "weekly_higher_highs": true,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": -0.55,
      "daily_mid_slope_pct_wk": 3.22,
      "daily_boll_lower_slope_pct_wk": -4.42,
@@ -6175,6 +6242,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "weekly at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": true,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "rebuy at support zone"
      },
@@ -6751,6 +6829,8 @@
      "weekly_ema10_dist_prev_pct": -2.56,
      "weekly_mid_slope5_pct": -2.8,
      "weekly_mid_slope5_prev_pct": -2.68,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.56,
      "daily_mid_slope_pct_wk": -1.36,
      "daily_boll_lower_slope_pct_wk": -3.07,
@@ -7096,7 +7176,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -2.8% vs weekly EMA10, weekly middle band falling moderate (-0.56%/wk)"
+      "counter_evidence": "no weekly stabilization: price -2.8% vs weekly EMA10, weekly middle band falling moderate (-0.56%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "\u25b2 alignments 3\u21920"
@@ -7796,6 +7887,8 @@
      "weekly_ema10_dist_prev_pct": 6.91,
      "weekly_mid_slope5_pct": -2.04,
      "weekly_mid_slope5_prev_pct": -5.95,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.41,
      "daily_mid_slope_pct_wk": 4.73,
      "daily_boll_lower_slope_pct_wk": 8.35,
@@ -8147,7 +8240,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "fresh weekly break of structure down"
+      "counter_evidence": "fresh weekly break of structure down",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "Weekly bias Neutral \u2192 Bullish",
@@ -8782,6 +8886,8 @@
      "weekly_ema10_dist_prev_pct": -19.12,
      "weekly_mid_slope5_pct": -4.75,
      "weekly_mid_slope5_prev_pct": -1.54,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.95,
      "daily_mid_slope_pct_wk": -6.05,
      "daily_boll_lower_slope_pct_wk": -0.72,
@@ -8843,18 +8949,18 @@
        "weekly": {
         "bias": "Bearish",
         "bars": 262,
-        "rsi": 32.1,
-        "kdj_k": 18.0,
+        "rsi": 32.2,
+        "kdj_k": 18.1,
         "kdj_d": 19.5,
-        "kdj_j": 15.1,
-        "macd_hist": -92.9351,
-        "pct_b": 0.12,
-        "boll_mid": 2128.93,
-        "mid_slope5_pct": -4.2,
-        "boll_lower_slope5_pct": -20.88,
-        "bounce_20d_low_pct": 17.09,
-        "ema20": 1929.3,
-        "ema50": 2198.19,
+        "kdj_j": 15.4,
+        "macd_hist": -92.6479,
+        "pct_b": 0.13,
+        "boll_mid": 2129.15,
+        "mid_slope5_pct": -4.19,
+        "boll_lower_slope5_pct": -20.83,
+        "bounce_20d_low_pct": 17.45,
+        "ema20": 1929.72,
+        "ema50": 2198.36,
         "support": 1245.52,
         "resistance": 2805.5,
         "structure": "mixed",
@@ -8946,7 +9052,7 @@
        }
       },
       "rsi_daily": 48.6,
-      "rsi_weekly": 32.1,
+      "rsi_weekly": 32.2,
       "support": 1508.51,
       "resistance": 1754.78,
       "sr": {
@@ -9096,8 +9202,8 @@
       "ret5_pct": 11.6,
       "ret20_pct": -7.4,
       "cmf_daily": -0.065,
-      "cmf_weekly": -0.059,
-      "momentum_norm": 0.4526,
+      "cmf_weekly": -0.057,
+      "momentum_norm": 0.4518,
       "momentum_icons": 4,
       "corr_bmnr": 0.73,
       "beta_bmnr": 1.17,
@@ -9126,7 +9232,7 @@
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "ETH $1,540.16 \u00b7 TA Down (W Bearish/D Bearish/4H Neutral) \u00b7 RSI d 48.6 w 32.1 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.17 \u00b7 ETH washout",
+       "ETH $1,540.16 \u00b7 TA Down (W Bearish/D Bearish/4H Neutral) \u00b7 RSI d 48.6 w 32.2 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.17 \u00b7 ETH washout",
        "Score n/a",
        "Value Expensive",
        "support $3.92",
@@ -9430,18 +9536,18 @@
         "weekly": {
          "bias": "Bearish",
          "bars": 262,
-         "rsi": 32.1,
-         "kdj_k": 18.0,
+         "rsi": 32.2,
+         "kdj_k": 18.1,
          "kdj_d": 19.5,
-         "kdj_j": 15.1,
-         "macd_hist": -92.9351,
-         "pct_b": 0.12,
-         "boll_mid": 2128.93,
-         "mid_slope5_pct": -4.2,
-         "boll_lower_slope5_pct": -20.88,
-         "bounce_20d_low_pct": 17.09,
-         "ema20": 1929.3,
-         "ema50": 2198.19,
+         "kdj_j": 15.4,
+         "macd_hist": -92.6479,
+         "pct_b": 0.13,
+         "boll_mid": 2129.15,
+         "mid_slope5_pct": -4.19,
+         "boll_lower_slope5_pct": -20.83,
+         "bounce_20d_low_pct": 17.45,
+         "ema20": 1929.72,
+         "ema50": 2198.36,
          "support": 1245.52,
          "resistance": 2805.5,
          "structure": "mixed",
@@ -9533,7 +9639,7 @@
         }
        },
        "rsi_daily": 48.6,
-       "rsi_weekly": 32.1,
+       "rsi_weekly": 32.2,
        "support": 1508.51,
        "resistance": 1754.78,
        "sr": {
@@ -9683,8 +9789,8 @@
        "ret5_pct": 11.6,
        "ret20_pct": -7.4,
        "cmf_daily": -0.065,
-       "cmf_weekly": -0.059,
-       "momentum_norm": 0.4526,
+       "cmf_weekly": -0.057,
+       "momentum_norm": 0.4518,
        "momentum_icons": 4,
        "corr_bmnr": 0.73,
        "beta_bmnr": 1.17,
@@ -9701,6 +9807,17 @@
        "near_resistance": false,
        "premium_discount_pct": null,
        "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      },
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
       }
      },
      "changes": [
@@ -10370,6 +10487,8 @@
      "weekly_ema10_dist_prev_pct": -6.12,
      "weekly_mid_slope5_pct": -10.0,
      "weekly_mid_slope5_prev_pct": -11.59,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -2.0,
      "daily_mid_slope_pct_wk": 0.42,
      "daily_boll_lower_slope_pct_wk": 1.01,
@@ -10730,6 +10849,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -3.6% vs weekly EMA10, weekly middle band falling steep (-2.00%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "reclaim above invalidation"
      },
@@ -11390,6 +11520,8 @@
      "weekly_ema10_dist_prev_pct": 7.37,
      "weekly_mid_slope5_pct": -0.83,
      "weekly_mid_slope5_prev_pct": -0.97,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.17,
      "daily_mid_slope_pct_wk": 0.38,
      "daily_boll_lower_slope_pct_wk": -0.47,
@@ -11730,7 +11862,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "fresh weekly break of structure down"
+      "counter_evidence": "fresh weekly break of structure down",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "Call Down \u2192 Up",
@@ -12390,6 +12533,8 @@
      "weekly_ema10_dist_prev_pct": -18.11,
      "weekly_mid_slope5_pct": -0.43,
      "weekly_mid_slope5_prev_pct": 2.81,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.09,
      "daily_mid_slope_pct_wk": -4.67,
      "daily_boll_lower_slope_pct_wk": -8.69,
@@ -12770,6 +12915,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -16.4% vs weekly EMA10, weekly middle band falling shallow/flat (-0.09%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
@@ -13429,6 +13585,8 @@
      "weekly_ema10_dist_prev_pct": -2.03,
      "weekly_mid_slope5_pct": -3.65,
      "weekly_mid_slope5_prev_pct": -4.02,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.73,
      "daily_mid_slope_pct_wk": -0.5,
      "daily_boll_lower_slope_pct_wk": -1.21,
@@ -13811,7 +13969,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -1.6% vs weekly EMA10, weekly middle band falling steep (-0.73%/wk)"
+      "counter_evidence": "no weekly stabilization: price -1.6% vs weekly EMA10, weekly middle band falling steep (-0.73%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "4H bias Bearish \u2192 Neutral",
@@ -14477,6 +14646,8 @@
      "weekly_ema10_dist_prev_pct": -4.79,
      "weekly_mid_slope5_pct": -2.62,
      "weekly_mid_slope5_prev_pct": -2.19,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.52,
      "daily_mid_slope_pct_wk": -0.38,
      "daily_boll_lower_slope_pct_wk": 0.83,
@@ -14822,7 +14993,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)"
+      "counter_evidence": "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": []
     },
@@ -15528,6 +15710,8 @@
      "weekly_ema10_dist_prev_pct": -3.33,
      "weekly_mid_slope5_pct": -5.28,
      "weekly_mid_slope5_prev_pct": -5.0,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.06,
      "daily_mid_slope_pct_wk": -0.22,
      "daily_boll_lower_slope_pct_wk": -1.09,
@@ -15899,6 +16083,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -0.7% vs weekly EMA10, weekly middle band falling steep (-1.06%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "rebuy at support zone"
      },
@@ -16603,6 +16798,8 @@
      "weekly_ema10_dist_prev_pct": -6.48,
      "weekly_mid_slope5_pct": -6.31,
      "weekly_mid_slope5_prev_pct": -5.73,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.26,
      "daily_mid_slope_pct_wk": -2.96,
      "daily_boll_lower_slope_pct_wk": 2.78,
@@ -16978,6 +17175,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -6.2% vs weekly EMA10, weekly middle band falling steep (-1.26%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
@@ -17632,6 +17840,8 @@
      "weekly_ema10_dist_prev_pct": 8.93,
      "weekly_mid_slope5_pct": 2.5,
      "weekly_mid_slope5_prev_pct": 0.8,
+     "weekly_higher_highs": true,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 0.5,
      "daily_mid_slope_pct_wk": 3.62,
      "daily_boll_lower_slope_pct_wk": 1.78,
@@ -17680,10 +17890,11 @@
      "reco": {
       "ticker": "META",
       "price": 722.489990234375,
-      "verdict": "trim",
-      "label": "TRIM",
-      "conviction": "medium",
+      "verdict": "hold",
+      "label": "HOLD",
+      "conviction": "low",
       "why": [
+       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
        "Score 5/10 Mixed",
        "Value Fair",
        "support $538.26",
@@ -17698,7 +17909,7 @@
        "unfilled bullish FVG below",
        "revenue growth +26%"
       ],
-      "plan": "trim here \u00b7 rebuy zone $538.26 \u00b7 invalidation close above $801.46",
+      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
       "risks": [
        "insiders net selling",
        "not at decent S/R area: +34.2% vs support $538.26 (key strong score 20.0)",
@@ -17713,9 +17924,9 @@
       "targets": [
        538.26
       ],
-      "rr": 2.33,
+      "rr": null,
       "watch_price": 538.26,
-      "setup": "overbought_resistance",
+      "setup": "trim_gated_uptrend",
       "trend": "Up",
       "index": false,
       "name_cn": null,
@@ -17924,7 +18135,8 @@
       "confirmation_types": [
        "above_ema20_sma50",
        "weekly_mid_slope_up",
-       "no_sr_area"
+       "no_sr_area",
+       "trim_gated_uptrend"
       ],
       "confirmation_families": [
        "reclaim"
@@ -17985,8 +18197,19 @@
        "vol_ratio"
       ],
       "counter_evidence": "health dots 3/7 red",
+      "sell_trend_gate": {
+       "strong_uptrend": true,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": true,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": true
+      },
       "stage": null,
-      "next_trigger": "rebuy at support zone"
+      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off"
      },
      "changes": [
       "Now in a \ud83d\udd34 sell area",
@@ -18660,6 +18883,8 @@
      "weekly_ema10_dist_prev_pct": 2.07,
      "weekly_mid_slope5_pct": -5.45,
      "weekly_mid_slope5_prev_pct": -9.08,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.09,
      "daily_mid_slope_pct_wk": 4.64,
      "daily_boll_lower_slope_pct_wk": -0.3,
@@ -19019,7 +19244,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "daily at upper Bollinger band"
+      "counter_evidence": "daily at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "Call Up \u2192 Conflict",
@@ -19670,6 +19906,8 @@
      "weekly_ema10_dist_prev_pct": -5.79,
      "weekly_mid_slope5_pct": 1.72,
      "weekly_mid_slope5_prev_pct": 4.89,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 0.34,
      "daily_mid_slope_pct_wk": -3.36,
      "daily_boll_lower_slope_pct_wk": -3.44,
@@ -20022,7 +20260,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "timeframes bearish 1/3"
+      "counter_evidence": "timeframes bearish 1/3",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": []
     },
@@ -20726,6 +20975,8 @@
      "weekly_ema10_dist_prev_pct": -13.27,
      "weekly_mid_slope5_pct": -12.53,
      "weekly_mid_slope5_prev_pct": -13.83,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -2.51,
      "daily_mid_slope_pct_wk": -0.6,
      "daily_boll_lower_slope_pct_wk": 1.47,
@@ -21090,7 +21341,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-2.51%/wk)"
+      "counter_evidence": "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-2.51%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": []
     },
@@ -21790,6 +22052,8 @@
      "weekly_ema10_dist_prev_pct": -1.67,
      "weekly_mid_slope5_pct": -3.77,
      "weekly_mid_slope5_prev_pct": -5.14,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.75,
      "daily_mid_slope_pct_wk": -0.68,
      "daily_boll_lower_slope_pct_wk": -3.07,
@@ -22183,7 +22447,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "fresh daily break of structure down"
+      "counter_evidence": "fresh daily break of structure down",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
@@ -22861,6 +23136,8 @@
      "weekly_ema10_dist_prev_pct": -2.16,
      "weekly_mid_slope5_pct": -3.74,
      "weekly_mid_slope5_prev_pct": -4.44,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.75,
      "daily_mid_slope_pct_wk": 0.65,
      "daily_boll_lower_slope_pct_wk": 0.48,
@@ -23243,6 +23520,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "fresh weekly break of structure down",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "rebuy at support zone"
      },
@@ -23891,6 +24179,8 @@
      "weekly_ema10_dist_prev_pct": -18.2,
      "weekly_mid_slope5_pct": -5.48,
      "weekly_mid_slope5_prev_pct": -2.9,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.1,
      "daily_mid_slope_pct_wk": -3.92,
      "daily_boll_lower_slope_pct_wk": -5.52,
@@ -24241,6 +24531,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -16.2% vs weekly EMA10, weekly middle band falling steep (-1.10%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent",
       "stage": 0,
       "demoted_from": "buy_starter",
@@ -24938,6 +25239,8 @@
      "weekly_ema10_dist_prev_pct": -12.28,
      "weekly_mid_slope5_pct": -8.3,
      "weekly_mid_slope5_prev_pct": -7.1,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.66,
      "daily_mid_slope_pct_wk": -2.47,
      "daily_boll_lower_slope_pct_wk": -3.45,
@@ -25308,6 +25611,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -10.2% vs weekly EMA10, weekly middle band falling steep (-1.66%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 1,
       "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required"
@@ -26010,6 +26324,8 @@
      "weekly_ema10_dist_prev_pct": -4.4,
      "weekly_mid_slope5_pct": -5.0,
      "weekly_mid_slope5_prev_pct": -5.04,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.0,
      "daily_mid_slope_pct_wk": -0.26,
      "daily_boll_lower_slope_pct_wk": -0.05,
@@ -26369,7 +26685,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-1.00%/wk)"
+      "counter_evidence": "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-1.00%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": [
       "Now in a \ud83d\udfe2 buy area"
@@ -27066,6 +27393,8 @@
      "weekly_ema10_dist_prev_pct": 4.14,
      "weekly_mid_slope5_pct": -4.26,
      "weekly_mid_slope5_prev_pct": -5.14,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.85,
      "daily_mid_slope_pct_wk": 1.06,
      "daily_boll_lower_slope_pct_wk": -1.04,
@@ -27427,7 +27756,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "fresh weekly break of structure down"
+      "counter_evidence": "fresh weekly break of structure down",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": []
     },
@@ -28084,6 +28424,8 @@
      "weekly_ema10_dist_prev_pct": -19.87,
      "weekly_mid_slope5_pct": -4.43,
      "weekly_mid_slope5_prev_pct": -0.18,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.89,
      "daily_mid_slope_pct_wk": -6.33,
      "daily_boll_lower_slope_pct_wk": -11.74,
@@ -28448,6 +28790,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -16.9% vs weekly EMA10, weekly middle band falling steep (-0.89%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
@@ -29113,6 +29466,8 @@
      "weekly_ema10_dist_prev_pct": 13.88,
      "weekly_mid_slope5_pct": 7.85,
      "weekly_mid_slope5_prev_pct": 6.59,
+     "weekly_higher_highs": true,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 1.57,
      "daily_mid_slope_pct_wk": 5.76,
      "daily_boll_lower_slope_pct_wk": 6.96,
@@ -29161,10 +29516,11 @@
      "reco": {
       "ticker": "PLTR",
       "price": 207.0399932861328,
-      "verdict": "trim",
-      "label": "TRIM",
-      "conviction": "low-medium",
+      "verdict": "hold",
+      "label": "HOLD",
+      "conviction": "low",
       "why": [
+       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
        "Score 9/10 Strongest",
        "Value Expensive",
        "support $157.31",
@@ -29178,7 +29534,7 @@
        "weekly CMF accumulation +0.10",
        "daily CMF accumulation +0.19"
       ],
-      "plan": "trim here \u00b7 rebuy zone $157.31 \u00b7 invalidation close above $212.94",
+      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
       "risks": [
        "insiders net selling",
        "not at decent S/R area: +31.6% vs support $157.31 (strong shelf score 12.0)",
@@ -29193,9 +29549,9 @@
       "targets": [
        157.31
       ],
-      "rr": 8.43,
+      "rr": null,
       "watch_price": 157.31,
-      "setup": "overbought_resistance",
+      "setup": "trim_gated_uptrend",
       "trend": "Up",
       "index": false,
       "name_cn": null,
@@ -29400,7 +29756,8 @@
        "above_ema20_sma50",
        "cmf_accumulation",
        "weekly_mid_slope_up",
-       "no_sr_area"
+       "no_sr_area",
+       "trim_gated_uptrend"
       ],
       "confirmation_families": [
        "cmf",
@@ -29459,8 +29816,19 @@
        "vol_ratio"
       ],
       "counter_evidence": "weekly at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": true,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": true,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": true
+      },
       "stage": null,
-      "next_trigger": "rebuy at support zone"
+      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off"
      },
      "changes": [
       "Now in a \ud83d\udd34 sell area",
@@ -30138,6 +30506,8 @@
      "weekly_ema10_dist_prev_pct": -0.78,
      "weekly_mid_slope5_pct": -11.64,
      "weekly_mid_slope5_prev_pct": -14.09,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -2.33,
      "daily_mid_slope_pct_wk": 3.14,
      "daily_boll_lower_slope_pct_wk": -1.41,
@@ -30516,6 +30886,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "daily at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": 0,
       "next_trigger": "washout at watch price $91.61 (RSI/KDJ extreme, divergence, engulfing+volume)"
      },
@@ -31182,6 +31563,8 @@
      "weekly_ema10_dist_prev_pct": 9.6,
      "weekly_mid_slope5_pct": 5.42,
      "weekly_mid_slope5_prev_pct": 4.21,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 1.08,
      "daily_mid_slope_pct_wk": 5.54,
      "daily_boll_lower_slope_pct_wk": 0.61,
@@ -31528,6 +31911,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "daily at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": false,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "rebuy at support zone"
      },
@@ -32209,6 +32603,8 @@
      "weekly_ema10_dist_prev_pct": -6.93,
      "weekly_mid_slope5_pct": -6.59,
      "weekly_mid_slope5_prev_pct": -6.35,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -1.32,
      "daily_mid_slope_pct_wk": -2.42,
      "daily_boll_lower_slope_pct_wk": -0.53,
@@ -32569,6 +32965,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -6.2% vs weekly EMA10, weekly middle band falling steep (-1.32%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "reclaim above invalidation"
      },
@@ -33056,6 +33463,8 @@
      "weekly_ema10_dist_prev_pct": null,
      "weekly_mid_slope5_pct": null,
      "weekly_mid_slope5_prev_pct": null,
+     "weekly_higher_highs": null,
+     "monthly_up_10sma": null,
      "weekly_mid_slope_pct_wk": null,
      "daily_mid_slope_pct_wk": 2.41,
      "daily_boll_lower_slope_pct_wk": -1.42,
@@ -33374,7 +33783,18 @@
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "health dots 4/7 red"
+      "counter_evidence": "health dots 4/7 red",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      }
      },
      "changes": []
     },
@@ -34065,6 +34485,8 @@
      "weekly_ema10_dist_prev_pct": -2.52,
      "weekly_mid_slope5_pct": 6.57,
      "weekly_mid_slope5_prev_pct": 8.79,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 1.31,
      "daily_mid_slope_pct_wk": -1.1,
      "daily_boll_lower_slope_pct_wk": 1.8,
@@ -34446,6 +34868,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "weekly MACD negative",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": 0,
       "next_trigger": "washout at watch price $259.88 (RSI/KDJ extreme, divergence, engulfing+volume)"
      },
@@ -35158,6 +35591,8 @@
      "weekly_ema10_dist_prev_pct": -7.8,
      "weekly_mid_slope5_pct": -3.56,
      "weekly_mid_slope5_prev_pct": -0.89,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.71,
      "daily_mid_slope_pct_wk": -3.16,
      "daily_boll_lower_slope_pct_wk": -6.8,
@@ -35527,6 +35962,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "no weekly stabilization: price -6.8% vs weekly EMA10, weekly middle band falling steep (-0.71%/wk)",
+      "sell_trend_gate": {
+       "strong_uptrend": false,
+       "weekly_slope_positive": false,
+       "above_weekly_ema10": false,
+       "weekly_higher_highs": false,
+       "monthly_up": false,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": false
+      },
       "stage": null,
       "next_trigger": "reclaim above invalidation"
      },
@@ -36215,6 +36661,8 @@
      "weekly_ema10_dist_prev_pct": 5.55,
      "weekly_mid_slope5_pct": 1.96,
      "weekly_mid_slope5_prev_pct": 1.68,
+     "weekly_higher_highs": true,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 0.39,
      "daily_mid_slope_pct_wk": 1.45,
      "daily_boll_lower_slope_pct_wk": 1.59,
@@ -36512,7 +36960,8 @@
        "momentum_flip_up",
        "double_bottom_sr",
        "weekly_mid_slope_up",
-       "sr_area"
+       "sr_area",
+       "trim_gated_uptrend"
       ],
       "confirmation_families": [
        "bos",
@@ -36574,6 +37023,17 @@
        "vol_ratio"
       ],
       "counter_evidence": "health dots 4/7 red",
+      "sell_trend_gate": {
+       "strong_uptrend": true,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": true,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": true
+      },
       "stage": null,
       "next_trigger": "reclaim above invalidation"
      },
@@ -37234,6 +37694,8 @@
      "weekly_ema10_dist_prev_pct": 14.77,
      "weekly_mid_slope5_pct": 12.12,
      "weekly_mid_slope5_prev_pct": 12.16,
+     "weekly_higher_highs": true,
+     "monthly_up_10sma": true,
      "weekly_mid_slope_pct_wk": 2.42,
      "daily_mid_slope_pct_wk": 2.66,
      "daily_boll_lower_slope_pct_wk": 1.45,
@@ -37282,10 +37744,11 @@
      "reco": {
       "ticker": "ZETA",
       "price": 38.79999923706055,
-      "verdict": "trim",
-      "label": "TRIM",
-      "conviction": "low-medium",
+      "verdict": "hold",
+      "label": "HOLD",
+      "conviction": "low",
       "why": [
+       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
        "Score 5/10 Mixed",
        "Value Fair",
        "support $32.81",
@@ -37299,7 +37762,7 @@
        "fresh daily break of structure up",
        "weekly CMF accumulation +0.12"
       ],
-      "plan": "trim here \u00b7 rebuy zone $32.81 \u00b7 invalidation close above $39.34",
+      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $32.81 \u00b7 trim invalidation close above $39.34",
       "risks": [
        "not at decent S/R area: +18.3% vs support $32.81 (key strong score 6.7)",
        "weekly at upper Bollinger band",
@@ -37313,9 +37776,9 @@
       "targets": [
        32.81
       ],
-      "rr": 11.09,
+      "rr": null,
       "watch_price": 32.81,
-      "setup": "overbought_resistance",
+      "setup": "trim_gated_uptrend",
       "trend": "Up",
       "index": false,
       "name_cn": null,
@@ -37525,7 +37988,8 @@
        "cmf_accumulation",
        "momentum_flip_up",
        "weekly_mid_slope_up",
-       "no_sr_area"
+       "no_sr_area",
+       "trim_gated_uptrend"
       ],
       "confirmation_families": [
        "bos",
@@ -37588,8 +38052,19 @@
        "vol_ratio"
       ],
       "counter_evidence": "weekly at upper Bollinger band",
+      "sell_trend_gate": {
+       "strong_uptrend": true,
+       "weekly_slope_positive": true,
+       "above_weekly_ema10": true,
+       "weekly_higher_highs": true,
+       "monthly_up": true,
+       "rejection": false,
+       "blowoff_legs": false,
+       "trim_cooldown": null,
+       "gated": true
+      },
       "stage": null,
-      "next_trigger": "rebuy at support zone"
+      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off"
      },
      "changes": [
       "Now in a \ud83d\udd34 sell area",
@@ -38296,6 +38771,8 @@
      "weekly_ema10_dist_prev_pct": 1.25,
      "weekly_mid_slope5_pct": -1.52,
      "weekly_mid_slope5_prev_pct": -2.03,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.3,
      "daily_mid_slope_pct_wk": 0.44,
      "daily_boll_lower_slope_pct_wk": 0.21,
@@ -39062,6 +39539,8 @@
      "weekly_ema10_dist_prev_pct": -0.66,
      "weekly_mid_slope5_pct": -0.9,
      "weekly_mid_slope5_prev_pct": -0.69,
+     "weekly_higher_highs": false,
+     "monthly_up_10sma": false,
      "weekly_mid_slope_pct_wk": -0.18,
      "daily_mid_slope_pct_wk": -0.32,
      "daily_boll_lower_slope_pct_wk": -0.47,
@@ -39574,6 +40053,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -8.9% vs weekly EMA10, weekly middle band falling moderate (-0.53%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (cmf) \u2014 need >=2 independent",
      "stage": 0,
      "demoted_from": "buy_starter",
@@ -39895,7 +40385,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "fresh weekly break of structure down"
+     "counter_evidence": "fresh weekly break of structure down",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "AMZN",
@@ -40217,6 +40718,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "weekly at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "rebuy at support zone"
     },
@@ -40428,7 +40940,18 @@
       "sr_fatigue",
       "vix_level"
      ],
-     "counter_evidence": "call wall 150 overhead"
+     "counter_evidence": "call wall 150 overhead",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "ASML",
@@ -40764,6 +41287,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -1.9% vs weekly EMA10, weekly middle band falling steep (-1.12%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": 0,
      "next_trigger": "washout at watch price $1,404.93 (RSI/KDJ extreme, divergence, engulfing+volume)"
     },
@@ -41079,6 +41613,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "weekly at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": true,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "rebuy at support zone"
     },
@@ -41382,7 +41927,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -2.8% vs weekly EMA10, weekly middle band falling moderate (-0.56%/wk)"
+     "counter_evidence": "no weekly stabilization: price -2.8% vs weekly EMA10, weekly middle band falling moderate (-0.56%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "BE",
@@ -41694,7 +42250,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "fresh weekly break of structure down"
+     "counter_evidence": "fresh weekly break of structure down",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "BMNR",
@@ -41703,7 +42270,7 @@
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "ETH $1,540.16 \u00b7 TA Down (W Bearish/D Bearish/4H Neutral) \u00b7 RSI d 48.6 w 32.1 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.17 \u00b7 ETH washout",
+      "ETH $1,540.16 \u00b7 TA Down (W Bearish/D Bearish/4H Neutral) \u00b7 RSI d 48.6 w 32.2 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.17 \u00b7 ETH washout",
       "Score n/a",
       "Value Expensive",
       "support $3.92",
@@ -42007,18 +42574,18 @@
        "weekly": {
         "bias": "Bearish",
         "bars": 262,
-        "rsi": 32.1,
-        "kdj_k": 18.0,
+        "rsi": 32.2,
+        "kdj_k": 18.1,
         "kdj_d": 19.5,
-        "kdj_j": 15.1,
-        "macd_hist": -92.9351,
-        "pct_b": 0.12,
-        "boll_mid": 2128.93,
-        "mid_slope5_pct": -4.2,
-        "boll_lower_slope5_pct": -20.88,
-        "bounce_20d_low_pct": 17.09,
-        "ema20": 1929.3,
-        "ema50": 2198.19,
+        "kdj_j": 15.4,
+        "macd_hist": -92.6479,
+        "pct_b": 0.13,
+        "boll_mid": 2129.15,
+        "mid_slope5_pct": -4.19,
+        "boll_lower_slope5_pct": -20.83,
+        "bounce_20d_low_pct": 17.45,
+        "ema20": 1929.72,
+        "ema50": 2198.36,
         "support": 1245.52,
         "resistance": 2805.5,
         "structure": "mixed",
@@ -42110,7 +42677,7 @@
        }
       },
       "rsi_daily": 48.6,
-      "rsi_weekly": 32.1,
+      "rsi_weekly": 32.2,
       "support": 1508.51,
       "resistance": 1754.78,
       "sr": {
@@ -42260,8 +42827,8 @@
       "ret5_pct": 11.6,
       "ret20_pct": -7.4,
       "cmf_daily": -0.065,
-      "cmf_weekly": -0.059,
-      "momentum_norm": 0.4526,
+      "cmf_weekly": -0.057,
+      "momentum_norm": 0.4518,
       "momentum_icons": 4,
       "corr_bmnr": 0.73,
       "beta_bmnr": 1.17,
@@ -42278,6 +42845,17 @@
       "near_resistance": false,
       "premium_discount_pct": null,
       "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+     },
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
      }
     },
     {
@@ -42586,6 +43164,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -3.6% vs weekly EMA10, weekly middle band falling steep (-2.00%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "reclaim above invalidation"
     },
@@ -42885,7 +43474,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "fresh weekly break of structure down"
+     "counter_evidence": "fresh weekly break of structure down",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "CRM",
@@ -43213,6 +43813,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -16.4% vs weekly EMA10, weekly middle band falling shallow/flat (-0.09%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
@@ -43556,7 +44167,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -1.6% vs weekly EMA10, weekly middle band falling steep (-0.73%/wk)"
+     "counter_evidence": "no weekly stabilization: price -1.6% vs weekly EMA10, weekly middle band falling steep (-0.73%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "GLD",
@@ -43853,7 +44475,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)"
+     "counter_evidence": "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "GOOG",
@@ -44176,6 +44809,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -0.7% vs weekly EMA10, weekly middle band falling steep (-1.06%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "rebuy at support zone"
     },
@@ -44506,6 +45150,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -6.2% vs weekly EMA10, weekly middle band falling steep (-1.26%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
@@ -44515,10 +45170,11 @@
     {
      "ticker": "META",
      "price": 722.489990234375,
-     "verdict": "trim",
-     "label": "TRIM",
-     "conviction": "medium",
+     "verdict": "hold",
+     "label": "HOLD",
+     "conviction": "low",
      "why": [
+      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
       "Score 5/10 Mixed",
       "Value Fair",
       "support $538.26",
@@ -44533,7 +45189,7 @@
       "unfilled bullish FVG below",
       "revenue growth +26%"
      ],
-     "plan": "trim here \u00b7 rebuy zone $538.26 \u00b7 invalidation close above $801.46",
+     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
      "risks": [
       "insiders net selling",
       "not at decent S/R area: +34.2% vs support $538.26 (key strong score 20.0)",
@@ -44548,9 +45204,9 @@
      "targets": [
       538.26
      ],
-     "rr": 2.33,
+     "rr": null,
      "watch_price": 538.26,
-     "setup": "overbought_resistance",
+     "setup": "trim_gated_uptrend",
      "trend": "Up",
      "index": false,
      "name_cn": null,
@@ -44759,7 +45415,8 @@
      "confirmation_types": [
       "above_ema20_sma50",
       "weekly_mid_slope_up",
-      "no_sr_area"
+      "no_sr_area",
+      "trim_gated_uptrend"
      ],
      "confirmation_families": [
       "reclaim"
@@ -44820,8 +45477,19 @@
       "vol_ratio"
      ],
      "counter_evidence": "health dots 3/7 red",
+     "sell_trend_gate": {
+      "strong_uptrend": true,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": true,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": true
+     },
      "stage": null,
-     "next_trigger": "rebuy at support zone"
+     "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off"
     },
     {
      "ticker": "MRVL",
@@ -45132,7 +45800,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "daily at upper Bollinger band"
+     "counter_evidence": "daily at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "MSFT",
@@ -45445,7 +46124,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "timeframes bearish 1/3"
+     "counter_evidence": "timeframes bearish 1/3",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "NBIS",
@@ -45766,7 +46456,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-2.51%/wk)"
+     "counter_evidence": "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-2.51%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "NEXT",
@@ -46104,7 +46805,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "fresh daily break of structure down"
+     "counter_evidence": "fresh daily break of structure down",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "NFLX",
@@ -46434,6 +47146,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "fresh weekly break of structure down",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "rebuy at support zone"
     },
@@ -46746,6 +47469,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -16.2% vs weekly EMA10, weekly middle band falling steep (-1.10%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent",
      "stage": 0,
      "demoted_from": "buy_starter",
@@ -47068,6 +47802,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -10.2% vs weekly EMA10, weekly middle band falling steep (-1.66%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 1,
      "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required"
@@ -47386,7 +48131,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-1.00%/wk)"
+     "counter_evidence": "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-1.00%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "ORCL",
@@ -47695,7 +48451,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "fresh weekly break of structure down"
+     "counter_evidence": "fresh weekly break of structure down",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "PATH",
@@ -48007,6 +48774,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -16.9% vs weekly EMA10, weekly middle band falling steep (-0.89%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
@@ -48016,10 +48794,11 @@
     {
      "ticker": "PLTR",
      "price": 207.0399932861328,
-     "verdict": "trim",
-     "label": "TRIM",
-     "conviction": "low-medium",
+     "verdict": "hold",
+     "label": "HOLD",
+     "conviction": "low",
      "why": [
+      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
       "Score 9/10 Strongest",
       "Value Expensive",
       "support $157.31",
@@ -48033,7 +48812,7 @@
       "weekly CMF accumulation +0.10",
       "daily CMF accumulation +0.19"
      ],
-     "plan": "trim here \u00b7 rebuy zone $157.31 \u00b7 invalidation close above $212.94",
+     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
      "risks": [
       "insiders net selling",
       "not at decent S/R area: +31.6% vs support $157.31 (strong shelf score 12.0)",
@@ -48048,9 +48827,9 @@
      "targets": [
       157.31
      ],
-     "rr": 8.43,
+     "rr": null,
      "watch_price": 157.31,
-     "setup": "overbought_resistance",
+     "setup": "trim_gated_uptrend",
      "trend": "Up",
      "index": false,
      "name_cn": null,
@@ -48255,7 +49034,8 @@
       "above_ema20_sma50",
       "cmf_accumulation",
       "weekly_mid_slope_up",
-      "no_sr_area"
+      "no_sr_area",
+      "trim_gated_uptrend"
      ],
      "confirmation_families": [
       "cmf",
@@ -48314,8 +49094,19 @@
       "vol_ratio"
      ],
      "counter_evidence": "weekly at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": true,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": true,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": true
+     },
      "stage": null,
-     "next_trigger": "rebuy at support zone"
+     "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off"
     },
     {
      "ticker": "RDDT",
@@ -48641,6 +49432,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "daily at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": 0,
      "next_trigger": "washout at watch price $91.61 (RSI/KDJ extreme, divergence, engulfing+volume)"
     },
@@ -48949,6 +49751,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "daily at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": false,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "rebuy at support zone"
     },
@@ -49267,6 +50080,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -6.2% vs weekly EMA10, weekly middle band falling steep (-1.32%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "reclaim above invalidation"
     },
@@ -49547,7 +50371,18 @@
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "health dots 4/7 red"
+     "counter_evidence": "health dots 4/7 red",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     }
     },
     {
      "ticker": "VEEV",
@@ -49880,6 +50715,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "weekly MACD negative",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": 0,
      "next_trigger": "washout at watch price $259.88 (RSI/KDJ extreme, divergence, engulfing+volume)"
     },
@@ -50195,6 +51041,17 @@
       "vol_ratio"
      ],
      "counter_evidence": "no weekly stabilization: price -6.8% vs weekly EMA10, weekly middle band falling steep (-0.71%/wk)",
+     "sell_trend_gate": {
+      "strong_uptrend": false,
+      "weekly_slope_positive": false,
+      "above_weekly_ema10": false,
+      "weekly_higher_highs": false,
+      "monthly_up": false,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": false
+     },
      "stage": null,
      "next_trigger": "reclaim above invalidation"
     },
@@ -50450,7 +51307,8 @@
       "momentum_flip_up",
       "double_bottom_sr",
       "weekly_mid_slope_up",
-      "sr_area"
+      "sr_area",
+      "trim_gated_uptrend"
      ],
      "confirmation_families": [
       "bos",
@@ -50512,16 +51370,28 @@
       "vol_ratio"
      ],
      "counter_evidence": "health dots 4/7 red",
+     "sell_trend_gate": {
+      "strong_uptrend": true,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": true,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": true
+     },
      "stage": null,
      "next_trigger": "reclaim above invalidation"
     },
     {
      "ticker": "ZETA",
      "price": 38.79999923706055,
-     "verdict": "trim",
-     "label": "TRIM",
-     "conviction": "low-medium",
+     "verdict": "hold",
+     "label": "HOLD",
+     "conviction": "low",
      "why": [
+      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
       "Score 5/10 Mixed",
       "Value Fair",
       "support $32.81",
@@ -50535,7 +51405,7 @@
       "fresh daily break of structure up",
       "weekly CMF accumulation +0.12"
      ],
-     "plan": "trim here \u00b7 rebuy zone $32.81 \u00b7 invalidation close above $39.34",
+     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $32.81 \u00b7 trim invalidation close above $39.34",
      "risks": [
       "not at decent S/R area: +18.3% vs support $32.81 (key strong score 6.7)",
       "weekly at upper Bollinger band",
@@ -50549,9 +51419,9 @@
      "targets": [
       32.81
      ],
-     "rr": 11.09,
+     "rr": null,
      "watch_price": 32.81,
-     "setup": "overbought_resistance",
+     "setup": "trim_gated_uptrend",
      "trend": "Up",
      "index": false,
      "name_cn": null,
@@ -50761,7 +51631,8 @@
       "cmf_accumulation",
       "momentum_flip_up",
       "weekly_mid_slope_up",
-      "no_sr_area"
+      "no_sr_area",
+      "trim_gated_uptrend"
      ],
      "confirmation_families": [
       "bos",
@@ -50824,8 +51695,19 @@
       "vol_ratio"
      ],
      "counter_evidence": "weekly at upper Bollinger band",
+     "sell_trend_gate": {
+      "strong_uptrend": true,
+      "weekly_slope_positive": true,
+      "above_weekly_ema10": true,
+      "weekly_higher_highs": true,
+      "monthly_up": true,
+      "rejection": false,
+      "blowoff_legs": false,
+      "trim_cooldown": null,
+      "gated": true
+     },
      "stage": null,
-     "next_trigger": "rebuy at support zone"
+     "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off"
     },
     {
      "ticker": "QQQ",
