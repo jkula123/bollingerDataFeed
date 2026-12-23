@@ -10208,3 +10208,4 @@ window.__BOLLINGER_WATCHLIST__ = {
  ],
  "oversold": []
 };
+
