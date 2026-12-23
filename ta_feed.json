@@ -1478,7 +1478,8 @@
        "Trend: daily RSI 40, monthly trend down, daily MACD positive",
        "Value: Score 5/10 Mixed, Value Cheap, 67% below fair value"
       ],
-      "risk_line": "Risk: weekly MACD hist -3.91), weekly KDJ K 17 < D 20); no weekly stabilization"
+      "risk_line": "Risk: weekly MACD hist -3.91), weekly KDJ K 17 < D 20); no weekly stabilization",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -2546,7 +2547,8 @@
        "Trend: daily RSI 51, monthly trend up, timeframes bullish 2/3",
        "Value: Score 6/10 Mixed, Value Expensive, 206% above fair value"
       ],
-      "risk_line": "Risk: no weekly stabilization; insiders net selling"
+      "risk_line": "Risk: no weekly stabilization; insiders net selling",
+      "changed_line": "Changed vs 2026-12-21: Daily bias Bullish → Neutral; No longer aligned"
      },
      "changes": [
       "Daily bias Bullish → Neutral",
@@ -3624,7 +3626,8 @@
        "Trend: daily RSI 63, monthly trend up, weekly middle band turning up",
        "Value: Score 6/10 Mixed, Value Cheap"
       ],
-      "risk_line": "Risk: against market regime; weekly at upper Bollinger band"
+      "risk_line": "Risk: against market regime; weekly at upper Bollinger band",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -4180,7 +4183,8 @@
        "Trend: timeframes bullish 1/1, daily CMF accumulation +0.45",
        "Value: Score n/a"
       ],
-      "risk_line": "Risk: against market regime; not at decent S/R area"
+      "risk_line": "Risk: against market regime; not at decent S/R area",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -5307,7 +5311,8 @@
        "Trend: daily RSI 48, monthly trend up, daily CMF accumulation +0.20",
        "Value: Score 10/10 Strongest, Value Fair, 40% above fair value"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish"
      },
      "changes": [
       "Daily bias Neutral → Bearish"
@@ -6383,7 +6388,8 @@
        "Trend: daily RSI 64, monthly trend up, timeframes bullish 3/3",
        "Value: Score 5/10 Mixed, Value Fair"
       ],
-      "risk_line": "Risk: insiders net selling; against market regime"
+      "risk_line": "Risk: insiders net selling; against market regime",
+      "changed_line": "Changed vs 2026-12-21: Sell area tag cleared; Trader flag cleared"
      },
      "changes": [
       "Sell area tag cleared",
@@ -7351,7 +7357,8 @@
        "Trend: daily RSI 44, monthly trend up",
        "Value: Score n/a, Value Fair, estimates 90d +4%"
       ],
-      "risk_line": "Risk: daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk; no weekly stabilization"
+      "risk_line": "Risk: daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk; no weekly stabilization",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -8399,7 +8406,8 @@
        "Trend: daily RSI 54, monthly trend up, timeframes bullish 2/3",
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
-      "risk_line": "Risk: against market regime; high volatility"
+      "risk_line": "Risk: against market regime; high volatility",
+      "changed_line": "Changed vs 2026-12-21: Weekly bias Bullish → Neutral; No longer aligned"
      },
      "changes": [
       "Weekly bias Bullish → Neutral",
@@ -10013,7 +10021,8 @@
        "Trend: ETH $1,550.48 · TA Down · RSI d 50.0 w 34.2 · support $1,508.51 resistance $1,754.78 · corr 0.72 beta 1.12 · ETH washout, daily RSI 43, daily MACD positive",
        "Value: Score n/a, Value Expensive, revenue growth +4801%"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -11086,7 +11095,8 @@
        "Trend: daily RSI 50, turnaround signs, monthly trend up",
        "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Entered turnaround watch; Now in a 🟢 buy area"
      },
      "changes": [
       "Daily bias Neutral → Bearish",
@@ -12107,7 +12117,8 @@
        "Trend: daily RSI 62, monthly trend up, timeframes bullish 2/3",
        "Value: Score 4/10 Mixed, Value Fair"
       ],
-      "risk_line": "Risk: against market regime; not at decent S/R area"
+      "risk_line": "Risk: against market regime; not at decent S/R area",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -13172,7 +13183,8 @@
        "Trend: daily RSI 22, monthly trend down",
        "Value: Score 6/10 Mixed, Value Cheap, 64% below fair value"
       ],
-      "risk_line": "Risk: weekly MACD hist -9.28), weekly KDJ K 7 < D 15); no weekly stabilization"
+      "risk_line": "Risk: weekly MACD hist -9.28), weekly KDJ K 7 < D 15); no weekly stabilization",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -14139,7 +14151,8 @@
        "Trend: daily RSI 56, monthly trend up, weekly middle band turning up",
        "Value: Score 3/10 Weak, Value Expensive"
       ],
-      "risk_line": "Risk: insiders net selling; against market regime"
+      "risk_line": "Risk: insiders net selling; against market regime",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -15175,7 +15188,8 @@
        "Trend: daily RSI 40, monthly trend up, daily CMF accumulation +0.10",
        "Value: Score n/a"
       ],
-      "risk_line": "Risk: failed high $429.42, lower high $380.18, daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling; no weekly stabilization"
+      "risk_line": "Risk: failed high $429.42, lower high $380.18, daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling; no weekly stabilization",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -16270,7 +16284,8 @@
        "Trend: daily RSI 54, monthly trend up, daily CMF accumulation +0.15",
        "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area"
      },
      "changes": [
       "Now in a 🔴 sell area"
@@ -17359,7 +17374,8 @@
        "Trend: daily RSI 40, monthly trend down",
        "Value: Score 6/10 Mixed, Value Cheap, revenue growth +27%"
       ],
-      "risk_line": "Risk: weekly MACD hist -0.00), weekly KDJ K 14 < D 20); no weekly stabilization"
+      "risk_line": "Risk: weekly MACD hist -0.00), weekly KDJ K 14 < D 20); no weekly stabilization",
+      "changed_line": "Changed vs 2026-12-21: Buy area tag cleared"
      },
      "changes": [
       "Buy area tag cleared"
@@ -18362,7 +18378,8 @@
        "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
        "Value: Score 5/10 Mixed, Value Fair, revenue growth +26%"
       ],
-      "risk_line": "Risk: insiders net selling; against market regime"
+      "risk_line": "Risk: insiders net selling; against market regime",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -19401,7 +19418,8 @@
        "Trend: daily RSI 50, monthly trend up, daily CMF accumulation +0.30",
        "Value: Score 6/10 Mixed, Value Expensive, revenue growth +52%"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: Call Conflict → Down; Weekly bias Neutral → Bearish; New ⚠️ downside warning"
      },
      "changes": [
       "Call Conflict → Down",
@@ -20437,7 +20455,8 @@
        "Trend: daily RSI 46, monthly trend up, weekly middle band turning up",
        "Value: Score 6/10 Mixed, Value Fair, margin trend +8%"
       ],
-      "risk_line": "Risk: price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep; trend still Down"
+      "risk_line": "Risk: price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now in a 🔴 sell area; Trader flag set: SELL"
      },
      "changes": [
       "4H bias Neutral → Bearish",
@@ -21541,7 +21560,8 @@
        "Trend: daily RSI 44, daily MACD positive",
        "Value: Score 3/10 Weak, Value Expensive, >+300% above fair value"
       ],
-      "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming"
+      "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
+      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
      },
      "changes": [
       "4H bias Neutral → Bearish",
@@ -22665,7 +22685,8 @@
        "Trend: weekly EMA10 reclaim, daily RSI 60, monthly trend mixed",
        "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
       ],
-      "risk_line": "Risk: weekly Bollinger compression forming; trend still Down"
+      "risk_line": "Risk: weekly Bollinger compression forming; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: Trader flag set: SELL"
      },
      "changes": [
       "Trader flag set: SELL"
@@ -23753,7 +23774,8 @@
        "Trend: weekly EMA10 reclaim, daily RSI 58, monthly trend mixed",
        "Value: Score 10/10 Strongest, Value Cheap, 30% below fair value"
       ],
-      "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down"
+      "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down",
+      "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
      },
      "changes": [
       "Call Down → Conflict",
@@ -24763,7 +24785,8 @@
        "Trend: daily RSI 33, monthly trend down, daily MACD positive",
        "Value: Score 6/10 Mixed, Value Cheap, 20% below fair value"
       ],
-      "risk_line": "Risk: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk; no weekly stabilization"
+      "risk_line": "Risk: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk; no weekly stabilization",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -25833,7 +25856,8 @@
        "Trend: daily RSI 43, monthly trend up, daily CMF accumulation +0.15",
        "Value: Score 10/10 Strongest, Value Cheap, 41% below fair value"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: ▲ alignments 2→0"
      },
      "changes": [
       "▲ alignments 2→0"
@@ -26906,7 +26930,8 @@
        "Trend: daily RSI 42, monthly trend down, weekly MACD positive",
        "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
-      "risk_line": "Risk: price sticking on daily lower band, middle slope -0.1%/wk + lower -0.1%/wk sloping down; no weekly stabilization"
+      "risk_line": "Risk: price sticking on daily lower band, middle slope -0.1%/wk + lower -0.1%/wk sloping down; no weekly stabilization",
+      "changed_line": "Changed vs 2026-12-21: Buy area tag cleared"
      },
      "changes": [
       "Buy area tag cleared"
@@ -27946,7 +27971,8 @@
        "Trend: daily RSI 56, monthly trend mixed, daily CMF accumulation +0.09",
        "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
-      "risk_line": "Risk: trend still Down; weekly middle band falling steep"
+      "risk_line": "Risk: trend still Down; weekly middle band falling steep",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -28982,7 +29008,8 @@
        "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
-      "risk_line": "Risk: insiders net selling; against market regime"
+      "risk_line": "Risk: insiders net selling; against market regime",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -30026,7 +30053,8 @@
        "Trend: daily RSI 27, monthly trend down",
        "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
       ],
-      "risk_line": "Risk: weekly MACD hist -0.58), weekly KDJ K 10 < D 18); daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk"
+      "risk_line": "Risk: weekly MACD hist -0.58), weekly KDJ K 10 < D 18); daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk",
+      "changed_line": "Changed vs 2026-12-21: Now in a 🟢 buy area"
      },
      "changes": [
       "Now in a 🟢 buy area"
@@ -31066,7 +31094,8 @@
        "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
        "Value: Score 9/10 Strongest, Value Expensive, health dots 6/7 green"
       ],
-      "risk_line": "Risk: insiders net selling; against market regime"
+      "risk_line": "Risk: insiders net selling; against market regime",
+      "changed_line": "Changed vs 2026-12-21: Sell area tag cleared; Trader flag cleared"
      },
      "changes": [
       "Sell area tag cleared",
@@ -32136,7 +32165,8 @@
        "Trend: weekly EMA10 reclaim, daily RSI 66, timeframes bullish 2/3",
        "Value: Score 9/10 Strongest, Value Fair, health dots 6/7 green"
       ],
-      "risk_line": "Risk: weekly middle band falling steep; not at decent S/R area"
+      "risk_line": "Risk: weekly middle band falling steep; not at decent S/R area",
+      "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
      },
      "changes": [
       "Call Down → Conflict",
@@ -33183,7 +33213,8 @@
        "Trend: daily RSI 68, monthly trend up, weekly middle band turning up",
        "Value: Score 8/10 Solid, Value Expensive, >+300% above fair value"
       ],
-      "risk_line": "Risk: against market regime; not at decent S/R area"
+      "risk_line": "Risk: against market regime; not at decent S/R area",
+      "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area; Trader flag set: SELL"
      },
      "changes": [
       "Now in a 🔴 sell area",
@@ -34258,7 +34289,8 @@
        "Trend: daily RSI 45, monthly trend mixed, daily MACD positive",
        "Value: Score n/a, Value Fair, revenue growth +44%"
       ],
-      "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk; no weekly stabilization"
+      "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk; no weekly stabilization",
+      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
      },
      "changes": [
       "4H bias Neutral → Bearish",
@@ -35080,7 +35112,8 @@
        "Trend: daily RSI 58, timeframes bullish 2/2, daily CMF accumulation +0.23",
        "Value: Score 4/10 Mixed, Value Expensive"
       ],
-      "risk_line": "Risk: against market regime; not at decent S/R area"
+      "risk_line": "Risk: against market regime; not at decent S/R area",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -36183,7 +36216,8 @@
        "Trend: daily RSI 48, monthly trend up, weekly middle band turning up",
        "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
       ],
-      "risk_line": "Risk: against market regime; weekly MACD negative"
+      "risk_line": "Risk: against market regime; weekly MACD negative",
+      "changed_line": "Changed vs 2026-12-21: Call Conflict → Up; Daily bias Bearish → Neutral; Entered 🚀 squeeze-up list"
      },
      "changes": [
       "Call Conflict → Up",
@@ -37280,7 +37314,8 @@
        "Trend: daily RSI 49",
        "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
-      "risk_line": "Risk: price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep; no weekly stabilization"
+      "risk_line": "Risk: price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep; no weekly stabilization",
+      "changed_line": "Changed vs 2026-12-21: 4H bias Bearish → Neutral; No longer aligned; Now in a 🔴 sell area"
      },
      "changes": [
       "4H bias Bearish → Neutral",
@@ -38306,7 +38341,8 @@
        "Trend: daily RSI 47, monthly trend up, daily CMF accumulation +0.07",
        "Value: Score 6/10 Mixed, Value Fair, revenue growth +61%"
       ],
-      "risk_line": "Risk: no weekly stabilization; trend still Down"
+      "risk_line": "Risk: no weekly stabilization; trend still Down",
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; 4H bias Bullish → Neutral"
      },
      "changes": [
       "Daily bias Neutral → Bearish",
@@ -39371,7 +39407,8 @@
        "Trend: daily RSI 69, monthly trend up, weekly middle band turning up",
        "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
-      "risk_line": "Risk: against market regime; health dots 4/7 red"
+      "risk_line": "Risk: against market regime; health dots 4/7 red",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -40448,7 +40485,8 @@
        "Trend: strong weekly uptrend, daily RSI 61, monthly trend up",
        "Value: Score 5/10 Mixed, Value Fair"
       ],
-      "risk_line": "Risk: against market regime; not at decent S/R area"
+      "risk_line": "Risk: against market regime; not at decent S/R area",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -41225,7 +41263,8 @@
        "Trend: trend Sideways",
        "Value: Score n/a"
       ],
-      "risk_line": ""
+      "risk_line": "",
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Now within 0.5x ATR of the exit trigger"
      },
      "changes": [
       "Daily bias Neutral → Bearish",
@@ -41994,7 +42033,8 @@
        "Trend: trend Up",
        "Value: Score n/a"
       ],
-      "risk_line": ""
+      "risk_line": "",
+      "changed_line": ""
      },
      "changes": []
     }
@@ -42460,7 +42500,8 @@
       "Trend: daily RSI 40, monthly trend down, daily MACD positive",
       "Value: Score 5/10 Mixed, Value Cheap, 67% below fair value"
      ],
-     "risk_line": "Risk: weekly MACD hist -3.91), weekly KDJ K 17 < D 20); no weekly stabilization"
+     "risk_line": "Risk: weekly MACD hist -3.91), weekly KDJ K 17 < D 20); no weekly stabilization",
+     "changed_line": ""
     },
     {
      "ticker": "AMD",
@@ -42795,7 +42836,8 @@
       "Trend: daily RSI 51, monthly trend up, timeframes bullish 2/3",
       "Value: Score 6/10 Mixed, Value Expensive, 206% above fair value"
      ],
-     "risk_line": "Risk: no weekly stabilization; insiders net selling"
+     "risk_line": "Risk: no weekly stabilization; insiders net selling",
+     "changed_line": "Changed vs 2026-12-21: Daily bias Bullish → Neutral; No longer aligned"
     },
     {
      "ticker": "AMZN",
@@ -43145,7 +43187,8 @@
       "Trend: daily RSI 63, monthly trend up, weekly middle band turning up",
       "Value: Score 6/10 Mixed, Value Cheap"
      ],
-     "risk_line": "Risk: against market regime; weekly at upper Bollinger band"
+     "risk_line": "Risk: against market regime; weekly at upper Bollinger band",
+     "changed_line": ""
     },
     {
      "ticker": "ANT",
@@ -43374,7 +43417,8 @@
       "Trend: timeframes bullish 1/1, daily CMF accumulation +0.45",
       "Value: Score n/a"
      ],
-     "risk_line": "Risk: against market regime; not at decent S/R area"
+     "risk_line": "Risk: against market regime; not at decent S/R area",
+     "changed_line": ""
     },
     {
      "ticker": "ASML",
@@ -43723,7 +43767,8 @@
       "Trend: daily RSI 48, monthly trend up, daily CMF accumulation +0.20",
       "Value: Score 10/10 Strongest, Value Fair, 40% above fair value"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish"
     },
     {
      "ticker": "AVGO",
@@ -44053,7 +44098,8 @@
       "Trend: daily RSI 64, monthly trend up, timeframes bullish 3/3",
       "Value: Score 5/10 Mixed, Value Fair"
      ],
-     "risk_line": "Risk: insiders net selling; against market regime"
+     "risk_line": "Risk: insiders net selling; against market regime",
+     "changed_line": "Changed vs 2026-12-21: Sell area tag cleared; Trader flag cleared"
     },
     {
      "ticker": "AXP",
@@ -44385,7 +44431,8 @@
       "Trend: daily RSI 44, monthly trend up",
       "Value: Score n/a, Value Fair, estimates 90d +4%"
      ],
-     "risk_line": "Risk: daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk; no weekly stabilization"
+     "risk_line": "Risk: daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk; no weekly stabilization",
+     "changed_line": ""
     },
     {
      "ticker": "BE",
@@ -44714,7 +44761,8 @@
       "Trend: daily RSI 54, monthly trend up, timeframes bullish 2/3",
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
-     "risk_line": "Risk: against market regime; high volatility"
+     "risk_line": "Risk: against market regime; high volatility",
+     "changed_line": "Changed vs 2026-12-21: Weekly bias Bullish → Neutral; No longer aligned"
     },
     {
      "ticker": "BMNR",
@@ -45333,7 +45381,8 @@
       "Trend: ETH $1,550.48 · TA Down · RSI d 50.0 w 34.2 · support $1,508.51 resistance $1,754.78 · corr 0.72 beta 1.12 · ETH washout, daily RSI 43, daily MACD positive",
       "Value: Score n/a, Value Expensive, revenue growth +4801%"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": ""
     },
     {
      "ticker": "CAT",
@@ -45662,7 +45711,8 @@
       "Trend: daily RSI 50, turnaround signs, monthly trend up",
       "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Entered turnaround watch; Now in a 🟢 buy area"
     },
     {
      "ticker": "CEG",
@@ -45980,7 +46030,8 @@
       "Trend: daily RSI 62, monthly trend up, timeframes bullish 2/3",
       "Value: Score 4/10 Mixed, Value Fair"
      ],
-     "risk_line": "Risk: against market regime; not at decent S/R area"
+     "risk_line": "Risk: against market regime; not at decent S/R area",
+     "changed_line": ""
     },
     {
      "ticker": "CRM",
@@ -46331,7 +46382,8 @@
       "Trend: daily RSI 22, monthly trend down",
       "Value: Score 6/10 Mixed, Value Cheap, 64% below fair value"
      ],
-     "risk_line": "Risk: weekly MACD hist -9.28), weekly KDJ K 7 < D 15); no weekly stabilization"
+     "risk_line": "Risk: weekly MACD hist -9.28), weekly KDJ K 7 < D 15); no weekly stabilization",
+     "changed_line": ""
     },
     {
      "ticker": "CRWD",
@@ -46653,7 +46705,8 @@
       "Trend: daily RSI 56, monthly trend up, weekly middle band turning up",
       "Value: Score 3/10 Weak, Value Expensive"
      ],
-     "risk_line": "Risk: insiders net selling; against market regime"
+     "risk_line": "Risk: insiders net selling; against market regime",
+     "changed_line": ""
     },
     {
      "ticker": "GLD",
@@ -46969,7 +47022,8 @@
       "Trend: daily RSI 40, monthly trend up, daily CMF accumulation +0.10",
       "Value: Score n/a"
      ],
-     "risk_line": "Risk: failed high $429.42, lower high $380.18, daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling; no weekly stabilization"
+     "risk_line": "Risk: failed high $429.42, lower high $380.18, daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling; no weekly stabilization",
+     "changed_line": ""
     },
     {
      "ticker": "GOOG",
@@ -47312,7 +47366,8 @@
       "Trend: daily RSI 54, monthly trend up, daily CMF accumulation +0.15",
       "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area"
     },
     {
      "ticker": "GRAB",
@@ -47662,7 +47717,8 @@
       "Trend: daily RSI 40, monthly trend down",
       "Value: Score 6/10 Mixed, Value Cheap, revenue growth +27%"
      ],
-     "risk_line": "Risk: weekly MACD hist -0.00), weekly KDJ K 14 < D 20); no weekly stabilization"
+     "risk_line": "Risk: weekly MACD hist -0.00), weekly KDJ K 14 < D 20); no weekly stabilization",
+     "changed_line": "Changed vs 2026-12-21: Buy area tag cleared"
     },
     {
      "ticker": "META",
@@ -47994,7 +48050,8 @@
       "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
       "Value: Score 5/10 Mixed, Value Fair, revenue growth +26%"
      ],
-     "risk_line": "Risk: insiders net selling; against market regime"
+     "risk_line": "Risk: insiders net selling; against market regime",
+     "changed_line": ""
     },
     {
      "ticker": "MRVL",
@@ -48325,7 +48382,8 @@
       "Trend: daily RSI 50, monthly trend up, daily CMF accumulation +0.30",
       "Value: Score 6/10 Mixed, Value Expensive, revenue growth +52%"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: Call Conflict → Down; Weekly bias Neutral → Bearish; New ⚠️ downside warning"
     },
     {
      "ticker": "MSFT",
@@ -48661,7 +48719,8 @@
       "Trend: daily RSI 46, monthly trend up, weekly middle band turning up",
       "Value: Score 6/10 Mixed, Value Fair, margin trend +8%"
      ],
-     "risk_line": "Risk: price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep; trend still Down"
+     "risk_line": "Risk: price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now in a 🔴 sell area; Trader flag set: SELL"
     },
     {
      "ticker": "NBIS",
@@ -48999,7 +49058,8 @@
       "Trend: daily RSI 44, daily MACD positive",
       "Value: Score 3/10 Weak, Value Expensive, >+300% above fair value"
      ],
-     "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming"
+     "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
+     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
     },
     {
      "ticker": "NEXT",
@@ -49358,7 +49418,8 @@
       "Trend: weekly EMA10 reclaim, daily RSI 60, monthly trend mixed",
       "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
      ],
-     "risk_line": "Risk: weekly Bollinger compression forming; trend still Down"
+     "risk_line": "Risk: weekly Bollinger compression forming; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: Trader flag set: SELL"
     },
     {
      "ticker": "NFLX",
@@ -49718,7 +49779,8 @@
       "Trend: weekly EMA10 reclaim, daily RSI 58, monthly trend mixed",
       "Value: Score 10/10 Strongest, Value Cheap, 30% below fair value"
      ],
-     "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down"
+     "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down",
+     "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
     },
     {
      "ticker": "NOW",
@@ -50046,7 +50108,8 @@
       "Trend: daily RSI 33, monthly trend down, daily MACD positive",
       "Value: Score 6/10 Mixed, Value Cheap, 20% below fair value"
      ],
-     "risk_line": "Risk: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk; no weekly stabilization"
+     "risk_line": "Risk: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk; no weekly stabilization",
+     "changed_line": ""
     },
     {
      "ticker": "NVDA",
@@ -50378,7 +50441,8 @@
       "Trend: daily RSI 43, monthly trend up, daily CMF accumulation +0.15",
       "Value: Score 10/10 Strongest, Value Cheap, 41% below fair value"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: ▲ alignments 2→0"
     },
     {
      "ticker": "NVO",
@@ -50711,7 +50775,8 @@
       "Trend: daily RSI 42, monthly trend down, weekly MACD positive",
       "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
-     "risk_line": "Risk: price sticking on daily lower band, middle slope -0.1%/wk + lower -0.1%/wk sloping down; no weekly stabilization"
+     "risk_line": "Risk: price sticking on daily lower band, middle slope -0.1%/wk + lower -0.1%/wk sloping down; no weekly stabilization",
+     "changed_line": "Changed vs 2026-12-21: Buy area tag cleared"
     },
     {
      "ticker": "ORCL",
@@ -51046,7 +51111,8 @@
       "Trend: daily RSI 56, monthly trend mixed, daily CMF accumulation +0.09",
       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
-     "risk_line": "Risk: trend still Down; weekly middle band falling steep"
+     "risk_line": "Risk: trend still Down; weekly middle band falling steep",
+     "changed_line": ""
     },
     {
      "ticker": "PANW",
@@ -51381,7 +51447,8 @@
       "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
-     "risk_line": "Risk: insiders net selling; against market regime"
+     "risk_line": "Risk: insiders net selling; against market regime",
+     "changed_line": ""
     },
     {
      "ticker": "PATH",
@@ -51717,7 +51784,8 @@
       "Trend: daily RSI 27, monthly trend down",
       "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
      ],
-     "risk_line": "Risk: weekly MACD hist -0.58), weekly KDJ K 10 < D 18); daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk"
+     "risk_line": "Risk: weekly MACD hist -0.58), weekly KDJ K 10 < D 18); daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk",
+     "changed_line": "Changed vs 2026-12-21: Now in a 🟢 buy area"
     },
     {
      "ticker": "PLTR",
@@ -52042,7 +52110,8 @@
       "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
       "Value: Score 9/10 Strongest, Value Expensive, health dots 6/7 green"
      ],
-     "risk_line": "Risk: insiders net selling; against market regime"
+     "risk_line": "Risk: insiders net selling; against market regime",
+     "changed_line": "Changed vs 2026-12-21: Sell area tag cleared; Trader flag cleared"
     },
     {
      "ticker": "RDDT",
@@ -52384,7 +52453,8 @@
       "Trend: weekly EMA10 reclaim, daily RSI 66, timeframes bullish 2/3",
       "Value: Score 9/10 Strongest, Value Fair, health dots 6/7 green"
      ],
-     "risk_line": "Risk: weekly middle band falling steep; not at decent S/R area"
+     "risk_line": "Risk: weekly middle band falling steep; not at decent S/R area",
+     "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
     },
     {
      "ticker": "SHOP",
@@ -52713,7 +52783,8 @@
       "Trend: daily RSI 68, monthly trend up, weekly middle band turning up",
       "Value: Score 8/10 Solid, Value Expensive, >+300% above fair value"
      ],
-     "risk_line": "Risk: against market regime; not at decent S/R area"
+     "risk_line": "Risk: against market regime; not at decent S/R area",
+     "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area; Trader flag set: SELL"
     },
     {
      "ticker": "SOFI",
@@ -53049,7 +53120,8 @@
       "Trend: daily RSI 45, monthly trend mixed, daily MACD positive",
       "Value: Score n/a, Value Fair, revenue growth +44%"
      ],
-     "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk; no weekly stabilization"
+     "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk; no weekly stabilization",
+     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
     },
     {
      "ticker": "SPCX",
@@ -53348,7 +53420,8 @@
       "Trend: daily RSI 58, timeframes bullish 2/2, daily CMF accumulation +0.23",
       "Value: Score 4/10 Mixed, Value Expensive"
      ],
-     "risk_line": "Risk: against market regime; not at decent S/R area"
+     "risk_line": "Risk: against market regime; not at decent S/R area",
+     "changed_line": ""
     },
     {
      "ticker": "VEEV",
@@ -53697,7 +53770,8 @@
       "Trend: daily RSI 48, monthly trend up, weekly middle band turning up",
       "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
      ],
-     "risk_line": "Risk: against market regime; weekly MACD negative"
+     "risk_line": "Risk: against market regime; weekly MACD negative",
+     "changed_line": "Changed vs 2026-12-21: Call Conflict → Up; Daily bias Bearish → Neutral; Entered 🚀 squeeze-up list"
     },
     {
      "ticker": "VG",
@@ -54030,7 +54104,8 @@
       "Trend: daily RSI 49",
       "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
-     "risk_line": "Risk: price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep; no weekly stabilization"
+     "risk_line": "Risk: price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep; no weekly stabilization",
+     "changed_line": "Changed vs 2026-12-21: 4H bias Bearish → Neutral; No longer aligned; Now in a 🔴 sell area"
     },
     {
      "ticker": "VRT",
@@ -54349,7 +54424,8 @@
       "Trend: daily RSI 47, monthly trend up, daily CMF accumulation +0.07",
       "Value: Score 6/10 Mixed, Value Fair, revenue growth +61%"
      ],
-     "risk_line": "Risk: no weekly stabilization; trend still Down"
+     "risk_line": "Risk: no weekly stabilization; trend still Down",
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; 4H bias Bullish → Neutral"
     },
     {
      "ticker": "VZ",
@@ -54687,7 +54763,8 @@
       "Trend: daily RSI 69, monthly trend up, weekly middle band turning up",
       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
-     "risk_line": "Risk: against market regime; health dots 4/7 red"
+     "risk_line": "Risk: against market regime; health dots 4/7 red",
+     "changed_line": ""
     },
     {
      "ticker": "ZETA",
@@ -55019,7 +55096,8 @@
       "Trend: strong weekly uptrend, daily RSI 61, monthly trend up",
       "Value: Score 5/10 Mixed, Value Fair"
      ],
-     "risk_line": "Risk: against market regime; not at decent S/R area"
+     "risk_line": "Risk: against market regime; not at decent S/R area",
+     "changed_line": ""
     },
     {
      "ticker": "QQQ",
@@ -55048,7 +55126,8 @@
       "Trend: trend Sideways",
       "Value: Score n/a"
      ],
-     "risk_line": ""
+     "risk_line": "",
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Now within 0.5x ATR of the exit trigger"
     },
     {
      "ticker": "SPY",
@@ -55077,7 +55156,8 @@
       "Trend: trend Up",
       "Value: Score n/a"
      ],
-     "risk_line": ""
+     "risk_line": "",
+     "changed_line": ""
     }
    ],
    "reco_record": {
