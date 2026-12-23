@@ -1097,7 +1097,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 44, daily MACD positive 日线MACD为正",
        "Value 估值: Score 评分 n/a 暂无, Value 估值 Cheap 便宜, P/E cheap vs own history 市盈率低于自身历史"
       ],
-      "risk_line": "Risk 风险: trend still Down 趋势仍下跌; not at decent S/R area"
+      "risk_line": "Risk 风险: trend still Down 趋势仍下跌; not at decent S/R area",
+      "changed_line": "Changed 变化 vs 2026-12-21: Call 信号 Up 上涨 → Down 下跌; Daily 日线 bias 偏向 Neutral 中性 → Bearish 偏空; 2H bias 偏向 Bullish 偏多 → Bearish 偏空"
      },
      "changes": [
       "Call Up → Down",
@@ -2118,7 +2119,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 56, monthly trend 月线趋势 up 上涨, timeframes 周期 bullish 偏多 2/3",
        "Value 估值: Score 评分 4/10 Mixed 混合, Value 估值 Expensive 昂贵"
       ],
-      "risk_line": "Risk 风险: money flow distribution 资金流出/派发; against market regime 与市场机制相悖"
+      "risk_line": "Risk 风险: money flow distribution 资金流出/派发; against market regime 与市场机制相悖",
+      "changed_line": "Changed 变化 vs 2026-12-21: Call Conflict 冲突 → Up 上涨; Weekly 周线 bias 偏向 Bearish 偏空 → Neutral 中性; No longer near the exit trigger 不再接近退出触发价"
      },
      "changes": [
       "Call Conflict → Up",
@@ -3157,7 +3159,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 43, monthly trend 月线趋势 mixed 混合, daily 日线 CMF 资金流 accumulation 吸筹 +0.22",
        "Value 估值: Score 评分 3/10 Weak 弱, Value 估值 Cheap 便宜, 💎 undervalued 低估"
       ],
-      "risk_line": "Risk 风险: failed high 高点失败 ¥10.40, lower high 更低高点 ¥9.15, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.04 -> +0.04 -> +0.04 -> +0.03, daily KDJ 日线KDJ K 38 < D 53 falling 下降; no weekly stabilization 周线未企稳"
+      "risk_line": "Risk 风险: failed high 高点失败 ¥10.40, lower high 更低高点 ¥9.15, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.04 -> +0.04 -> +0.04 -> +0.03, daily KDJ 日线KDJ K 38 < D 53 falling 下降; no weekly stabilization 周线未企稳",
+      "changed_line": ""
      },
      "changes": []
     },
@@ -4211,7 +4214,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 54, monthly trend 月线趋势 down 下跌, timeframes 周期 bullish 偏多 2/3",
        "Value 估值: Score 评分 1/10 Weak 弱, Value 估值 Shrinking 萎缩"
       ],
-      "risk_line": "Risk 风险: bearish daily RSI divergence at resistance/overbought 阻力/超买处日线看跌RSI背离; 4th test of key support ¥50.21 in 6m, bounces 18%→8% shrinking"
+      "risk_line": "Risk 风险: bearish daily RSI divergence at resistance/overbought 阻力/超买处日线看跌RSI背离; 4th test of key support ¥50.21 in 6m, bounces 18%→8% shrinking",
+      "changed_line": "Changed 变化 vs 2026-12-21: New ⚠️ divergence warning 新增背离警告"
      },
      "changes": [
       "New ⚠️ divergence warning"
@@ -5277,7 +5281,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 61, monthly trend 月线趋势 mixed 混合, timeframes 周期 bullish 偏多 2/3",
        "Value 估值: Score 评分 6/10 Mixed 混合, Value 估值 Cheap 便宜"
       ],
-      "risk_line": "Risk 风险: 3rd test of key resistance ¥35.08 in 6m, rejections still strong 17%→31%; weekly middle band falling steep"
+      "risk_line": "Risk 风险: 3rd test of key resistance ¥35.08 in 6m, rejections still strong 17%→31%; weekly middle band falling steep",
+      "changed_line": "Changed 变化 vs 2026-12-21: Call Down 下跌 → Conflict 冲突; Daily 日线 bias 偏向 Neutral 中性 → Bullish 偏多; Downside warning cleared 下行警告解除"
      },
      "changes": [
       "Call Down → Conflict",
@@ -6227,7 +6232,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 52, daily 日线 CMF 资金流 accumulation 吸筹 +0.09",
        "Value 估值: Score 评分 4/10 Mixed 混合, Value 估值 Fair 合理, revenue growth 营收增长 +24%"
       ],
-      "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌"
+      "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌",
+      "changed_line": "Changed 变化 vs 2026-12-21: 2H bias 偏向 Bullish 偏多 → Neutral 中性; Left turnaround watch 离开反转观察"
      },
      "changes": [
       "2H bias Bullish → Neutral",
@@ -7259,7 +7265,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 45, monthly trend 月线趋势 mixed 混合, daily MACD positive 日线MACD为正",
        "Value 估值: Score 评分 6/10 Mixed 混合, Value 估值 Fair 合理, revenue growth 营收增长 +68%"
       ],
-      "risk_line": "Risk 风险: failed high 高点失败 ¥96.51, lower high 更低高点 ¥70.80, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.50 -> +0.44 -> +0.44 -> +0.37, daily KDJ 日线KDJ K 50 < D 52 falling 下降; no weekly stabilization 周线未企稳"
+      "risk_line": "Risk 风险: failed high 高点失败 ¥96.51, lower high 更低高点 ¥70.80, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.50 -> +0.44 -> +0.44 -> +0.37, daily KDJ 日线KDJ K 50 < D 52 falling 下降; no weekly stabilization 周线未企稳",
+      "changed_line": "Changed 变化 vs 2026-12-21: 2H bias 偏向 Bullish 偏多 → Bearish 偏空; Now aligned on all 3 timeframes 现三周期一致; ▼ alignments ▼信号 0→2"
      },
      "changes": [
       "2H bias Bullish → Bearish",
@@ -8336,7 +8343,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: bullish daily RSI divergence at support 支撑处日线看涨RSI背离, daily 日线 RSI 37, turnaround signs 反转信号（优质）",
        "Value 估值: Score 评分 5/10 Mixed 混合, Value 估值 Cheap 便宜, 🎯 opportunity flag 机会标记"
       ],
-      "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; daily Bollinger compression forming"
+      "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; daily Bollinger compression forming",
+      "changed_line": "Changed 变化 vs 2026-12-21: Entered turnaround watch 进入反转观察; Now in a 🟢 buy area 进入买入区域"
      },
      "changes": [
       "Entered turnaround watch",
@@ -9369,7 +9377,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 52, monthly trend 月线趋势 down 下跌, weekly MACD positive 周线MACD为正",
        "Value 估值: Score 评分 2/10 Weak 弱, Value 估值 Shrinking 萎缩, P/E cheap vs own history 市盈率低于自身历史"
       ],
-      "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌"
+      "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌",
+      "changed_line": "Changed 变化 vs 2026-12-21: Call Conflict 冲突 → Down 下跌; Daily 日线 bias 偏向 Bullish 偏多 → Neutral 中性; New ⚠️ downside warning 新增下行警告"
      },
      "changes": [
       "Call Conflict → Down",
@@ -10409,7 +10418,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: daily 日线 RSI 59, monthly trend 月线趋势 up 上涨, timeframes 周期 bullish 偏多 2/3",
        "Value 估值: Score 评分 5/10 Mixed 混合, Value 估值 Cheap 便宜, 💎 undervalued 低估"
       ],
-      "risk_line": "Risk 风险: against market regime 与市场机制相悖; weekly middle band falling steep"
+      "risk_line": "Risk 风险: against market regime 与市场机制相悖; weekly middle band falling steep",
+      "changed_line": "Changed 变化 vs 2026-12-21: Call 信号 Down 下跌 → Up 上涨; Weekly 周线 bias 偏向 Bearish 偏空 → Neutral 中性; Daily 日线 bias 偏向 Neutral 中性 → Bullish 偏多"
      },
      "changes": [
       "Call Down → Up",
@@ -11115,7 +11125,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: trend 趋势 Down",
        "Value 估值: Score n/a 评分无"
       ],
-      "risk_line": ""
+      "risk_line": "",
+      "changed_line": "Changed 变化 vs 2026-12-21: 2H bias 偏向 Bullish 偏多 → Bearish 偏空; Now aligned on all 3 timeframes 现三周期一致; ▼ alignments ▼信号 0→2"
      },
      "changes": [
       "2H bias Bullish → Bearish",
@@ -11831,7 +11842,8 @@ window.__BOLLINGER_TA_CN__ = {
        "Trend 趋势: trend 趋势 Down",
        "Value 估值: Score n/a 评分无"
       ],
-      "risk_line": ""
+      "risk_line": "",
+      "changed_line": "Changed 变化 vs 2026-12-21: Call Conflict 冲突 → Down 下跌; Daily 日线 bias 偏向 Neutral 中性 → Bearish 偏空; 2H bias 偏向 Bullish 偏多 → Bearish 偏空"
      },
      "changes": [
       "Call Conflict → Down",
@@ -12198,7 +12210,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 44, daily MACD positive 日线MACD为正",
       "Value 估值: Score 评分 n/a 暂无, Value 估值 Cheap 便宜, P/E cheap vs own history 市盈率低于自身历史"
      ],
-     "risk_line": "Risk 风险: trend still Down 趋势仍下跌; not at decent S/R area"
+     "risk_line": "Risk 风险: trend still Down 趋势仍下跌; not at decent S/R area",
+     "changed_line": "Changed 变化 vs 2026-12-21: Call 信号 Up 上涨 → Down 下跌; Daily 日线 bias 偏向 Neutral 中性 → Bearish 偏空; 2H bias 偏向 Bullish 偏多 → Bearish 偏空"
     },
     {
      "ticker": "300458.SZ",
@@ -12547,7 +12560,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 56, monthly trend 月线趋势 up 上涨, timeframes 周期 bullish 偏多 2/3",
       "Value 估值: Score 评分 4/10 Mixed 混合, Value 估值 Expensive 昂贵"
      ],
-     "risk_line": "Risk 风险: money flow distribution 资金流出/派发; against market regime 与市场机制相悖"
+     "risk_line": "Risk 风险: money flow distribution 资金流出/派发; against market regime 与市场机制相悖",
+     "changed_line": "Changed 变化 vs 2026-12-21: Call Conflict 冲突 → Up 上涨; Weekly 周线 bias 偏向 Bearish 偏空 → Neutral 中性; No longer near the exit trigger 不再接近退出触发价"
     },
     {
      "ticker": "601600.SS",
@@ -12918,7 +12932,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 43, monthly trend 月线趋势 mixed 混合, daily 日线 CMF 资金流 accumulation 吸筹 +0.22",
       "Value 估值: Score 评分 3/10 Weak 弱, Value 估值 Cheap 便宜, 💎 undervalued 低估"
      ],
-     "risk_line": "Risk 风险: failed high 高点失败 ¥10.40, lower high 更低高点 ¥9.15, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.04 -> +0.04 -> +0.04 -> +0.03, daily KDJ 日线KDJ K 38 < D 53 falling 下降; no weekly stabilization 周线未企稳"
+     "risk_line": "Risk 风险: failed high 高点失败 ¥10.40, lower high 更低高点 ¥9.15, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.04 -> +0.04 -> +0.04 -> +0.03, daily KDJ 日线KDJ K 38 < D 53 falling 下降; no weekly stabilization 周线未企稳",
+     "changed_line": ""
     },
     {
      "ticker": "601888.SS",
@@ -13284,7 +13299,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 54, monthly trend 月线趋势 down 下跌, timeframes 周期 bullish 偏多 2/3",
       "Value 估值: Score 评分 1/10 Weak 弱, Value 估值 Shrinking 萎缩"
      ],
-     "risk_line": "Risk 风险: bearish daily RSI divergence at resistance/overbought 阻力/超买处日线看跌RSI背离; 4th test of key support ¥50.21 in 6m, bounces 18%→8% shrinking"
+     "risk_line": "Risk 风险: bearish daily RSI divergence at resistance/overbought 阻力/超买处日线看跌RSI背离; 4th test of key support ¥50.21 in 6m, bounces 18%→8% shrinking",
+     "changed_line": "Changed 变化 vs 2026-12-21: New ⚠️ divergence warning 新增背离警告"
     },
     {
      "ticker": "300450.SZ",
@@ -13655,7 +13671,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 61, monthly trend 月线趋势 mixed 混合, timeframes 周期 bullish 偏多 2/3",
       "Value 估值: Score 评分 6/10 Mixed 混合, Value 估值 Cheap 便宜"
      ],
-     "risk_line": "Risk 风险: 3rd test of key resistance ¥35.08 in 6m, rejections still strong 17%→31%; weekly middle band falling steep"
+     "risk_line": "Risk 风险: 3rd test of key resistance ¥35.08 in 6m, rejections still strong 17%→31%; weekly middle band falling steep",
+     "changed_line": "Changed 变化 vs 2026-12-21: Call Down 下跌 → Conflict 冲突; Daily 日线 bias 偏向 Neutral 中性 → Bullish 偏多; Downside warning cleared 下行警告解除"
     },
     {
      "ticker": "001280.SZ",
@@ -13987,7 +14004,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 52, daily 日线 CMF 资金流 accumulation 吸筹 +0.09",
       "Value 估值: Score 评分 4/10 Mixed 混合, Value 估值 Fair 合理, revenue growth 营收增长 +24%"
      ],
-     "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌"
+     "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌",
+     "changed_line": "Changed 变化 vs 2026-12-21: 2H bias 偏向 Bullish 偏多 → Neutral 中性; Left turnaround watch 离开反转观察"
     },
     {
      "ticker": "300390.SZ",
@@ -14338,7 +14356,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 45, monthly trend 月线趋势 mixed 混合, daily MACD positive 日线MACD为正",
       "Value 估值: Score 评分 6/10 Mixed 混合, Value 估值 Fair 合理, revenue growth 营收增长 +68%"
      ],
-     "risk_line": "Risk 风险: failed high 高点失败 ¥96.51, lower high 更低高点 ¥70.80, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.50 -> +0.44 -> +0.44 -> +0.37, daily KDJ 日线KDJ K 50 < D 52 falling 下降; no weekly stabilization 周线未企稳"
+     "risk_line": "Risk 风险: failed high 高点失败 ¥96.51, lower high 更低高点 ¥70.80, daily MACD hist 日线MACD柱 shrinking 3+ bars 收缩3根以上K线 +0.50 -> +0.44 -> +0.44 -> +0.37, daily KDJ 日线KDJ K 50 < D 52 falling 下降; no weekly stabilization 周线未企稳",
+     "changed_line": "Changed 变化 vs 2026-12-21: 2H bias 偏向 Bullish 偏多 → Bearish 偏空; Now aligned on all 3 timeframes 现三周期一致; ▼ alignments ▼信号 0→2"
     },
     {
      "ticker": "000807.SZ",
@@ -14711,7 +14730,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: bullish daily RSI divergence at support 支撑处日线看涨RSI背离, daily 日线 RSI 37, turnaround signs 反转信号（优质）",
       "Value 估值: Score 评分 5/10 Mixed 混合, Value 估值 Cheap 便宜, 🎯 opportunity flag 机会标记"
      ],
-     "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; daily Bollinger compression forming"
+     "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; daily Bollinger compression forming",
+     "changed_line": "Changed 变化 vs 2026-12-21: Entered turnaround watch 进入反转观察; Now in a 🟢 buy area 进入买入区域"
     },
     {
      "ticker": "002049.SZ",
@@ -15060,7 +15080,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 52, monthly trend 月线趋势 down 下跌, weekly MACD positive 周线MACD为正",
       "Value 估值: Score 评分 2/10 Weak 弱, Value 估值 Shrinking 萎缩, P/E cheap vs own history 市盈率低于自身历史"
      ],
-     "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌"
+     "risk_line": "Risk 风险: no weekly stabilization 周线未企稳; trend still Down 趋势仍下跌",
+     "changed_line": "Changed 变化 vs 2026-12-21: Call Conflict 冲突 → Down 下跌; Daily 日线 bias 偏向 Bullish 偏多 → Neutral 中性; New ⚠️ downside warning 新增下行警告"
     },
     {
      "ticker": "002001.SZ",
@@ -15439,7 +15460,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: daily 日线 RSI 59, monthly trend 月线趋势 up 上涨, timeframes 周期 bullish 偏多 2/3",
       "Value 估值: Score 评分 5/10 Mixed 混合, Value 估值 Cheap 便宜, 💎 undervalued 低估"
      ],
-     "risk_line": "Risk 风险: against market regime 与市场机制相悖; weekly middle band falling steep"
+     "risk_line": "Risk 风险: against market regime 与市场机制相悖; weekly middle band falling steep",
+     "changed_line": "Changed 变化 vs 2026-12-21: Call 信号 Down 下跌 → Up 上涨; Weekly 周线 bias 偏向 Bearish 偏空 → Neutral 中性; Daily 日线 bias 偏向 Neutral 中性 → Bullish 偏多"
     },
     {
      "ticker": "000001.SS",
@@ -15472,7 +15494,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: trend 趋势 Down",
       "Value 估值: Score n/a 评分无"
      ],
-     "risk_line": ""
+     "risk_line": "",
+     "changed_line": "Changed 变化 vs 2026-12-21: 2H bias 偏向 Bullish 偏多 → Bearish 偏空; Now aligned on all 3 timeframes 现三周期一致; ▼ alignments ▼信号 0→2"
     },
     {
      "ticker": "399001.SZ",
@@ -15505,7 +15528,8 @@ window.__BOLLINGER_TA_CN__ = {
       "Trend 趋势: trend 趋势 Down",
       "Value 估值: Score n/a 评分无"
      ],
-     "risk_line": ""
+     "risk_line": "",
+     "changed_line": "Changed 变化 vs 2026-12-21: Call Conflict 冲突 → Down 下跌; Daily 日线 bias 偏向 Neutral 中性 → Bearish 偏空; 2H bias 偏向 Bullish 偏多 → Bearish 偏空"
     }
    ],
    "reco_record": {
