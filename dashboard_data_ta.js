@@ -1510,6 +1510,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Narayen Shantanu",
@@ -1634,7 +1637,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "796343",
        "filings_90d": 17
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -1665,6 +1669,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Narayen Shantanu",
@@ -1789,7 +1796,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "796343",
       "filings_90d": 17
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "AMD",
@@ -2571,7 +2579,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "trim here \u00b7 rebuy zone $438.87 \u00b7 invalidation close above $534.06",
       "risks": [
        "high volatility (ATR 7.3%)",
-       "Form 4 insider selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
        "weekly middle band falling moderate (-0.46%/wk) \u2014 buy conviction -0.5",
        "not at decent S/R area: +11.1% vs support $438.87 (key strong score 8.0)",
        "fresh weekly break of structure down",
@@ -2883,7 +2891,7 @@ window.__BOLLINGER_TA__ = {
        "Trend: daily RSI 53, monthly trend up, timeframes bullish 3/3",
        "Value: Score 6/10 Mixed, Value Expensive, 188% above fair value"
       ],
-      "risk_line": "Risk: high volatility; Form 4 insider selling $23.8M net 30d",
+      "risk_line": "Risk: high volatility; Form 4 insider cluster selling $23.8M net 30d",
       "changed_line": "Changed: Daily bias Neutral \u2192 Bullish; Now aligned on all 3 timeframes; Now in a \ud83d\udd34 sell area",
       "insider_form4": {
        "available": true,
@@ -2912,7 +2920,23 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "cluster_buy": false,
+       "cluster_sell": true,
+       "marker": {
+        "side": "sell",
+        "price": 413.41,
+        "date": "2026-12-15",
+        "filed": "2026-12-17",
+        "net_value_30d": -23771271.6,
+        "value_30d": 23771271.6,
+        "shares_30d": 57500,
+        "people_30d": 3,
+        "cluster": true,
+        "planned_10b5_1": true,
+        "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
+        "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       },
        "transactions": [
         {
          "name": "Su Lisa T",
@@ -3061,6 +3085,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "2488",
        "filings_90d": 18
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 413.41,
+       "date": "2026-12-15",
+       "filed": "2026-12-17",
+       "net_value_30d": -23771271.6,
+       "value_30d": 23771271.6,
+       "shares_30d": 57500,
+       "people_30d": 3,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [
@@ -3096,7 +3134,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 413.41,
+       "date": "2026-12-15",
+       "filed": "2026-12-17",
+       "net_value_30d": -23771271.6,
+       "value_30d": 23771271.6,
+       "shares_30d": 57500,
+       "people_30d": 3,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Su Lisa T",
@@ -3245,6 +3299,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "2488",
       "filings_90d": 18
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 413.41,
+      "date": "2026-12-15",
+      "filed": "2026-12-17",
+      "net_value_30d": -23771271.6,
+      "value_30d": 23771271.6,
+      "shares_30d": 57500,
+      "people_30d": 3,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
+      "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -4360,6 +4428,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Herrington Douglas J",
@@ -4508,7 +4579,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1018724",
        "filings_90d": 18
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -4539,6 +4611,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Herrington Douglas J",
@@ -4687,7 +4762,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1018724",
       "filings_90d": 18
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "ANT",
@@ -5273,6 +5349,22 @@ window.__BOLLINGER_TA__ = {
        "material_sell": true,
        "buy_line": null,
        "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": {
+        "side": "sell",
+        "price": 90.6,
+        "date": "2026-11-27",
+        "filed": "2026-12-01",
+        "net_value_30d": -75198375.6,
+        "value_30d": 75198375.6,
+        "shares_30d": 830000,
+        "people_30d": 1,
+        "cluster": false,
+        "planned_10b5_1": false,
+        "label": "Form 4 sell $90.60 \u00b7 11-27",
+        "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       },
        "transactions": [
         {
          "name": "Rao Krishna",
@@ -5349,6 +5441,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "2130357",
        "filings_90d": 5
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 90.6,
+       "date": "2026-11-27",
+       "filed": "2026-12-01",
+       "net_value_30d": -75198375.6,
+       "value_30d": 75198375.6,
+       "shares_30d": 830000,
+       "people_30d": 1,
+       "cluster": false,
+       "planned_10b5_1": false,
+       "label": "Form 4 sell $90.60 \u00b7 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       }
      },
      "changes": [],
@@ -5380,6 +5486,22 @@ window.__BOLLINGER_TA__ = {
       "material_sell": true,
       "buy_line": null,
       "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": {
+       "side": "sell",
+       "price": 90.6,
+       "date": "2026-11-27",
+       "filed": "2026-12-01",
+       "net_value_30d": -75198375.6,
+       "value_30d": 75198375.6,
+       "shares_30d": 830000,
+       "people_30d": 1,
+       "cluster": false,
+       "planned_10b5_1": false,
+       "label": "Form 4 sell $90.60 \u00b7 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+      },
       "transactions": [
        {
         "name": "Rao Krishna",
@@ -5456,6 +5578,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "2130357",
       "filings_90d": 5
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 90.6,
+      "date": "2026-11-27",
+      "filed": "2026-12-01",
+      "net_value_30d": -75198375.6,
+      "value_30d": 75198375.6,
+      "shares_30d": 830000,
+      "people_30d": 1,
+      "cluster": false,
+      "planned_10b5_1": false,
+      "label": "Form 4 sell $90.60 \u00b7 11-27",
+      "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
      }
     },
     {
@@ -6586,10 +6722,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "937966",
        "filings_90d": 0
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -6620,10 +6760,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "937966",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "AVGO",
@@ -7385,7 +7529,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "trim here \u00b7 rebuy zone $353.97 \u00b7 invalidation close above $418.77",
       "risks": [
        "weekly middle band falling moderate (-0.55%/wk) \u2014 buy conviction -0.5",
-       "Form 4 insider selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
        "not at decent S/R area: +12.9% vs support $353.97 (key strong score 12.0)",
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
@@ -7694,7 +7838,7 @@ window.__BOLLINGER_TA__ = {
        "Trend: daily RSI 69, monthly trend up, timeframes bullish 3/3",
        "Value: Score 5/10 Mixed, Value Fair"
       ],
-      "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider selling $276.2M net 30d",
+      "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider cluster selling $276.2M net 30d",
       "changed_line": "Changed: Now in a \ud83d\udd34 sell area; Trader flag set: SELL",
       "insider_form4": {
        "available": true,
@@ -7723,7 +7867,23 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "cluster_buy": false,
+       "cluster_sell": true,
+       "marker": {
+        "side": "sell",
+        "price": 359.52,
+        "date": "2026-12-23",
+        "filed": "2026-12-23",
+        "net_value_30d": -276211996.11,
+        "value_30d": 276211996.11,
+        "shares_30d": 768276,
+        "people_30d": 5,
+        "cluster": true,
+        "planned_10b5_1": true,
+        "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
+        "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       },
        "transactions": [
         {
          "name": "Tan Hock E",
@@ -7872,6 +8032,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1730168",
        "filings_90d": 11
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 359.52,
+       "date": "2026-12-23",
+       "filed": "2026-12-23",
+       "net_value_30d": -276211996.11,
+       "value_30d": 276211996.11,
+       "shares_30d": 768276,
+       "people_30d": 5,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [
@@ -7905,7 +8079,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 359.52,
+       "date": "2026-12-23",
+       "filed": "2026-12-23",
+       "net_value_30d": -276211996.11,
+       "value_30d": 276211996.11,
+       "shares_30d": 768276,
+       "people_30d": 5,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Tan Hock E",
@@ -8054,6 +8244,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1730168",
       "filings_90d": 11
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 359.52,
+      "date": "2026-12-23",
+      "filed": "2026-12-23",
+      "net_value_30d": -276211996.11,
+      "value_30d": 276211996.11,
+      "shares_30d": 768276,
+      "people_30d": 5,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
+      "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -9046,6 +9250,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Squeri Stephen J",
@@ -9146,7 +9353,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "4962",
        "filings_90d": 17
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "4H bias Bearish \u2192 Neutral",
@@ -9180,6 +9388,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Squeri Stephen J",
@@ -9280,7 +9491,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "4962",
       "filings_90d": 17
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "BE",
@@ -10371,6 +10583,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Joshi Aman",
@@ -10495,7 +10710,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1664703",
        "filings_90d": 17
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Weekly bias Neutral \u2192 Bullish",
@@ -10530,6 +10746,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Joshi Aman",
@@ -10654,7 +10873,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1664703",
       "filings_90d": 17
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "BMNR",
@@ -12299,6 +12519,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Sechan II Robert J",
@@ -12327,7 +12550,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1829311",
        "filings_90d": 9
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "4H bias Bearish \u2192 Neutral",
@@ -12362,6 +12586,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Sechan II Robert J",
@@ -12390,7 +12617,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1829311",
       "filings_90d": 9
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "CAT",
@@ -13466,6 +13694,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "MacLennan David",
@@ -13494,7 +13725,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "18230",
        "filings_90d": 13
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
@@ -13531,6 +13763,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "MacLennan David",
@@ -13559,7 +13794,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "18230",
       "filings_90d": 13
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "CEG",
@@ -14607,10 +14843,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "1868275",
        "filings_90d": 2
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -14641,10 +14881,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1868275",
       "filings_90d": 2
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "CRM",
@@ -15738,6 +15982,22 @@ window.__BOLLINGER_TA__ = {
        "material_sell": true,
        "buy_line": null,
        "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": {
+        "side": "sell",
+        "price": 182.8,
+        "date": "2026-12-23",
+        "filed": "2026-12-23",
+        "net_value_30d": -25509390.84,
+        "value_30d": 25509390.84,
+        "shares_30d": 139551,
+        "people_30d": 2,
+        "cluster": false,
+        "planned_10b5_1": true,
+        "label": "Form 4 sell $182.80 \u00b7 12-23",
+        "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       },
        "transactions": [
         {
          "name": "Niles Sabastian",
@@ -15838,6 +16098,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1108524",
        "filings_90d": 25
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 182.8,
+       "date": "2026-12-23",
+       "filed": "2026-12-23",
+       "net_value_30d": -25509390.84,
+       "value_30d": 25509390.84,
+       "shares_30d": 139551,
+       "people_30d": 2,
+       "cluster": false,
+       "planned_10b5_1": true,
+       "label": "Form 4 sell $182.80 \u00b7 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       }
      },
      "changes": [],
@@ -15869,6 +16143,22 @@ window.__BOLLINGER_TA__ = {
       "material_sell": true,
       "buy_line": null,
       "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": {
+       "side": "sell",
+       "price": 182.8,
+       "date": "2026-12-23",
+       "filed": "2026-12-23",
+       "net_value_30d": -25509390.84,
+       "value_30d": 25509390.84,
+       "shares_30d": 139551,
+       "people_30d": 2,
+       "cluster": false,
+       "planned_10b5_1": true,
+       "label": "Form 4 sell $182.80 \u00b7 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Niles Sabastian",
@@ -15969,6 +16259,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1108524",
       "filings_90d": 25
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 182.8,
+      "date": "2026-12-23",
+      "filed": "2026-12-23",
+      "net_value_30d": -25509390.84,
+      "value_30d": 25509390.84,
+      "shares_30d": 139551,
+      "people_30d": 2,
+      "cluster": false,
+      "planned_10b5_1": true,
+      "label": "Form 4 sell $182.80 \u00b7 12-23",
+      "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
      }
     },
     {
@@ -16643,7 +16947,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "not at decent S/R area: +18.2% vs support $217.50 (key strong score 7.3)",
-       "Form 4 insider selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
        "interest coverage -3.5\u00d7",
        "insiders net sold $165M",
        "P/E expensive vs own history"
@@ -16941,7 +17245,7 @@ window.__BOLLINGER_TA__ = {
        "Trend: daily RSI 58, monthly trend up, weekly middle band turning up",
        "Value: Score 3/10 Weak, Value Expensive"
       ],
-      "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $98.0M net 30d",
+      "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $98.0M net 30d",
       "changed_line": "",
       "insider_form4": {
        "available": true,
@@ -16970,7 +17274,23 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "cluster_buy": false,
+       "cluster_sell": true,
+       "marker": {
+        "side": "sell",
+        "price": 248.21,
+        "date": "2026-12-22",
+        "filed": "2026-12-23",
+        "net_value_30d": -97977852.44,
+        "value_30d": 97977852.44,
+        "shares_30d": 394738,
+        "people_30d": 6,
+        "cluster": true,
+        "planned_10b5_1": true,
+        "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
+        "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       },
        "transactions": [
         {
          "name": "Kurtz George",
@@ -17119,6 +17439,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1535527",
        "filings_90d": 72
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 248.21,
+       "date": "2026-12-22",
+       "filed": "2026-12-23",
+       "net_value_30d": -97977852.44,
+       "value_30d": 97977852.44,
+       "shares_30d": 394738,
+       "people_30d": 6,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [],
@@ -17149,7 +17483,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 248.21,
+       "date": "2026-12-22",
+       "filed": "2026-12-23",
+       "net_value_30d": -97977852.44,
+       "value_30d": 97977852.44,
+       "shares_30d": 394738,
+       "people_30d": 6,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Kurtz George",
@@ -17298,6 +17648,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1535527",
       "filings_90d": 72
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 248.21,
+      "date": "2026-12-22",
+      "filed": "2026-12-23",
+      "net_value_30d": -97977852.44,
+      "value_30d": 97977852.44,
+      "shares_30d": 394738,
+      "people_30d": 6,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
+      "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -18352,10 +18716,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "1222333",
        "filings_90d": 0
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -18386,10 +18754,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1222333",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "GOOG",
@@ -19512,6 +19884,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Arnold Frances",
@@ -19564,7 +19939,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1652044",
        "filings_90d": 52
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Sell area tag cleared"
@@ -19597,6 +19973,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Arnold Frances",
@@ -19649,7 +20028,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1652044",
       "filings_90d": 52
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "GRAB",
@@ -20705,6 +21085,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Oey Peter Henry",
@@ -20853,7 +21236,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1855612",
        "filings_90d": 16
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Trader flag set: SELL"
@@ -20886,6 +21270,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Oey Peter Henry",
@@ -21034,7 +21421,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1855612",
       "filings_90d": 16
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "META",
@@ -22079,6 +22467,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Olivan Javier",
@@ -22227,7 +22618,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1326801",
        "filings_90d": 36
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "\u25bc alignments 0\u21922"
@@ -22260,6 +22652,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Olivan Javier",
@@ -22408,7 +22803,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1326801",
       "filings_90d": 36
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "MRVL",
@@ -23482,6 +23878,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Durn Daniel",
@@ -23594,7 +23993,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1835632",
        "filings_90d": 21
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -23625,6 +24025,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Durn Daniel",
@@ -23737,7 +24140,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1835632",
       "filings_90d": 21
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "MSFT",
@@ -24785,6 +25189,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Numoto Takeshi",
@@ -24861,7 +25268,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "789019",
        "filings_90d": 41
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Sell area tag cleared",
@@ -24895,6 +25303,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Numoto Takeshi",
@@ -24971,7 +25382,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "789019",
       "filings_90d": 41
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NBIS",
@@ -26083,6 +26495,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Alonso Sanchez Maria del Dado",
@@ -26231,7 +26646,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1513845",
        "filings_90d": 22
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "4H bias Bearish \u2192 Neutral",
@@ -26265,6 +26681,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Alonso Sanchez Maria del Dado",
@@ -26413,7 +26832,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1513845",
       "filings_90d": 22
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NEXT",
@@ -27561,10 +27981,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "1612720",
        "filings_90d": 4
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Trader flag cleared"
@@ -27597,10 +28021,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1612720",
       "filings_90d": 4
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NFLX",
@@ -28739,6 +29167,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Peters Gregory K",
@@ -28827,7 +29258,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1065280",
        "filings_90d": 39
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Sell area tag cleared"
@@ -28860,6 +29292,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Peters Gregory K",
@@ -28948,7 +29383,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1065280",
       "filings_90d": 39
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NOW",
@@ -29984,6 +30420,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Canney Jacqueline P",
@@ -30024,7 +30463,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1373715",
        "filings_90d": 24
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -30055,6 +30495,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Canney Jacqueline P",
@@ -30095,7 +30538,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1373715",
       "filings_90d": 24
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NVDA",
@@ -31197,6 +31641,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Teter Timothy S.",
@@ -31345,7 +31792,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1045810",
        "filings_90d": 24
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "4H bias Bearish \u2192 Neutral",
@@ -31380,6 +31828,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Teter Timothy S.",
@@ -31528,7 +31979,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1045810",
       "filings_90d": 24
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NVO",
@@ -32633,10 +33085,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "353278",
        "filings_90d": 0
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "No longer near the exit trigger"
@@ -32669,10 +33125,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "353278",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "ORCL",
@@ -33751,6 +34211,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Rusckowski Stephen H",
@@ -33767,7 +34230,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1341439",
        "filings_90d": 28
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -33798,6 +34262,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Rusckowski Stephen H",
@@ -33814,7 +34281,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1341439",
       "filings_90d": 28
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "PANW",
@@ -34541,7 +35009,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $503.50",
       "risks": [
        "not at decent S/R area: +37.3% vs support $361.82 (key strong score 10.4)",
-       "Form 4 insider selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
        "weekly at upper Bollinger band",
        "health dots 3/7 red",
        "insiders net sold $91M"
@@ -34848,7 +35316,7 @@ window.__BOLLINGER_TA__ = {
        "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
-      "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $60.0M net 30d",
+      "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $60.0M net 30d",
       "changed_line": "",
       "insider_form4": {
        "available": true,
@@ -34877,7 +35345,23 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "cluster_buy": false,
+       "cluster_sell": true,
+       "marker": {
+        "side": "sell",
+        "price": 414.83,
+        "date": "2026-12-17",
+        "filed": "2026-12-21",
+        "net_value_30d": -59983777.93,
+        "value_30d": 59983777.93,
+        "shares_30d": 144597,
+        "people_30d": 4,
+        "cluster": true,
+        "planned_10b5_1": true,
+        "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
+        "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       },
        "transactions": [
         {
          "name": "Bawa Aparna",
@@ -35026,6 +35510,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1327567",
        "filings_90d": 32
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 414.83,
+       "date": "2026-12-17",
+       "filed": "2026-12-21",
+       "net_value_30d": -59983777.93,
+       "value_30d": 59983777.93,
+       "shares_30d": 144597,
+       "people_30d": 4,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [],
@@ -35056,7 +35554,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 414.83,
+       "date": "2026-12-17",
+       "filed": "2026-12-21",
+       "net_value_30d": -59983777.93,
+       "value_30d": 59983777.93,
+       "shares_30d": 144597,
+       "people_30d": 4,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Bawa Aparna",
@@ -35205,6 +35719,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1327567",
       "filings_90d": 32
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 414.83,
+      "date": "2026-12-17",
+      "filed": "2026-12-21",
+      "net_value_30d": -59983777.93,
+      "value_30d": 59983777.93,
+      "shares_30d": 144597,
+      "people_30d": 4,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
+      "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -36285,6 +36813,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Brubaker Brad",
@@ -36385,7 +36916,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1734722",
        "filings_90d": 12
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -36416,6 +36948,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Brubaker Brad",
@@ -36516,7 +37051,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1734722",
       "filings_90d": 12
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "PLTR",
@@ -37255,7 +37791,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
       "risks": [
        "not at decent S/R area: +32.1% vs support $157.31 (strong shelf score 12.0)",
-       "Form 4 insider selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
        "insiders net sold $126M"
@@ -37554,7 +38090,7 @@ window.__BOLLINGER_TA__ = {
        "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
        "Value: Score 9/10 Strongest, Value Expensive, health dots 6/7 green"
       ],
-      "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $25.0M net 30d",
+      "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $25.0M net 30d",
       "changed_line": "Changed: Now in a \ud83d\udd34 sell area; Trader flag set: SELL",
       "insider_form4": {
        "available": true,
@@ -37583,7 +38119,23 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "cluster_buy": false,
+       "cluster_sell": true,
+       "marker": {
+        "side": "sell",
+        "price": 176.3,
+        "date": "2026-12-17",
+        "filed": "2026-12-21",
+        "net_value_30d": -24983515.55,
+        "value_30d": 24983515.55,
+        "shares_30d": 141709,
+        "people_30d": 4,
+        "cluster": true,
+        "planned_10b5_1": true,
+        "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
+        "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       },
        "transactions": [
         {
          "name": "Glazer David A.",
@@ -37732,6 +38284,20 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1321655",
        "filings_90d": 27
+      },
+      "insider_marker": {
+       "side": "sell",
+       "price": 176.3,
+       "date": "2026-12-17",
+       "filed": "2026-12-21",
+       "net_value_30d": -24983515.55,
+       "value_30d": 24983515.55,
+       "shares_30d": 141709,
+       "people_30d": 4,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [
@@ -37765,7 +38331,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 176.3,
+       "date": "2026-12-17",
+       "filed": "2026-12-21",
+       "net_value_30d": -24983515.55,
+       "value_30d": 24983515.55,
+       "shares_30d": 141709,
+       "people_30d": 4,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Glazer David A.",
@@ -37914,6 +38496,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1321655",
       "filings_90d": 27
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 176.3,
+      "date": "2026-12-17",
+      "filed": "2026-12-21",
+      "net_value_30d": -24983515.55,
+      "value_30d": 24983515.55,
+      "shares_30d": 141709,
+      "people_30d": 4,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
+      "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -39016,6 +39612,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Huffman Steve Ladd",
@@ -39164,7 +39763,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1713445",
        "filings_90d": 25
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "No longer near the exit trigger"
@@ -39197,6 +39797,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Huffman Steve Ladd",
@@ -39345,7 +39948,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1713445",
       "filings_90d": 25
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SHOP",
@@ -40418,10 +41022,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "1594805",
        "filings_90d": 1
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -40452,10 +41060,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1594805",
       "filings_90d": 1
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SOFI",
@@ -41560,6 +42172,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Keough Kelli",
@@ -41588,7 +42203,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1818874",
        "filings_90d": 26
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "4H bias Bearish \u2192 Neutral",
@@ -41624,6 +42240,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Keough Kelli",
@@ -41652,7 +42271,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1818874",
       "filings_90d": 26
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SPCX",
@@ -42504,6 +43124,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Shotwell Gwynne",
@@ -42580,7 +43203,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1181412",
        "filings_90d": 6
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "No longer near the exit trigger"
@@ -42613,6 +43237,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Shotwell Gwynne",
@@ -42689,7 +43316,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1181412",
       "filings_90d": 6
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VEEV",
@@ -43819,6 +44447,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Faddis Jonathan",
@@ -43883,7 +44514,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1393052",
        "filings_90d": 18
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -43914,6 +44546,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Faddis Jonathan",
@@ -43978,7 +44613,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1393052",
       "filings_90d": 18
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VG",
@@ -45117,6 +45753,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Larson Keith D",
@@ -45253,7 +45892,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "2007855",
        "filings_90d": 8
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "4H bias Neutral \u2192 Bearish",
@@ -45287,6 +45927,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Larson Keith D",
@@ -45423,7 +46066,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "2007855",
       "filings_90d": 8
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VRT",
@@ -46482,6 +47126,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Monser Edward L",
@@ -46498,7 +47145,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "1674101",
        "filings_90d": 25
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -46529,6 +47177,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Monser Edward L",
@@ -46545,7 +47196,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1674101",
       "filings_90d": 25
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VZ",
@@ -47635,6 +48287,9 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [
         {
          "name": "Malady Kyle",
@@ -47747,7 +48402,8 @@ window.__BOLLINGER_TA__ = {
        ],
        "cik": "732712",
        "filings_90d": 62
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "New \u26a0\ufe0f top warning",
@@ -47781,6 +48437,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Malady Kyle",
@@ -47893,7 +48552,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "732712",
       "filings_90d": 62
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "ZETA",
@@ -48978,10 +49638,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "1851003",
        "filings_90d": 11
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Sell area tag cleared",
@@ -49015,10 +49679,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1851003",
       "filings_90d": 11
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "QQQ",
@@ -49812,8 +50480,12 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": []
-      }
+      },
+      "insider_marker": null
      },
      "changes": [
       "Daily bias Bearish \u2192 Neutral",
@@ -49828,8 +50500,12 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": []
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SPY",
@@ -50635,10 +51311,14 @@ window.__BOLLINGER_TA__ = {
        "material_sell": false,
        "buy_line": null,
        "sell_line": null,
+       "cluster_buy": false,
+       "cluster_sell": false,
+       "marker": null,
        "transactions": [],
        "cik": "884394",
        "filings_90d": 0
-      }
+      },
+      "insider_marker": null
      },
      "changes": [],
      "insider_form4": {
@@ -50669,10 +51349,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "884394",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     }
    ],
    "trader_flags": [
@@ -51208,6 +51892,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Narayen Shantanu",
@@ -51332,7 +52019,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "796343",
       "filings_90d": 17
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "AMD",
@@ -51358,7 +52046,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "trim here \u00b7 rebuy zone $438.87 \u00b7 invalidation close above $534.06",
      "risks": [
       "high volatility (ATR 7.3%)",
-      "Form 4 insider selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
       "weekly middle band falling moderate (-0.46%/wk) \u2014 buy conviction -0.5",
       "not at decent S/R area: +11.1% vs support $438.87 (key strong score 8.0)",
       "fresh weekly break of structure down",
@@ -51670,7 +52358,7 @@ window.__BOLLINGER_TA__ = {
       "Trend: daily RSI 53, monthly trend up, timeframes bullish 3/3",
       "Value: Score 6/10 Mixed, Value Expensive, 188% above fair value"
      ],
-     "risk_line": "Risk: high volatility; Form 4 insider selling $23.8M net 30d",
+     "risk_line": "Risk: high volatility; Form 4 insider cluster selling $23.8M net 30d",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -51699,7 +52387,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 413.41,
+       "date": "2026-12-15",
+       "filed": "2026-12-17",
+       "net_value_30d": -23771271.6,
+       "value_30d": 23771271.6,
+       "shares_30d": 57500,
+       "people_30d": 3,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Su Lisa T",
@@ -51848,6 +52552,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "2488",
       "filings_90d": 18
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 413.41,
+      "date": "2026-12-15",
+      "filed": "2026-12-17",
+      "net_value_30d": -23771271.6,
+      "value_30d": 23771271.6,
+      "shares_30d": 57500,
+      "people_30d": 3,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
+      "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -52227,6 +52945,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Herrington Douglas J",
@@ -52375,7 +53096,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1018724",
       "filings_90d": 18
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "ANT",
@@ -52635,6 +53357,22 @@ window.__BOLLINGER_TA__ = {
       "material_sell": true,
       "buy_line": null,
       "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": {
+       "side": "sell",
+       "price": 90.6,
+       "date": "2026-11-27",
+       "filed": "2026-12-01",
+       "net_value_30d": -75198375.6,
+       "value_30d": 75198375.6,
+       "shares_30d": 830000,
+       "people_30d": 1,
+       "cluster": false,
+       "planned_10b5_1": false,
+       "label": "Form 4 sell $90.60 \u00b7 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+      },
       "transactions": [
        {
         "name": "Rao Krishna",
@@ -52711,6 +53449,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "2130357",
       "filings_90d": 5
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 90.6,
+      "date": "2026-11-27",
+      "filed": "2026-12-01",
+      "net_value_30d": -75198375.6,
+      "value_30d": 75198375.6,
+      "shares_30d": 830000,
+      "people_30d": 1,
+      "cluster": false,
+      "planned_10b5_1": false,
+      "label": "Form 4 sell $90.60 \u00b7 11-27",
+      "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
      }
     },
     {
@@ -53088,10 +53840,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "937966",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "AVGO",
@@ -53116,7 +53872,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "trim here \u00b7 rebuy zone $353.97 \u00b7 invalidation close above $418.77",
      "risks": [
       "weekly middle band falling moderate (-0.55%/wk) \u2014 buy conviction -0.5",
-      "Form 4 insider selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "not at decent S/R area: +12.9% vs support $353.97 (key strong score 12.0)",
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
@@ -53425,7 +54181,7 @@ window.__BOLLINGER_TA__ = {
       "Trend: daily RSI 69, monthly trend up, timeframes bullish 3/3",
       "Value: Score 5/10 Mixed, Value Fair"
      ],
-     "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider selling $276.2M net 30d",
+     "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider cluster selling $276.2M net 30d",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -53454,7 +54210,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 359.52,
+       "date": "2026-12-23",
+       "filed": "2026-12-23",
+       "net_value_30d": -276211996.11,
+       "value_30d": 276211996.11,
+       "shares_30d": 768276,
+       "people_30d": 5,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Tan Hock E",
@@ -53603,6 +54375,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1730168",
       "filings_90d": 11
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 359.52,
+      "date": "2026-12-23",
+      "filed": "2026-12-23",
+      "net_value_30d": -276211996.11,
+      "value_30d": 276211996.11,
+      "shares_30d": 768276,
+      "people_30d": 5,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
+      "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -53965,6 +54751,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Squeri Stephen J",
@@ -54065,7 +54854,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "4962",
       "filings_90d": 17
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "BE",
@@ -54424,6 +55214,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Joshi Aman",
@@ -54548,7 +55341,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1664703",
       "filings_90d": 17
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "BMNR",
@@ -55206,6 +56000,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Sechan II Robert J",
@@ -55234,7 +56031,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1829311",
       "filings_90d": 9
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "CAT",
@@ -55592,6 +56390,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "MacLennan David",
@@ -55620,7 +56421,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "18230",
       "filings_90d": 13
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "CEG",
@@ -55967,10 +56769,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1868275",
       "filings_90d": 2
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "CRM",
@@ -56351,6 +57157,22 @@ window.__BOLLINGER_TA__ = {
       "material_sell": true,
       "buy_line": null,
       "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": {
+       "side": "sell",
+       "price": 182.8,
+       "date": "2026-12-23",
+       "filed": "2026-12-23",
+       "net_value_30d": -25509390.84,
+       "value_30d": 25509390.84,
+       "shares_30d": 139551,
+       "people_30d": 2,
+       "cluster": false,
+       "planned_10b5_1": true,
+       "label": "Form 4 sell $182.80 \u00b7 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Niles Sabastian",
@@ -56451,6 +57273,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1108524",
       "filings_90d": 25
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 182.8,
+      "date": "2026-12-23",
+      "filed": "2026-12-23",
+      "net_value_30d": -25509390.84,
+      "value_30d": 25509390.84,
+      "shares_30d": 139551,
+      "people_30d": 2,
+      "cluster": false,
+      "planned_10b5_1": true,
+      "label": "Form 4 sell $182.80 \u00b7 12-23",
+      "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
      }
     },
     {
@@ -56475,7 +57311,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "not at decent S/R area: +18.2% vs support $217.50 (key strong score 7.3)",
-      "Form 4 insider selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
       "interest coverage -3.5\u00d7",
       "insiders net sold $165M",
       "P/E expensive vs own history"
@@ -56773,7 +57609,7 @@ window.__BOLLINGER_TA__ = {
       "Trend: daily RSI 58, monthly trend up, weekly middle band turning up",
       "Value: Score 3/10 Weak, Value Expensive"
      ],
-     "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $98.0M net 30d",
+     "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $98.0M net 30d",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -56802,7 +57638,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 248.21,
+       "date": "2026-12-22",
+       "filed": "2026-12-23",
+       "net_value_30d": -97977852.44,
+       "value_30d": 97977852.44,
+       "shares_30d": 394738,
+       "people_30d": 6,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Kurtz George",
@@ -56951,6 +57803,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1535527",
       "filings_90d": 72
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 248.21,
+      "date": "2026-12-22",
+      "filed": "2026-12-23",
+      "net_value_30d": -97977852.44,
+      "value_30d": 97977852.44,
+      "shares_30d": 394738,
+      "people_30d": 6,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
+      "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -57295,10 +58161,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1222333",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "GOOG",
@@ -57670,6 +58540,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Arnold Frances",
@@ -57722,7 +58595,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1652044",
       "filings_90d": 52
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "GRAB",
@@ -58092,6 +58966,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Oey Peter Henry",
@@ -58240,7 +59117,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1855612",
       "filings_90d": 16
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "META",
@@ -58601,6 +59479,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Olivan Javier",
@@ -58749,7 +59630,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1326801",
       "filings_90d": 36
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "MRVL",
@@ -59110,6 +59992,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Durn Daniel",
@@ -59222,7 +60107,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1835632",
       "filings_90d": 21
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "MSFT",
@@ -59579,6 +60465,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Numoto Takeshi",
@@ -59655,7 +60544,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "789019",
       "filings_90d": 41
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NBIS",
@@ -60026,6 +60916,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Alonso Sanchez Maria del Dado",
@@ -60174,7 +61067,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1513845",
       "filings_90d": 22
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NEXT",
@@ -60562,10 +61456,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1612720",
       "filings_90d": 4
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NFLX",
@@ -60956,6 +61854,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Peters Gregory K",
@@ -61044,7 +61945,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1065280",
       "filings_90d": 39
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NOW",
@@ -61403,6 +62305,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Canney Jacqueline P",
@@ -61443,7 +62348,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1373715",
       "filings_90d": 24
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NVDA",
@@ -61812,6 +62718,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Teter Timothy S.",
@@ -61960,7 +62869,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1045810",
       "filings_90d": 24
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "NVO",
@@ -62332,10 +63242,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "353278",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "ORCL",
@@ -62701,6 +63615,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Rusckowski Stephen H",
@@ -62717,7 +63634,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1341439",
       "filings_90d": 28
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "PANW",
@@ -62744,7 +63662,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $503.50",
      "risks": [
       "not at decent S/R area: +37.3% vs support $361.82 (key strong score 10.4)",
-      "Form 4 insider selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "weekly at upper Bollinger band",
       "health dots 3/7 red",
       "insiders net sold $91M"
@@ -63051,7 +63969,7 @@ window.__BOLLINGER_TA__ = {
       "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
-     "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $60.0M net 30d",
+     "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $60.0M net 30d",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -63080,7 +63998,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 414.83,
+       "date": "2026-12-17",
+       "filed": "2026-12-21",
+       "net_value_30d": -59983777.93,
+       "value_30d": 59983777.93,
+       "shares_30d": 144597,
+       "people_30d": 4,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Bawa Aparna",
@@ -63229,6 +64163,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1327567",
       "filings_90d": 32
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 414.83,
+      "date": "2026-12-17",
+      "filed": "2026-12-21",
+      "net_value_30d": -59983777.93,
+      "value_30d": 59983777.93,
+      "shares_30d": 144597,
+      "people_30d": 4,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
+      "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -63596,6 +64544,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Brubaker Brad",
@@ -63696,7 +64647,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1734722",
       "filings_90d": 12
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "PLTR",
@@ -63722,7 +64674,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
      "risks": [
       "not at decent S/R area: +32.1% vs support $157.31 (strong shelf score 12.0)",
-      "Form 4 insider selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
       "insiders net sold $126M"
@@ -64021,7 +64973,7 @@ window.__BOLLINGER_TA__ = {
       "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
       "Value: Score 9/10 Strongest, Value Expensive, health dots 6/7 green"
      ],
-     "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $25.0M net 30d",
+     "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $25.0M net 30d",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -64050,7 +65002,23 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "cluster_buy": false,
+      "cluster_sell": true,
+      "marker": {
+       "side": "sell",
+       "price": 176.3,
+       "date": "2026-12-17",
+       "filed": "2026-12-21",
+       "net_value_30d": -24983515.55,
+       "value_30d": 24983515.55,
+       "shares_30d": 141709,
+       "people_30d": 4,
+       "cluster": true,
+       "planned_10b5_1": true,
+       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+      },
       "transactions": [
        {
         "name": "Glazer David A.",
@@ -64199,6 +65167,20 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1321655",
       "filings_90d": 27
+     },
+     "insider_marker": {
+      "side": "sell",
+      "price": 176.3,
+      "date": "2026-12-17",
+      "filed": "2026-12-21",
+      "net_value_30d": -24983515.55,
+      "value_30d": 24983515.55,
+      "shares_30d": 141709,
+      "people_30d": 4,
+      "cluster": true,
+      "planned_10b5_1": true,
+      "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
+      "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -64571,6 +65553,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Huffman Steve Ladd",
@@ -64719,7 +65704,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1713445",
       "filings_90d": 25
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SHOP",
@@ -65079,10 +66065,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1594805",
       "filings_90d": 1
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SOFI",
@@ -65451,6 +66441,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Keough Kelli",
@@ -65479,7 +66472,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1818874",
       "filings_90d": 26
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SPCX",
@@ -65807,6 +66801,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Shotwell Gwynne",
@@ -65883,7 +66880,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1181412",
       "filings_90d": 6
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VEEV",
@@ -66261,6 +67259,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Faddis Jonathan",
@@ -66325,7 +67326,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1393052",
       "filings_90d": 18
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VG",
@@ -66686,6 +67688,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Larson Keith D",
@@ -66822,7 +67827,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "2007855",
       "filings_90d": 8
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VRT",
@@ -67171,6 +68177,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Monser Edward L",
@@ -67187,7 +68196,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "1674101",
       "filings_90d": 25
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "VZ",
@@ -67554,6 +68564,9 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [
        {
         "name": "Malady Kyle",
@@ -67666,7 +68679,8 @@ window.__BOLLINGER_TA__ = {
       ],
       "cik": "732712",
       "filings_90d": 62
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "ZETA",
@@ -68021,10 +69035,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "1851003",
       "filings_90d": 11
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "QQQ",
@@ -68064,8 +69082,12 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": []
-     }
+     },
+     "insider_marker": null
     },
     {
      "ticker": "SPY",
@@ -68124,10 +69146,14 @@ window.__BOLLINGER_TA__ = {
       "material_sell": false,
       "buy_line": null,
       "sell_line": null,
+      "cluster_buy": false,
+      "cluster_sell": false,
+      "marker": null,
       "transactions": [],
       "cik": "884394",
       "filings_90d": 0
-     }
+     },
+     "insider_marker": null
     }
    ],
    "reco_record": {
