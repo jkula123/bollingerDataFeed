@@ -8517,6 +8517,6 @@ window.__BOLLINGER_WEEKLY__ = {
  ],
  "oversold": [],
  "developing_count": 0,
- "developing_as_of": "2026-12-23",
+ "developing_as_of": "2026-12-25",
  "developing_tickers": []
 };
