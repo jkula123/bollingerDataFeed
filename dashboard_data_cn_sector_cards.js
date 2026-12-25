@@ -40430,4 +40430,3 @@ window.__BOLLINGER_CN_SECTOR_CARDS__ = {
   }
  ]
 };
-
