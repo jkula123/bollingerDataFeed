@@ -39896,4 +39896,3 @@ window.__BOLLINGER_SECTOR_CARDS__ = {
  ],
  "f13_quarter": "Q3 2026"
 };
-
