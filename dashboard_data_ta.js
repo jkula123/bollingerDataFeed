@@ -25,7 +25,7 @@ window.__BOLLINGER_TA__ = {
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: 10Y Rising 5.03% \u00b7 3M Rising 4.33% \u00b7 curve +70bp, steepening +0bp/20d \u00b7 DXY Up \u00b7 VIX Down 14.8 calm \u00b7 credit Mixed \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: 10Y Rising 5.03% · 3M Rising 4.33% · curve +70bp, steepening +0bp/20d · DXY Up · VIX Down 14.8 calm · credit Mixed · WTI Down · copper Down · EEM Down · FXI Down"
    },
    "warnings": [
     {
@@ -37,10 +37,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $25M (3mo)",
      "confirm_level": 156.48,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $25M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $25M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $25M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $25M (3mo)"
     },
     {
      "ticker": "PATH",
@@ -51,10 +51,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $35M (3mo)",
      "confirm_level": 9.2,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $35M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $35M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $35M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $35M (3mo)"
     },
     {
      "ticker": "NBIS",
@@ -62,13 +62,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 4,
      "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash",
+     "why": "weekly bearish; daily EMA50 rolling over; 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash",
      "confirm_level": 94.63,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash"
     },
     {
      "ticker": "ASML",
@@ -79,9 +79,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 1316.06,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GLD",
@@ -92,9 +92,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 313.96,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NVDA",
@@ -105,9 +105,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 140.85,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "AXP",
@@ -118,10 +118,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
      "confirm_level": 303.04,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $38M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $38M (3mo)"
     },
     {
      "ticker": "NVO",
@@ -129,13 +129,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 4,
      "fund_boost": 1,
      "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 39.53,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "VG",
@@ -143,13 +143,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 4,
      "fund_boost": 1,
      "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 11.43,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "CAT",
@@ -157,13 +157,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 4,
      "fund_boost": 1,
      "vote": -2,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 572.05,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "ADBE",
@@ -174,9 +174,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 194.89,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "BMNR",
@@ -187,9 +187,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 12.8,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GRAB",
@@ -200,9 +200,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 2.74,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NOW",
@@ -213,9 +213,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 74.24,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SOFI",
@@ -226,9 +226,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 12.74,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "VRT",
@@ -239,9 +239,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 172.35,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GOOG",
@@ -252,9 +252,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 272.0,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MRVL",
@@ -265,37 +265,37 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 157.96,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "PANW",
      "kind": "top",
      "triggers": [
-      "extended 4.0\u00d7 ATR above daily EMA50",
+      "extended 4.0× ATR above daily EMA50",
       "overbought cluster (J 112 W, RSI 72 D, J 101 D)"
      ],
-     "why": "extended 4.0\u00d7 ATR above daily EMA50; overbought cluster (J 112 W, RSI 72 D, J 101 D)",
+     "why": "extended 4.0× ATR above daily EMA50; overbought cluster (J 112 W, RSI 72 D, J 101 D)",
      "grouped_lines": [
-      "Overbought \u00b7 overbought cluster (J 112 W, RSI 72 D, J 101 D)",
-      "Extension \u00b7 extended 4.0\u00d7 ATR above daily EMA50"
+      "Overbought · overbought cluster (J 112 W, RSI 72 D, J 101 D)",
+      "Extension · extended 4.0× ATR above daily EMA50"
      ],
-     "grouped_why": "Overbought \u00b7 overbought cluster (J 112 W, RSI 72 D, J 101 D) | Extension \u00b7 extended 4.0\u00d7 ATR above daily EMA50"
+     "grouped_why": "Overbought · overbought cluster (J 112 W, RSI 72 D, J 101 D) | Extension · extended 4.0× ATR above daily EMA50"
     },
     {
      "ticker": "VZ",
      "kind": "top",
      "triggers": [
-      "extended 3.9\u00d7 ATR above daily EMA50",
+      "extended 3.9× ATR above daily EMA50",
       "overbought cluster (J 112 W, RSI 73 D, J 110 D)"
      ],
-     "why": "extended 3.9\u00d7 ATR above daily EMA50; overbought cluster (J 112 W, RSI 73 D, J 110 D)",
+     "why": "extended 3.9× ATR above daily EMA50; overbought cluster (J 112 W, RSI 73 D, J 110 D)",
      "grouped_lines": [
-      "Overbought \u00b7 overbought cluster (J 112 W, RSI 73 D, J 110 D)",
-      "Extension \u00b7 extended 3.9\u00d7 ATR above daily EMA50"
+      "Overbought · overbought cluster (J 112 W, RSI 73 D, J 110 D)",
+      "Extension · extended 3.9× ATR above daily EMA50"
      ],
-     "grouped_why": "Overbought \u00b7 overbought cluster (J 112 W, RSI 73 D, J 110 D) | Extension \u00b7 extended 3.9\u00d7 ATR above daily EMA50"
+     "grouped_why": "Overbought · overbought cluster (J 112 W, RSI 73 D, J 110 D) | Extension · extended 3.9× ATR above daily EMA50"
     }
    ],
    "squeeze_up": [
@@ -305,10 +305,10 @@ window.__BOLLINGER_TA__ = {
       "Bollinger bandwidth squeeze (lowest quartile of the past year) with momentum turning up"
      ],
      "fund_rank": 3,
-     "fund_note": "\ud83c\udfaf opportunity flag; 13F net buying $238M",
+     "fund_note": "🎯 opportunity flag; 13F net buying $238M",
      "trigger_level": 278.67,
      "trigger_note": "Trigger: a push through $278.67 resistance",
-     "wall_note": " \u00b7 call wall $280.00 within reach (2% away)"
+     "wall_note": " · call wall $280.00 within reach (2% away)"
     }
    ],
    "turnarounds": [
@@ -441,6 +441,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 40.07675469101985,
      "rsi_d": 43.88721786044555,
      "rsi_4h": 52.17159240310087,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -919,7 +928,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 44 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 66% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "conflict — 💎 undervalued; price 66% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -1266,13 +1275,13 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "at major support $200.50 (long weekly consolidation + violent prior bounce +33% in 4w) \u2014 daily Bollinger lower -1.5%/wk + middle -2.3%/wk sloping down, major support exception",
+       "at major support $200.50 (long weekly consolidation + violent prior bounce +33% in 4w) — daily Bollinger lower -1.5%/wk + middle -2.3%/wk sloping down, major support exception",
        "bullish daily RSI divergence at support",
        "daily double bottom at support, neckline $248.30",
        "Score 5/10 Mixed",
        "Value Cheap",
        "66% below fair value",
-       "\ud83d\udc8e undervalued",
+       "💎 undervalued",
        "support $200.50",
        "resistance $281.86",
        "daily RSI 44",
@@ -1283,12 +1292,12 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "ROIC +57%"
       ],
-      "plan": "not at this price \u00b7 watch $200.50\u2013$206.52 (support)",
+      "plan": "not at this price · watch $200.50–$206.52 (support)",
       "risks": [
        "no weekly stabilization: price -6.4% vs weekly EMA10, weekly middle band falling moderate (-0.51%/wk)",
        "trend still Down",
        "monthly trend down",
-       "weekly middle band falling moderate (-0.51%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.51%/wk) — buy conviction -0.5",
        "timeframes bearish 2/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.05"
@@ -1752,19 +1761,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 17
       },
       "insider_marker": null,
-      "headline": "ADBE WATCH low \u00b7 $209.30 \u00b7 watch $200.50",
-      "plan_row": "Buy zone $200.50\u2013$206.52 \u00b7 Invalid $194.89 \u00b7 Target $271.03 \u00b7 RR 4.3\u00d7",
+      "headline": "ADBE WATCH low · $209.30 · watch $200.50",
+      "plan_row": "Buy zone $200.50–$206.52 · Invalid $194.89 · Target $271.03 · RR 4.3×",
       "why_bullets": [
        "Price: at major support $200.50, daily double bottom at support, resistance $281.86",
        "Trend: bullish daily RSI divergence at support, daily RSI 44, monthly trend down",
        "Value: Score 5/10 Mixed, Value Cheap, 66% below fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ]
     },
@@ -1782,6 +1791,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 50.580891133640385,
      "rsi_d": 51.97052241341455,
      "rsi_4h": 54.39418864484491,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -2183,7 +2201,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -2197,8 +2215,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 3,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $413.41 · 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -2360,8 +2378,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 3,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-      "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $413.41 · 12-15",
+      "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
      },
      "rs_3m_pct": -19.7,
      "rs_dir": "falling",
@@ -2370,7 +2388,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 52 mid-range",
-     "fundamentals_note": "conflict \u2014 insiders net sold $74M (3mo); 13F net selling $1.07B; price 188% above fair value",
+     "fundamentals_note": "conflict — insiders net sold $74M (3mo); 13F net selling $1.07B; price 188% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -2640,8 +2658,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 1003975,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 0.76,
@@ -2739,7 +2757,7 @@ window.__BOLLINGER_TA__ = {
        "resistance $503.45",
        "daily RSI 52",
        "monthly trend up",
-       "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
+       "3rd test of key support $438.87 in 6m, bounces still strong 21%→35% — no fatigue yet",
        "timeframes bullish 3/3",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan",
@@ -2748,8 +2766,8 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "high volatility (ATR 7.0%)",
-       "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
-       "weekly middle band falling moderate (-0.47%/wk) \u2014 buy conviction -0.5",
+       "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "weekly middle band falling moderate (-0.47%/wk) — buy conviction -0.5",
        "not at decent S/R area: +9.6% vs support $438.87 (key strong score 8.0)",
        "fresh weekly break of structure down",
        "insiders net sold $74M",
@@ -3076,7 +3094,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -3090,8 +3108,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 3,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-        "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $413.41 · 12-15",
+        "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -3253,19 +3271,19 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 3,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $413.41 · 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       },
-      "headline": "AMD HOLD low \u00b7 $481.10",
+      "headline": "AMD HOLD low · $481.10",
       "plan_row": "",
       "why_bullets": [
-       "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235%",
+       "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%→35%",
        "Trend: daily RSI 52, monthly trend up, timeframes bullish 3/3",
        "Value: Score 6/10 Mixed, Value Expensive, 188% above fair value"
       ],
       "risk_line": "Risk: high volatility; Form 4 insider cluster selling $23.8M net 30d",
       "changed_line": "Changed vs 2026-12-23: Sell area tag cleared; Trader flag cleared",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $24M 30d agg \u00b7 $413.41 \u00b7 12-15"
+      "form4_line": "👤▼ Form 4 cluster sell · $24M 30d agg · $413.41 · 12-15"
      },
      "changes": [
       "Sell area tag cleared",
@@ -3286,6 +3304,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 59.066700155449524,
      "rsi_d": 63.69270794917454,
      "rsi_4h": 68.97082643720228,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -3816,7 +3843,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 64 firm, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 13F net buying $691M; P/E cheap vs own history/sector",
+     "fundamentals_note": "confirm — 13F net buying $691M; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -4147,8 +4174,8 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "trim cooldown: prior trim invalidated above resistance \u2014 no re-trim for 10 sessions",
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "trim cooldown: prior trim invalidated above resistance — no re-trim for 10 sessions",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "daily double bottom at support, neckline $259.49",
        "Score 6/10 Mixed",
        "Value Fair",
@@ -4163,7 +4190,7 @@ window.__BOLLINGER_TA__ = {
        "daily CMF accumulation +0.17",
        "P/E cheap vs own history"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $258.60 \u00b7 trim invalidation close above $287.20",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $258.60 · trim invalidation close above $287.20",
       "risks": [
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
@@ -4654,8 +4681,8 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 18
       },
       "insider_marker": null,
-      "headline": "AMZN HOLD low \u00b7 $274.21 \u00b7 watch $258.60",
-      "plan_row": "Watch $258.60 \u00b7 Invalid $287.20 \u00b7 Target $258.60",
+      "headline": "AMZN HOLD low · $274.21 · watch $258.60",
+      "plan_row": "Watch $258.60 · Invalid $287.20 · Target $258.60",
       "why_bullets": [
        "Price: trim cooldown, daily double bottom at support, support $258.60",
        "Trend: strong weekly uptrend, daily RSI 64, monthly trend up",
@@ -4682,6 +4709,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": null,
      "rsi_d": null,
      "rsi_4h": 68.96273858351026,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "4h": 1
      },
@@ -4778,7 +4814,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "sell_line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -4792,8 +4828,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 1,
        "cluster": false,
        "planned_10b5_1": false,
-       "label": "Form 4 sell $90.60 \u00b7 11-27",
-       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       "label": "Form 4 sell $90.60 · 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       },
       "transactions": [
        {
@@ -4883,8 +4919,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 1,
       "cluster": false,
       "planned_10b5_1": false,
-      "label": "Form 4 sell $90.60 \u00b7 11-27",
-      "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+      "label": "Form 4 sell $90.60 · 11-27",
+      "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
      },
      "rs_3m_pct": null,
      "rs_dir": null,
@@ -5146,7 +5182,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "not at decent S/R area: no support data",
-       "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+       "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
        "call wall 160 overhead",
        "momentum icons 5/5 (extended)"
       ],
@@ -5379,7 +5415,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+       "sell_line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
        "cluster_buy": false,
        "cluster_sell": false,
        "marker": {
@@ -5393,8 +5429,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 1,
         "cluster": false,
         "planned_10b5_1": false,
-        "label": "Form 4 sell $90.60 \u00b7 11-27",
-        "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+        "label": "Form 4 sell $90.60 · 11-27",
+        "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
        },
        "transactions": [
         {
@@ -5484,10 +5520,10 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 1,
        "cluster": false,
        "planned_10b5_1": false,
-       "label": "Form 4 sell $90.60 \u00b7 11-27",
-       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       "label": "Form 4 sell $90.60 · 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       },
-      "headline": "ANT HOLD low \u00b7 $157.05",
+      "headline": "ANT HOLD low · $157.05",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -5496,7 +5532,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $75.2M net 30d",
       "changed_line": "",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 sell \u00b7 $75M 30d agg \u00b7 $90.60 \u00b7 11-27"
+      "form4_line": "👤▼ Form 4 sell · $75M 30d agg · $90.60 · 11-27"
      },
      "changes": []
     },
@@ -5514,6 +5550,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.214571372399206,
      "rsi_d": 47.153348205074764,
      "rsi_4h": 49.0522655702818,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -5947,7 +5992,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 47 mid-range, 4H MACD negative and falling",
-     "fundamentals_note": "confirm \u2014 13F net selling $1.15B; price 34% above fair value",
+     "fundamentals_note": "confirm — 13F net selling $1.15B; price 34% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -6336,12 +6381,12 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/both scan",
        "daily CMF accumulation +0.17"
       ],
-      "plan": "not at this price \u00b7 watch $1,241.61\u2013$1,278.85 (support)",
+      "plan": "not at this price · watch $1,241.61–$1,278.85 (support)",
       "risks": [
-       "failed high $1,999.96 (2026-06-29), lower high $1,896.35 (2026-08-17, 5.2% below), daily MACD hist shrinking 3+ bars +23.10 -> +19.63 -> +17.74 -> +14.65, daily KDJ K 58 < D 63 falling \u2014 failed-high rollover, no buy (major support does not override)",
+       "failed high $1,999.96 (2026-06-29), lower high $1,896.35 (2026-08-17, 5.2% below), daily MACD hist shrinking 3+ bars +23.10 -> +19.63 -> +17.74 -> +14.65, daily KDJ K 58 < D 63 falling — failed-high rollover, no buy (major support does not override)",
        "no weekly stabilization: price -5.6% vs weekly EMA10, weekly middle band falling steep (-1.16%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-1.16%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.16%/wk) — buy conviction -1.0",
        "not at decent S/R area: +8.3% vs support $1,241.61 (key strong score 8.0)",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.11",
@@ -6693,21 +6738,21 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 0
       },
       "insider_marker": null,
-      "headline": "ASML WATCH low-medium \u00b7 $1,344.54 \u00b7 watch $1,241.61",
-      "plan_row": "Buy zone $1,241.61\u2013$1,278.85 \u00b7 Invalid $1,216.49 \u00b7 Target $1,536.61 \u00b7 RR 1.5\u00d7",
+      "headline": "ASML WATCH low-medium · $1,344.54 · watch $1,241.61",
+      "plan_row": "Buy zone $1,241.61–$1,278.85 · Invalid $1,216.49 · Target $1,536.61 · RR 1.5×",
       "why_bullets": [
        "Price: daily Bollinger compression forming, support $1,241.61, resistance $1,536.61",
        "Trend: daily RSI 47, monthly trend up, daily CMF accumulation +0.17",
        "Value: Score 10/10 Strongest, Value Fair, 34% above fair value"
       ],
       "risk_line": "Risk: failed high $1,999.96, lower high $1,896.35, daily MACD hist shrinking 3+ bars +23.10 -> +19.63 -> +17.74 -> +14.65, daily KDJ K 58 < D 63 falling; no weekly stabilization",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes; \u25bc alignments 1\u21923",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes; ▼ alignments 1→3",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes",
-      "\u25bc alignments 1\u21923"
+      "▼ alignments 1→3"
      ]
     },
     {
@@ -6724,6 +6769,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 58.45796407457088,
      "rsi_d": 66.30784993953367,
      "rsi_4h": 67.65747415789943,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -7134,7 +7188,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -7148,8 +7202,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 5,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $359.52 · 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -7311,8 +7365,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 5,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-      "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $359.52 · 12-23",
+      "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
      },
      "rs_3m_pct": 17.0,
      "rs_dir": "rising",
@@ -7321,7 +7375,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 66 firm",
-     "fundamentals_note": "conflict \u2014 insiders net sold $250M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $250M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -7653,7 +7707,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 350.89099578857423,
      "daily_bounce_20d_low_pct": 32.46,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $398 \u00b7 exit above $419 \u00b7 target $354 \u00b7 RR 2.2\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $398 · exit above $419 · target $354 · RR 2.2× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 278.0,
@@ -7674,16 +7728,16 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 66",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
+       "3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking — no fatigue yet",
        "timeframes bullish 3/3",
        "fresh weekly break of structure up",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "trim here \u00b7 rebuy zone $353.97 \u00b7 invalidation close above $418.77",
+      "plan": "trim here · rebuy zone $353.97 · invalidation close above $418.77",
       "risks": [
-       "weekly middle band falling moderate (-0.56%/wk) \u2014 buy conviction -0.5",
-       "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "weekly middle band falling moderate (-0.56%/wk) — buy conviction -0.5",
+       "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
        "not at decent S/R area: +12.5% vs support $353.97 (key strong score 12.0)",
        "weekly at upper Bollinger band",
        "weekly CMF distribution -0.07",
@@ -8012,7 +8066,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -8026,8 +8080,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 5,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-        "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $359.52 · 12-23",
+        "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -8189,11 +8243,11 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 5,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $359.52 · 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       },
-      "headline": "AVGO TRIM low-medium \u00b7 $398.38 \u00b7 rebuy $353.97",
-      "plan_row": "Rebuy $353.97 \u00b7 Invalid $418.77",
+      "headline": "AVGO TRIM low-medium · $398.38 · rebuy $353.97",
+      "plan_row": "Rebuy $353.97 · Invalid $418.77",
       "why_bullets": [
        "Price: support $353.97, resistance $414.62, in sell area",
        "Trend: daily RSI 66, monthly trend up, timeframes bullish 3/3",
@@ -8201,7 +8255,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider cluster selling $276.2M net 30d",
       "changed_line": "",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $276M 30d agg \u00b7 $359.52 \u00b7 12-23"
+      "form4_line": "👤▼ Form 4 cluster sell · $276M 30d agg · $359.52 · 12-23"
      },
      "changes": []
     },
@@ -8219,6 +8273,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.18826490377619,
      "rsi_d": 50.53623696236258,
      "rsi_4h": 56.05394771267479,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -8636,7 +8699,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 51 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "confirm \u2014 insiders net sold $38M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — insiders net sold $38M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -8996,13 +9059,13 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "daily Bollinger lower -0.6%/wk + middle -0.5%/wk sloping down, weekly middle -0.54%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -0.6%/wk + middle -0.5%/wk sloping down, weekly middle -0.54%/wk — no buy unless major support",
        "no weekly stabilization: price -0.9% vs weekly EMA10, weekly middle band falling moderate (-0.54%/wk)",
-       "4th test of key support $299.86 in 6m, bounces 21%\u21929% shrinking \u2014 break risk higher, confirmation required",
+       "4th test of key support $299.86 in 6m, bounces 21%→9% shrinking — break risk higher, confirmation required",
        "trend still Down",
        "money flow distribution",
        "insiders net selling",
-       "weekly middle band falling moderate (-0.54%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.54%/wk) — buy conviction -0.5",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.19",
        "insiders net sold $38M"
@@ -9433,7 +9496,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 17
       },
       "insider_marker": null,
-      "headline": "AXP HOLD low \u00b7 $306.66",
+      "headline": "AXP HOLD low · $306.66",
       "plan_row": "",
       "why_bullets": [
        "Price: daily double bottom at support, support $299.86, resistance $376.72",
@@ -9460,6 +9523,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 50.20676179477577,
      "rsi_d": 55.39785593859195,
      "rsi_4h": 59.110887136816956,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -10012,7 +10084,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 55 firm",
-     "fundamentals_note": "conflict \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -10350,12 +10422,12 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "high volatility (ATR 7.6%)",
-       "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling moderate (-0.40%/wk) \u2014 buy conviction -0.5",
+       "3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28% — no fatigue yet, rejection risk",
+       "weekly middle band falling moderate (-0.40%/wk) — buy conviction -0.5",
        "not at decent S/R area: +20.7% vs support $176.04 (strong shelf score 12.0)",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.09",
-       "interest coverage -0.6\u00d7"
+       "interest coverage -0.6×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -10805,14 +10877,14 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 17
       },
       "insider_marker": null,
-      "headline": "BE HOLD low \u00b7 $212.42",
+      "headline": "BE HOLD low · $212.42",
       "plan_row": "",
       "why_bullets": [
        "Price: support $176.04, resistance $232.38, in reclaim/reclaim scan",
        "Trend: daily RSI 55, monthly trend up, timeframes bullish 3/3",
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
-      "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228%",
+      "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28%",
       "changed_line": "Changed vs 2026-12-23: No longer near the exit trigger",
       "form4_line": ""
      },
@@ -10834,6 +10906,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.6249106963568,
      "rsi_d": 49.805840146309066,
      "rsi_4h": 61.94462505183077,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -11225,7 +11306,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 50 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -11869,7 +11950,7 @@ window.__BOLLINGER_TA__ = {
       "near_support": true,
       "near_resistance": false,
       "premium_discount_pct": null,
-      "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      "premium_note": "unavailable — no reliable ETH holdings/shares data"
      },
      "trader_flag": null,
      "trader_note": null,
@@ -11883,7 +11964,7 @@ window.__BOLLINGER_TA__ = {
       "conviction": "low",
       "why": [
        "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
-       "ETH $1,556.90 \u00b7 TA Down (W Bearish/D Neutral/4H Bullish) \u00b7 RSI d 50.7 w 34.5 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.71 beta 1.12 \u00b7 ETH washout",
+       "ETH $1,556.90 · TA Down (W Bearish/D Neutral/4H Bullish) · RSI d 50.7 w 34.5 · support $1,508.51 resistance $1,754.78 · corr 0.71 beta 1.12 · ETH washout",
        "Score n/a",
        "Value Expensive",
        "support $12.80",
@@ -11895,17 +11976,17 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "put wall 10 below"
       ],
-      "plan": "watch zone $12.80\u2013$13.70 \u00b7 not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) \u00b7 invalidation close below $12.04 (support \u22120.75\u00d7ATR) \u00b7 target $16.41 \u00b7 RR 1.6\u00d7",
+      "plan": "watch zone $12.80–$13.70 · not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) · invalidation close below $12.04 (support −0.75×ATR) · target $16.41 · RR 1.6×",
       "risks": [
        "no weekly stabilization: price -10.5% vs weekly EMA10, weekly middle band falling steep (-0.90%/wk)",
        "trend still Down",
        "money flow distribution",
        "high volatility (ATR 7.4%)",
-       "weekly middle band falling steep (-0.90%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.90%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.18",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 12.8,
       "zone_high": 13.7,
@@ -12482,7 +12563,7 @@ window.__BOLLINGER_TA__ = {
        "near_support": true,
        "near_resistance": false,
        "premium_discount_pct": null,
-       "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+       "premium_note": "unavailable — no reliable ETH holdings/shares data"
       },
       "sell_trend_gate": {
        "strong_uptrend": false,
@@ -12495,7 +12576,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 0,
       "demoted_from": "buy_starter",
       "demotion_reason": "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
@@ -12561,11 +12642,11 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 9
       },
       "insider_marker": null,
-      "headline": "BMNR WATCH low \u00b7 $13.70 \u00b7 watch $12.80",
-      "plan_row": "Buy zone $12.80\u2013$13.70 \u00b7 Invalid $12.04 \u00b7 Target $16.41 \u00b7 RR 1.6\u00d7",
+      "headline": "BMNR WATCH low · $13.70 · watch $12.80",
+      "plan_row": "Buy zone $12.80–$13.70 · Invalid $12.04 · Target $16.41 · RR 1.6×",
       "why_bullets": [
        "Price: support $12.80, resistance $16.41, unfilled bullish FVG below",
-       "Trend: ETH $1,556.90 \u00b7 TA Down \u00b7 RSI d 50.7 w 34.5 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.71 beta 1.12 \u00b7 ETH washout, daily RSI 50, daily MACD positive",
+       "Trend: ETH $1,556.90 · TA Down · RSI d 50.7 w 34.5 · support $1,508.51 resistance $1,754.78 · corr 0.71 beta 1.12 · ETH washout, daily RSI 50, daily MACD positive",
        "Value: Score n/a, Value Expensive, revenue growth +4801%"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
@@ -12590,6 +12671,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 39.79465431559273,
      "rsi_d": 53.74410651529482,
      "rsi_4h": 61.54539714348639,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -13002,7 +13092,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 54 mid-range, daily MACD turning up, pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 \u26a0\ufe0f high debt; P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — ⚠️ high debt; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -13360,7 +13450,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 566.5960052490234,
      "daily_bounce_20d_low_pct": 11.51,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $589 \u00b7 exit above $606 \u00b7 target $557 \u00b7 RR 1.8\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $589 · exit above $606 · target $557 · RR 1.8× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 512.510009765625,
@@ -13376,7 +13466,7 @@ window.__BOLLINGER_TA__ = {
       "why": [
        "Score 4/10 Mixed",
        "Value Expensive",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $557.46",
        "resistance $600.44",
        "daily RSI 54",
@@ -13386,14 +13476,14 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/reclaim scan",
        "unfilled bullish FVG below",
        "daily MACD positive",
-       "alignment \u25b22 \u25bc0"
+       "alignment ▲2 ▼0"
       ],
-      "plan": "sell/avoid \u00b7 target $557.46 \u00b7 invalidation close above $606.44",
+      "plan": "sell/avoid · target $557.46 · invalidation close above $606.44",
       "risks": [
        "no weekly stabilization: price -2.6% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
        "trend still Down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
        "weekly CMF distribution -0.14",
        "daily CMF distribution -0.06",
        "P/E expensive vs own history"
@@ -13747,12 +13837,12 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 13
       },
       "insider_marker": null,
-      "headline": "CAT SELL low \u00b7 $588.78",
+      "headline": "CAT SELL low · $588.78",
       "plan_row": "Invalid $606.44",
       "why_bullets": [
        "Price: support $557.46, resistance $600.44, in sell area",
        "Trend: daily RSI 54, monthly trend up, daily MACD positive",
-       "Value: Score 4/10 Mixed, Value Expensive, \u26a0\ufe0f high debt"
+       "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
       "changed_line": "Changed vs 2026-12-23: No longer near the exit trigger",
@@ -13776,6 +13866,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 52.93172502753036,
      "rsi_d": 62.223570636567466,
      "rsi_4h": 67.641104495287,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -14165,7 +14264,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly no weekly trend, daily RSI 62 firm",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -14843,7 +14942,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 2
       },
       "insider_marker": null,
-      "headline": "CEG HOLD low \u00b7 $280.65",
+      "headline": "CEG HOLD low · $280.65",
       "plan_row": "",
       "why_bullets": [
        "Price: support $220.41, resistance $322.10, fresh daily break of structure up",
@@ -14870,6 +14969,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.10454606932397,
      "rsi_d": 26.923094210568294,
      "rsi_4h": 34.41045127234594,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -15245,7 +15353,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "sell_line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -15259,8 +15367,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 2,
        "cluster": false,
        "planned_10b5_1": true,
-       "label": "Form 4 sell $182.80 \u00b7 12-23",
-       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       "label": "Form 4 sell $182.80 · 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       },
       "transactions": [
        {
@@ -15374,8 +15482,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 2,
       "cluster": false,
       "planned_10b5_1": true,
-      "label": "Form 4 sell $182.80 \u00b7 12-23",
-      "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+      "label": "Form 4 sell $182.80 · 12-23",
+      "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
      },
      "rs_3m_pct": -29.0,
      "rs_dir": "falling",
@@ -15384,7 +15492,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 27 oversold, daily MACD turning up, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.90B; price 64% below fair value; insiders net sold $25M (3mo)",
+     "fundamentals_note": "conflict — 🎯 opportunity flag; 13F net buying $1.90B; price 64% below fair value; insiders net sold $25M (3mo)",
      "turnaround": {
       "signs": [
        "KDJ washed out, K crossed up (D+4H)",
@@ -15745,12 +15853,12 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low-medium",
       "why": [
-       "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "daily double bottom at support, neckline $175.43",
        "Score 6/10 Mixed",
        "Value Cheap",
        "64% below fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $155.15",
        "resistance $252.42",
        "daily RSI 27",
@@ -15762,10 +15870,10 @@ window.__BOLLINGER_TA__ = {
        "estimates 90d +3%",
        "daily MACD positive"
       ],
-      "plan": "watch zone $155.15\u2013$159.80 \u00b7 not a buy yet: no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $150.19 (support \u22120.75\u00d7ATR) \u00b7 target $252.42 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $155.15–$159.80 · not a buy yet: no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $150.19 (support −0.75×ATR) · target $252.42 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-       "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+       "weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
        "no weekly stabilization: price -15.8% vs weekly EMA10, weekly middle band falling shallow/flat (-0.08%/wk)",
        "trend still Down",
        "monthly trend down",
@@ -15775,7 +15883,7 @@ window.__BOLLINGER_TA__ = {
        "weekly sticking to lower Bollinger band, bands sloping down",
        "timeframes bearish 3/3",
        "fresh daily break of structure down",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 155.15,
       "zone_high": 159.8,
@@ -16080,10 +16188,10 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
       "insider_form4": {
        "available": true,
@@ -16112,7 +16220,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+       "sell_line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": false,
        "marker": {
@@ -16126,8 +16234,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 2,
         "cluster": false,
         "planned_10b5_1": true,
-        "label": "Form 4 sell $182.80 \u00b7 12-23",
-        "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+        "label": "Form 4 sell $182.80 · 12-23",
+        "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
        },
        "transactions": [
         {
@@ -16241,11 +16349,11 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 2,
        "cluster": false,
        "planned_10b5_1": true,
-       "label": "Form 4 sell $182.80 \u00b7 12-23",
-       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       "label": "Form 4 sell $182.80 · 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       },
-      "headline": "CRM WATCH low-medium \u00b7 $156.67 \u00b7 watch $155.15",
-      "plan_row": "Buy zone $155.15\u2013$159.80 \u00b7 Invalid $150.19 \u00b7 Target $252.42 \u00b7 RR 5.0\u00d7",
+      "headline": "CRM WATCH low-medium · $156.67 · watch $155.15",
+      "plan_row": "Buy zone $155.15–$159.80 · Invalid $150.19 · Target $252.42 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, daily double bottom at support, support $155.15",
        "Trend: daily RSI 27, turnaround signs, monthly trend down",
@@ -16253,7 +16361,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "risk_line": "Risk: weekly MACD hist -9.16), weekly KDJ K 8 < D 15); Form 4 insider selling $25.5M net 30d",
       "changed_line": "Changed vs 2026-12-23: Entered turnaround watch",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 sell \u00b7 $26M 30d agg \u00b7 $182.80 \u00b7 12-23"
+      "form4_line": "👤▼ Form 4 sell · $26M 30d agg · $182.80 · 12-23"
      },
      "changes": [
       "Entered turnaround watch"
@@ -16273,6 +16381,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 58.15290297891559,
      "rsi_d": 58.774603702056346,
      "rsi_4h": 61.41814413266486,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -16618,7 +16735,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -16632,8 +16749,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 6,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $248.21 · 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -16795,8 +16912,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 6,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-      "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $248.21 · 12-22",
+      "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
      },
      "rs_3m_pct": 7.0,
      "rs_dir": "rising",
@@ -16805,7 +16922,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 59 firm, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 insiders net sold $165M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $165M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -17132,8 +17249,8 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "not at decent S/R area: +19.4% vs support $217.50 (key strong score 7.3)",
-       "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
-       "interest coverage -3.5\u00d7",
+       "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "interest coverage -3.5×",
        "insiders net sold $165M",
        "P/E expensive vs own history"
       ],
@@ -17408,7 +17525,7 @@ window.__BOLLINGER_TA__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "interest coverage -3.5\u00d7",
+      "counter_evidence": "interest coverage -3.5×",
       "sell_trend_gate": {
        "strong_uptrend": false,
        "weekly_slope_positive": true,
@@ -17447,7 +17564,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -17461,8 +17578,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 6,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-        "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $248.21 · 12-22",
+        "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -17624,10 +17741,10 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 6,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $248.21 · 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       },
-      "headline": "CRWD HOLD low \u00b7 $259.64",
+      "headline": "CRWD HOLD low · $259.64",
       "plan_row": "",
       "why_bullets": [
        "Price: support $217.50, resistance $286.99, unfilled bullish FVG below",
@@ -17636,7 +17753,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $98.0M net 30d",
       "changed_line": "",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $98M 30d agg \u00b7 $248.21 \u00b7 12-22"
+      "form4_line": "👤▼ Form 4 cluster sell · $98M 30d agg · $248.21 · 12-22"
      },
      "changes": []
     },
@@ -17654,6 +17771,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.51771643159726,
      "rsi_d": 42.5447594648647,
      "rsi_4h": 45.16834225813043,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -18048,7 +18174,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 43 weak, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -18411,9 +18537,9 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 7.4% (was 8.7% 5 bars ago), -1.5% vs middle band, %B 0.29",
+       "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 7.4% (was 8.7% 5 bars ago), -1.5% vs middle band, %B 0.29",
        "trend still Down",
-       "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
        "timeframes bearish 3/3",
        "weekly MACD negative",
        "RS 3m -12% laggard"
@@ -18731,7 +18857,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 0
       },
       "insider_marker": null,
-      "headline": "GLD HOLD low \u00b7 $332.44",
+      "headline": "GLD HOLD low · $332.44",
       "plan_row": "",
       "why_bullets": [
        "Price: support $316.36, resistance $362.35",
@@ -18758,6 +18884,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 43.95031405907164,
      "rsi_d": 56.02668059272073,
      "rsi_4h": 64.23935393606897,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -19197,7 +19332,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 56 firm, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; 13F net selling $462M",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; 13F net selling $462M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -19492,7 +19627,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 620302,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 0.57,
@@ -19570,7 +19705,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 278.9489990234375,
      "daily_bounce_20d_low_pct": 13.05,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $289 \u00b7 exit above $301 \u00b7 target $272 \u00b7 RR 1.5\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $289 · exit above $301 · target $272 · RR 1.5× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 255.8249969482422,
@@ -19600,10 +19735,10 @@ window.__BOLLINGER_TA__ = {
        "P/E cheap vs own history",
        "unfilled bullish FVG below"
       ],
-      "plan": "trim here \u00b7 rebuy zone $271.54 \u00b7 invalidation close above $300.78",
+      "plan": "trim here · rebuy zone $271.54 · invalidation close above $300.78",
       "risks": [
        "trend still Down",
-       "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.04%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.22"
@@ -19997,20 +20132,20 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 52
       },
       "insider_marker": null,
-      "headline": "GOOG TRIM low-medium \u00b7 $289.20 \u00b7 rebuy $271.54",
-      "plan_row": "Rebuy $271.54 \u00b7 Invalid $300.78",
+      "headline": "GOOG TRIM low-medium · $289.20 · rebuy $271.54",
+      "plan_row": "Rebuy $271.54 · Invalid $300.78",
       "why_bullets": [
        "Price: lower-band curl at major support $271.54, daily double bottom at support, resistance $297.80",
        "Trend: weekly EMA10 reclaim, daily RSI 56, monthly trend up",
        "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
       ],
       "risk_line": "Risk: trend still Down; weekly middle band falling steep",
-      "changed_line": "Changed vs 2026-12-23: Daily bias Neutral \u2192 Bearish; Now in a \ud83d\udd34 sell area; Trader flag set: SELL",
+      "changed_line": "Changed vs 2026-12-23: Daily bias Neutral → Bearish; Now in a 🔴 sell area; Trader flag set: SELL",
       "form4_line": ""
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
-      "Now in a \ud83d\udd34 sell area",
+      "Daily bias Neutral → Bearish",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
@@ -20028,6 +20163,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.01761265195053,
      "rsi_d": 44.73036760945257,
      "rsi_4h": 50.02618086287602,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -20580,7 +20724,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 45 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -20924,8 +21068,8 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "not at decent S/R area \u2014 buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
-       "at major support $2.68 (violent prior bounce +33% in 4w) \u2014 daily Bollinger lower -1.1%/wk + middle -1.0%/wk sloping down, major support exception",
+       "not at decent S/R area — buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
+       "at major support $2.68 (violent prior bounce +33% in 4w) — daily Bollinger lower -1.1%/wk + middle -1.0%/wk sloping down, major support exception",
        "Score 6/10 Mixed",
        "Value Cheap",
        "support $2.68",
@@ -20935,21 +21079,21 @@ window.__BOLLINGER_TA__ = {
        "weekly MACD positive",
        "revenue growth +27%",
        "daily MACD positive",
-       "alignment \u25b23 \u25bc0"
+       "alignment ▲3 ▼0"
       ],
-      "plan": "watch zone $2.68\u2013$2.76 \u00b7 not a buy yet: not at decent S/R area \u2014 buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0) \u00b7 invalidation close below $2.60 (support \u22120.75\u00d7ATR) \u00b7 target $3.00 \u00b7 RR 1.7\u00d7",
+      "plan": "watch zone $2.68–$2.76 · not a buy yet: not at decent S/R area — buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0) · invalidation close below $2.60 (support −0.75×ATR) · target $3.00 · RR 1.7×",
       "risks": [
        "no weekly stabilization: price -4.5% vs weekly EMA10, weekly middle band falling steep (-1.24%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 9.0% 5 bars ago), -0.7% vs middle band, %B 0.43",
+       "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 9.0% 5 bars ago), -0.7% vs middle band, %B 0.43",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.24%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.24%/wk) — buy conviction -1.0",
        "not at decent S/R area: +2.6% vs support $2.68 (weak shelf score 7.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.19",
        "daily CMF distribution -0.13",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 2.68,
       "zone_high": 2.76,
@@ -21256,10 +21400,10 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "not at decent S/R area \u2014 buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
+      "demotion_reason": "not at decent S/R area — buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
       "next_trigger": "price reaches decent support area (within 8% above decent shelf support) with washout",
       "insider_form4": {
        "available": true,
@@ -21442,21 +21586,21 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 16
       },
       "insider_marker": null,
-      "headline": "GRAB WATCH low \u00b7 $2.75 \u00b7 watch $2.68",
-      "plan_row": "Buy zone $2.68\u2013$2.76 \u00b7 Invalid $2.60 \u00b7 Target $3.00 \u00b7 RR 1.7\u00d7",
+      "headline": "GRAB WATCH low · $2.75 · watch $2.68",
+      "plan_row": "Buy zone $2.68–$2.76 · Invalid $2.60 · Target $3.00 · RR 1.7×",
       "why_bullets": [
        "Price: not at decent S/R area, at major support $2.68, resistance $3.00",
        "Trend: daily RSI 45, monthly trend down, weekly MACD positive",
        "Value: Score 6/10 Mixed, Value Cheap, revenue growth +27%"
       ],
       "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned; \u25b2 alignments 1\u21923",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned; ▲ alignments 1→3",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
-      "\u25b2 alignments 1\u21923",
+      "▲ alignments 1→3",
       "Trader flag cleared"
      ]
     },
@@ -21474,6 +21618,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 59.80352355917732,
      "rsi_d": 68.63679622431087,
      "rsi_4h": 71.20601892634352,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -21987,7 +22140,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 69 firm",
-     "fundamentals_note": "conflict \u2014 13F net buying $1.04B; insiders net sold $60M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 13F net buying $1.04B; insiders net sold $60M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -22238,7 +22391,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 866217,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 0.39,
@@ -22307,7 +22460,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 672.0824951171875,
      "daily_bounce_20d_low_pct": 18.7,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $737 \u00b7 exit above $801 \u00b7 target $538 \u00b7 RR 3.1\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $737 · exit above $801 · target $538 · RR 3.1× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 567.75,
@@ -22321,7 +22474,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 5/10 Mixed",
        "Value Fair",
        "support $538.26",
@@ -22329,14 +22482,14 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 69",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
+       "3rd test of key support $538.26 in 6m, bounces still strong 28%→45% — no fatigue yet",
        "weekly middle band turning up (+0.52%/wk)",
        "timeframes bullish 3/3",
        "weekly MACD positive",
        "unfilled bullish FVG below",
        "revenue growth +26%"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $538.26 · trim invalidation close above $801.46",
       "risks": [
        "money flow distribution",
        "insiders net selling",
@@ -22818,19 +22971,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 36
       },
       "insider_marker": null,
-      "headline": "META HOLD low \u00b7 $736.89 \u00b7 watch $538.26",
-      "plan_row": "Watch $538.26 \u00b7 Invalid $801.46 \u00b7 Target $538.26",
+      "headline": "META HOLD low · $736.89 · watch $538.26",
+      "plan_row": "Watch $538.26 · Invalid $801.46 · Target $538.26",
       "why_bullets": [
        "Price: support $538.26, resistance $756.28, in sell area",
        "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
        "Value: Score 5/10 Mixed, Value Fair, revenue growth +26%"
       ],
       "risk_line": "Risk: money flow distribution; insiders net selling",
-      "changed_line": "Changed vs 2026-12-23: \u25bc alignments 2\u21920",
+      "changed_line": "Changed vs 2026-12-23: ▼ alignments 2→0",
       "form4_line": ""
      },
      "changes": [
-      "\u25bc alignments 2\u21920"
+      "▼ alignments 2→0"
      ]
     },
     {
@@ -22847,6 +23000,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.75445168034956,
      "rsi_d": 49.53511966786373,
      "rsi_4h": 50.78056878131975,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -23365,7 +23527,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 50 mid-range, 4H MACD negative and falling",
-     "fundamentals_note": "mixed \u2014 13F net buying $153M; P/E expensive vs own history/sector",
+     "fundamentals_note": "mixed — 13F net buying $153M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -23621,7 +23783,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 482449,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "implied_move": {
        "pct": 1.21,
@@ -23726,12 +23888,12 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "failed high $301.27 (2026-10-05), lower high $176.92 (2026-12-14, 41.3% below), daily MACD hist shrinking 3+ bars +5.68 -> +4.65 -> +3.99 -> +3.16, daily KDJ K 62 < D 69 falling \u2014 failed-high rollover, no buy (major support does not override)",
+       "failed high $301.27 (2026-10-05), lower high $176.92 (2026-12-14, 41.3% below), daily MACD hist shrinking 3+ bars +5.68 -> +4.65 -> +3.99 -> +3.16, daily KDJ K 62 < D 69 falling — failed-high rollover, no buy (major support does not override)",
        "no weekly stabilization: price -5.3% vs weekly EMA10, weekly middle band falling steep (-1.16%/wk)",
        "trend still Down",
        "high volatility (ATR 7.2%)",
-       "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling steep (-1.16%/wk) \u2014 buy conviction -1.0",
+       "3rd test of key resistance $254.60 in 6m, rejections still strong 36%→54% — no fatigue yet, rejection risk",
+       "weekly middle band falling steep (-1.16%/wk) — buy conviction -1.0",
        "not at decent S/R area: +10.0% vs support $145.97 (strong shelf score 12.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.13",
@@ -24176,7 +24338,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 21
       },
       "insider_marker": null,
-      "headline": "MRVL HOLD low \u00b7 $160.61",
+      "headline": "MRVL HOLD low · $160.61",
       "plan_row": "",
       "why_bullets": [
        "Price: support $145.97, resistance $254.60, fresh daily break of structure up",
@@ -24184,12 +24346,12 @@ window.__BOLLINGER_TA__ = {
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
       "risk_line": "Risk: failed high $301.27, lower high $176.92, daily MACD hist shrinking 3+ bars +5.68 -> +4.65 -> +3.99 -> +3.16, daily KDJ K 62 < D 69 falling; no weekly stabilization",
-      "changed_line": "Changed vs 2026-12-23: Daily bias Neutral \u2192 Bearish; \u25bc alignments 0\u21922",
+      "changed_line": "Changed vs 2026-12-23: Daily bias Neutral → Bearish; ▼ alignments 0→2",
       "form4_line": ""
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
-      "\u25bc alignments 0\u21922"
+      "Daily bias Neutral → Bearish",
+      "▼ alignments 0→2"
      ]
     },
     {
@@ -24206,6 +24368,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 47.80927797117856,
      "rsi_d": 49.71925342538874,
      "rsi_4h": 59.68591447978138,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -24658,7 +24821,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly no weekly trend, daily RSI 50 mid-range, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 13F net buying $1.20B",
+     "fundamentals_note": "mixed — 13F net buying $1.20B",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -25036,7 +25199,7 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "ROIC +24%"
       ],
-      "plan": "trim here \u00b7 rebuy zone $442.91 \u00b7 invalidation close above $493.49",
+      "plan": "trim here · rebuy zone $442.91 · invalidation close above $493.49",
       "risks": [
        "money flow distribution",
        "weekly CMF distribution -0.08",
@@ -25457,21 +25620,21 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 41
       },
       "insider_marker": null,
-      "headline": "MSFT TRIM low \u00b7 $466.63 \u00b7 rebuy $442.91",
-      "plan_row": "Rebuy $442.91 \u00b7 Invalid $493.49",
+      "headline": "MSFT TRIM low · $466.63 · rebuy $442.91",
+      "plan_row": "Rebuy $442.91 · Invalid $493.49",
       "why_bullets": [
        "Price: lower-band curl at major support $442.91, daily Bollinger compression forming, daily double bottom at support",
        "Trend: daily RSI 50, monthly trend up, weekly middle band turning up",
        "Value: Score 6/10 Mixed, Value Fair, margin trend +8%"
       ],
       "risk_line": "Risk: money flow distribution; weekly CMF distribution -0.08",
-      "changed_line": "Changed vs 2026-12-23: Call Down \u2192 Conflict; Weekly bias Bearish \u2192 Neutral; 4H bias Bearish \u2192 Neutral",
+      "changed_line": "Changed vs 2026-12-23: Call Down → Conflict; Weekly bias Bearish → Neutral; 4H bias Bearish → Neutral",
       "form4_line": ""
      },
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Weekly bias Bearish \u2192 Neutral",
-      "4H bias Bearish \u2192 Neutral",
+      "Call Down → Conflict",
+      "Weekly bias Bearish → Neutral",
+      "4H bias Bearish → Neutral",
       "Downside warning cleared",
       "Now within 0.5x ATR of the exit trigger"
      ]
@@ -25490,6 +25653,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.14432997153903,
      "rsi_d": 44.801961053944794,
      "rsi_4h": 48.54903277145114,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -26041,7 +26213,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 45 weak",
-     "fundamentals_note": "confirm \u2014 \u2702\ufe0f buyback shrinking share count; \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); 13F net selling $781M",
+     "fundamentals_note": "confirm — ✂️ buyback shrinking share count; 🪤 TRAP flag; insiders net sold $141M (3mo); 13F net selling $781M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -26403,8 +26575,8 @@ window.__BOLLINGER_TA__ = {
        "Score 3/10 Weak",
        "Value Expensive",
        ">+300% above fair value",
-       "\ud83e\udea4 trap flag",
-       "\ud83d\udcb8 burning cash",
+       "🪤 trap flag",
+       "💸 burning cash",
        "support $89.65",
        "resistance $254.92",
        "daily RSI 45",
@@ -26417,12 +26589,12 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "no weekly stabilization: price -19.0% vs weekly EMA10, weekly middle band falling steep (-2.53%/wk)",
-       "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 31.5% (was 35.2% 5 bars ago), -1.0% vs middle band, %B 0.47",
+       "daily Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 31.5% (was 35.2% 5 bars ago), -1.0% vs middle band, %B 0.47",
        "trend still Down",
        "insiders net selling",
        "high volatility (ATR 10.6%)",
-       "3rd test of key resistance $254.92 in 6m, rejections still strong 43%\u219256% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling steep (-2.53%/wk) \u2014 buy conviction -1.0",
+       "3rd test of key resistance $254.92 in 6m, rejections still strong 43%→56% — no fatigue yet, rejection risk",
+       "weekly middle band falling steep (-2.53%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "health dots 4/7 red",
        "weekly CMF distribution -0.30"
@@ -26903,7 +27075,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 22
       },
       "insider_marker": null,
-      "headline": "NBIS HOLD low \u00b7 $95.17",
+      "headline": "NBIS HOLD low · $95.17",
       "plan_row": "",
       "why_bullets": [
        "Price: support $89.65, resistance $254.92",
@@ -26930,6 +27102,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 50.956571546131606,
      "rsi_d": 62.701401959269326,
      "rsi_4h": 67.20530744104656,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -27354,7 +27527,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 63 firm, daily MACD turning up, sitting on shelf support",
-     "fundamentals_note": "lean negative \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
+     "fundamentals_note": "lean negative — 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -27635,7 +27808,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 116649,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 9.97,
@@ -27734,9 +27907,9 @@ window.__BOLLINGER_TA__ = {
        "weekly EMA10 reclaim (+6.6% vs EMA10, weekly middle slope -3.6%/5w)",
        "daily double bottom at support, neckline $6.65",
        "Score n/a",
-       "\ud83e\udea4 trap flag",
-       "\u26a0\ufe0f high debt",
-       "\ud83d\udcb8 burning cash",
+       "🪤 trap flag",
+       "⚠️ high debt",
+       "💸 burning cash",
        "support $6.69",
        "resistance $7.00",
        "daily RSI 63",
@@ -27752,10 +27925,10 @@ window.__BOLLINGER_TA__ = {
       "risks": [
        "weekly Bollinger compression forming (bounce risk): bandwidth 34.0% (was 34.6% 5 bars ago), +2.3% vs middle band, %B 0.57",
        "money flow distribution",
-       "weekly middle band falling steep (-0.71%/wk) \u2014 buy conviction -1.0",
-       "interest coverage -3.8\u00d7",
+       "weekly middle band falling steep (-0.71%/wk) — buy conviction -1.0",
+       "interest coverage -3.8×",
        "weekly MACD negative",
-       "net debt/EBITDA 21.2\u00d7"
+       "net debt/EBITDA 21.2×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -28051,7 +28224,7 @@ window.__BOLLINGER_TA__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "interest coverage -3.8\u00d7",
+      "counter_evidence": "interest coverage -3.8×",
       "sell_trend_gate": {
        "strong_uptrend": false,
        "weekly_slope_positive": false,
@@ -28099,20 +28272,20 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 4
       },
       "insider_marker": null,
-      "headline": "NEXT HOLD low \u00b7 $6.77",
+      "headline": "NEXT HOLD low · $6.77",
       "plan_row": "",
       "why_bullets": [
        "Price: lower-band curl at major support $6.69, daily double bottom at support, resistance $7.00",
        "Trend: weekly EMA10 reclaim, daily RSI 63, monthly trend mixed",
-       "Value: Score n/a, \ud83e\udea4 trap flag, \u26a0\ufe0f high debt"
+       "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
       ],
       "risk_line": "Risk: weekly Bollinger compression forming; money flow distribution",
-      "changed_line": "Changed vs 2026-12-23: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared",
+      "changed_line": "Changed vs 2026-12-23: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared",
       "form4_line": ""
      },
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared"
      ]
     },
@@ -28130,6 +28303,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.63431963276502,
      "rsi_d": 64.20789718252811,
      "rsi_4h": 73.45900308566189,
+     "prediction": null,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -28623,7 +28797,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 64 firm, daily MACD turning up, daily above upper Bollinger band (extended), sitting on shelf support",
-     "fundamentals_note": "lean positive \u2014 13F net buying $154M; price 30% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "lean positive — 13F net buying $154M; price 30% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -28996,9 +29170,9 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "not at this price \u00b7 watch $64.49\u2013$66.42 (support)",
+      "plan": "not at this price · watch $64.49–$66.42 (support)",
       "risks": [
-       "weekly middle band falling steep (-0.71%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.71%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "daily at upper Bollinger band",
        "weekly CMF distribution -0.17"
@@ -29444,8 +29618,8 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 39
       },
       "insider_marker": null,
-      "headline": "NFLX WATCH low-medium \u00b7 $65.59 \u00b7 watch $64.49",
-      "plan_row": "Buy zone $64.49\u2013$66.42 \u00b7 Invalid $63.10 \u00b7 Target $70.58 \u00b7 RR 2.0\u00d7",
+      "headline": "NFLX WATCH low-medium · $65.59 · watch $64.49",
+      "plan_row": "Buy zone $64.49–$66.42 · Invalid $63.10 · Target $70.58 · RR 2.0×",
       "why_bullets": [
        "Price: daily double bottom at support, support $64.49, resistance $70.58",
        "Trend: weekly EMA10 reclaim, daily RSI 64, monthly trend mixed",
@@ -29473,6 +29647,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.67849451643654,
      "rsi_d": 37.33711209654979,
      "rsi_4h": 48.20739825365016,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -29874,7 +30057,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 37 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 13F net buying $141M; price 20% below fair value",
+     "fundamentals_note": "conflict — 13F net buying $141M; price 20% below fair value",
      "turnaround": {
       "signs": [
        "KDJ washed out, K crossed up (4H)",
@@ -30151,7 +30334,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 450728,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "implied_move": {
        "pct": 1.5,
@@ -30230,7 +30413,7 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
+       "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
        "Score 6/10 Mixed",
        "Value Cheap",
        "20% below fair value",
@@ -30244,15 +30427,15 @@ window.__BOLLINGER_TA__ = {
        "FCF yield +7%",
        "FCF YoY +32%"
       ],
-      "plan": "watch zone $70.49\u2013$72.60 \u00b7 not a buy yet: no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override) \u00b7 invalidation close below $67.76 (support \u22120.75\u00d7ATR) \u00b7 target $158.01 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $70.49–$72.60 · not a buy yet: no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override) · invalidation close below $67.76 (support −0.75×ATR) · target $158.01 · RR 5.0×",
       "risks": [
-       "price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
-       "daily Bollinger lower -2.6%/wk + middle -3.3%/wk sloping down, weekly middle -1.08%/wk \u2014 no buy unless major support",
+       "price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
+       "daily Bollinger lower -2.6%/wk + middle -3.3%/wk sloping down, weekly middle -1.08%/wk — no buy unless major support",
        "no weekly stabilization: price -14.7% vs weekly EMA10, weekly middle band falling steep (-1.08%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.08%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.08%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-3.3%/wk)",
        "not at decent S/R area: +13.9% vs support $70.49 (weak shelf score 6.3)",
        "timeframes bearish 2/3",
@@ -30544,7 +30727,7 @@ window.__BOLLINGER_TA__ = {
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
+      "demotion_reason": "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
       "next_trigger": "reclaim above checkpoint $82.55 with volume, or pullback to support",
       "insider_form4": {
        "available": true,
@@ -30619,19 +30802,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 24
       },
       "insider_marker": null,
-      "headline": "NOW WATCH low \u00b7 $80.26 \u00b7 watch $70.49",
-      "plan_row": "Buy zone $70.49\u2013$72.60 \u00b7 Invalid $67.76 \u00b7 Target $158.01 \u00b7 RR 5.0\u00d7",
+      "headline": "NOW WATCH low · $80.26 · watch $70.49",
+      "plan_row": "Buy zone $70.49–$72.60 · Invalid $67.76 · Target $158.01 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, support $70.49, resistance $158.01",
        "Trend: daily RSI 37, turnaround signs, monthly trend down",
        "Value: Score 6/10 Mixed, Value Cheap, 20% below fair value"
       ],
       "risk_line": "Risk: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep; daily Bollinger lower -2.6%/wk + middle -3.3%/wk sloping down, weekly middle -1.08%/wk",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned; Entered turnaround watch",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned; Entered turnaround watch",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "Entered turnaround watch"
      ]
@@ -30650,6 +30833,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.79116884875201,
      "rsi_d": 47.39053109034141,
      "rsi_4h": 56.750835058077584,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -31190,7 +31382,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 47 mid-range, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $958M; price 44% below fair value",
+     "fundamentals_note": "conflict — 🎯 opportunity flag; 13F net buying $958M; price 44% below fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -31589,7 +31781,7 @@ window.__BOLLINGER_TA__ = {
        "Score 10/10 Strongest",
        "Value Cheap",
        "44% below fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $136.15",
        "resistance $173.07",
        "daily RSI 47",
@@ -31600,17 +31792,17 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/divergence scan",
        "daily CMF accumulation +0.14"
       ],
-      "plan": "starter zone $136.15\u2013$142.96 \u00b7 invalidation close below $129.70 (support \u22120.75\u00d7ATR) \u00b7 target $173.07 \u00b7 RR 2.6\u00d7 \u00b7 add on confirmation (reclaim / confirmed turnaround)",
+      "plan": "starter zone $136.15–$142.96 · invalidation close below $129.70 (support −0.75×ATR) · target $173.07 · RR 2.6× · add on confirmation (reclaim / confirmed turnaround)",
       "risks": [
        "no weekly stabilization: price -9.9% vs weekly EMA10, weekly middle band falling steep (-1.66%/wk)",
        "trend still Down",
        "high volatility (ATR 6.1%)",
-       "weekly middle band falling steep (-1.66%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.66%/wk) — buy conviction -1.0",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.23",
        "weekly MACD negative",
        "conviction capped at medium: no weekly stabilization (extreme discount exception)",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 136.15,
       "zone_high": 142.96,
@@ -31923,9 +32115,9 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 1,
-      "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
+      "next_trigger": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -32107,19 +32299,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 24
       },
       "insider_marker": null,
-      "headline": "NVDA BUY STARTER medium \u00b7 $141.83",
-      "plan_row": "Buy zone $136.15\u2013$142.96 \u00b7 Invalid $129.70 \u00b7 Target $173.07 \u00b7 RR 2.6\u00d7",
+      "headline": "NVDA BUY STARTER medium · $141.83",
+      "plan_row": "Buy zone $136.15–$142.96 · Invalid $129.70 · Target $173.07 · RR 2.6×",
       "why_bullets": [
        "Price: lower-band curl at major support $136.15, daily Bollinger compression forming, resistance $173.07",
        "Trend: bullish daily RSI divergence at support, daily RSI 47, monthly trend up",
        "Value: Score 10/10 Strongest, Value Cheap, 44% below fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes; Now within 0.5x ATR of the exit trigger",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes; Now within 0.5x ATR of the exit trigger",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes",
       "Now within 0.5x ATR of the exit trigger"
      ]
@@ -32138,6 +32330,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.07119519426333,
      "rsi_d": 47.9349703314724,
      "rsi_4h": 50.01190543552502,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -32558,7 +32759,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 48 mid-range, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -32881,7 +33082,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 40.2459997177124,
      "daily_bounce_20d_low_pct": 3.88,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $40 \u00b7 exit above $41 \u00b7 target $38 \u00b7 RR 1.0\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $40 · exit above $41 · target $38 · RR 1.0× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 38.130001068115234,
@@ -32895,29 +33096,29 @@ window.__BOLLINGER_TA__ = {
       "label": "SELL",
       "conviction": "low-medium",
       "why": [
-       "at major support $37.75 (violent prior bounce +27% in 4w) \u2014 daily Bollinger lower -0.6%/wk + middle -0.3%/wk sloping down, major support exception",
+       "at major support $37.75 (violent prior bounce +27% in 4w) — daily Bollinger lower -0.6%/wk + middle -0.3%/wk sloping down, major support exception",
        "daily double bottom at support, neckline $48.66",
        "Score 4/10 Mixed",
        "Value Cheap",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $37.75",
        "resistance $41.00",
        "daily RSI 48",
        "monthly trend down",
-       "4th test of key support $37.75 in 6m, bounces still strong 9%\u219212% \u2014 no fatigue yet",
+       "4th test of key support $37.75 in 6m, bounces still strong 9%→12% — no fatigue yet",
        "decent S/R area: +4.9% above support $37.75 (key strong score 7.3)",
        "P/E cheap vs own history",
        "weekly MACD positive",
        "margin trend +5%",
        "estimates 90d +2%"
       ],
-      "plan": "sell/avoid \u00b7 target $37.75 \u00b7 invalidation close above $41.41",
+      "plan": "sell/avoid · target $37.75 · invalidation close above $41.41",
       "risks": [
        "no weekly stabilization: price -1.3% vs weekly EMA10, weekly middle band falling steep (-0.97%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-0.97%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.97%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.14",
        "daily CMF distribution -0.35"
@@ -33258,19 +33459,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 0
       },
       "insider_marker": null,
-      "headline": "NVO SELL low-medium \u00b7 $39.61",
+      "headline": "NVO SELL low-medium · $39.61",
       "plan_row": "Invalid $41.41",
       "why_bullets": [
        "Price: at major support $37.75, daily double bottom at support, resistance $41.00",
        "Trend: daily RSI 48, monthly trend down, weekly MACD positive",
-       "Value: Score 4/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+       "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned; Now within 0.5x ATR of the exit trigger",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned; Now within 0.5x ATR of the exit trigger",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "Now within 0.5x ATR of the exit trigger",
       "Trader flag set: SELL"
@@ -33290,6 +33491,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.8722038781131,
      "rsi_d": 58.149087696002304,
      "rsi_4h": 63.107284570252354,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -33699,7 +33901,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 58 firm, sitting on shelf support",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; 13F net selling $271M",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt; 13F net selling $271M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -34074,7 +34276,7 @@ window.__BOLLINGER_TA__ = {
        "weekly double bottom at support, neckline $117.67",
        "Score 2/10 Weak",
        "Value Fair",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $118.33",
        "resistance $126.22",
        "daily RSI 58",
@@ -34087,7 +34289,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "weekly middle band falling steep (-0.86%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.86%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.12",
        "weekly MACD negative"
@@ -34433,20 +34635,20 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 28
       },
       "insider_marker": null,
-      "headline": "ORCL HOLD low \u00b7 $120.04",
+      "headline": "ORCL HOLD low · $120.04",
       "plan_row": "",
       "why_bullets": [
        "Price: weekly double bottom at support, support $118.33, resistance $126.22",
        "Trend: daily RSI 58, monthly trend mixed, timeframes bullish 2/3",
-       "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
       "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down",
-      "changed_line": "Changed vs 2026-12-23: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared",
+      "changed_line": "Changed vs 2026-12-23: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared",
       "form4_line": ""
      },
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared"
      ]
     },
@@ -34464,6 +34666,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 67.48550200991579,
      "rsi_d": 72.23643435374295,
      "rsi_4h": 70.04089908890194,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -34839,7 +35050,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -34853,8 +35064,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $414.83 · 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -35016,8 +35227,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $414.83 · 12-17",
+      "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
      },
      "rs_3m_pct": 37.7,
      "rs_dir": "rising",
@@ -35026,7 +35237,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 72 firm, pressing shelf resistance",
-     "fundamentals_note": "conflict \u2014 insiders net sold $91M (3mo); \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $91M (3mo); 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -35362,7 +35573,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $501 \u00b7 exit above $507 \u00b7 target $362 \u00b7 RR 23.3\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $501 · exit above $507 · target $362 · RR 23.3× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 337.2300109863281,
@@ -35376,7 +35587,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 6/10 Mixed",
        "Value Expensive",
        "support $361.82",
@@ -35384,17 +35595,17 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 72",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $361.82 in 6m, bounces still strong 10%\u219212% \u2014 no fatigue yet",
+       "3rd test of key support $361.82 in 6m, bounces still strong 10%→12% — no fatigue yet",
        "weekly middle band turning up (+1.57%/wk)",
        "timeframes bullish 3/3",
        "fresh weekly break of structure up",
        "fresh daily break of structure up",
        "daily CMF accumulation +0.10"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $506.91",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $361.82 · trim invalidation close above $506.91",
       "risks": [
        "not at decent S/R area: +38.5% vs support $361.82 (key strong score 10.4)",
-       "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
        "weekly at upper Bollinger band",
        "health dots 3/7 red",
        "insiders net sold $91M"
@@ -35722,7 +35933,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -35736,8 +35947,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 4,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-        "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $414.83 · 12-17",
+        "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -35899,11 +36110,11 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $414.83 · 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       },
-      "headline": "PANW HOLD low \u00b7 $500.95 \u00b7 watch $361.82",
-      "plan_row": "Watch $361.82 \u00b7 Invalid $506.91 \u00b7 Target $361.82",
+      "headline": "PANW HOLD low · $500.95 · watch $361.82",
+      "plan_row": "Watch $361.82 · Invalid $506.91 · Target $361.82",
       "why_bullets": [
        "Price: support $361.82, resistance $506.91, in sell area",
        "Trend: strong weekly uptrend, daily RSI 72, monthly trend up",
@@ -35911,7 +36122,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $60.0M net 30d",
       "changed_line": "",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $60M 30d agg \u00b7 $414.83 \u00b7 12-17"
+      "form4_line": "👤▼ Form 4 cluster sell · $60M 30d agg · $414.83 · 12-17"
      },
      "changes": []
     },
@@ -35929,6 +36140,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.951683157661456,
      "rsi_d": 32.5709305129907,
      "rsi_4h": 42.47022926522148,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -36410,7 +36630,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 33 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; insiders net sold $35M (3mo)",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; insiders net sold $35M (3mo)",
      "turnaround": {
       "signs": [
        "KDJ washed out, K crossed up (4H)",
@@ -36800,20 +37020,20 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "FCF yield +9%"
       ],
-      "plan": "watch zone $8.83\u2013$9.09 \u00b7 not a buy yet: no buy: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) \u00b7 invalidation close below $8.49 (support \u22120.75\u00d7ATR) \u00b7 target $14.20 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $8.83–$9.09 · not a buy yet: no buy: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) · invalidation close below $8.49 (support −0.75×ATR) · target $14.20 · RR 5.0×",
       "risks": [
-       "daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down, weekly middle -0.87%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down, weekly middle -0.87%/wk — no buy unless major support",
        "no weekly stabilization: price -15.6% vs weekly EMA10, weekly middle band falling steep (-0.87%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
        "insiders net selling",
-       "weekly middle band falling steep (-0.87%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.87%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-6.0%/wk)",
        "timeframes bearish 3/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.10",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 8.83,
       "zone_high": 9.09,
@@ -37103,7 +37323,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 0,
       "demoted_from": "buy_starter",
       "demotion_reason": "no buy: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce)",
@@ -37241,19 +37461,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 12
       },
       "insider_marker": null,
-      "headline": "PATH WATCH low \u00b7 $9.28 \u00b7 watch $8.83",
-      "plan_row": "Buy zone $8.83\u2013$9.09 \u00b7 Invalid $8.49 \u00b7 Target $14.20 \u00b7 RR 5.0\u00d7",
+      "headline": "PATH WATCH low · $9.28 · watch $8.83",
+      "plan_row": "Buy zone $8.83–$9.09 · Invalid $8.49 · Target $14.20 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, support $8.83, resistance $14.20",
        "Trend: daily RSI 33, turnaround signs, monthly trend down",
        "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
       ],
       "risk_line": "Risk: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down, weekly middle -0.87%/wk; no weekly stabilization",
-      "changed_line": "Changed vs 2026-12-23: \u25b2 alignments 0\u21922; Entered turnaround watch; Buy area tag cleared",
+      "changed_line": "Changed vs 2026-12-23: ▲ alignments 0→2; Entered turnaround watch; Buy area tag cleared",
       "form4_line": ""
      },
      "changes": [
-      "\u25b2 alignments 0\u21922",
+      "▲ alignments 0→2",
       "Entered turnaround watch",
       "Buy area tag cleared"
      ]
@@ -37272,6 +37492,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 60.73642134399946,
      "rsi_d": 68.73621993096481,
      "rsi_4h": 72.08781785125642,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -37642,7 +37871,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -37656,8 +37885,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $176.30 · 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -37819,8 +38048,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $176.30 · 12-17",
+      "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
      },
      "rs_3m_pct": 13.8,
      "rs_dir": "rising",
@@ -37829,7 +38058,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 69 firm",
-     "fundamentals_note": "conflict \u2014 insiders net sold $126M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $126M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -38171,7 +38400,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $208 \u00b7 exit above $213 \u00b7 target $157 \u00b7 RR 10.6\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $208 · exit above $213 · target $157 · RR 10.6× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 151.50999450683594,
@@ -38185,7 +38414,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 9/10 Strongest",
        "Value Expensive",
        "support $157.31",
@@ -38199,10 +38428,10 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.11",
        "daily CMF accumulation +0.18"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $157.31 · trim invalidation close above $212.94",
       "risks": [
        "not at decent S/R area: +32.3% vs support $157.31 (strong shelf score 12.0)",
-       "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
        "insiders net sold $126M"
@@ -38521,7 +38750,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -38535,8 +38764,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 4,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-        "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $176.30 · 12-17",
+        "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -38698,11 +38927,11 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $176.30 · 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       },
-      "headline": "PLTR HOLD low \u00b7 $208.16 \u00b7 watch $157.31",
-      "plan_row": "Watch $157.31 \u00b7 Invalid $212.94 \u00b7 Target $157.31",
+      "headline": "PLTR HOLD low · $208.16 · watch $157.31",
+      "plan_row": "Watch $157.31 · Invalid $212.94 · Target $157.31",
       "why_bullets": [
        "Price: support $157.31, resistance $212.94, in sell area",
        "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
@@ -38710,7 +38939,7 @@ window.__BOLLINGER_TA__ = {
       ],
       "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $25.0M net 30d",
       "changed_line": "",
-      "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $25M 30d agg \u00b7 $176.30 \u00b7 12-17"
+      "form4_line": "👤▼ Form 4 cluster sell · $25M 30d agg · $176.30 · 12-17"
      },
      "changes": []
     },
@@ -38728,6 +38957,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.44814527167572,
      "rsi_d": 67.22074904274824,
      "rsi_4h": 74.47933032681269,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -39273,7 +39503,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 67 firm",
-     "fundamentals_note": "lean negative \u2014 13F net selling $231M; \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "lean negative — 13F net selling $231M; 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -39644,9 +39874,9 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "not at this price \u00b7 watch $91.61\u2013$94.36 (support)",
+      "plan": "not at this price · watch $91.61–$94.36 (support)",
       "risks": [
-       "weekly middle band falling steep (-2.32%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-2.32%/wk) — buy conviction -1.0",
        "not at decent S/R area: +25.8% vs support $91.61 (strong shelf score 12.0)",
        "daily at upper Bollinger band",
        "weekly CMF distribution -0.19",
@@ -40127,8 +40357,8 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 25
       },
       "insider_marker": null,
-      "headline": "RDDT WATCH low-medium \u00b7 $115.27 \u00b7 watch $91.61",
-      "plan_row": "Buy zone $91.61\u2013$94.36 \u00b7 Invalid $90.69 \u00b7 Target $128.91 \u00b7 RR 0.6\u00d7",
+      "headline": "RDDT WATCH low-medium · $115.27 · watch $91.61",
+      "plan_row": "Buy zone $91.61–$94.36 · Invalid $90.69 · Target $128.91 · RR 0.6×",
       "why_bullets": [
        "Price: support $91.61, resistance $128.91, fresh daily break of structure up",
        "Trend: weekly EMA10 reclaim, daily RSI 67, timeframes bullish 2/3",
@@ -40154,6 +40384,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 63.40279344545574,
      "rsi_d": 70.41690267865226,
      "rsi_4h": 73.4853328140727,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -40547,7 +40786,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 70 firm",
-     "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.29B; price >300% above fair value",
+     "fundamentals_note": "confirm — 🎯 opportunity flag; 13F net buying $1.29B; price >300% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -40798,8 +41037,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 185713,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 2.8,
@@ -40880,7 +41119,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $180 \u00b7 exit above $184 \u00b7 target $149 \u00b7 RR 6.9\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $180 · exit above $184 · target $149 · RR 6.9× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 123.73999786376953,
@@ -40894,11 +41133,11 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 8/10 Solid",
        "Value Expensive",
        ">+300% above fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $149.00",
        "resistance $184.50",
        "daily RSI 70",
@@ -40910,7 +41149,7 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.18",
        "daily CMF accumulation +0.41"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $149.00 \u00b7 trim invalidation close above $184.50",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $149.00 · trim invalidation close above $184.50",
       "risks": [
        "not at decent S/R area: +20.8% vs support $149.00 (strong shelf score 10.2)",
        "weekly at upper Bollinger band",
@@ -41244,8 +41483,8 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 1
       },
       "insider_marker": null,
-      "headline": "SHOP HOLD low \u00b7 $179.99 \u00b7 watch $149.00",
-      "plan_row": "Watch $149.00 \u00b7 Invalid $184.50 \u00b7 Target $149.00",
+      "headline": "SHOP HOLD low · $179.99 · watch $149.00",
+      "plan_row": "Watch $149.00 · Invalid $184.50 · Target $149.00",
       "why_bullets": [
        "Price: support $149.00, resistance $184.50, in sell area",
        "Trend: strong weekly uptrend, daily RSI 70, monthly trend up",
@@ -41271,6 +41510,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 39.14774245819917,
      "rsi_d": 49.52343446800771,
      "rsi_4h": 57.852861568339065,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -41686,7 +41934,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 50 mid-range, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -42035,7 +42283,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 13.015249824523925,
      "daily_bounce_20d_low_pct": 14.19,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $13 \u00b7 exit above $14 \u00b7 target $12 \u00b7 RR 2.5\u00d7 \u00b7 VIX 14.8 calm",
+     "trader_note": "SELL — entry $13 · exit above $14 · target $12 · RR 2.5× · VIX 14.8 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 11.699999809265137,
@@ -42061,13 +42309,13 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "short interest 18% (squeeze fuel)"
       ],
-      "plan": "sell/avoid \u00b7 target $11.95 \u00b7 invalidation close above $13.92",
+      "plan": "sell/avoid · target $11.95 · invalidation close above $13.92",
       "risks": [
        "no weekly stabilization: price -4.4% vs weekly EMA10, weekly middle band falling steep (-1.30%/wk)",
        "daily Bollinger compression forming (bounce risk): bandwidth 15.3% (was 15.9% 5 bars ago), +2.6% vs middle band, %B 0.67",
        "trend still Down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.30%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.30%/wk) — buy conviction -1.0",
        "not at decent S/R area: +11.8% vs support $11.95 (key strong score 6.3)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.11",
@@ -42427,7 +42675,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 26
       },
       "insider_marker": null,
-      "headline": "SOFI SELL low \u00b7 $13.36",
+      "headline": "SOFI SELL low · $13.36",
       "plan_row": "Invalid $13.92",
       "why_bullets": [
        "Price: support $11.95, resistance $13.79, in sell area",
@@ -42453,6 +42701,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": null,
      "rsi_d": 62.23347309968646,
      "rsi_4h": 62.17846481789968,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "daily": 1,
       "4h": 1
@@ -42788,7 +43045,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "daily RSI 62 firm",
-     "fundamentals_note": "conflict \u2014 13F net selling $727M; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 13F net selling $727M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -43087,7 +43344,7 @@ window.__BOLLINGER_TA__ = {
       "risks": [
        "not at decent S/R area: +48.0% vs support $104.83 (strong shelf score 10.0)",
        "health dots 4/7 red",
-       "interest coverage -1.2\u00d7",
+       "interest coverage -1.2×",
        "P/E expensive vs own history"
       ],
       "zone_low": null,
@@ -43461,7 +43718,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 6
       },
       "insider_marker": null,
-      "headline": "SPCX HOLD low \u00b7 $155.15",
+      "headline": "SPCX HOLD low · $155.15",
       "plan_row": "",
       "why_bullets": [
        "Price: support $104.83, resistance $176.04, in reclaim/reclaim scan",
@@ -43488,6 +43745,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 55.067664330304844,
      "rsi_d": 49.43263691896175,
      "rsi_4h": 56.24062774442358,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -43945,7 +44211,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 49 mid-range, daily MACD turning up, 4H MACD positive and rising, pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $238M",
+     "fundamentals_note": "confirm — 🎯 opportunity flag; 13F net buying $238M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -44224,7 +44490,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 11832,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 6.25,
@@ -44328,7 +44594,7 @@ window.__BOLLINGER_TA__ = {
        "weekly double bottom at support, neckline $258.93",
        "Score 6/10 Mixed",
        "Value Fair",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $259.88",
        "resistance $278.67",
        "daily RSI 49",
@@ -44340,7 +44606,7 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "Bollinger squeeze coil"
       ],
-      "plan": "not at this price \u00b7 watch $259.88\u2013$267.68 (support)",
+      "plan": "not at this price · watch $259.88–$267.68 (support)",
       "risks": [
        "weekly MACD negative",
        "sector RS -9% laggard",
@@ -44753,12 +45019,12 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 18
       },
       "insider_marker": null,
-      "headline": "VEEV WATCH low-medium \u00b7 $274.38 \u00b7 watch $259.88",
-      "plan_row": "Buy zone $259.88\u2013$267.68 \u00b7 Invalid $257.28 \u00b7 Target $294.26 \u00b7 RR 1.2\u00d7",
+      "headline": "VEEV WATCH low-medium · $274.38 · watch $259.88",
+      "plan_row": "Buy zone $259.88–$267.68 · Invalid $257.28 · Target $294.26 · RR 1.2×",
       "why_bullets": [
        "Price: daily Bollinger compression forming, weekly double bottom at support, support $259.88",
        "Trend: daily RSI 49, monthly trend up, weekly middle band turning up",
-       "Value: Score 6/10 Mixed, Value Fair, \ud83c\udfaf opportunity flag"
+       "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
       ],
       "risk_line": "Risk: weekly MACD negative; sector RS -9% laggard",
       "changed_line": "",
@@ -44780,6 +45046,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 45.662553188407706,
      "rsi_d": 49.28858608401834,
      "rsi_4h": 56.79629097462769,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -45326,7 +45601,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -45701,11 +45976,11 @@ window.__BOLLINGER_TA__ = {
       "label": "SELL",
       "conviction": "low-medium",
       "why": [
-       "at major support $11.20 (violent prior bounce +38% in 4w) \u2014 daily Bollinger lower -1.1%/wk + middle -1.1%/wk sloping down, major support exception",
+       "at major support $11.20 (violent prior bounce +38% in 4w) — daily Bollinger lower -1.1%/wk + middle -1.1%/wk sloping down, major support exception",
        "daily double bottom at support, neckline $13.47",
        "Score 5/10 Mixed",
        "Value Cheap",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $11.20",
        "resistance $11.81",
        "daily RSI 49",
@@ -45716,11 +45991,11 @@ window.__BOLLINGER_TA__ = {
        "revenue growth +43%",
        "margin trend +45%"
       ],
-      "plan": "sell/avoid \u00b7 target $11.20 \u00b7 invalidation close above $11.93",
+      "plan": "sell/avoid · target $11.20 · invalidation close above $11.93",
       "risks": [
        "no weekly stabilization: price -4.1% vs weekly EMA10, weekly middle band falling steep (-0.68%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-0.68%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.68%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "health dots 3/7 red",
        "weekly MACD negative"
@@ -46184,19 +46459,19 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 8
       },
       "insider_marker": null,
-      "headline": "VG SELL low-medium \u00b7 $11.56",
+      "headline": "VG SELL low-medium · $11.56",
       "plan_row": "Invalid $11.93",
       "why_bullets": [
        "Price: at major support $11.20, daily double bottom at support, resistance $11.81",
        "Trend: daily RSI 49",
-       "Value: Score 5/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+       "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned",
+      "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned",
       "form4_line": ""
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ]
     },
@@ -46214,6 +46489,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 42.34298751458504,
      "rsi_d": 48.69059118139417,
      "rsi_4h": 51.54049921667409,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -46615,7 +46899,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 49 mid-range",
-     "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -46864,8 +47148,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 192780,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 3.12,
@@ -46969,7 +47253,7 @@ window.__BOLLINGER_TA__ = {
        "no weekly stabilization: price -4.9% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
        "trend still Down",
        "high volatility (ATR 6.4%)",
-       "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
        "not at decent S/R area: +16.4% vs support $159.40 (key strong score 9.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.13",
@@ -47305,7 +47589,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 25
       },
       "insider_marker": null,
-      "headline": "VRT HOLD low \u00b7 $185.55",
+      "headline": "VRT HOLD low · $185.55",
       "plan_row": "",
       "why_bullets": [
        "Price: support $159.40, resistance $228.00, in reclaim/reclaim scan",
@@ -47332,6 +47616,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 63.08759218757334,
      "rsi_d": 73.06228658697702,
      "rsi_4h": 73.8325034445816,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -47812,7 +48105,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 73 firm, daily MACD turning up, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt",
+     "fundamentals_note": "conflict — ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -48150,7 +48443,7 @@ window.__BOLLINGER_TA__ = {
        "daily double bottom at support, neckline $50.93",
        "Score 2/10 Weak",
        "Value Fair",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $48.88",
        "resistance $62.50",
        "daily RSI 73",
@@ -48166,7 +48459,7 @@ window.__BOLLINGER_TA__ = {
       "risks": [
        "health dots 4/7 red",
        "daily at upper Bollinger band",
-       "net debt/EBITDA 3.9\u00d7"
+       "net debt/EBITDA 3.9×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -48604,12 +48897,12 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 62
       },
       "insider_marker": null,
-      "headline": "VZ HOLD low \u00b7 $51.29",
+      "headline": "VZ HOLD low · $51.29",
       "plan_row": "",
       "why_bullets": [
        "Price: daily double bottom at support, support $48.88, resistance $62.50",
        "Trend: daily RSI 73, monthly trend up, weekly middle band turning up",
-       "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
       "risk_line": "Risk: health dots 4/7 red; daily at upper Bollinger band",
       "changed_line": "Changed vs 2026-12-23: Sell area tag cleared; Trader flag cleared",
@@ -48634,6 +48927,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 61.42619778702044,
      "rsi_d": 57.053583923833976,
      "rsi_4h": 56.23147515543711,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -49067,7 +49369,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 57 firm, 4H MACD negative and falling",
-     "fundamentals_note": "conflict \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -49412,7 +49714,7 @@ window.__BOLLINGER_TA__ = {
       "risks": [
        "not at decent S/R area: +13.5% vs support $32.81 (key strong score 6.7)",
        "weekly at upper Bollinger band",
-       "interest coverage -88.2\u00d7",
+       "interest coverage -88.2×",
        "P/E expensive vs own history"
       ],
       "zone_low": null,
@@ -49741,7 +50043,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 11
       },
       "insider_marker": null,
-      "headline": "ZETA HOLD low \u00b7 $37.25",
+      "headline": "ZETA HOLD low · $37.25",
       "plan_row": "",
       "why_bullets": [
        "Price: support $32.81, resistance $38.50, fresh weekly break of structure up",
@@ -49768,6 +50070,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 49.738969252061295,
      "rsi_d": 56.593872745971176,
      "rsi_4h": 61.93268181389953,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -50426,7 +50737,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 4503605,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 0.15,
@@ -50514,7 +50825,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [],
-      "plan": "No recommendation \u2014 index / no data.",
+      "plan": "No recommendation — index / no data.",
       "risks": [],
       "zone_low": null,
       "zone_high": null,
@@ -50542,7 +50853,7 @@ window.__BOLLINGER_TA__ = {
        "transactions": []
       },
       "insider_marker": null,
-      "headline": "QQQ HOLD low \u00b7 $680.84",
+      "headline": "QQQ HOLD low · $680.84",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -50550,12 +50861,12 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a"
       ],
       "risk_line": "",
-      "changed_line": "Changed vs 2026-12-23: Call Conflict \u2192 Up; Daily bias Neutral \u2192 Bullish",
+      "changed_line": "Changed vs 2026-12-23: Call Conflict → Up; Daily bias Neutral → Bullish",
       "form4_line": ""
      },
      "changes": [
-      "Call Conflict \u2192 Up",
-      "Daily bias Neutral \u2192 Bullish"
+      "Call Conflict → Up",
+      "Daily bias Neutral → Bullish"
      ]
     },
     {
@@ -50572,6 +50883,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 50.511999401748376,
      "rsi_d": 56.78099638866723,
      "rsi_4h": 63.674334603133666,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -51279,8 +51599,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 6851617,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 0.21,
@@ -51359,7 +51679,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [],
-      "plan": "No recommendation \u2014 index / no data.",
+      "plan": "No recommendation — index / no data.",
       "risks": [],
       "zone_low": null,
       "zone_high": null,
@@ -51408,7 +51728,7 @@ window.__BOLLINGER_TA__ = {
        "filings_90d": 0
       },
       "insider_marker": null,
-      "headline": "SPY HOLD low \u00b7 $740.23",
+      "headline": "SPY HOLD low · $740.23",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -51416,13 +51736,13 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a"
       ],
       "risk_line": "",
-      "changed_line": "Changed vs 2026-12-23: Daily bias Bearish \u2192 Bullish; Now aligned on all 3 timeframes; \u25b2 alignments 1\u21923",
+      "changed_line": "Changed vs 2026-12-23: Daily bias Bearish → Bullish; Now aligned on all 3 timeframes; ▲ alignments 1→3",
       "form4_line": ""
      },
      "changes": [
-      "Daily bias Bearish \u2192 Bullish",
+      "Daily bias Bearish → Bullish",
       "Now aligned on all 3 timeframes",
-      "\u25b2 alignments 1\u21923"
+      "▲ alignments 1→3"
      ]
     }
    ],
@@ -51439,7 +51759,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 5.9,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $398 \u00b7 exit above $419 \u00b7 target $354 \u00b7 RR 2.2\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $398 · exit above $419 · target $354 · RR 2.2× · VIX 14.8 calm"
     },
     {
      "ticker": "CAT",
@@ -51453,7 +51773,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 4.32,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $589 \u00b7 exit above $606 \u00b7 target $557 \u00b7 RR 1.8\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $589 · exit above $606 · target $557 · RR 1.8× · VIX 14.8 calm"
     },
     {
      "ticker": "GOOG",
@@ -51467,7 +51787,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.88,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $289 \u00b7 exit above $301 \u00b7 target $272 \u00b7 RR 1.5\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $289 · exit above $301 · target $272 · RR 1.5× · VIX 14.8 calm"
     },
     {
      "ticker": "META",
@@ -51481,7 +51801,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.62,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $737 \u00b7 exit above $801 \u00b7 target $538 \u00b7 RR 3.1\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $737 · exit above $801 · target $538 · RR 3.1× · VIX 14.8 calm"
     },
     {
      "ticker": "NVO",
@@ -51495,7 +51815,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 0.82,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $40 \u00b7 exit above $41 \u00b7 target $38 \u00b7 RR 1.0\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $40 · exit above $41 · target $38 · RR 1.0× · VIX 14.8 calm"
     },
     {
      "ticker": "PANW",
@@ -51509,7 +51829,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 27.47,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $501 \u00b7 exit above $507 \u00b7 target $362 \u00b7 RR 23.3\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $501 · exit above $507 · target $362 · RR 23.3× · VIX 14.8 calm"
     },
     {
      "ticker": "PLTR",
@@ -51523,7 +51843,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 11.85,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $208 \u00b7 exit above $213 \u00b7 target $157 \u00b7 RR 10.6\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $208 · exit above $213 · target $157 · RR 10.6× · VIX 14.8 calm"
     },
     {
      "ticker": "SHOP",
@@ -51537,7 +51857,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 12.47,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $180 \u00b7 exit above $184 \u00b7 target $149 \u00b7 RR 6.9\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $180 · exit above $184 · target $149 · RR 6.9× · VIX 14.8 calm"
     },
     {
      "ticker": "SOFI",
@@ -51551,7 +51871,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.96,
      "vix_level": 14.8,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $13 \u00b7 exit above $14 \u00b7 target $12 \u00b7 RR 2.5\u00d7 \u00b7 VIX 14.8 calm"
+     "note": "SELL — entry $13 · exit above $14 · target $12 · RR 2.5× · VIX 14.8 calm"
     }
    ],
    "recos": [
@@ -51562,13 +51882,13 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "at major support $200.50 (long weekly consolidation + violent prior bounce +33% in 4w) \u2014 daily Bollinger lower -1.5%/wk + middle -2.3%/wk sloping down, major support exception",
+      "at major support $200.50 (long weekly consolidation + violent prior bounce +33% in 4w) — daily Bollinger lower -1.5%/wk + middle -2.3%/wk sloping down, major support exception",
       "bullish daily RSI divergence at support",
       "daily double bottom at support, neckline $248.30",
       "Score 5/10 Mixed",
       "Value Cheap",
       "66% below fair value",
-      "\ud83d\udc8e undervalued",
+      "💎 undervalued",
       "support $200.50",
       "resistance $281.86",
       "daily RSI 44",
@@ -51579,12 +51899,12 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "ROIC +57%"
      ],
-     "plan": "not at this price \u00b7 watch $200.50\u2013$206.52 (support)",
+     "plan": "not at this price · watch $200.50–$206.52 (support)",
      "risks": [
       "no weekly stabilization: price -6.4% vs weekly EMA10, weekly middle band falling moderate (-0.51%/wk)",
       "trend still Down",
       "monthly trend down",
-      "weekly middle band falling moderate (-0.51%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.51%/wk) — buy conviction -0.5",
       "timeframes bearish 2/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.05"
@@ -52048,15 +52368,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 17
      },
      "insider_marker": null,
-     "headline": "ADBE WATCH low \u00b7 $209.30 \u00b7 watch $200.50",
-     "plan_row": "Buy zone $200.50\u2013$206.52 \u00b7 Invalid $194.89 \u00b7 Target $271.03 \u00b7 RR 4.3\u00d7",
+     "headline": "ADBE WATCH low · $209.30 · watch $200.50",
+     "plan_row": "Buy zone $200.50–$206.52 · Invalid $194.89 · Target $271.03 · RR 4.3×",
      "why_bullets": [
       "Price: at major support $200.50, daily double bottom at support, resistance $281.86",
       "Trend: bullish daily RSI divergence at support, daily RSI 44, monthly trend down",
       "Value: Score 5/10 Mixed, Value Cheap, 66% below fair value"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned",
      "form4_line": ""
     },
     {
@@ -52073,7 +52393,7 @@ window.__BOLLINGER_TA__ = {
       "resistance $503.45",
       "daily RSI 52",
       "monthly trend up",
-      "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
+      "3rd test of key support $438.87 in 6m, bounces still strong 21%→35% — no fatigue yet",
       "timeframes bullish 3/3",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan",
@@ -52082,8 +52402,8 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "high volatility (ATR 7.0%)",
-      "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
-      "weekly middle band falling moderate (-0.47%/wk) \u2014 buy conviction -0.5",
+      "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "weekly middle band falling moderate (-0.47%/wk) — buy conviction -0.5",
       "not at decent S/R area: +9.6% vs support $438.87 (key strong score 8.0)",
       "fresh weekly break of structure down",
       "insiders net sold $74M",
@@ -52410,7 +52730,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -52424,8 +52744,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 3,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $413.41 · 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -52587,19 +52907,19 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 3,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-      "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $413.41 · 12-15",
+      "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
      },
-     "headline": "AMD HOLD low \u00b7 $481.10",
+     "headline": "AMD HOLD low · $481.10",
      "plan_row": "",
      "why_bullets": [
-      "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235%",
+      "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%→35%",
       "Trend: daily RSI 52, monthly trend up, timeframes bullish 3/3",
       "Value: Score 6/10 Mixed, Value Expensive, 188% above fair value"
      ],
      "risk_line": "Risk: high volatility; Form 4 insider cluster selling $23.8M net 30d",
      "changed_line": "Changed vs 2026-12-23: Sell area tag cleared; Trader flag cleared",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $24M 30d agg \u00b7 $413.41 \u00b7 12-15"
+     "form4_line": "👤▼ Form 4 cluster sell · $24M 30d agg · $413.41 · 12-15"
     },
     {
      "ticker": "AMZN",
@@ -52608,8 +52928,8 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "trim cooldown: prior trim invalidated above resistance \u2014 no re-trim for 10 sessions",
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "trim cooldown: prior trim invalidated above resistance — no re-trim for 10 sessions",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "daily double bottom at support, neckline $259.49",
       "Score 6/10 Mixed",
       "Value Fair",
@@ -52624,7 +52944,7 @@ window.__BOLLINGER_TA__ = {
       "daily CMF accumulation +0.17",
       "P/E cheap vs own history"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $258.60 \u00b7 trim invalidation close above $287.20",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $258.60 · trim invalidation close above $287.20",
      "risks": [
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
@@ -53115,8 +53435,8 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 18
      },
      "insider_marker": null,
-     "headline": "AMZN HOLD low \u00b7 $274.21 \u00b7 watch $258.60",
-     "plan_row": "Watch $258.60 \u00b7 Invalid $287.20 \u00b7 Target $258.60",
+     "headline": "AMZN HOLD low · $274.21 · watch $258.60",
+     "plan_row": "Watch $258.60 · Invalid $287.20 · Target $258.60",
      "why_bullets": [
       "Price: trim cooldown, daily double bottom at support, support $258.60",
       "Trend: strong weekly uptrend, daily RSI 64, monthly trend up",
@@ -53141,7 +53461,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "not at decent S/R area: no support data",
-      "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
       "call wall 160 overhead",
       "momentum icons 5/5 (extended)"
      ],
@@ -53374,7 +53694,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "sell_line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -53388,8 +53708,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 1,
        "cluster": false,
        "planned_10b5_1": false,
-       "label": "Form 4 sell $90.60 \u00b7 11-27",
-       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       "label": "Form 4 sell $90.60 · 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       },
       "transactions": [
        {
@@ -53479,10 +53799,10 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 1,
       "cluster": false,
       "planned_10b5_1": false,
-      "label": "Form 4 sell $90.60 \u00b7 11-27",
-      "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+      "label": "Form 4 sell $90.60 · 11-27",
+      "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
      },
-     "headline": "ANT HOLD low \u00b7 $157.05",
+     "headline": "ANT HOLD low · $157.05",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -53491,7 +53811,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "risk_line": "Risk: not at decent S/R area; Form 4 insider selling $75.2M net 30d",
      "changed_line": "",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 sell \u00b7 $75M 30d agg \u00b7 $90.60 \u00b7 11-27"
+     "form4_line": "👤▼ Form 4 sell · $75M 30d agg · $90.60 · 11-27"
     },
     {
      "ticker": "ASML",
@@ -53513,12 +53833,12 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/both scan",
       "daily CMF accumulation +0.17"
      ],
-     "plan": "not at this price \u00b7 watch $1,241.61\u2013$1,278.85 (support)",
+     "plan": "not at this price · watch $1,241.61–$1,278.85 (support)",
      "risks": [
-      "failed high $1,999.96 (2026-06-29), lower high $1,896.35 (2026-08-17, 5.2% below), daily MACD hist shrinking 3+ bars +23.10 -> +19.63 -> +17.74 -> +14.65, daily KDJ K 58 < D 63 falling \u2014 failed-high rollover, no buy (major support does not override)",
+      "failed high $1,999.96 (2026-06-29), lower high $1,896.35 (2026-08-17, 5.2% below), daily MACD hist shrinking 3+ bars +23.10 -> +19.63 -> +17.74 -> +14.65, daily KDJ K 58 < D 63 falling — failed-high rollover, no buy (major support does not override)",
       "no weekly stabilization: price -5.6% vs weekly EMA10, weekly middle band falling steep (-1.16%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-1.16%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.16%/wk) — buy conviction -1.0",
       "not at decent S/R area: +8.3% vs support $1,241.61 (key strong score 8.0)",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.11",
@@ -53870,15 +54190,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 0
      },
      "insider_marker": null,
-     "headline": "ASML WATCH low-medium \u00b7 $1,344.54 \u00b7 watch $1,241.61",
-     "plan_row": "Buy zone $1,241.61\u2013$1,278.85 \u00b7 Invalid $1,216.49 \u00b7 Target $1,536.61 \u00b7 RR 1.5\u00d7",
+     "headline": "ASML WATCH low-medium · $1,344.54 · watch $1,241.61",
+     "plan_row": "Buy zone $1,241.61–$1,278.85 · Invalid $1,216.49 · Target $1,536.61 · RR 1.5×",
      "why_bullets": [
       "Price: daily Bollinger compression forming, support $1,241.61, resistance $1,536.61",
       "Trend: daily RSI 47, monthly trend up, daily CMF accumulation +0.17",
       "Value: Score 10/10 Strongest, Value Fair, 34% above fair value"
      ],
      "risk_line": "Risk: failed high $1,999.96, lower high $1,896.35, daily MACD hist shrinking 3+ bars +23.10 -> +19.63 -> +17.74 -> +14.65, daily KDJ K 58 < D 63 falling; no weekly stabilization",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes; \u25bc alignments 1\u21923",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes; ▼ alignments 1→3",
      "form4_line": ""
     },
     {
@@ -53895,16 +54215,16 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 66",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
+      "3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking — no fatigue yet",
       "timeframes bullish 3/3",
       "fresh weekly break of structure up",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "trim here \u00b7 rebuy zone $353.97 \u00b7 invalidation close above $418.77",
+     "plan": "trim here · rebuy zone $353.97 · invalidation close above $418.77",
      "risks": [
-      "weekly middle band falling moderate (-0.56%/wk) \u2014 buy conviction -0.5",
-      "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "weekly middle band falling moderate (-0.56%/wk) — buy conviction -0.5",
+      "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "not at decent S/R area: +12.5% vs support $353.97 (key strong score 12.0)",
       "weekly at upper Bollinger band",
       "weekly CMF distribution -0.07",
@@ -54233,7 +54553,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -54247,8 +54567,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 5,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $359.52 · 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -54410,11 +54730,11 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 5,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-      "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $359.52 · 12-23",
+      "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
      },
-     "headline": "AVGO TRIM low-medium \u00b7 $398.38 \u00b7 rebuy $353.97",
-     "plan_row": "Rebuy $353.97 \u00b7 Invalid $418.77",
+     "headline": "AVGO TRIM low-medium · $398.38 · rebuy $353.97",
+     "plan_row": "Rebuy $353.97 · Invalid $418.77",
      "why_bullets": [
       "Price: support $353.97, resistance $414.62, in sell area",
       "Trend: daily RSI 66, monthly trend up, timeframes bullish 3/3",
@@ -54422,7 +54742,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider cluster selling $276.2M net 30d",
      "changed_line": "",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $276M 30d agg \u00b7 $359.52 \u00b7 12-23"
+     "form4_line": "👤▼ Form 4 cluster sell · $276M 30d agg · $359.52 · 12-23"
     },
     {
      "ticker": "AXP",
@@ -54446,13 +54766,13 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "daily Bollinger lower -0.6%/wk + middle -0.5%/wk sloping down, weekly middle -0.54%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -0.6%/wk + middle -0.5%/wk sloping down, weekly middle -0.54%/wk — no buy unless major support",
       "no weekly stabilization: price -0.9% vs weekly EMA10, weekly middle band falling moderate (-0.54%/wk)",
-      "4th test of key support $299.86 in 6m, bounces 21%\u21929% shrinking \u2014 break risk higher, confirmation required",
+      "4th test of key support $299.86 in 6m, bounces 21%→9% shrinking — break risk higher, confirmation required",
       "trend still Down",
       "money flow distribution",
       "insiders net selling",
-      "weekly middle band falling moderate (-0.54%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.54%/wk) — buy conviction -0.5",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.19",
       "insiders net sold $38M"
@@ -54883,7 +55203,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 17
      },
      "insider_marker": null,
-     "headline": "AXP HOLD low \u00b7 $306.66",
+     "headline": "AXP HOLD low · $306.66",
      "plan_row": "",
      "why_bullets": [
       "Price: daily double bottom at support, support $299.86, resistance $376.72",
@@ -54915,12 +55235,12 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "high volatility (ATR 7.6%)",
-      "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling moderate (-0.40%/wk) \u2014 buy conviction -0.5",
+      "3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28% — no fatigue yet, rejection risk",
+      "weekly middle band falling moderate (-0.40%/wk) — buy conviction -0.5",
       "not at decent S/R area: +20.7% vs support $176.04 (strong shelf score 12.0)",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.09",
-      "interest coverage -0.6\u00d7"
+      "interest coverage -0.6×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -55370,14 +55690,14 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 17
      },
      "insider_marker": null,
-     "headline": "BE HOLD low \u00b7 $212.42",
+     "headline": "BE HOLD low · $212.42",
      "plan_row": "",
      "why_bullets": [
       "Price: support $176.04, resistance $232.38, in reclaim/reclaim scan",
       "Trend: daily RSI 55, monthly trend up, timeframes bullish 3/3",
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
-     "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228%",
+     "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28%",
      "changed_line": "Changed vs 2026-12-23: No longer near the exit trigger",
      "form4_line": ""
     },
@@ -55389,7 +55709,7 @@ window.__BOLLINGER_TA__ = {
      "conviction": "low",
      "why": [
       "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
-      "ETH $1,556.90 \u00b7 TA Down (W Bearish/D Neutral/4H Bullish) \u00b7 RSI d 50.7 w 34.5 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.71 beta 1.12 \u00b7 ETH washout",
+      "ETH $1,556.90 · TA Down (W Bearish/D Neutral/4H Bullish) · RSI d 50.7 w 34.5 · support $1,508.51 resistance $1,754.78 · corr 0.71 beta 1.12 · ETH washout",
       "Score n/a",
       "Value Expensive",
       "support $12.80",
@@ -55401,17 +55721,17 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "put wall 10 below"
      ],
-     "plan": "watch zone $12.80\u2013$13.70 \u00b7 not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) \u00b7 invalidation close below $12.04 (support \u22120.75\u00d7ATR) \u00b7 target $16.41 \u00b7 RR 1.6\u00d7",
+     "plan": "watch zone $12.80–$13.70 · not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) · invalidation close below $12.04 (support −0.75×ATR) · target $16.41 · RR 1.6×",
      "risks": [
       "no weekly stabilization: price -10.5% vs weekly EMA10, weekly middle band falling steep (-0.90%/wk)",
       "trend still Down",
       "money flow distribution",
       "high volatility (ATR 7.4%)",
-      "weekly middle band falling steep (-0.90%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.90%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.18",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 12.8,
      "zone_high": 13.7,
@@ -55988,7 +56308,7 @@ window.__BOLLINGER_TA__ = {
       "near_support": true,
       "near_resistance": false,
       "premium_discount_pct": null,
-      "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      "premium_note": "unavailable — no reliable ETH holdings/shares data"
      },
      "sell_trend_gate": {
       "strong_uptrend": false,
@@ -56001,7 +56321,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 0,
      "demoted_from": "buy_starter",
      "demotion_reason": "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
@@ -56067,11 +56387,11 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 9
      },
      "insider_marker": null,
-     "headline": "BMNR WATCH low \u00b7 $13.70 \u00b7 watch $12.80",
-     "plan_row": "Buy zone $12.80\u2013$13.70 \u00b7 Invalid $12.04 \u00b7 Target $16.41 \u00b7 RR 1.6\u00d7",
+     "headline": "BMNR WATCH low · $13.70 · watch $12.80",
+     "plan_row": "Buy zone $12.80–$13.70 · Invalid $12.04 · Target $16.41 · RR 1.6×",
      "why_bullets": [
       "Price: support $12.80, resistance $16.41, unfilled bullish FVG below",
-      "Trend: ETH $1,556.90 \u00b7 TA Down \u00b7 RSI d 50.7 w 34.5 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.71 beta 1.12 \u00b7 ETH washout, daily RSI 50, daily MACD positive",
+      "Trend: ETH $1,556.90 · TA Down · RSI d 50.7 w 34.5 · support $1,508.51 resistance $1,754.78 · corr 0.71 beta 1.12 · ETH washout, daily RSI 50, daily MACD positive",
       "Value: Score n/a, Value Expensive, revenue growth +4801%"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
@@ -56087,7 +56407,7 @@ window.__BOLLINGER_TA__ = {
      "why": [
       "Score 4/10 Mixed",
       "Value Expensive",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $557.46",
       "resistance $600.44",
       "daily RSI 54",
@@ -56097,14 +56417,14 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/reclaim scan",
       "unfilled bullish FVG below",
       "daily MACD positive",
-      "alignment \u25b22 \u25bc0"
+      "alignment ▲2 ▼0"
      ],
-     "plan": "sell/avoid \u00b7 target $557.46 \u00b7 invalidation close above $606.44",
+     "plan": "sell/avoid · target $557.46 · invalidation close above $606.44",
      "risks": [
       "no weekly stabilization: price -2.6% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
       "trend still Down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
       "weekly CMF distribution -0.14",
       "daily CMF distribution -0.06",
       "P/E expensive vs own history"
@@ -56458,12 +56778,12 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 13
      },
      "insider_marker": null,
-     "headline": "CAT SELL low \u00b7 $588.78",
+     "headline": "CAT SELL low · $588.78",
      "plan_row": "Invalid $606.44",
      "why_bullets": [
       "Price: support $557.46, resistance $600.44, in sell area",
       "Trend: daily RSI 54, monthly trend up, daily MACD positive",
-      "Value: Score 4/10 Mixed, Value Expensive, \u26a0\ufe0f high debt"
+      "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
      "changed_line": "Changed vs 2026-12-23: No longer near the exit trigger",
@@ -56813,7 +57133,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 2
      },
      "insider_marker": null,
-     "headline": "CEG HOLD low \u00b7 $280.65",
+     "headline": "CEG HOLD low · $280.65",
      "plan_row": "",
      "why_bullets": [
       "Price: support $220.41, resistance $322.10, fresh daily break of structure up",
@@ -56831,12 +57151,12 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low-medium",
      "why": [
-      "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "daily double bottom at support, neckline $175.43",
       "Score 6/10 Mixed",
       "Value Cheap",
       "64% below fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $155.15",
       "resistance $252.42",
       "daily RSI 27",
@@ -56848,10 +57168,10 @@ window.__BOLLINGER_TA__ = {
       "estimates 90d +3%",
       "daily MACD positive"
      ],
-     "plan": "watch zone $155.15\u2013$159.80 \u00b7 not a buy yet: no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $150.19 (support \u22120.75\u00d7ATR) \u00b7 target $252.42 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $155.15–$159.80 · not a buy yet: no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $150.19 (support −0.75×ATR) · target $252.42 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-      "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
       "no weekly stabilization: price -15.8% vs weekly EMA10, weekly middle band falling shallow/flat (-0.08%/wk)",
       "trend still Down",
       "monthly trend down",
@@ -56861,7 +57181,7 @@ window.__BOLLINGER_TA__ = {
       "weekly sticking to lower Bollinger band, bands sloping down",
       "timeframes bearish 3/3",
       "fresh daily break of structure down",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 155.15,
      "zone_high": 159.8,
@@ -57166,10 +57486,10 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -9.16 (crossed down 6w ago (2026-11-09)), weekly KDJ K 8 < D 15 (J -6) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
      "insider_form4": {
       "available": true,
@@ -57198,7 +57518,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "sell_line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -57212,8 +57532,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 2,
        "cluster": false,
        "planned_10b5_1": true,
-       "label": "Form 4 sell $182.80 \u00b7 12-23",
-       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       "label": "Form 4 sell $182.80 · 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       },
       "transactions": [
        {
@@ -57327,11 +57647,11 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 2,
       "cluster": false,
       "planned_10b5_1": true,
-      "label": "Form 4 sell $182.80 \u00b7 12-23",
-      "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+      "label": "Form 4 sell $182.80 · 12-23",
+      "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
      },
-     "headline": "CRM WATCH low-medium \u00b7 $156.67 \u00b7 watch $155.15",
-     "plan_row": "Buy zone $155.15\u2013$159.80 \u00b7 Invalid $150.19 \u00b7 Target $252.42 \u00b7 RR 5.0\u00d7",
+     "headline": "CRM WATCH low-medium · $156.67 · watch $155.15",
+     "plan_row": "Buy zone $155.15–$159.80 · Invalid $150.19 · Target $252.42 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, daily double bottom at support, support $155.15",
       "Trend: daily RSI 27, turnaround signs, monthly trend down",
@@ -57339,7 +57659,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "risk_line": "Risk: weekly MACD hist -9.16), weekly KDJ K 8 < D 15); Form 4 insider selling $25.5M net 30d",
      "changed_line": "Changed vs 2026-12-23: Entered turnaround watch",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 sell \u00b7 $26M 30d agg \u00b7 $182.80 \u00b7 12-23"
+     "form4_line": "👤▼ Form 4 sell · $26M 30d agg · $182.80 · 12-23"
     },
     {
      "ticker": "CRWD",
@@ -57363,8 +57683,8 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "not at decent S/R area: +19.4% vs support $217.50 (key strong score 7.3)",
-      "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
-      "interest coverage -3.5\u00d7",
+      "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "interest coverage -3.5×",
       "insiders net sold $165M",
       "P/E expensive vs own history"
      ],
@@ -57639,7 +57959,7 @@ window.__BOLLINGER_TA__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "interest coverage -3.5\u00d7",
+     "counter_evidence": "interest coverage -3.5×",
      "sell_trend_gate": {
       "strong_uptrend": false,
       "weekly_slope_positive": true,
@@ -57678,7 +57998,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -57692,8 +58012,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 6,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $248.21 · 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -57855,10 +58175,10 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 6,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-      "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $248.21 · 12-22",
+      "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
      },
-     "headline": "CRWD HOLD low \u00b7 $259.64",
+     "headline": "CRWD HOLD low · $259.64",
      "plan_row": "",
      "why_bullets": [
       "Price: support $217.50, resistance $286.99, unfilled bullish FVG below",
@@ -57867,7 +58187,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $98.0M net 30d",
      "changed_line": "",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $98M 30d agg \u00b7 $248.21 \u00b7 12-22"
+     "form4_line": "👤▼ Form 4 cluster sell · $98M 30d agg · $248.21 · 12-22"
     },
     {
      "ticker": "GLD",
@@ -57890,9 +58210,9 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 7.4% (was 8.7% 5 bars ago), -1.5% vs middle band, %B 0.29",
+      "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 7.4% (was 8.7% 5 bars ago), -1.5% vs middle band, %B 0.29",
       "trend still Down",
-      "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
       "timeframes bearish 3/3",
       "weekly MACD negative",
       "RS 3m -12% laggard"
@@ -58210,7 +58530,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 0
      },
      "insider_marker": null,
-     "headline": "GLD HOLD low \u00b7 $332.44",
+     "headline": "GLD HOLD low · $332.44",
      "plan_row": "",
      "why_bullets": [
       "Price: support $316.36, resistance $362.35",
@@ -58244,10 +58564,10 @@ window.__BOLLINGER_TA__ = {
       "P/E cheap vs own history",
       "unfilled bullish FVG below"
      ],
-     "plan": "trim here \u00b7 rebuy zone $271.54 \u00b7 invalidation close above $300.78",
+     "plan": "trim here · rebuy zone $271.54 · invalidation close above $300.78",
      "risks": [
       "trend still Down",
-      "weekly middle band falling steep (-1.04%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.04%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.22"
@@ -58641,15 +58961,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 52
      },
      "insider_marker": null,
-     "headline": "GOOG TRIM low-medium \u00b7 $289.20 \u00b7 rebuy $271.54",
-     "plan_row": "Rebuy $271.54 \u00b7 Invalid $300.78",
+     "headline": "GOOG TRIM low-medium · $289.20 · rebuy $271.54",
+     "plan_row": "Rebuy $271.54 · Invalid $300.78",
      "why_bullets": [
       "Price: lower-band curl at major support $271.54, daily double bottom at support, resistance $297.80",
       "Trend: weekly EMA10 reclaim, daily RSI 56, monthly trend up",
       "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
      ],
      "risk_line": "Risk: trend still Down; weekly middle band falling steep",
-     "changed_line": "Changed vs 2026-12-23: Daily bias Neutral \u2192 Bearish; Now in a \ud83d\udd34 sell area; Trader flag set: SELL",
+     "changed_line": "Changed vs 2026-12-23: Daily bias Neutral → Bearish; Now in a 🔴 sell area; Trader flag set: SELL",
      "form4_line": ""
     },
     {
@@ -58659,8 +58979,8 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "not at decent S/R area \u2014 buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
-      "at major support $2.68 (violent prior bounce +33% in 4w) \u2014 daily Bollinger lower -1.1%/wk + middle -1.0%/wk sloping down, major support exception",
+      "not at decent S/R area — buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
+      "at major support $2.68 (violent prior bounce +33% in 4w) — daily Bollinger lower -1.1%/wk + middle -1.0%/wk sloping down, major support exception",
       "Score 6/10 Mixed",
       "Value Cheap",
       "support $2.68",
@@ -58670,21 +58990,21 @@ window.__BOLLINGER_TA__ = {
       "weekly MACD positive",
       "revenue growth +27%",
       "daily MACD positive",
-      "alignment \u25b23 \u25bc0"
+      "alignment ▲3 ▼0"
      ],
-     "plan": "watch zone $2.68\u2013$2.76 \u00b7 not a buy yet: not at decent S/R area \u2014 buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0) \u00b7 invalidation close below $2.60 (support \u22120.75\u00d7ATR) \u00b7 target $3.00 \u00b7 RR 1.7\u00d7",
+     "plan": "watch zone $2.68–$2.76 · not a buy yet: not at decent S/R area — buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0) · invalidation close below $2.60 (support −0.75×ATR) · target $3.00 · RR 1.7×",
      "risks": [
       "no weekly stabilization: price -4.5% vs weekly EMA10, weekly middle band falling steep (-1.24%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 9.0% 5 bars ago), -0.7% vs middle band, %B 0.43",
+      "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 9.0% 5 bars ago), -0.7% vs middle band, %B 0.43",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.24%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.24%/wk) — buy conviction -1.0",
       "not at decent S/R area: +2.6% vs support $2.68 (weak shelf score 7.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.19",
       "daily CMF distribution -0.13",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 2.68,
      "zone_high": 2.76,
@@ -58991,10 +59311,10 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "not at decent S/R area \u2014 buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
+     "demotion_reason": "not at decent S/R area — buy rec needs price within 8% above decent support (key strong or medium/strong shelf); now +2.6% vs support $2.68 (weak shelf score 7.0)",
      "next_trigger": "price reaches decent support area (within 8% above decent shelf support) with washout",
      "insider_form4": {
       "available": true,
@@ -59177,15 +59497,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 16
      },
      "insider_marker": null,
-     "headline": "GRAB WATCH low \u00b7 $2.75 \u00b7 watch $2.68",
-     "plan_row": "Buy zone $2.68\u2013$2.76 \u00b7 Invalid $2.60 \u00b7 Target $3.00 \u00b7 RR 1.7\u00d7",
+     "headline": "GRAB WATCH low · $2.75 · watch $2.68",
+     "plan_row": "Buy zone $2.68–$2.76 · Invalid $2.60 · Target $3.00 · RR 1.7×",
      "why_bullets": [
       "Price: not at decent S/R area, at major support $2.68, resistance $3.00",
       "Trend: daily RSI 45, monthly trend down, weekly MACD positive",
       "Value: Score 6/10 Mixed, Value Cheap, revenue growth +27%"
      ],
      "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned; \u25b2 alignments 1\u21923",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned; ▲ alignments 1→3",
      "form4_line": ""
     },
     {
@@ -59195,7 +59515,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 5/10 Mixed",
       "Value Fair",
       "support $538.26",
@@ -59203,14 +59523,14 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 69",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
+      "3rd test of key support $538.26 in 6m, bounces still strong 28%→45% — no fatigue yet",
       "weekly middle band turning up (+0.52%/wk)",
       "timeframes bullish 3/3",
       "weekly MACD positive",
       "unfilled bullish FVG below",
       "revenue growth +26%"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $538.26 · trim invalidation close above $801.46",
      "risks": [
       "money flow distribution",
       "insiders net selling",
@@ -59692,15 +60012,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 36
      },
      "insider_marker": null,
-     "headline": "META HOLD low \u00b7 $736.89 \u00b7 watch $538.26",
-     "plan_row": "Watch $538.26 \u00b7 Invalid $801.46 \u00b7 Target $538.26",
+     "headline": "META HOLD low · $736.89 · watch $538.26",
+     "plan_row": "Watch $538.26 · Invalid $801.46 · Target $538.26",
      "why_bullets": [
       "Price: support $538.26, resistance $756.28, in sell area",
       "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
       "Value: Score 5/10 Mixed, Value Fair, revenue growth +26%"
      ],
      "risk_line": "Risk: money flow distribution; insiders net selling",
-     "changed_line": "Changed vs 2026-12-23: \u25bc alignments 2\u21920",
+     "changed_line": "Changed vs 2026-12-23: ▼ alignments 2→0",
      "form4_line": ""
     },
     {
@@ -59723,12 +60043,12 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "failed high $301.27 (2026-10-05), lower high $176.92 (2026-12-14, 41.3% below), daily MACD hist shrinking 3+ bars +5.68 -> +4.65 -> +3.99 -> +3.16, daily KDJ K 62 < D 69 falling \u2014 failed-high rollover, no buy (major support does not override)",
+      "failed high $301.27 (2026-10-05), lower high $176.92 (2026-12-14, 41.3% below), daily MACD hist shrinking 3+ bars +5.68 -> +4.65 -> +3.99 -> +3.16, daily KDJ K 62 < D 69 falling — failed-high rollover, no buy (major support does not override)",
       "no weekly stabilization: price -5.3% vs weekly EMA10, weekly middle band falling steep (-1.16%/wk)",
       "trend still Down",
       "high volatility (ATR 7.2%)",
-      "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling steep (-1.16%/wk) \u2014 buy conviction -1.0",
+      "3rd test of key resistance $254.60 in 6m, rejections still strong 36%→54% — no fatigue yet, rejection risk",
+      "weekly middle band falling steep (-1.16%/wk) — buy conviction -1.0",
       "not at decent S/R area: +10.0% vs support $145.97 (strong shelf score 12.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.13",
@@ -60173,7 +60493,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 21
      },
      "insider_marker": null,
-     "headline": "MRVL HOLD low \u00b7 $160.61",
+     "headline": "MRVL HOLD low · $160.61",
      "plan_row": "",
      "why_bullets": [
       "Price: support $145.97, resistance $254.60, fresh daily break of structure up",
@@ -60181,7 +60501,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
      "risk_line": "Risk: failed high $301.27, lower high $176.92, daily MACD hist shrinking 3+ bars +5.68 -> +4.65 -> +3.99 -> +3.16, daily KDJ K 62 < D 69 falling; no weekly stabilization",
-     "changed_line": "Changed vs 2026-12-23: Daily bias Neutral \u2192 Bearish; \u25bc alignments 0\u21922",
+     "changed_line": "Changed vs 2026-12-23: Daily bias Neutral → Bearish; ▼ alignments 0→2",
      "form4_line": ""
     },
     {
@@ -60207,7 +60527,7 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "ROIC +24%"
      ],
-     "plan": "trim here \u00b7 rebuy zone $442.91 \u00b7 invalidation close above $493.49",
+     "plan": "trim here · rebuy zone $442.91 · invalidation close above $493.49",
      "risks": [
       "money flow distribution",
       "weekly CMF distribution -0.08",
@@ -60628,15 +60948,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 41
      },
      "insider_marker": null,
-     "headline": "MSFT TRIM low \u00b7 $466.63 \u00b7 rebuy $442.91",
-     "plan_row": "Rebuy $442.91 \u00b7 Invalid $493.49",
+     "headline": "MSFT TRIM low · $466.63 · rebuy $442.91",
+     "plan_row": "Rebuy $442.91 · Invalid $493.49",
      "why_bullets": [
       "Price: lower-band curl at major support $442.91, daily Bollinger compression forming, daily double bottom at support",
       "Trend: daily RSI 50, monthly trend up, weekly middle band turning up",
       "Value: Score 6/10 Mixed, Value Fair, margin trend +8%"
      ],
      "risk_line": "Risk: money flow distribution; weekly CMF distribution -0.08",
-     "changed_line": "Changed vs 2026-12-23: Call Down \u2192 Conflict; Weekly bias Bearish \u2192 Neutral; 4H bias Bearish \u2192 Neutral",
+     "changed_line": "Changed vs 2026-12-23: Call Down → Conflict; Weekly bias Bearish → Neutral; 4H bias Bearish → Neutral",
      "form4_line": ""
     },
     {
@@ -60649,8 +60969,8 @@ window.__BOLLINGER_TA__ = {
       "Score 3/10 Weak",
       "Value Expensive",
       ">+300% above fair value",
-      "\ud83e\udea4 trap flag",
-      "\ud83d\udcb8 burning cash",
+      "🪤 trap flag",
+      "💸 burning cash",
       "support $89.65",
       "resistance $254.92",
       "daily RSI 45",
@@ -60663,12 +60983,12 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "no weekly stabilization: price -19.0% vs weekly EMA10, weekly middle band falling steep (-2.53%/wk)",
-      "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 31.5% (was 35.2% 5 bars ago), -1.0% vs middle band, %B 0.47",
+      "daily Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 31.5% (was 35.2% 5 bars ago), -1.0% vs middle band, %B 0.47",
       "trend still Down",
       "insiders net selling",
       "high volatility (ATR 10.6%)",
-      "3rd test of key resistance $254.92 in 6m, rejections still strong 43%\u219256% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling steep (-2.53%/wk) \u2014 buy conviction -1.0",
+      "3rd test of key resistance $254.92 in 6m, rejections still strong 43%→56% — no fatigue yet, rejection risk",
+      "weekly middle band falling steep (-2.53%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "health dots 4/7 red",
       "weekly CMF distribution -0.30"
@@ -61149,7 +61469,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 22
      },
      "insider_marker": null,
-     "headline": "NBIS HOLD low \u00b7 $95.17",
+     "headline": "NBIS HOLD low · $95.17",
      "plan_row": "",
      "why_bullets": [
       "Price: support $89.65, resistance $254.92",
@@ -61171,9 +61491,9 @@ window.__BOLLINGER_TA__ = {
       "weekly EMA10 reclaim (+6.6% vs EMA10, weekly middle slope -3.6%/5w)",
       "daily double bottom at support, neckline $6.65",
       "Score n/a",
-      "\ud83e\udea4 trap flag",
-      "\u26a0\ufe0f high debt",
-      "\ud83d\udcb8 burning cash",
+      "🪤 trap flag",
+      "⚠️ high debt",
+      "💸 burning cash",
       "support $6.69",
       "resistance $7.00",
       "daily RSI 63",
@@ -61189,10 +61509,10 @@ window.__BOLLINGER_TA__ = {
      "risks": [
       "weekly Bollinger compression forming (bounce risk): bandwidth 34.0% (was 34.6% 5 bars ago), +2.3% vs middle band, %B 0.57",
       "money flow distribution",
-      "weekly middle band falling steep (-0.71%/wk) \u2014 buy conviction -1.0",
-      "interest coverage -3.8\u00d7",
+      "weekly middle band falling steep (-0.71%/wk) — buy conviction -1.0",
+      "interest coverage -3.8×",
       "weekly MACD negative",
-      "net debt/EBITDA 21.2\u00d7"
+      "net debt/EBITDA 21.2×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -61488,7 +61808,7 @@ window.__BOLLINGER_TA__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "interest coverage -3.8\u00d7",
+     "counter_evidence": "interest coverage -3.8×",
      "sell_trend_gate": {
       "strong_uptrend": false,
       "weekly_slope_positive": false,
@@ -61536,15 +61856,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 4
      },
      "insider_marker": null,
-     "headline": "NEXT HOLD low \u00b7 $6.77",
+     "headline": "NEXT HOLD low · $6.77",
      "plan_row": "",
      "why_bullets": [
       "Price: lower-band curl at major support $6.69, daily double bottom at support, resistance $7.00",
       "Trend: weekly EMA10 reclaim, daily RSI 63, monthly trend mixed",
-      "Value: Score n/a, \ud83e\udea4 trap flag, \u26a0\ufe0f high debt"
+      "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
      ],
      "risk_line": "Risk: weekly Bollinger compression forming; money flow distribution",
-     "changed_line": "Changed vs 2026-12-23: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared",
+     "changed_line": "Changed vs 2026-12-23: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared",
      "form4_line": ""
     },
     {
@@ -61570,9 +61890,9 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "not at this price \u00b7 watch $64.49\u2013$66.42 (support)",
+     "plan": "not at this price · watch $64.49–$66.42 (support)",
      "risks": [
-      "weekly middle band falling steep (-0.71%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.71%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "daily at upper Bollinger band",
       "weekly CMF distribution -0.17"
@@ -62018,8 +62338,8 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 39
      },
      "insider_marker": null,
-     "headline": "NFLX WATCH low-medium \u00b7 $65.59 \u00b7 watch $64.49",
-     "plan_row": "Buy zone $64.49\u2013$66.42 \u00b7 Invalid $63.10 \u00b7 Target $70.58 \u00b7 RR 2.0\u00d7",
+     "headline": "NFLX WATCH low-medium · $65.59 · watch $64.49",
+     "plan_row": "Buy zone $64.49–$66.42 · Invalid $63.10 · Target $70.58 · RR 2.0×",
      "why_bullets": [
       "Price: daily double bottom at support, support $64.49, resistance $70.58",
       "Trend: weekly EMA10 reclaim, daily RSI 64, monthly trend mixed",
@@ -62036,7 +62356,7 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
+      "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
       "Score 6/10 Mixed",
       "Value Cheap",
       "20% below fair value",
@@ -62050,15 +62370,15 @@ window.__BOLLINGER_TA__ = {
       "FCF yield +7%",
       "FCF YoY +32%"
      ],
-     "plan": "watch zone $70.49\u2013$72.60 \u00b7 not a buy yet: no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override) \u00b7 invalidation close below $67.76 (support \u22120.75\u00d7ATR) \u00b7 target $158.01 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $70.49–$72.60 · not a buy yet: no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override) · invalidation close below $67.76 (support −0.75×ATR) · target $158.01 · RR 5.0×",
      "risks": [
-      "price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
-      "daily Bollinger lower -2.6%/wk + middle -3.3%/wk sloping down, weekly middle -1.08%/wk \u2014 no buy unless major support",
+      "price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
+      "daily Bollinger lower -2.6%/wk + middle -3.3%/wk sloping down, weekly middle -1.08%/wk — no buy unless major support",
       "no weekly stabilization: price -14.7% vs weekly EMA10, weekly middle band falling steep (-1.08%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.08%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.08%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-3.3%/wk)",
       "not at decent S/R area: +13.9% vs support $70.49 (weak shelf score 6.3)",
       "timeframes bearish 2/3",
@@ -62350,7 +62670,7 @@ window.__BOLLINGER_TA__ = {
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep \u2014 buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
+     "demotion_reason": "no buy: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep — buying into overhead supply; wait reclaim above checkpoint with volume or pullback to support (major support below does not override)",
      "next_trigger": "reclaim above checkpoint $82.55 with volume, or pullback to support",
      "insider_form4": {
       "available": true,
@@ -62425,15 +62745,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 24
      },
      "insider_marker": null,
-     "headline": "NOW WATCH low \u00b7 $80.26 \u00b7 watch $70.49",
-     "plan_row": "Buy zone $70.49\u2013$72.60 \u00b7 Invalid $67.76 \u00b7 Target $158.01 \u00b7 RR 5.0\u00d7",
+     "headline": "NOW WATCH low · $80.26 · watch $70.49",
+     "plan_row": "Buy zone $70.49–$72.60 · Invalid $67.76 · Target $158.01 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, support $70.49, resistance $158.01",
       "Trend: daily RSI 37, turnaround signs, monthly trend down",
       "Value: Score 6/10 Mixed, Value Cheap, 20% below fair value"
      ],
      "risk_line": "Risk: price $80.26 within 2.8% below daily Bollinger middle band checkpoint $82.55 after +8% bounce off 20d low, daily Bollinger middle slope -3.3%/wk + lower -2.6%/wk sloping down steep; daily Bollinger lower -2.6%/wk + middle -3.3%/wk sloping down, weekly middle -1.08%/wk",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned; Entered turnaround watch",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned; Entered turnaround watch",
      "form4_line": ""
     },
     {
@@ -62449,7 +62769,7 @@ window.__BOLLINGER_TA__ = {
       "Score 10/10 Strongest",
       "Value Cheap",
       "44% below fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $136.15",
       "resistance $173.07",
       "daily RSI 47",
@@ -62460,17 +62780,17 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/divergence scan",
       "daily CMF accumulation +0.14"
      ],
-     "plan": "starter zone $136.15\u2013$142.96 \u00b7 invalidation close below $129.70 (support \u22120.75\u00d7ATR) \u00b7 target $173.07 \u00b7 RR 2.6\u00d7 \u00b7 add on confirmation (reclaim / confirmed turnaround)",
+     "plan": "starter zone $136.15–$142.96 · invalidation close below $129.70 (support −0.75×ATR) · target $173.07 · RR 2.6× · add on confirmation (reclaim / confirmed turnaround)",
      "risks": [
       "no weekly stabilization: price -9.9% vs weekly EMA10, weekly middle band falling steep (-1.66%/wk)",
       "trend still Down",
       "high volatility (ATR 6.1%)",
-      "weekly middle band falling steep (-1.66%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.66%/wk) — buy conviction -1.0",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.23",
       "weekly MACD negative",
       "conviction capped at medium: no weekly stabilization (extreme discount exception)",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 136.15,
      "zone_high": 142.96,
@@ -62783,9 +63103,9 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 1,
-     "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
+     "next_trigger": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
      "insider_form4": {
       "available": true,
       "source": "SEC EDGAR Form 4",
@@ -62967,15 +63287,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 24
      },
      "insider_marker": null,
-     "headline": "NVDA BUY STARTER medium \u00b7 $141.83",
-     "plan_row": "Buy zone $136.15\u2013$142.96 \u00b7 Invalid $129.70 \u00b7 Target $173.07 \u00b7 RR 2.6\u00d7",
+     "headline": "NVDA BUY STARTER medium · $141.83",
+     "plan_row": "Buy zone $136.15–$142.96 · Invalid $129.70 · Target $173.07 · RR 2.6×",
      "why_bullets": [
       "Price: lower-band curl at major support $136.15, daily Bollinger compression forming, resistance $173.07",
       "Trend: bullish daily RSI divergence at support, daily RSI 47, monthly trend up",
       "Value: Score 10/10 Strongest, Value Cheap, 44% below fair value"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes; Now within 0.5x ATR of the exit trigger",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes; Now within 0.5x ATR of the exit trigger",
      "form4_line": ""
     },
     {
@@ -62985,29 +63305,29 @@ window.__BOLLINGER_TA__ = {
      "label": "SELL",
      "conviction": "low-medium",
      "why": [
-      "at major support $37.75 (violent prior bounce +27% in 4w) \u2014 daily Bollinger lower -0.6%/wk + middle -0.3%/wk sloping down, major support exception",
+      "at major support $37.75 (violent prior bounce +27% in 4w) — daily Bollinger lower -0.6%/wk + middle -0.3%/wk sloping down, major support exception",
       "daily double bottom at support, neckline $48.66",
       "Score 4/10 Mixed",
       "Value Cheap",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $37.75",
       "resistance $41.00",
       "daily RSI 48",
       "monthly trend down",
-      "4th test of key support $37.75 in 6m, bounces still strong 9%\u219212% \u2014 no fatigue yet",
+      "4th test of key support $37.75 in 6m, bounces still strong 9%→12% — no fatigue yet",
       "decent S/R area: +4.9% above support $37.75 (key strong score 7.3)",
       "P/E cheap vs own history",
       "weekly MACD positive",
       "margin trend +5%",
       "estimates 90d +2%"
      ],
-     "plan": "sell/avoid \u00b7 target $37.75 \u00b7 invalidation close above $41.41",
+     "plan": "sell/avoid · target $37.75 · invalidation close above $41.41",
      "risks": [
       "no weekly stabilization: price -1.3% vs weekly EMA10, weekly middle band falling steep (-0.97%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-0.97%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.97%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.14",
       "daily CMF distribution -0.35"
@@ -63348,15 +63668,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 0
      },
      "insider_marker": null,
-     "headline": "NVO SELL low-medium \u00b7 $39.61",
+     "headline": "NVO SELL low-medium · $39.61",
      "plan_row": "Invalid $41.41",
      "why_bullets": [
       "Price: at major support $37.75, daily double bottom at support, resistance $41.00",
       "Trend: daily RSI 48, monthly trend down, weekly MACD positive",
-      "Value: Score 4/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+      "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned; Now within 0.5x ATR of the exit trigger",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned; Now within 0.5x ATR of the exit trigger",
      "form4_line": ""
     },
     {
@@ -63369,7 +63689,7 @@ window.__BOLLINGER_TA__ = {
       "weekly double bottom at support, neckline $117.67",
       "Score 2/10 Weak",
       "Value Fair",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $118.33",
       "resistance $126.22",
       "daily RSI 58",
@@ -63382,7 +63702,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "weekly middle band falling steep (-0.86%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.86%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.12",
       "weekly MACD negative"
@@ -63728,15 +64048,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 28
      },
      "insider_marker": null,
-     "headline": "ORCL HOLD low \u00b7 $120.04",
+     "headline": "ORCL HOLD low · $120.04",
      "plan_row": "",
      "why_bullets": [
       "Price: weekly double bottom at support, support $118.33, resistance $126.22",
       "Trend: daily RSI 58, monthly trend mixed, timeframes bullish 2/3",
-      "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+      "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
      "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down",
-     "changed_line": "Changed vs 2026-12-23: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared",
+     "changed_line": "Changed vs 2026-12-23: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared",
      "form4_line": ""
     },
     {
@@ -63746,7 +64066,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 6/10 Mixed",
       "Value Expensive",
       "support $361.82",
@@ -63754,17 +64074,17 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 72",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $361.82 in 6m, bounces still strong 10%\u219212% \u2014 no fatigue yet",
+      "3rd test of key support $361.82 in 6m, bounces still strong 10%→12% — no fatigue yet",
       "weekly middle band turning up (+1.57%/wk)",
       "timeframes bullish 3/3",
       "fresh weekly break of structure up",
       "fresh daily break of structure up",
       "daily CMF accumulation +0.10"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $506.91",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $361.82 · trim invalidation close above $506.91",
      "risks": [
       "not at decent S/R area: +38.5% vs support $361.82 (key strong score 10.4)",
-      "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "weekly at upper Bollinger band",
       "health dots 3/7 red",
       "insiders net sold $91M"
@@ -64092,7 +64412,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -64106,8 +64426,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $414.83 · 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -64269,11 +64589,11 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $414.83 · 12-17",
+      "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
      },
-     "headline": "PANW HOLD low \u00b7 $500.95 \u00b7 watch $361.82",
-     "plan_row": "Watch $361.82 \u00b7 Invalid $506.91 \u00b7 Target $361.82",
+     "headline": "PANW HOLD low · $500.95 · watch $361.82",
+     "plan_row": "Watch $361.82 · Invalid $506.91 · Target $361.82",
      "why_bullets": [
       "Price: support $361.82, resistance $506.91, in sell area",
       "Trend: strong weekly uptrend, daily RSI 72, monthly trend up",
@@ -64281,7 +64601,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $60.0M net 30d",
      "changed_line": "",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $60M 30d agg \u00b7 $414.83 \u00b7 12-17"
+     "form4_line": "👤▼ Form 4 cluster sell · $60M 30d agg · $414.83 · 12-17"
     },
     {
      "ticker": "PATH",
@@ -64304,20 +64624,20 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "FCF yield +9%"
      ],
-     "plan": "watch zone $8.83\u2013$9.09 \u00b7 not a buy yet: no buy: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) \u00b7 invalidation close below $8.49 (support \u22120.75\u00d7ATR) \u00b7 target $14.20 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $8.83–$9.09 · not a buy yet: no buy: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) · invalidation close below $8.49 (support −0.75×ATR) · target $14.20 · RR 5.0×",
      "risks": [
-      "daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down, weekly middle -0.87%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down, weekly middle -0.87%/wk — no buy unless major support",
       "no weekly stabilization: price -15.6% vs weekly EMA10, weekly middle band falling steep (-0.87%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
       "insiders net selling",
-      "weekly middle band falling steep (-0.87%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.87%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-6.0%/wk)",
       "timeframes bearish 3/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.10",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 8.83,
      "zone_high": 9.09,
@@ -64607,7 +64927,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 0,
      "demoted_from": "buy_starter",
      "demotion_reason": "no buy: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce)",
@@ -64745,15 +65065,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 12
      },
      "insider_marker": null,
-     "headline": "PATH WATCH low \u00b7 $9.28 \u00b7 watch $8.83",
-     "plan_row": "Buy zone $8.83\u2013$9.09 \u00b7 Invalid $8.49 \u00b7 Target $14.20 \u00b7 RR 5.0\u00d7",
+     "headline": "PATH WATCH low · $9.28 · watch $8.83",
+     "plan_row": "Buy zone $8.83–$9.09 · Invalid $8.49 · Target $14.20 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, support $8.83, resistance $14.20",
       "Trend: daily RSI 33, turnaround signs, monthly trend down",
       "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
      ],
      "risk_line": "Risk: daily Bollinger lower -7.2%/wk + middle -6.0%/wk sloping down, weekly middle -0.87%/wk; no weekly stabilization",
-     "changed_line": "Changed vs 2026-12-23: \u25b2 alignments 0\u21922; Entered turnaround watch; Buy area tag cleared",
+     "changed_line": "Changed vs 2026-12-23: ▲ alignments 0→2; Entered turnaround watch; Buy area tag cleared",
      "form4_line": ""
     },
     {
@@ -64763,7 +65083,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 9/10 Strongest",
       "Value Expensive",
       "support $157.31",
@@ -64777,10 +65097,10 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.11",
       "daily CMF accumulation +0.18"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $157.31 · trim invalidation close above $212.94",
      "risks": [
       "not at decent S/R area: +32.3% vs support $157.31 (strong shelf score 12.0)",
-      "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
       "insiders net sold $126M"
@@ -65099,7 +65419,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -65113,8 +65433,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $176.30 · 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -65276,11 +65596,11 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $176.30 · 12-17",
+      "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
      },
-     "headline": "PLTR HOLD low \u00b7 $208.16 \u00b7 watch $157.31",
-     "plan_row": "Watch $157.31 \u00b7 Invalid $212.94 \u00b7 Target $157.31",
+     "headline": "PLTR HOLD low · $208.16 · watch $157.31",
+     "plan_row": "Watch $157.31 · Invalid $212.94 · Target $157.31",
      "why_bullets": [
       "Price: support $157.31, resistance $212.94, in sell area",
       "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
@@ -65288,7 +65608,7 @@ window.__BOLLINGER_TA__ = {
      ],
      "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $25.0M net 30d",
      "changed_line": "",
-     "form4_line": "\ud83d\udc64\u25bc Form 4 cluster sell \u00b7 $25M 30d agg \u00b7 $176.30 \u00b7 12-17"
+     "form4_line": "👤▼ Form 4 cluster sell · $25M 30d agg · $176.30 · 12-17"
     },
     {
      "ticker": "RDDT",
@@ -65308,9 +65628,9 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "not at this price \u00b7 watch $91.61\u2013$94.36 (support)",
+     "plan": "not at this price · watch $91.61–$94.36 (support)",
      "risks": [
-      "weekly middle band falling steep (-2.32%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-2.32%/wk) — buy conviction -1.0",
       "not at decent S/R area: +25.8% vs support $91.61 (strong shelf score 12.0)",
       "daily at upper Bollinger band",
       "weekly CMF distribution -0.19",
@@ -65791,8 +66111,8 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 25
      },
      "insider_marker": null,
-     "headline": "RDDT WATCH low-medium \u00b7 $115.27 \u00b7 watch $91.61",
-     "plan_row": "Buy zone $91.61\u2013$94.36 \u00b7 Invalid $90.69 \u00b7 Target $128.91 \u00b7 RR 0.6\u00d7",
+     "headline": "RDDT WATCH low-medium · $115.27 · watch $91.61",
+     "plan_row": "Buy zone $91.61–$94.36 · Invalid $90.69 · Target $128.91 · RR 0.6×",
      "why_bullets": [
       "Price: support $91.61, resistance $128.91, fresh daily break of structure up",
       "Trend: weekly EMA10 reclaim, daily RSI 67, timeframes bullish 2/3",
@@ -65809,11 +66129,11 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 8/10 Solid",
       "Value Expensive",
       ">+300% above fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $149.00",
       "resistance $184.50",
       "daily RSI 70",
@@ -65825,7 +66145,7 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.18",
       "daily CMF accumulation +0.41"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $149.00 \u00b7 trim invalidation close above $184.50",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $149.00 · trim invalidation close above $184.50",
      "risks": [
       "not at decent S/R area: +20.8% vs support $149.00 (strong shelf score 10.2)",
       "weekly at upper Bollinger band",
@@ -66159,8 +66479,8 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 1
      },
      "insider_marker": null,
-     "headline": "SHOP HOLD low \u00b7 $179.99 \u00b7 watch $149.00",
-     "plan_row": "Watch $149.00 \u00b7 Invalid $184.50 \u00b7 Target $149.00",
+     "headline": "SHOP HOLD low · $179.99 · watch $149.00",
+     "plan_row": "Watch $149.00 · Invalid $184.50 · Target $149.00",
      "why_bullets": [
       "Price: support $149.00, resistance $184.50, in sell area",
       "Trend: strong weekly uptrend, daily RSI 70, monthly trend up",
@@ -66189,13 +66509,13 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "short interest 18% (squeeze fuel)"
      ],
-     "plan": "sell/avoid \u00b7 target $11.95 \u00b7 invalidation close above $13.92",
+     "plan": "sell/avoid · target $11.95 · invalidation close above $13.92",
      "risks": [
       "no weekly stabilization: price -4.4% vs weekly EMA10, weekly middle band falling steep (-1.30%/wk)",
       "daily Bollinger compression forming (bounce risk): bandwidth 15.3% (was 15.9% 5 bars ago), +2.6% vs middle band, %B 0.67",
       "trend still Down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.30%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.30%/wk) — buy conviction -1.0",
       "not at decent S/R area: +11.8% vs support $11.95 (key strong score 6.3)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.11",
@@ -66555,7 +66875,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 26
      },
      "insider_marker": null,
-     "headline": "SOFI SELL low \u00b7 $13.36",
+     "headline": "SOFI SELL low · $13.36",
      "plan_row": "Invalid $13.92",
      "why_bullets": [
       "Price: support $11.95, resistance $13.79, in sell area",
@@ -66587,7 +66907,7 @@ window.__BOLLINGER_TA__ = {
      "risks": [
       "not at decent S/R area: +48.0% vs support $104.83 (strong shelf score 10.0)",
       "health dots 4/7 red",
-      "interest coverage -1.2\u00d7",
+      "interest coverage -1.2×",
       "P/E expensive vs own history"
      ],
      "zone_low": null,
@@ -66961,7 +67281,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 6
      },
      "insider_marker": null,
-     "headline": "SPCX HOLD low \u00b7 $155.15",
+     "headline": "SPCX HOLD low · $155.15",
      "plan_row": "",
      "why_bullets": [
       "Price: support $104.83, resistance $176.04, in reclaim/reclaim scan",
@@ -66983,7 +67303,7 @@ window.__BOLLINGER_TA__ = {
       "weekly double bottom at support, neckline $258.93",
       "Score 6/10 Mixed",
       "Value Fair",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $259.88",
       "resistance $278.67",
       "daily RSI 49",
@@ -66995,7 +67315,7 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "Bollinger squeeze coil"
      ],
-     "plan": "not at this price \u00b7 watch $259.88\u2013$267.68 (support)",
+     "plan": "not at this price · watch $259.88–$267.68 (support)",
      "risks": [
       "weekly MACD negative",
       "sector RS -9% laggard",
@@ -67408,12 +67728,12 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 18
      },
      "insider_marker": null,
-     "headline": "VEEV WATCH low-medium \u00b7 $274.38 \u00b7 watch $259.88",
-     "plan_row": "Buy zone $259.88\u2013$267.68 \u00b7 Invalid $257.28 \u00b7 Target $294.26 \u00b7 RR 1.2\u00d7",
+     "headline": "VEEV WATCH low-medium · $274.38 · watch $259.88",
+     "plan_row": "Buy zone $259.88–$267.68 · Invalid $257.28 · Target $294.26 · RR 1.2×",
      "why_bullets": [
       "Price: daily Bollinger compression forming, weekly double bottom at support, support $259.88",
       "Trend: daily RSI 49, monthly trend up, weekly middle band turning up",
-      "Value: Score 6/10 Mixed, Value Fair, \ud83c\udfaf opportunity flag"
+      "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
      ],
      "risk_line": "Risk: weekly MACD negative; sector RS -9% laggard",
      "changed_line": "",
@@ -67426,11 +67746,11 @@ window.__BOLLINGER_TA__ = {
      "label": "SELL",
      "conviction": "low-medium",
      "why": [
-      "at major support $11.20 (violent prior bounce +38% in 4w) \u2014 daily Bollinger lower -1.1%/wk + middle -1.1%/wk sloping down, major support exception",
+      "at major support $11.20 (violent prior bounce +38% in 4w) — daily Bollinger lower -1.1%/wk + middle -1.1%/wk sloping down, major support exception",
       "daily double bottom at support, neckline $13.47",
       "Score 5/10 Mixed",
       "Value Cheap",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $11.20",
       "resistance $11.81",
       "daily RSI 49",
@@ -67441,11 +67761,11 @@ window.__BOLLINGER_TA__ = {
       "revenue growth +43%",
       "margin trend +45%"
      ],
-     "plan": "sell/avoid \u00b7 target $11.20 \u00b7 invalidation close above $11.93",
+     "plan": "sell/avoid · target $11.20 · invalidation close above $11.93",
      "risks": [
       "no weekly stabilization: price -4.1% vs weekly EMA10, weekly middle band falling steep (-0.68%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-0.68%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.68%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "health dots 3/7 red",
       "weekly MACD negative"
@@ -67909,15 +68229,15 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 8
      },
      "insider_marker": null,
-     "headline": "VG SELL low-medium \u00b7 $11.56",
+     "headline": "VG SELL low-medium · $11.56",
      "plan_row": "Invalid $11.93",
      "why_bullets": [
       "Price: at major support $11.20, daily double bottom at support, resistance $11.81",
       "Trend: daily RSI 49",
-      "Value: Score 5/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+      "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish \u2192 Neutral; No longer aligned",
+     "changed_line": "Changed vs 2026-12-23: 4H bias Bearish → Neutral; No longer aligned",
      "form4_line": ""
     },
     {
@@ -67943,7 +68263,7 @@ window.__BOLLINGER_TA__ = {
       "no weekly stabilization: price -4.9% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
       "trend still Down",
       "high volatility (ATR 6.4%)",
-      "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
       "not at decent S/R area: +16.4% vs support $159.40 (key strong score 9.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.13",
@@ -68279,7 +68599,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 25
      },
      "insider_marker": null,
-     "headline": "VRT HOLD low \u00b7 $185.55",
+     "headline": "VRT HOLD low · $185.55",
      "plan_row": "",
      "why_bullets": [
       "Price: support $159.40, resistance $228.00, in reclaim/reclaim scan",
@@ -68300,7 +68620,7 @@ window.__BOLLINGER_TA__ = {
       "daily double bottom at support, neckline $50.93",
       "Score 2/10 Weak",
       "Value Fair",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $48.88",
       "resistance $62.50",
       "daily RSI 73",
@@ -68316,7 +68636,7 @@ window.__BOLLINGER_TA__ = {
      "risks": [
       "health dots 4/7 red",
       "daily at upper Bollinger band",
-      "net debt/EBITDA 3.9\u00d7"
+      "net debt/EBITDA 3.9×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -68754,12 +69074,12 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 62
      },
      "insider_marker": null,
-     "headline": "VZ HOLD low \u00b7 $51.29",
+     "headline": "VZ HOLD low · $51.29",
      "plan_row": "",
      "why_bullets": [
       "Price: daily double bottom at support, support $48.88, resistance $62.50",
       "Trend: daily RSI 73, monthly trend up, weekly middle band turning up",
-      "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+      "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
      "risk_line": "Risk: health dots 4/7 red; daily at upper Bollinger band",
      "changed_line": "Changed vs 2026-12-23: Sell area tag cleared; Trader flag cleared",
@@ -68788,7 +69108,7 @@ window.__BOLLINGER_TA__ = {
      "risks": [
       "not at decent S/R area: +13.5% vs support $32.81 (key strong score 6.7)",
       "weekly at upper Bollinger band",
-      "interest coverage -88.2\u00d7",
+      "interest coverage -88.2×",
       "P/E expensive vs own history"
      ],
      "zone_low": null,
@@ -69117,7 +69437,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 11
      },
      "insider_marker": null,
-     "headline": "ZETA HOLD low \u00b7 $37.25",
+     "headline": "ZETA HOLD low · $37.25",
      "plan_row": "",
      "why_bullets": [
       "Price: support $32.81, resistance $38.50, fresh weekly break of structure up",
@@ -69135,7 +69455,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [],
-     "plan": "No recommendation \u2014 index / no data.",
+     "plan": "No recommendation — index / no data.",
      "risks": [],
      "zone_low": null,
      "zone_high": null,
@@ -69163,7 +69483,7 @@ window.__BOLLINGER_TA__ = {
       "transactions": []
      },
      "insider_marker": null,
-     "headline": "QQQ HOLD low \u00b7 $680.84",
+     "headline": "QQQ HOLD low · $680.84",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -69171,7 +69491,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score n/a"
      ],
      "risk_line": "",
-     "changed_line": "Changed vs 2026-12-23: Call Conflict \u2192 Up; Daily bias Neutral \u2192 Bullish",
+     "changed_line": "Changed vs 2026-12-23: Call Conflict → Up; Daily bias Neutral → Bullish",
      "form4_line": ""
     },
     {
@@ -69181,7 +69501,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [],
-     "plan": "No recommendation \u2014 index / no data.",
+     "plan": "No recommendation — index / no data.",
      "risks": [],
      "zone_low": null,
      "zone_high": null,
@@ -69230,7 +69550,7 @@ window.__BOLLINGER_TA__ = {
       "filings_90d": 0
      },
      "insider_marker": null,
-     "headline": "SPY HOLD low \u00b7 $740.23",
+     "headline": "SPY HOLD low · $740.23",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -69238,7 +69558,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score n/a"
      ],
      "risk_line": "",
-     "changed_line": "Changed vs 2026-12-23: Daily bias Bearish \u2192 Bullish; Now aligned on all 3 timeframes; \u25b2 alignments 1\u21923",
+     "changed_line": "Changed vs 2026-12-23: Daily bias Bearish → Bullish; Now aligned on all 3 timeframes; ▲ alignments 1→3",
      "form4_line": ""
     }
    ],
@@ -69269,9 +69589,9 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "MSFT",
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Weekly bias Bearish \u2192 Neutral",
-      "4H bias Bearish \u2192 Neutral",
+      "Call Down → Conflict",
+      "Weekly bias Bearish → Neutral",
+      "4H bias Bearish → Neutral",
       "Downside warning cleared",
       "Now within 0.5x ATR of the exit trigger"
      ]
@@ -69279,30 +69599,30 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NEXT",
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared"
      ]
     },
     {
      "ticker": "ORCL",
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared"
      ]
     },
     {
      "ticker": "QQQ",
      "changes": [
-      "Call Conflict \u2192 Up",
-      "Daily bias Neutral \u2192 Bullish"
+      "Call Conflict → Up",
+      "Daily bias Neutral → Bullish"
      ]
     },
     {
      "ticker": "ADBE",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ]
     },
@@ -69323,9 +69643,9 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "ASML",
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes",
-      "\u25bc alignments 1\u21923"
+      "▼ alignments 1→3"
      ]
     },
     {
@@ -69355,31 +69675,31 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "GOOG",
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
-      "Now in a \ud83d\udd34 sell area",
+      "Daily bias Neutral → Bearish",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
     {
      "ticker": "GRAB",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
-      "\u25b2 alignments 1\u21923",
+      "▲ alignments 1→3",
       "Trader flag cleared"
      ]
     },
     {
      "ticker": "META",
      "changes": [
-      "\u25bc alignments 2\u21920"
+      "▼ alignments 2→0"
      ]
     },
     {
      "ticker": "MRVL",
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
-      "\u25bc alignments 0\u21922"
+      "Daily bias Neutral → Bearish",
+      "▼ alignments 0→2"
      ]
     },
     {
@@ -69391,7 +69711,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NOW",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "Entered turnaround watch"
      ]
@@ -69399,7 +69719,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NVDA",
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes",
       "Now within 0.5x ATR of the exit trigger"
      ]
@@ -69407,7 +69727,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NVO",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "Now within 0.5x ATR of the exit trigger",
       "Trader flag set: SELL"
@@ -69416,7 +69736,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "PATH",
      "changes": [
-      "\u25b2 alignments 0\u21922",
+      "▲ alignments 0→2",
       "Entered turnaround watch",
       "Buy area tag cleared"
      ]
@@ -69424,15 +69744,15 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "SPY",
      "changes": [
-      "Daily bias Bearish \u2192 Bullish",
+      "Daily bias Bearish → Bullish",
       "Now aligned on all 3 timeframes",
-      "\u25b2 alignments 1\u21923"
+      "▲ alignments 1→3"
      ]
     },
     {
      "ticker": "VG",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ]
     },
@@ -69471,7 +69791,7 @@ window.__BOLLINGER_TA__ = {
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: 10Y Rising 5.03% \u00b7 3M Rising 4.34% \u00b7 curve +69bp, flattening -8bp/20d \u00b7 DXY Up \u00b7 VIX Down 15.7 calm \u00b7 credit Soft \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: 10Y Rising 5.03% · 3M Rising 4.34% · curve +69bp, flattening -8bp/20d · DXY Up · VIX Down 15.7 calm · credit Soft · WTI Down · copper Down · EEM Down · FXI Down"
    },
    "warnings": [
     {
@@ -69483,10 +69803,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $25M (3mo)",
      "confirm_level": 153.53,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $25M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $25M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $25M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $25M (3mo)"
     },
     {
      "ticker": "NVO",
@@ -69494,13 +69814,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 1,
      "vote": -6,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 38.13,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "PATH",
@@ -69511,10 +69831,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $35M (3mo)",
      "confirm_level": 8.84,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $35M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $35M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $35M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $35M (3mo)"
     },
     {
      "ticker": "VG",
@@ -69522,13 +69842,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 1,
      "vote": -6,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 11.22,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "NBIS",
@@ -69536,13 +69856,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 4,
      "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash",
+     "why": "weekly bearish; daily EMA50 rolling over; 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash",
      "confirm_level": 94.63,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash"
     },
     {
      "ticker": "NEXT",
@@ -69550,13 +69870,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 4,
      "vote": -2,
-     "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
+     "why": "weekly bearish; daily EMA50 rolling over; 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash",
      "confirm_level": 6.45,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash"
     },
     {
      "ticker": "ADBE",
@@ -69567,9 +69887,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 194.89,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GLD",
@@ -69580,9 +69900,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 313.96,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GRAB",
@@ -69593,9 +69913,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 2.67,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NOW",
@@ -69606,9 +69926,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 74.24,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "AXP",
@@ -69619,10 +69939,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
      "confirm_level": 301.73,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $38M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $38M (3mo)"
     },
     {
      "ticker": "CAT",
@@ -69630,13 +69950,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 4,
      "fund_boost": 1,
      "vote": -2,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 572.05,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "ASML",
@@ -69647,9 +69967,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 1364.81,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "BMNR",
@@ -69660,9 +69980,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 12.8,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NVDA",
@@ -69673,9 +69993,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 129.51,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SOFI",
@@ -69686,9 +70006,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 12.74,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "VRT",
@@ -69699,9 +70019,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 172.35,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MSFT",
@@ -69712,9 +70032,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 438.68,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GOOG",
@@ -69725,9 +70045,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 272.0,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MRVL",
@@ -69738,9 +70058,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 162.9,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ORCL",
@@ -69748,41 +70068,41 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 3,
      "fund_boost": 1,
      "vote": -2,
-     "why": "weekly bearish; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; ⚠️ high debt",
      "confirm_level": 114.5,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "PANW",
      "kind": "top",
      "triggers": [
-      "extended 3.9\u00d7 ATR above daily EMA50",
+      "extended 3.9× ATR above daily EMA50",
       "overbought cluster (J 112 W, RSI 71 D)"
      ],
-     "why": "extended 3.9\u00d7 ATR above daily EMA50; overbought cluster (J 112 W, RSI 71 D)",
+     "why": "extended 3.9× ATR above daily EMA50; overbought cluster (J 112 W, RSI 71 D)",
      "grouped_lines": [
-      "Overbought \u00b7 overbought cluster (J 112 W, RSI 71 D)",
-      "Extension \u00b7 extended 3.9\u00d7 ATR above daily EMA50"
+      "Overbought · overbought cluster (J 112 W, RSI 71 D)",
+      "Extension · extended 3.9× ATR above daily EMA50"
      ],
-     "grouped_why": "Overbought \u00b7 overbought cluster (J 112 W, RSI 71 D) | Extension \u00b7 extended 3.9\u00d7 ATR above daily EMA50"
+     "grouped_why": "Overbought · overbought cluster (J 112 W, RSI 71 D) | Extension · extended 3.9× ATR above daily EMA50"
     },
     {
      "ticker": "VZ",
      "kind": "top",
      "triggers": [
-      "extended 3.4\u00d7 ATR above daily EMA50",
+      "extended 3.4× ATR above daily EMA50",
       "overbought cluster (J 111 W, RSI 71 D, J 107 D)"
      ],
-     "why": "extended 3.4\u00d7 ATR above daily EMA50; overbought cluster (J 111 W, RSI 71 D, J 107 D)",
+     "why": "extended 3.4× ATR above daily EMA50; overbought cluster (J 111 W, RSI 71 D, J 107 D)",
      "grouped_lines": [
-      "Overbought \u00b7 overbought cluster (J 111 W, RSI 71 D, J 107 D)",
-      "Extension \u00b7 extended 3.4\u00d7 ATR above daily EMA50"
+      "Overbought · overbought cluster (J 111 W, RSI 71 D, J 107 D)",
+      "Extension · extended 3.4× ATR above daily EMA50"
      ],
-     "grouped_why": "Overbought \u00b7 overbought cluster (J 111 W, RSI 71 D, J 107 D) | Extension \u00b7 extended 3.4\u00d7 ATR above daily EMA50"
+     "grouped_why": "Overbought · overbought cluster (J 111 W, RSI 71 D, J 107 D) | Extension · extended 3.4× ATR above daily EMA50"
     }
    ],
    "squeeze_up": [
@@ -69792,10 +70112,10 @@ window.__BOLLINGER_TA__ = {
       "Bollinger bandwidth squeeze (lowest quartile of the past year) with momentum turning up"
      ],
      "fund_rank": 3,
-     "fund_note": "\ud83c\udfaf opportunity flag; 13F net buying $238M",
+     "fund_note": "🎯 opportunity flag; 13F net buying $238M",
      "trigger_level": 278.67,
      "trigger_note": "Trigger: a push through $278.67 resistance",
-     "wall_note": " \u00b7 call wall $280.00 within reach (3% away)"
+     "wall_note": " · call wall $280.00 within reach (3% away)"
     }
    ],
    "turnarounds": [],
@@ -69908,6 +70228,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.42487010343633,
      "rsi_d": 38.809031300811625,
      "rsi_4h": 44.76391103082208,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -70231,7 +70560,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 39 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 66% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "conflict — 💎 undervalued; price 66% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -70587,12 +70916,12 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "daily double bottom at support, neckline $248.30",
        "Score 5/10 Mixed",
        "Value Cheap",
        "66% below fair value",
-       "\ud83d\udc8e undervalued",
+       "💎 undervalued",
        "support $200.50",
        "resistance $281.86",
        "daily RSI 39",
@@ -70603,17 +70932,17 @@ window.__BOLLINGER_TA__ = {
        "ROIC +57%",
        "put wall 190 below"
       ],
-      "plan": "watch zone $200.50\u2013$206.52 \u00b7 not a buy yet: no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $194.61 (support \u22120.75\u00d7ATR) \u00b7 target $271.03 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $200.50–$206.52 · not a buy yet: no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $194.61 (support −0.75×ATR) · target $271.03 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
        "no weekly stabilization: price -7.9% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
        "trend still Down",
        "monthly trend down",
-       "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
        "weekly sticking to lower Bollinger band, bands sloping down",
        "timeframes bearish 3/3",
        "fresh weekly break of structure down",
-       "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent"
+       "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent"
       ],
       "zone_low": 200.5,
       "zone_high": 206.52,
@@ -70914,13 +71243,13 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent",
+      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent",
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "ADBE WATCH low \u00b7 $205.06 \u00b7 watch $200.50",
-      "plan_row": "Buy zone $200.50\u2013$206.52 \u00b7 Invalid $194.61 \u00b7 Target $271.03 \u00b7 RR 5.0\u00d7",
+      "headline": "ADBE WATCH low · $205.06 · watch $200.50",
+      "plan_row": "Buy zone $200.50–$206.52 · Invalid $194.61 · Target $271.03 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, daily double bottom at support, support $200.50",
        "Trend: daily RSI 39, monthly trend down, daily MACD positive",
@@ -71259,6 +71588,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 51.171952506616066,
      "rsi_d": 53.20595249902968,
      "rsi_4h": 56.52995963143076,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -71640,7 +71978,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 53 mid-range",
-     "fundamentals_note": "conflict \u2014 insiders net sold $74M (3mo); 13F net selling $1.07B; price 188% above fair value",
+     "fundamentals_note": "conflict — insiders net sold $74M (3mo); 13F net selling $1.07B; price 188% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -71912,8 +72250,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 1055312,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 1.08,
@@ -71994,7 +72332,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $488 \u00b7 exit above $534 \u00b7 target $439 \u00b7 RR 1.0\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $488 · exit above $534 · target $439 · RR 1.0× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 370.3999938964844,
@@ -72016,17 +72354,17 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 53",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
+       "3rd test of key support $438.87 in 6m, bounces still strong 21%→35% — no fatigue yet",
        "timeframes bullish 3/3",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan",
        "daily CMF accumulation +0.29"
       ],
-      "plan": "trim here \u00b7 rebuy zone $438.87 \u00b7 invalidation close above $534.06",
+      "plan": "trim here · rebuy zone $438.87 · invalidation close above $534.06",
       "risks": [
        "high volatility (ATR 7.3%)",
-       "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
-       "weekly middle band falling moderate (-0.46%/wk) \u2014 buy conviction -0.5",
+       "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "weekly middle band falling moderate (-0.46%/wk) — buy conviction -0.5",
        "not at decent S/R area: +11.1% vs support $438.87 (key strong score 8.0)",
        "fresh weekly break of structure down",
        "insiders net sold $74M",
@@ -72330,15 +72668,15 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "AMD TRIM low-medium \u00b7 $487.62 \u00b7 rebuy $438.87",
-      "plan_row": "Rebuy $438.87 \u00b7 Invalid $534.06",
+      "headline": "AMD TRIM low-medium · $487.62 · rebuy $438.87",
+      "plan_row": "Rebuy $438.87 · Invalid $534.06",
       "why_bullets": [
        "Price: support $438.87, resistance $503.45, in sell area",
        "Trend: daily RSI 53, monthly trend up, timeframes bullish 3/3",
        "Value: Score 6/10 Mixed, Value Expensive, 188% above fair value"
       ],
       "risk_line": "Risk: high volatility; Form 4 insider cluster selling $23.8M net 30d",
-      "changed_line": "Changed: Daily bias Neutral \u2192 Bullish; Now aligned on all 3 timeframes; Now in a \ud83d\udd34 sell area",
+      "changed_line": "Changed: Daily bias Neutral → Bullish; Now aligned on all 3 timeframes; Now in a 🔴 sell area",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -72366,7 +72704,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -72380,8 +72718,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 3,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-        "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $413.41 · 12-15",
+        "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -72543,14 +72881,14 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 3,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $413.41 · 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bullish",
+      "Daily bias Neutral → Bullish",
       "Now aligned on all 3 timeframes",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ],
      "insider_form4": {
@@ -72580,7 +72918,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -72594,8 +72932,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 3,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $413.41 · 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -72757,8 +73095,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 3,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-      "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $413.41 · 12-15",
+      "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -72775,6 +73113,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 58.731336109206815,
      "rsi_d": 63.00907550056479,
      "rsi_4h": 67.83347532337315,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -73163,7 +73510,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 63 firm, daily MACD turning up, daily above upper Bollinger band (extended), pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 13F net buying $691M; P/E cheap vs own history/sector",
+     "fundamentals_note": "confirm — 13F net buying $691M; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -73417,8 +73764,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 1338238,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 0.26,
@@ -73490,7 +73837,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $273 \u00b7 exit above $279 \u00b7 target $259 \u00b7 RR 2.6\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $273 · exit above $279 · target $259 · RR 2.6× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 235.9600067138672,
@@ -73504,7 +73851,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "trim cooldown: prior trim invalidated above resistance \u2014 no re-trim for 10 sessions",
+       "trim cooldown: prior trim invalidated above resistance — no re-trim for 10 sessions",
        "daily double bottom at support, neckline $259.49",
        "Score 6/10 Mixed",
        "Value Fair",
@@ -73520,7 +73867,7 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/reclaim scan",
        "daily CMF accumulation +0.15"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $258.60 \u00b7 trim invalidation close above $278.98",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $258.60 · trim invalidation close above $278.98",
       "risks": [
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
@@ -73837,8 +74184,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "AMZN HOLD low \u00b7 $273.24 \u00b7 watch $258.60",
-      "plan_row": "Watch $258.60 \u00b7 Invalid $278.98 \u00b7 Target $258.60",
+      "headline": "AMZN HOLD low · $273.24 · watch $258.60",
+      "plan_row": "Watch $258.60 · Invalid $278.98 · Target $258.60",
       "why_bullets": [
        "Price: trim cooldown, daily double bottom at support, support $258.60",
        "Trend: daily RSI 63, monthly trend up, weekly middle band turning up",
@@ -74223,6 +74570,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": null,
      "rsi_d": null,
      "rsi_4h": 66.83995489932906,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "4h": 1
      },
@@ -74552,7 +74908,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "not at decent S/R area: no support data",
-       "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+       "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
        "call wall 160 overhead",
        "momentum icons 5/5 (extended)"
       ],
@@ -74758,7 +75114,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "ANT HOLD low \u00b7 $152.91",
+      "headline": "ANT HOLD low · $152.91",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -74794,7 +75150,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+       "sell_line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
        "cluster_buy": false,
        "cluster_sell": false,
        "marker": {
@@ -74808,8 +75164,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 1,
         "cluster": false,
         "planned_10b5_1": false,
-        "label": "Form 4 sell $90.60 \u00b7 11-27",
-        "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+        "label": "Form 4 sell $90.60 · 11-27",
+        "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
        },
        "transactions": [
         {
@@ -74899,8 +75255,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 1,
        "cluster": false,
        "planned_10b5_1": false,
-       "label": "Form 4 sell $90.60 \u00b7 11-27",
-       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       "label": "Form 4 sell $90.60 · 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       }
      },
      "changes": [],
@@ -74931,7 +75287,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "sell_line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -74945,8 +75301,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 1,
        "cluster": false,
        "planned_10b5_1": false,
-       "label": "Form 4 sell $90.60 \u00b7 11-27",
-       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       "label": "Form 4 sell $90.60 · 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       },
       "transactions": [
        {
@@ -75036,8 +75392,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 1,
       "cluster": false,
       "planned_10b5_1": false,
-      "label": "Form 4 sell $90.60 \u00b7 11-27",
-      "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+      "label": "Form 4 sell $90.60 · 11-27",
+      "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
      }
     },
     {
@@ -75054,6 +75410,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 42.02030361289467,
      "rsi_d": 48.90753137482979,
      "rsi_4h": 52.210343504531586,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -75419,7 +75784,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 49 mid-range",
-     "fundamentals_note": "confirm \u2014 13F net selling $1.15B; price 34% above fair value",
+     "fundamentals_note": "confirm — 13F net selling $1.15B; price 34% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -75813,11 +76178,11 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/both scan",
        "daily CMF accumulation +0.19"
       ],
-      "plan": "not at this price \u00b7 watch $1,241.61\u2013$1,278.85 (support)",
+      "plan": "not at this price · watch $1,241.61–$1,278.85 (support)",
       "risks": [
        "no weekly stabilization: price -4.4% vs weekly EMA10, weekly middle band falling steep (-1.14%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-1.14%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.14%/wk) — buy conviction -1.0",
        "not at decent S/R area: +9.9% vs support $1,241.61 (key strong score 8.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.09",
@@ -76131,8 +76496,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $1,241.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "ASML WATCH low-medium \u00b7 $1,365.01 \u00b7 watch $1,241.61",
-      "plan_row": "Buy zone $1,241.61\u2013$1,278.85 \u00b7 Invalid $1,229.19 \u00b7 Target $1,536.61 \u00b7 RR 1.3\u00d7",
+      "headline": "ASML WATCH low-medium · $1,365.01 · watch $1,241.61",
+      "plan_row": "Buy zone $1,241.61–$1,278.85 · Invalid $1,229.19 · Target $1,536.61 · RR 1.3×",
       "why_bullets": [
        "Price: daily Bollinger compression forming, support $1,241.61, resistance $1,536.61",
        "Trend: daily RSI 49, monthly trend up, daily CMF accumulation +0.19",
@@ -76229,6 +76594,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 58.64417111979443,
      "rsi_d": 69.28310515627572,
      "rsi_4h": 69.27933676316647,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -76624,7 +76998,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 69 firm",
-     "fundamentals_note": "conflict \u2014 insiders net sold $250M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $250M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -76945,7 +77319,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 341.6219940185547,
      "daily_bounce_20d_low_pct": 43.76,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $400 \u00b7 exit above $419 \u00b7 target $354 \u00b7 RR 2.4\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $400 · exit above $419 · target $354 · RR 2.4× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 278.0,
@@ -76966,16 +77340,16 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 69",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
+       "3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking — no fatigue yet",
        "timeframes bullish 3/3",
        "fresh weekly break of structure up",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "trim here \u00b7 rebuy zone $353.97 \u00b7 invalidation close above $418.77",
+      "plan": "trim here · rebuy zone $353.97 · invalidation close above $418.77",
       "risks": [
-       "weekly middle band falling moderate (-0.55%/wk) \u2014 buy conviction -0.5",
-       "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "weekly middle band falling moderate (-0.55%/wk) — buy conviction -0.5",
+       "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
        "not at decent S/R area: +12.9% vs support $353.97 (key strong score 12.0)",
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
@@ -77277,15 +77651,15 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "AVGO TRIM low-medium \u00b7 $399.65 \u00b7 rebuy $353.97",
-      "plan_row": "Rebuy $353.97 \u00b7 Invalid $418.77",
+      "headline": "AVGO TRIM low-medium · $399.65 · rebuy $353.97",
+      "plan_row": "Rebuy $353.97 · Invalid $418.77",
       "why_bullets": [
        "Price: support $353.97, resistance $414.62, in sell area",
        "Trend: daily RSI 69, monthly trend up, timeframes bullish 3/3",
        "Value: Score 5/10 Mixed, Value Fair"
       ],
       "risk_line": "Risk: weekly middle band falling moderate; Form 4 insider cluster selling $276.2M net 30d",
-      "changed_line": "Changed: Now in a \ud83d\udd34 sell area; Trader flag set: SELL",
+      "changed_line": "Changed: Now in a 🔴 sell area; Trader flag set: SELL",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -77313,7 +77687,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -77327,8 +77701,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 5,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-        "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $359.52 · 12-23",
+        "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -77490,12 +77864,12 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 5,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $359.52 · 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ],
      "insider_form4": {
@@ -77525,7 +77899,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -77539,8 +77913,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 5,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $359.52 · 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -77702,8 +78076,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 5,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-      "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $359.52 · 12-23",
+      "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -77720,6 +78094,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.68837075458412,
      "rsi_d": 46.04558665306115,
      "rsi_4h": 50.3829680996048,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -78004,7 +78387,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 46 mid-range, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "confirm \u2014 insiders net sold $38M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — insiders net sold $38M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -78358,13 +78741,13 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.55%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.55%/wk — no buy unless major support",
        "no weekly stabilization: price -2.0% vs weekly EMA10, weekly middle band falling moderate (-0.55%/wk)",
-       "4th test of key support $299.86 in 6m, bounces 21%\u21929% shrinking \u2014 break risk higher, confirmation required",
+       "4th test of key support $299.86 in 6m, bounces 21%→9% shrinking — break risk higher, confirmation required",
        "trend still Down",
        "money flow distribution",
        "insiders net selling",
-       "weekly middle band falling moderate (-0.55%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.55%/wk) — buy conviction -0.5",
        "timeframes bearish 2/3",
        "fresh daily break of structure down",
        "weekly CMF distribution -0.23"
@@ -78659,7 +79042,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "AXP HOLD low \u00b7 $302.54",
+      "headline": "AXP HOLD low · $302.54",
       "plan_row": "",
       "why_bullets": [
        "Price: daily double bottom at support, support $299.86, resistance $376.72",
@@ -78667,7 +79050,7 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a, Value Fair, estimates 90d +4%"
       ],
       "risk_line": "Risk: daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.55%/wk; no weekly stabilization",
-      "changed_line": "Changed: 4H bias Bearish \u2192 Neutral; No longer aligned",
+      "changed_line": "Changed: 4H bias Bearish → Neutral; No longer aligned",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -78803,7 +79186,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ],
      "insider_form4": {
@@ -78954,6 +79337,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 50.89128046928457,
      "rsi_d": 57.80681337017841,
      "rsi_4h": 61.92552080580922,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -79349,7 +79741,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 58 firm, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -79693,12 +80085,12 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "high volatility (ATR 7.8%)",
-       "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling moderate (-0.38%/wk) \u2014 buy conviction -0.5",
+       "3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28% — no fatigue yet, rejection risk",
+       "weekly middle band falling moderate (-0.38%/wk) — buy conviction -0.5",
        "not at decent S/R area: +23.6% vs support $176.04 (strong shelf score 12.0)",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.09",
-       "interest coverage -0.6\u00d7"
+       "interest coverage -0.6×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -79992,15 +80384,15 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "BE HOLD low \u00b7 $217.51",
+      "headline": "BE HOLD low · $217.51",
       "plan_row": "",
       "why_bullets": [
        "Price: support $176.04, resistance $232.38, in reclaim/reclaim scan",
        "Trend: daily RSI 58, monthly trend up, timeframes bullish 3/3",
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
-      "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228%",
-      "changed_line": "Changed: Weekly bias Neutral \u2192 Bullish; Now aligned on all 3 timeframes; Now within 0.5x ATR of the exit trigger",
+      "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28%",
+      "changed_line": "Changed: Weekly bias Neutral → Bullish; Now aligned on all 3 timeframes; Now within 0.5x ATR of the exit trigger",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -80160,7 +80552,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "Weekly bias Neutral \u2192 Bullish",
+      "Weekly bias Neutral → Bullish",
       "Now aligned on all 3 timeframes",
       "Now within 0.5x ATR of the exit trigger"
      ],
@@ -80336,6 +80728,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 37.38029937189166,
      "rsi_d": 46.547939287831205,
      "rsi_4h": 57.54149322229786,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -80661,7 +81062,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 47 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -81299,7 +81700,7 @@ window.__BOLLINGER_TA__ = {
       "near_support": true,
       "near_resistance": false,
       "premium_discount_pct": null,
-      "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      "premium_note": "unavailable — no reliable ETH holdings/shares data"
      },
      "trader_flag": null,
      "trader_note": null,
@@ -81317,7 +81718,7 @@ window.__BOLLINGER_TA__ = {
       "conviction": "low",
       "why": [
        "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
-       "ETH $1,521.03 \u00b7 TA Down (W Bearish/D Bearish/4H Bullish) \u00b7 RSI d 47.6 w 33.4 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.16 \u00b7 ETH washout",
+       "ETH $1,521.03 · TA Down (W Bearish/D Bearish/4H Bullish) · RSI d 47.6 w 33.4 · support $1,508.51 resistance $1,754.78 · corr 0.73 beta 1.16 · ETH washout",
        "Score n/a",
        "Value Expensive",
        "support $12.80",
@@ -81327,19 +81728,19 @@ window.__BOLLINGER_TA__ = {
        "unfilled bullish FVG below",
        "revenue growth +4801%",
        "daily MACD positive",
-       "alignment \u25b22 \u25bc0"
+       "alignment ▲2 ▼0"
       ],
-      "plan": "watch zone $12.80\u2013$13.44 \u00b7 not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) \u00b7 invalidation close below $12.00 (support \u22120.75\u00d7ATR) \u00b7 target $16.41 \u00b7 RR 2.5\u00d7",
+      "plan": "watch zone $12.80–$13.44 · not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) · invalidation close below $12.00 (support −0.75×ATR) · target $16.41 · RR 2.5×",
       "risks": [
        "no weekly stabilization: price -13.0% vs weekly EMA10, weekly middle band falling steep (-0.93%/wk)",
        "trend still Down",
        "high volatility (ATR 8.0%)",
-       "weekly middle band falling steep (-0.93%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.93%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-4.6%/wk)",
        "timeframes bearish 2/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.20",
-       "ADD blocked in Down regime: only 1 confirmation family (eth) \u2014 need >=2 independent"
+       "ADD blocked in Down regime: only 1 confirmation family (eth) — need >=2 independent"
       ],
       "zone_low": 12.8,
       "zone_high": 13.44,
@@ -81910,7 +82311,7 @@ window.__BOLLINGER_TA__ = {
        "near_support": true,
        "near_resistance": false,
        "premium_discount_pct": null,
-       "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+       "premium_note": "unavailable — no reliable ETH holdings/shares data"
       },
       "sell_trend_gate": {
        "strong_uptrend": false,
@@ -81923,20 +82324,20 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (eth) \u2014 need >=2 independent",
+      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (eth) — need >=2 independent",
       "stage": 0,
       "demoted_from": "buy_starter",
       "demotion_reason": "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
       "next_trigger": "conviction rises to low-medium+ (discount / quality / confirmation improves)",
-      "headline": "BMNR WATCH low \u00b7 $13.25 \u00b7 watch $12.80",
-      "plan_row": "Buy zone $12.80\u2013$13.44 \u00b7 Invalid $12.00 \u00b7 Target $16.41 \u00b7 RR 2.5\u00d7",
+      "headline": "BMNR WATCH low · $13.25 · watch $12.80",
+      "plan_row": "Buy zone $12.80–$13.44 · Invalid $12.00 · Target $16.41 · RR 2.5×",
       "why_bullets": [
        "Price: support $12.80, resistance $16.41, unfilled bullish FVG below",
-       "Trend: ETH $1,521.03 \u00b7 TA Down \u00b7 RSI d 47.6 w 33.4 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.16 \u00b7 ETH washout, daily RSI 47, daily MACD positive",
+       "Trend: ETH $1,521.03 · TA Down · RSI d 47.6 w 33.4 · support $1,508.51 resistance $1,754.78 · corr 0.73 beta 1.16 · ETH washout, daily RSI 47, daily MACD positive",
        "Value: Score n/a, Value Expensive, revenue growth +4801%"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed: 4H bias Bearish \u2192 Neutral; No longer aligned; Now within 0.5x ATR of the exit trigger",
+      "changed_line": "Changed: 4H bias Bearish → Neutral; No longer aligned; Now within 0.5x ATR of the exit trigger",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -82000,7 +82401,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "Now within 0.5x ATR of the exit trigger"
      ],
@@ -82080,6 +82481,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 39.526704925974165,
      "rsi_d": 53.08567110997894,
      "rsi_4h": 60.907617557388406,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -82431,7 +82841,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 53 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "confirm \u2014 \u26a0\ufe0f high debt; P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — ⚠️ high debt; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -82777,7 +83187,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 562.6570037841797,
      "daily_bounce_20d_low_pct": 14.42,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $586 \u00b7 exit above $606 \u00b7 target $557 \u00b7 RR 1.4\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $586 · exit above $606 · target $557 · RR 1.4× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 512.510009765625,
@@ -82793,7 +83203,7 @@ window.__BOLLINGER_TA__ = {
       "why": [
        "Score 4/10 Mixed",
        "Value Expensive",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $557.46",
        "resistance $600.44",
        "daily RSI 53",
@@ -82803,14 +83213,14 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/reclaim scan",
        "unfilled bullish FVG below",
        "daily MACD positive",
-       "alignment \u25b22 \u25bc0"
+       "alignment ▲2 ▼0"
       ],
-      "plan": "sell/avoid \u00b7 target $557.46 \u00b7 invalidation close above $606.44",
+      "plan": "sell/avoid · target $557.46 · invalidation close above $606.44",
       "risks": [
        "no weekly stabilization: price -3.0% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
        "trend still Down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
        "weekly CMF distribution -0.15",
        "P/E expensive vs own history",
        "weekly MACD negative"
@@ -83103,15 +83513,15 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "CAT SELL low-medium \u00b7 $586.40",
+      "headline": "CAT SELL low-medium · $586.40",
       "plan_row": "Invalid $606.44",
       "why_bullets": [
        "Price: support $557.46, resistance $600.44, in sell area",
        "Trend: daily RSI 53, monthly trend up, daily MACD positive",
-       "Value: Score 4/10 Mixed, Value Expensive, \u26a0\ufe0f high debt"
+       "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed: Daily bias Bearish \u2192 Neutral; Left turnaround watch; Buy area tag cleared",
+      "changed_line": "Changed: Daily bias Bearish → Neutral; Left turnaround watch; Buy area tag cleared",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -83175,10 +83585,10 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "Daily bias Bearish \u2192 Neutral",
+      "Daily bias Bearish → Neutral",
       "Left turnaround watch",
       "Buy area tag cleared",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ],
      "insider_form4": {
@@ -83257,6 +83667,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 53.111778801308965,
      "rsi_d": 63.07872632551029,
      "rsi_4h": 69.07160959357856,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -83610,7 +84029,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly no weekly trend, daily RSI 63 firm, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -84252,7 +84671,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "CEG HOLD low \u00b7 $281.66",
+      "headline": "CEG HOLD low · $281.66",
       "plan_row": "",
       "why_bullets": [
        "Price: support $220.41, resistance $322.10, fresh daily break of structure up",
@@ -84350,6 +84769,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 35.494890564759686,
      "rsi_d": 22.0810222240015,
      "rsi_4h": 27.284465456067167,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -84367,7 +84795,7 @@ window.__BOLLINGER_TA__ = {
        "center": 153.4627,
        "kind": "shelf",
        "score": 20.0,
-       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01\u2026 (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
+       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01… (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
        "dist_pct": -0.2,
        "touches": 11,
        "weeks_in": 3,
@@ -84557,7 +84985,7 @@ window.__BOLLINGER_TA__ = {
        "tests": 7,
        "last_touch": "2026-07-01",
        "dist_pct": -0.2,
-       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01\u2026 (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
+       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01… (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
        "key_strong": true,
        "key_reason": "3+ bounces",
        "major_support": true,
@@ -84706,7 +85134,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 22 oversold, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.90B; price 64% below fair value; insiders net sold $25M (3mo)",
+     "fundamentals_note": "conflict — 🎯 opportunity flag; 13F net buying $1.90B; price 64% below fair value; insiders net sold $25M (3mo)",
      "turnaround": null,
      "area": {
       "buy": true,
@@ -85056,12 +85484,12 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low-medium",
       "why": [
-       "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "daily double bottom at support, neckline $175.43",
        "Score 6/10 Mixed",
        "Value Cheap",
        "64% below fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $153.46",
        "resistance $252.42",
        "daily RSI 22",
@@ -85073,10 +85501,10 @@ window.__BOLLINGER_TA__ = {
        "estimates 90d +3%",
        "FCF yield +14%"
       ],
-      "plan": "watch zone $153.46\u2013$158.07 \u00b7 not a buy yet: no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $148.12 (support \u22120.75\u00d7ATR) \u00b7 target $252.42 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $153.46–$158.07 · not a buy yet: no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $148.12 (support −0.75×ATR) · target $252.42 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-       "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+       "weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
        "no weekly stabilization: price -17.1% vs weekly EMA10, weekly middle band falling shallow/flat (-0.09%/wk)",
        "trend still Down",
        "monthly trend down",
@@ -85389,10 +85817,10 @@ window.__BOLLINGER_TA__ = {
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "CRM WATCH low-medium \u00b7 $153.80 \u00b7 watch $153.46",
-      "plan_row": "Buy zone $153.46\u2013$158.07 \u00b7 Invalid $148.12 \u00b7 Target $252.42 \u00b7 RR 5.0\u00d7",
+      "headline": "CRM WATCH low-medium · $153.80 · watch $153.46",
+      "plan_row": "Buy zone $153.46–$158.07 · Invalid $148.12 · Target $252.42 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, daily double bottom at support, support $153.46",
        "Trend: daily RSI 22, monthly trend down",
@@ -85427,7 +85855,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+       "sell_line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": false,
        "marker": {
@@ -85441,8 +85869,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 2,
         "cluster": false,
         "planned_10b5_1": true,
-        "label": "Form 4 sell $182.80 \u00b7 12-23",
-        "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+        "label": "Form 4 sell $182.80 · 12-23",
+        "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
        },
        "transactions": [
         {
@@ -85556,8 +85984,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 2,
        "cluster": false,
        "planned_10b5_1": true,
-       "label": "Form 4 sell $182.80 \u00b7 12-23",
-       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       "label": "Form 4 sell $182.80 · 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       }
      },
      "changes": [],
@@ -85588,7 +86016,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "sell_line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -85602,8 +86030,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 2,
        "cluster": false,
        "planned_10b5_1": true,
-       "label": "Form 4 sell $182.80 \u00b7 12-23",
-       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       "label": "Form 4 sell $182.80 · 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       },
       "transactions": [
        {
@@ -85717,8 +86145,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 2,
       "cluster": false,
       "planned_10b5_1": true,
-      "label": "Form 4 sell $182.80 \u00b7 12-23",
-      "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+      "label": "Form 4 sell $182.80 · 12-23",
+      "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
      }
     },
     {
@@ -85735,6 +86163,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 57.727787269145374,
      "rsi_d": 57.96233882521954,
      "rsi_4h": 59.685196320495656,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -86060,7 +86497,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 58 firm, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 insiders net sold $165M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $165M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -86393,8 +86830,8 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "not at decent S/R area: +18.2% vs support $217.50 (key strong score 7.3)",
-       "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
-       "interest coverage -3.5\u00d7",
+       "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "interest coverage -3.5×",
        "insiders net sold $165M",
        "P/E expensive vs own history"
       ],
@@ -86672,7 +87109,7 @@ window.__BOLLINGER_TA__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "interest coverage -3.5\u00d7",
+      "counter_evidence": "interest coverage -3.5×",
       "sell_trend_gate": {
        "strong_uptrend": false,
        "weekly_slope_positive": true,
@@ -86684,7 +87121,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "CRWD HOLD low \u00b7 $257.07",
+      "headline": "CRWD HOLD low · $257.07",
       "plan_row": "",
       "why_bullets": [
        "Price: support $217.50, resistance $286.99, unfilled bullish FVG below",
@@ -86720,7 +87157,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -86734,8 +87171,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 6,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-        "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $248.21 · 12-22",
+        "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -86897,8 +87334,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 6,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $248.21 · 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [],
@@ -86929,7 +87366,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -86943,8 +87380,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 6,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $248.21 · 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -87106,8 +87543,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 6,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-      "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $248.21 · 12-22",
+      "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -87124,6 +87561,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.23925042885336,
      "rsi_d": 40.908510934324404,
      "rsi_4h": 42.89018956480008,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -87477,7 +87923,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 41 weak",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -87841,9 +88287,9 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.1% (was 9.6% 5 bars ago), -1.7% vs middle band, %B 0.29",
+       "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 8.1% (was 9.6% 5 bars ago), -1.7% vs middle band, %B 0.29",
        "trend still Down",
-       "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.05",
        "weekly MACD negative"
@@ -88125,7 +88571,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "GLD HOLD low \u00b7 $331.31",
+      "headline": "GLD HOLD low · $331.31",
       "plan_row": "",
       "why_bullets": [
        "Price: support $316.36, resistance $362.35",
@@ -88223,6 +88669,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 42.749585568788845,
      "rsi_d": 53.50476851781573,
      "rsi_4h": 60.60392622634084,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -88577,7 +89032,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 54 mid-range, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; 13F net selling $462M",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; 13F net selling $462M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -88870,7 +89325,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 620302,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 1.15,
@@ -88980,11 +89435,11 @@ window.__BOLLINGER_TA__ = {
        "P/E cheap vs own history",
        "unfilled bullish FVG below"
       ],
-      "plan": "trim here \u00b7 rebuy zone $271.54 \u00b7 invalidation close above $300.78",
+      "plan": "trim here · rebuy zone $271.54 · invalidation close above $300.78",
       "risks": [
        "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.06%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-1.06%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.06%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "fresh daily break of structure down",
        "weekly CMF distribution -0.24"
@@ -89293,8 +89748,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "GOOG TRIM low-medium \u00b7 $285.50 \u00b7 rebuy $271.54",
-      "plan_row": "Rebuy $271.54 \u00b7 Invalid $300.78",
+      "headline": "GOOG TRIM low-medium · $285.50 · rebuy $271.54",
+      "plan_row": "Rebuy $271.54 · Invalid $300.78",
       "why_bullets": [
        "Price: daily double bottom at support, support $271.54, resistance $297.80",
        "Trend: daily RSI 54, monthly trend up, daily CMF accumulation +0.14",
@@ -89491,6 +89946,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 39.65969175353017,
      "rsi_d": 37.283452206849375,
      "rsi_4h": 40.20534297135943,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -89832,7 +90296,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 37 weak",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -90156,7 +90620,7 @@ window.__BOLLINGER_TA__ = {
       "Dollar headwind (DXY up)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $3 \u00b7 exit above $3 \u00b7 target $2 \u00b7 RR 1.4\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $3 · exit above $3 · target $2 · RR 1.4× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 2.640000104904175,
@@ -90181,15 +90645,15 @@ window.__BOLLINGER_TA__ = {
        "FCF YoY +106%",
        "Bollinger squeeze coil"
       ],
-      "plan": "not at this price \u00b7 watch $2.19\u2013$2.26 (support)",
+      "plan": "not at this price · watch $2.19–$2.26 (support)",
       "risks": [
-       "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 13 < D 20 (J -2) (crossed down 4w ago (2026-11-23)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 13 < D 20 (J -2) (crossed down 4w ago (2026-11-23)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
        "no weekly stabilization: price -6.5% vs weekly EMA10, weekly middle band falling steep (-1.26%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 16.4% 5 bars ago), -3.5% vs middle band, %B 0.12",
+       "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 16.4% 5 bars ago), -3.5% vs middle band, %B 0.12",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.26%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.26%/wk) — buy conviction -1.0",
        "not at decent S/R area: +22.4% vs support $2.19 (strong shelf score 10.0)",
        "timeframes bearish 3/3",
        "fresh daily break of structure down",
@@ -90494,8 +90958,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $2.19 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "GRAB WATCH low \u00b7 $2.68 \u00b7 watch $2.19",
-      "plan_row": "Buy zone $2.19\u2013$2.26 \u00b7 Invalid $2.17 \u00b7 Target $3.00 \u00b7 RR 0.6\u00d7",
+      "headline": "GRAB WATCH low · $2.68 · watch $2.19",
+      "plan_row": "Buy zone $2.19–$2.26 · Invalid $2.17 · Target $3.00 · RR 0.6×",
       "why_bullets": [
        "Price: support $2.19, resistance $3.00",
        "Trend: daily RSI 37, monthly trend down",
@@ -90884,6 +91348,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 59.24396643362005,
      "rsi_d": 67.81725347589799,
      "rsi_4h": 69.13637605122507,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -91226,7 +91699,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 68 firm, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 13F net buying $1.04B; insiders net sold $60M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 13F net buying $1.04B; insiders net sold $60M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -91478,7 +91951,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 899060,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 0.72,
@@ -91547,7 +92020,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 658.6214965820312,
      "daily_bounce_20d_low_pct": 28.62,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $730 \u00b7 exit above $801 \u00b7 target $538 \u00b7 RR 2.7\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $730 · exit above $801 · target $538 · RR 2.7× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 567.75,
@@ -91561,7 +92034,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 5/10 Mixed",
        "Value Fair",
        "support $538.26",
@@ -91569,14 +92042,14 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 68",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
+       "3rd test of key support $538.26 in 6m, bounces still strong 28%→45% — no fatigue yet",
        "weekly middle band turning up (+0.51%/wk)",
        "timeframes bullish 3/3",
        "weekly MACD positive",
        "unfilled bullish FVG below",
        "revenue growth +26%"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $538.26 · trim invalidation close above $801.46",
       "risks": [
        "insiders net selling",
        "not at decent S/R area: +35.7% vs support $538.26 (key strong score 20.0)",
@@ -91876,15 +92349,15 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "META HOLD low \u00b7 $730.22 \u00b7 watch $538.26",
-      "plan_row": "Watch $538.26 \u00b7 Invalid $801.46 \u00b7 Target $538.26",
+      "headline": "META HOLD low · $730.22 · watch $538.26",
+      "plan_row": "Watch $538.26 · Invalid $801.46 · Target $538.26",
       "why_bullets": [
        "Price: support $538.26, resistance $756.28, in sell area",
        "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
        "Value: Score 5/10 Mixed, Value Fair, revenue growth +26%"
       ],
       "risk_line": "Risk: insiders net selling; not at decent S/R area",
-      "changed_line": "Changed: \u25bc alignments 0\u21922",
+      "changed_line": "Changed: ▼ alignments 0→2",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -92068,7 +92541,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "\u25bc alignments 0\u21922"
+      "▼ alignments 0→2"
      ],
      "insider_form4": {
       "available": true,
@@ -92266,6 +92739,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 45.453895555651805,
      "rsi_d": 51.6685835440427,
      "rsi_4h": 54.011078413371585,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -92631,7 +93113,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 52 mid-range, 4H MACD negative and falling",
-     "fundamentals_note": "mixed \u2014 13F net buying $153M; P/E expensive vs own history/sector",
+     "fundamentals_note": "mixed — 13F net buying $153M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -92880,7 +93362,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 482449,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "implied_move": {
        "pct": 2.35,
@@ -92988,8 +93470,8 @@ window.__BOLLINGER_TA__ = {
        "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling steep (-1.14%/wk)",
        "trend still Down",
        "high volatility (ATR 7.5%)",
-       "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling steep (-1.14%/wk) \u2014 buy conviction -1.0",
+       "3rd test of key resistance $254.60 in 6m, rejections still strong 36%→54% — no fatigue yet, rejection risk",
+       "weekly middle band falling steep (-1.14%/wk) — buy conviction -1.0",
        "not at decent S/R area: +12.7% vs support $145.97 (strong shelf score 12.0)",
        "weekly CMF distribution -0.12",
        "P/E expensive vs own history",
@@ -93287,7 +93769,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "MRVL HOLD low \u00b7 $164.58",
+      "headline": "MRVL HOLD low · $164.58",
       "plan_row": "",
       "why_bullets": [
        "Price: support $145.97, resistance $254.60, fresh daily break of structure up",
@@ -93603,6 +94085,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 46.22140939153597,
      "rsi_d": 46.64881955272288,
      "rsi_4h": 55.078698597944985,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -93946,7 +94437,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 47 mid-range, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 13F net buying $1.20B",
+     "fundamentals_note": "conflict — 13F net buying $1.20B",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -94287,7 +94778,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) \u2014 daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
+       "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) — daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
        "daily double bottom at support, neckline $517.78",
        "Score 6/10 Mixed",
        "Value Fair",
@@ -94598,7 +95089,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "MSFT HOLD low \u00b7 $460.21",
+      "headline": "MSFT HOLD low · $460.21",
       "plan_row": "",
       "why_bullets": [
        "Price: at major support $442.91, daily double bottom at support, resistance $488.60",
@@ -94845,6 +95336,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.1652297980019,
      "rsi_d": 44.54064859455659,
      "rsi_4h": 48.803513131944634,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -95215,7 +95715,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 45 weak",
-     "fundamentals_note": "confirm \u2014 \u2702\ufe0f buyback shrinking share count; \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); 13F net selling $781M",
+     "fundamentals_note": "confirm — ✂️ buyback shrinking share count; 🪤 TRAP flag; insiders net sold $141M (3mo); 13F net selling $781M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -95582,8 +96082,8 @@ window.__BOLLINGER_TA__ = {
        "Score 3/10 Weak",
        "Value Expensive",
        ">+300% above fair value",
-       "\ud83e\udea4 trap flag",
-       "\ud83d\udcb8 burning cash",
+       "🪤 trap flag",
+       "💸 burning cash",
        "support $89.65",
        "resistance $254.92",
        "daily RSI 45",
@@ -95600,8 +96100,8 @@ window.__BOLLINGER_TA__ = {
        "trend still Down",
        "insiders net selling",
        "high volatility (ATR 11.6%)",
-       "3rd test of key resistance $254.92 in 6m, rejections still strong 43%\u219256% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling steep (-2.53%/wk) \u2014 buy conviction -1.0",
+       "3rd test of key resistance $254.92 in 6m, rejections still strong 43%→56% — no fatigue yet, rejection risk",
+       "weekly middle band falling steep (-2.53%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "health dots 4/7 red",
        "weekly CMF distribution -0.30"
@@ -95904,7 +96404,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "NBIS HOLD low \u00b7 $95.31",
+      "headline": "NBIS HOLD low · $95.31",
       "plan_row": "",
       "why_bullets": [
        "Price: support $89.65, resistance $254.92",
@@ -95912,7 +96412,7 @@ window.__BOLLINGER_TA__ = {
        "Value: Score 3/10 Weak, Value Expensive, >+300% above fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
-      "changed_line": "Changed: 4H bias Bearish \u2192 Neutral; No longer aligned",
+      "changed_line": "Changed: 4H bias Bearish → Neutral; No longer aligned",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -96096,7 +96596,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ],
      "insider_form4": {
@@ -96295,6 +96795,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 49.555549224926196,
      "rsi_d": 59.41396891831118,
      "rsi_4h": 63.16403929174616,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -96686,7 +97195,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 59 firm, daily MACD turning up, pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
+     "fundamentals_note": "confirm — 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -97049,12 +97558,12 @@ window.__BOLLINGER_TA__ = {
       "conviction": "medium",
       "why": [
        "weekly EMA10 reclaim (+4.2% vs EMA10, weekly middle slope -3.7%/5w)",
-       "4th test of key resistance $6.69 in 6m, bounces 15%\u219220% \u2014 breakout odds rising",
+       "4th test of key resistance $6.69 in 6m, bounces 15%→20% — breakout odds rising",
        "daily double bottom at support, neckline $6.65",
        "Score n/a",
-       "\ud83e\udea4 trap flag",
-       "\u26a0\ufe0f high debt",
-       "\ud83d\udcb8 burning cash",
+       "🪤 trap flag",
+       "⚠️ high debt",
+       "💸 burning cash",
        "support $6.41",
        "resistance $6.69",
        "daily RSI 59",
@@ -97066,13 +97575,13 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "RS 20d +12% leader"
       ],
-      "plan": "sell/avoid \u00b7 target $6.41 \u00b7 invalidation close above $6.76",
+      "plan": "sell/avoid · target $6.41 · invalidation close above $6.76",
       "risks": [
-       "weekly Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.4% vs middle band, %B 0.49",
+       "weekly Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.4% vs middle band, %B 0.49",
        "trend still Down",
-       "weekly middle band falling steep (-0.74%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.74%/wk) — buy conviction -1.0",
        "fresh daily break of structure down",
-       "interest coverage -3.8\u00d7",
+       "interest coverage -3.8×",
        "weekly MACD negative"
       ],
       "zone_low": null,
@@ -97390,12 +97899,12 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "NEXT SELL medium \u00b7 $6.58",
+      "headline": "NEXT SELL medium · $6.58",
       "plan_row": "Invalid $6.76",
       "why_bullets": [
-       "Price: 4th test of key resistance $6.69 in 6m, bounces 15%\u219220%, daily double bottom at support, support $6.41",
+       "Price: 4th test of key resistance $6.69 in 6m, bounces 15%→20%, daily double bottom at support, support $6.41",
        "Trend: weekly EMA10 reclaim, daily RSI 59, monthly trend mixed",
-       "Value: Score n/a, \ud83e\udea4 trap flag, \u26a0\ufe0f high debt"
+       "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
       ],
       "risk_line": "Risk: weekly Bollinger compression forming; trend still Down",
       "changed_line": "Changed: Trader flag cleared",
@@ -97490,6 +97999,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 43.502651273444215,
      "rsi_d": 61.7397595007428,
      "rsi_4h": 70.64215575024059,
+     "prediction": null,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -97862,7 +98372,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 62 firm, daily MACD turning up, 4H MACD positive and rising, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "lean positive \u2014 13F net buying $154M; price 30% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "lean positive — 13F net buying $154M; price 30% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -98247,9 +98757,9 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "not at this price \u00b7 watch $61.39\u2013$63.23 (support)",
+      "plan": "not at this price · watch $61.39–$63.23 (support)",
       "risks": [
-       "weekly middle band falling steep (-0.72%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.72%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "daily at upper Bollinger band",
        "weekly CMF distribution -0.19"
@@ -98576,8 +99086,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $61.39 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "NFLX WATCH low-medium \u00b7 $64.75 \u00b7 watch $61.39",
-      "plan_row": "Buy zone $61.39\u2013$63.23 \u00b7 Invalid $60.78 \u00b7 Target $70.58 \u00b7 RR 1.5\u00d7",
+      "headline": "NFLX WATCH low-medium · $64.75 · watch $61.39",
+      "plan_row": "Buy zone $61.39–$63.23 · Invalid $60.78 · Target $70.58 · RR 1.5×",
       "why_bullets": [
        "Price: daily double bottom at support, support $61.39, resistance $70.58",
        "Trend: weekly EMA10 reclaim, daily RSI 62, monthly trend mixed",
@@ -98846,6 +99356,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 35.800162350664536,
      "rsi_d": 31.836623671278915,
      "rsi_4h": 40.24495410912243,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -99176,7 +99695,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 32 weak, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 13F net buying $141M; price 20% below fair value",
+     "fundamentals_note": "conflict — 13F net buying $141M; price 20% below fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -99437,7 +99956,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 450728,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "implied_move": {
        "pct": 1.58,
@@ -99529,14 +100048,14 @@ window.__BOLLINGER_TA__ = {
        "FCF yield +7%",
        "FCF YoY +32%"
       ],
-      "plan": "watch zone $70.49\u2013$72.60 \u00b7 not a buy yet: no buy: daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) \u00b7 invalidation close below $67.55 (support \u22120.75\u00d7ATR) \u00b7 target $156.43 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $70.49–$72.60 · not a buy yet: no buy: daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) · invalidation close below $67.55 (support −0.75×ATR) · target $156.43 · RR 5.0×",
       "risks": [
-       "daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down, weekly middle -1.10%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down, weekly middle -1.10%/wk — no buy unless major support",
        "no weekly stabilization: price -16.7% vs weekly EMA10, weekly middle band falling steep (-1.10%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.10%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.10%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-3.5%/wk)",
        "not at decent S/R area: +10.8% vs support $70.49 (weak shelf score 6.3)",
        "timeframes bearish 3/3",
@@ -99829,8 +100348,8 @@ window.__BOLLINGER_TA__ = {
       "demoted_from": "buy_starter",
       "demotion_reason": "no buy: daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce)",
       "next_trigger": "price reaches major support $70.49 (within 8% above it), or daily Bollinger lower+middle flatten/reclaim (bands stop sloping down)",
-      "headline": "NOW WATCH low \u00b7 $78.08 \u00b7 watch $70.49",
-      "plan_row": "Buy zone $70.49\u2013$72.60 \u00b7 Invalid $67.55 \u00b7 Target $156.43 \u00b7 RR 5.0\u00d7",
+      "headline": "NOW WATCH low · $78.08 · watch $70.49",
+      "plan_row": "Buy zone $70.49–$72.60 · Invalid $67.55 · Target $156.43 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, support $70.49, resistance $158.01",
        "Trend: daily RSI 32, monthly trend down, daily MACD positive",
@@ -100001,6 +100520,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.460569892235554,
      "rsi_d": 45.84219955255288,
      "rsi_4h": 55.734889697559915,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -100348,7 +100876,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 46 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $958M; price 44% below fair value",
+     "fundamentals_note": "conflict — 🎯 opportunity flag; 13F net buying $958M; price 44% below fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -100731,7 +101259,7 @@ window.__BOLLINGER_TA__ = {
        "Score 10/10 Strongest",
        "Value Cheap",
        "44% below fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $136.15",
        "resistance $173.07",
        "daily RSI 46",
@@ -100742,17 +101270,17 @@ window.__BOLLINGER_TA__ = {
        "daily CMF accumulation +0.19",
        "P/E cheap vs own history"
       ],
-      "plan": "starter zone $136.15\u2013$142.96 \u00b7 invalidation close below $129.33 (support \u22120.75\u00d7ATR) \u00b7 target $173.07 \u00b7 RR 2.8\u00d7 \u00b7 add on confirmation (reclaim / confirmed turnaround)",
+      "plan": "starter zone $136.15–$142.96 · invalidation close below $129.33 (support −0.75×ATR) · target $173.07 · RR 2.8× · add on confirmation (reclaim / confirmed turnaround)",
       "risks": [
        "no weekly stabilization: price -10.5% vs weekly EMA10, weekly middle band falling steep (-1.66%/wk)",
        "trend still Down",
        "high volatility (ATR 6.5%)",
-       "weekly middle band falling steep (-1.66%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.66%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.25",
        "weekly MACD negative",
        "conviction capped at medium: no weekly stabilization (extreme discount exception)",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 136.15,
       "zone_high": 142.96,
@@ -101047,18 +101575,18 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 1,
-      "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
-      "headline": "NVDA BUY STARTER medium \u00b7 $140.81",
-      "plan_row": "Buy zone $136.15\u2013$142.96 \u00b7 Invalid $129.33 \u00b7 Target $173.07 \u00b7 RR 2.8\u00d7",
+      "next_trigger": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
+      "headline": "NVDA BUY STARTER medium · $140.81",
+      "plan_row": "Buy zone $136.15–$142.96 · Invalid $129.33 · Target $173.07 · RR 2.8×",
       "why_bullets": [
        "Price: lower-band curl at major support $136.15, resistance $173.07, in reclaim/both scan",
        "Trend: daily RSI 46, monthly trend up, daily CMF accumulation +0.19",
        "Value: Score 10/10 Strongest, Value Cheap, 44% below fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed: 4H bias Bearish \u2192 Neutral; No longer aligned; No longer near the exit trigger",
+      "changed_line": "Changed: 4H bias Bearish → Neutral; No longer aligned; No longer near the exit trigger",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -101242,7 +101770,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "No longer near the exit trigger"
      ],
@@ -101442,6 +101970,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 43.214899026945105,
      "rsi_d": 45.56939846496148,
      "rsi_4h": 45.84639426307011,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -101835,7 +102372,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 46 mid-range",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -102172,12 +102709,12 @@ window.__BOLLINGER_TA__ = {
        "daily double bottom at support, neckline $48.66",
        "Score 4/10 Mixed",
        "Value Cheap",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $37.75",
        "resistance $41.00",
        "daily RSI 46",
        "monthly trend down",
-       "4th test of key support $37.75 in 6m, bounces still strong 9%\u219212% \u2014 no fatigue yet",
+       "4th test of key support $37.75 in 6m, bounces still strong 9%→12% — no fatigue yet",
        "decent S/R area: +4.1% above support $37.75 (key strong score 7.3)",
        "P/E cheap vs own history",
        "weekly MACD positive",
@@ -102190,7 +102727,7 @@ window.__BOLLINGER_TA__ = {
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-0.97%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.97%/wk) — buy conviction -1.0",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.15",
        "daily CMF distribution -0.28"
@@ -102494,12 +103031,12 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "NVO HOLD low \u00b7 $39.28",
+      "headline": "NVO HOLD low · $39.28",
       "plan_row": "",
       "why_bullets": [
        "Price: lower-band curl at major support $37.75, daily double bottom at support, resistance $41.00",
        "Trend: daily RSI 46, monthly trend down, weekly MACD positive",
-       "Value: Score 4/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+       "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
       "changed_line": "Changed: No longer near the exit trigger",
@@ -102594,6 +103131,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.13531433487849,
      "rsi_d": 56.11923392187997,
      "rsi_4h": 60.497659603573226,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -102919,7 +103465,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 56 firm",
-     "fundamentals_note": "confirm \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt; 13F net selling $271M",
+     "fundamentals_note": "confirm — P/E cheap vs own history/sector; ⚠️ high debt; 13F net selling $271M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -103303,7 +103849,7 @@ window.__BOLLINGER_TA__ = {
        "weekly double bottom at support, neckline $117.67",
        "Score 2/10 Weak",
        "Value Fair",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $113.94",
        "resistance $126.22",
        "daily RSI 56",
@@ -103317,7 +103863,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "trend still Down",
-       "weekly middle band falling steep (-0.88%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.88%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.12",
        "weekly MACD negative"
@@ -103620,12 +104166,12 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "ORCL HOLD low \u00b7 $117.82",
+      "headline": "ORCL HOLD low · $117.82",
       "plan_row": "",
       "why_bullets": [
        "Price: weekly double bottom at support, support $113.94, resistance $126.22",
        "Trend: daily RSI 56, monthly trend mixed, daily CMF accumulation +0.09",
-       "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
       "risk_line": "Risk: trend still Down; weekly middle band falling steep",
       "changed_line": "",
@@ -103744,6 +104290,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 67.14004527934827,
      "rsi_d": 71.47896232539986,
      "rsi_4h": 68.65627503815766,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -104099,7 +104654,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 71 firm, daily MACD turning up, pressing shelf resistance",
-     "fundamentals_note": "conflict \u2014 insiders net sold $91M (3mo); \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $91M (3mo); 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -104350,8 +104905,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 264663,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 1.78,
@@ -104423,7 +104978,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $497 \u00b7 exit above $504 \u00b7 target $362 \u00b7 RR 19.5\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $497 · exit above $504 · target $362 · RR 19.5× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 337.2300109863281,
@@ -104437,7 +104992,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 6/10 Mixed",
        "Value Expensive",
        "support $361.82",
@@ -104445,17 +105000,17 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 71",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $361.82 in 6m, bounces still strong 10%\u219212% \u2014 no fatigue yet",
+       "3rd test of key support $361.82 in 6m, bounces still strong 10%→12% — no fatigue yet",
        "weekly middle band turning up (+1.56%/wk)",
        "timeframes bullish 3/3",
        "fresh weekly break of structure up",
        "fresh daily break of structure up",
        "daily CMF accumulation +0.12"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $503.50",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $361.82 · trim invalidation close above $503.50",
       "risks": [
        "not at decent S/R area: +37.3% vs support $361.82 (key strong score 10.4)",
-       "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
        "weekly at upper Bollinger band",
        "health dots 3/7 red",
        "insiders net sold $91M"
@@ -104755,8 +105310,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "PANW HOLD low \u00b7 $496.60 \u00b7 watch $361.82",
-      "plan_row": "Watch $361.82 \u00b7 Invalid $503.50 \u00b7 Target $361.82",
+      "headline": "PANW HOLD low · $496.60 · watch $361.82",
+      "plan_row": "Watch $361.82 · Invalid $503.50 · Target $361.82",
       "why_bullets": [
        "Price: support $361.82, resistance $503.50, in sell area",
        "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
@@ -104791,7 +105346,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -104805,8 +105360,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 4,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-        "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $414.83 · 12-17",
+        "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -104968,8 +105523,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $414.83 · 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [],
@@ -105000,7 +105555,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -105014,8 +105569,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $414.83 · 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -105177,8 +105732,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $414.83 · 12-17",
+      "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -105195,6 +105750,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 37.8708402302392,
      "rsi_d": 26.139844663986196,
      "rsi_4h": 32.24737624721864,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -105533,7 +106097,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 26 oversold, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; insiders net sold $35M (3mo)",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; insiders net sold $35M (3mo)",
      "turnaround": null,
      "area": {
       "buy": true,
@@ -105901,7 +106465,7 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "Score 6/10 Mixed",
        "Value Cheap",
        "support $8.83",
@@ -105915,16 +106479,16 @@ window.__BOLLINGER_TA__ = {
        "FCF yield +9%",
        "short interest 23% (squeeze fuel)"
       ],
-      "plan": "watch zone $8.83\u2013$9.09 \u00b7 not a buy yet: no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $8.47 (support \u22120.75\u00d7ATR) \u00b7 target $14.20 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $8.83–$9.09 · not a buy yet: no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $8.47 (support −0.75×ATR) · target $14.20 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-       "daily Bollinger lower -11.2%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk \u2014 no buy unless major support",
+       "weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "daily Bollinger lower -11.2%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk — no buy unless major support",
        "no weekly stabilization: price -17.9% vs weekly EMA10, weekly middle band falling steep (-0.89%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
        "insiders net selling",
-       "weekly middle band falling steep (-0.89%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.89%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-5.9%/wk)",
        "weekly sticking to lower Bollinger band, bands sloping down",
        "timeframes bearish 3/3",
@@ -106220,10 +106784,10 @@ window.__BOLLINGER_TA__ = {
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "PATH WATCH low \u00b7 $8.99 \u00b7 watch $8.83",
-      "plan_row": "Buy zone $8.83\u2013$9.09 \u00b7 Invalid $8.47 \u00b7 Target $14.20 \u00b7 RR 5.0\u00d7",
+      "headline": "PATH WATCH low · $8.99 · watch $8.83",
+      "plan_row": "Buy zone $8.83–$9.09 · Invalid $8.47 · Target $14.20 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, support $8.83, resistance $14.20",
        "Trend: daily RSI 26, monthly trend down",
@@ -106514,6 +107078,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 60.66311171018677,
      "rsi_d": 69.19443205508756,
      "rsi_4h": 71.82855449074788,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -106864,7 +107437,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 69 firm, daily MACD turning up, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "conflict \u2014 insiders net sold $126M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $126M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -107206,7 +107779,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $208 \u00b7 exit above $213 \u00b7 target $157 \u00b7 RR 9.9\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $208 · exit above $213 · target $157 · RR 9.9× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 151.50999450683594,
@@ -107220,7 +107793,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 9/10 Strongest",
        "Value Expensive",
        "support $157.31",
@@ -107234,10 +107807,10 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.10",
        "daily CMF accumulation +0.20"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $157.31 · trim invalidation close above $212.94",
       "risks": [
        "not at decent S/R area: +32.1% vs support $157.31 (strong shelf score 12.0)",
-       "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
        "weekly at upper Bollinger band",
        "daily at upper Bollinger band",
        "insiders net sold $126M"
@@ -107529,15 +108102,15 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "PLTR HOLD low \u00b7 $207.83 \u00b7 watch $157.31",
-      "plan_row": "Watch $157.31 \u00b7 Invalid $212.94 \u00b7 Target $157.31",
+      "headline": "PLTR HOLD low · $207.83 · watch $157.31",
+      "plan_row": "Watch $157.31 · Invalid $212.94 · Target $157.31",
       "why_bullets": [
        "Price: support $157.31, resistance $212.94, in sell area",
        "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
        "Value: Score 9/10 Strongest, Value Expensive, health dots 6/7 green"
       ],
       "risk_line": "Risk: not at decent S/R area; Form 4 insider cluster selling $25.0M net 30d",
-      "changed_line": "Changed: Now in a \ud83d\udd34 sell area; Trader flag set: SELL",
+      "changed_line": "Changed: Now in a 🔴 sell area; Trader flag set: SELL",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -107565,7 +108138,7 @@ window.__BOLLINGER_TA__ = {
        "material_buy": false,
        "material_sell": true,
        "buy_line": null,
-       "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+       "sell_line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
        "cluster_buy": false,
        "cluster_sell": true,
        "marker": {
@@ -107579,8 +108152,8 @@ window.__BOLLINGER_TA__ = {
         "people_30d": 4,
         "cluster": true,
         "planned_10b5_1": true,
-        "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-        "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+        "label": "Form 4 cluster sell $176.30 · 12-17",
+        "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
        },
        "transactions": [
         {
@@ -107742,12 +108315,12 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $176.30 · 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       }
      },
      "changes": [
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ],
      "insider_form4": {
@@ -107777,7 +108350,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -107791,8 +108364,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $176.30 · 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -107954,8 +108527,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $176.30 · 12-17",
+      "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -107972,6 +108545,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.51924987210147,
      "rsi_d": 67.5147196135977,
      "rsi_4h": 74.73168689308541,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -108331,7 +108905,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 68 firm, daily MACD turning up, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "lean negative \u2014 13F net selling $231M; \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "lean negative — 13F net selling $231M; 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -108707,9 +109281,9 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "not at this price \u00b7 watch $91.61\u2013$94.36 (support)",
+      "plan": "not at this price · watch $91.61–$94.36 (support)",
       "risks": [
-       "weekly middle band falling steep (-2.31%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-2.31%/wk) — buy conviction -1.0",
        "not at decent S/R area: +26.0% vs support $91.61 (strong shelf score 12.0)",
        "daily at upper Bollinger band",
        "weekly CMF distribution -0.19",
@@ -109021,8 +109595,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $91.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "RDDT WATCH low-medium \u00b7 $115.46 \u00b7 watch $91.61",
-      "plan_row": "Buy zone $91.61\u2013$94.36 \u00b7 Invalid $90.69 \u00b7 Target $128.91 \u00b7 RR 0.5\u00d7",
+      "headline": "RDDT WATCH low-medium · $115.46 · watch $91.61",
+      "plan_row": "Buy zone $91.61–$94.36 · Invalid $90.69 · Target $128.91 · RR 0.5×",
       "why_bullets": [
        "Price: support $91.61, resistance $128.91, daily compression breakout",
        "Trend: weekly EMA10 reclaim, daily RSI 68, timeframes bullish 2/3",
@@ -109411,6 +109985,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 62.98767431447937,
      "rsi_d": 69.48871120179751,
      "rsi_4h": 73.60667221028561,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -109773,7 +110356,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 69 firm, daily MACD turning up, 4H MACD positive and rising, pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.29B; price >300% above fair value",
+     "fundamentals_note": "confirm — 🎯 opportunity flag; 13F net buying $1.29B; price >300% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -110103,7 +110686,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $178 \u00b7 exit above $183 \u00b7 target $149 \u00b7 RR 6.1\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $178 · exit above $183 · target $149 · RR 6.1× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 123.73999786376953,
@@ -110117,11 +110700,11 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 8/10 Solid",
        "Value Expensive",
        ">+300% above fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $149.00",
        "resistance $181.53",
        "daily RSI 69",
@@ -110133,7 +110716,7 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.18",
        "daily CMF accumulation +0.41"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $149.00 \u00b7 trim invalidation close above $183.35",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $149.00 · trim invalidation close above $183.35",
       "risks": [
        "not at decent S/R area: +19.8% vs support $149.00 (strong shelf score 10.2)",
        "weekly at upper Bollinger band",
@@ -110431,8 +111014,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "SHOP HOLD low \u00b7 $178.48 \u00b7 watch $149.00",
-      "plan_row": "Watch $149.00 \u00b7 Invalid $183.35 \u00b7 Target $149.00",
+      "headline": "SHOP HOLD low · $178.48 · watch $149.00",
+      "plan_row": "Watch $149.00 · Invalid $183.35 · Target $149.00",
       "why_bullets": [
        "Price: support $149.00, resistance $181.53, in sell area",
        "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
@@ -110529,6 +111112,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.84882918631117,
      "rsi_d": 48.603049219092604,
      "rsi_4h": 57.022255843660595,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -110883,7 +111475,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -111244,7 +111836,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 12.994749832153321,
      "daily_bounce_20d_low_pct": 13.72,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $13 \u00b7 exit above $14 \u00b7 target $12 \u00b7 RR 2.2\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $13 · exit above $14 · target $12 · RR 2.2× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 11.699999809265137,
@@ -111270,14 +111862,14 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "short interest 18% (squeeze fuel)"
       ],
-      "plan": "sell/avoid \u00b7 target $11.95 \u00b7 invalidation close above $13.92",
+      "plan": "sell/avoid · target $11.95 · invalidation close above $13.92",
       "risks": [
-       "daily Bollinger lower -0.2%/wk + middle -1.3%/wk sloping down, weekly middle -1.30%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -0.2%/wk + middle -1.3%/wk sloping down, weekly middle -1.30%/wk — no buy unless major support",
        "no weekly stabilization: price -4.7% vs weekly EMA10, weekly middle band falling steep (-1.30%/wk)",
        "daily Bollinger compression forming (bounce risk): bandwidth 15.2% (was 17.3% 5 bars ago), +2.4% vs middle band, %B 0.66",
        "trend still Down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.30%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.30%/wk) — buy conviction -1.0",
        "not at decent S/R area: +11.3% vs support $11.95 (key strong score 6.3)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.12",
@@ -111581,7 +112173,7 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "SOFI SELL low \u00b7 $13.31",
+      "headline": "SOFI SELL low · $13.31",
       "plan_row": "Invalid $13.92",
       "why_bullets": [
        "Price: support $11.95, resistance $13.79, in sell area",
@@ -111589,7 +112181,7 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a, Value Fair, revenue growth +44%"
       ],
       "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.3%/wk sloping down, weekly middle -1.30%/wk; no weekly stabilization",
-      "changed_line": "Changed: 4H bias Bearish \u2192 Neutral; No longer aligned; Now in a \ud83d\udd34 sell area",
+      "changed_line": "Changed: 4H bias Bearish → Neutral; No longer aligned; Now in a 🔴 sell area",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -111653,9 +112245,9 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "No longer near the exit trigger"
      ],
      "insider_form4": {
@@ -111733,6 +112325,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": null,
      "rsi_d": 62.452947992027816,
      "rsi_4h": 62.444516173384876,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "daily": 1,
       "4h": 1
@@ -111965,7 +112566,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "daily RSI 62 firm",
-     "fundamentals_note": "conflict \u2014 13F net selling $727M; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 13F net selling $727M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -112266,7 +112867,7 @@ window.__BOLLINGER_TA__ = {
        "not at decent S/R area: +47.8% vs support $104.83 (strong shelf score 10.0)",
        "health dots 4/7 red",
        "daily at upper Bollinger band",
-       "interest coverage -1.2\u00d7"
+       "interest coverage -1.2×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -112533,7 +113134,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "SPCX HOLD low \u00b7 $154.91",
+      "headline": "SPCX HOLD low · $154.91",
       "plan_row": "",
       "why_bullets": [
        "Price: support $104.83, resistance $176.04, fresh daily break of structure up",
@@ -112779,6 +113380,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 54.4257185892649,
      "rsi_d": 47.13050862148833,
      "rsi_4h": 52.58193233512133,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -113145,7 +113755,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 47 mid-range, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $238M",
+     "fundamentals_note": "confirm — 🎯 opportunity flag; 13F net buying $238M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -113424,7 +114034,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 11832,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 6.5,
@@ -113528,7 +114138,7 @@ window.__BOLLINGER_TA__ = {
        "weekly double bottom at support, neckline $258.93",
        "Score 6/10 Mixed",
        "Value Fair",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $259.88",
        "resistance $278.67",
        "daily RSI 47",
@@ -113540,7 +114150,7 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "Bollinger squeeze coil"
       ],
-      "plan": "not at this price \u00b7 watch $259.88\u2013$267.68 (support)",
+      "plan": "not at this price · watch $259.88–$267.68 (support)",
       "risks": [
        "weekly MACD negative",
        "call wall 280 overhead",
@@ -113856,12 +114466,12 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $259.88 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "VEEV WATCH low-medium \u00b7 $272.27 \u00b7 watch $259.88",
-      "plan_row": "Buy zone $259.88\u2013$267.68 \u00b7 Invalid $257.28 \u00b7 Target $294.26 \u00b7 RR 1.5\u00d7",
+      "headline": "VEEV WATCH low-medium · $272.27 · watch $259.88",
+      "plan_row": "Buy zone $259.88–$267.68 · Invalid $257.28 · Target $294.26 · RR 1.5×",
       "why_bullets": [
        "Price: daily Bollinger compression forming, weekly double bottom at support, support $259.88",
        "Trend: daily RSI 47, monthly trend up, weekly middle band turning up",
-       "Value: Score 6/10 Mixed, Value Fair, \ud83c\udfaf opportunity flag"
+       "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
       ],
       "risk_line": "Risk: weekly MACD negative; call wall 280 overhead",
       "changed_line": "",
@@ -114076,6 +114686,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.88975203864161,
      "rsi_d": 46.88103704566278,
      "rsi_4h": 53.212457652224124,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -114466,7 +115085,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 47 mid-range, daily MACD turning up, sitting on shelf support",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -114847,11 +115466,11 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "at major support $11.20 (violent prior bounce +38% in 4w) \u2014 daily Bollinger lower -4.2%/wk + middle -2.4%/wk sloping down, major support exception",
+       "at major support $11.20 (violent prior bounce +38% in 4w) — daily Bollinger lower -4.2%/wk + middle -2.4%/wk sloping down, major support exception",
        "daily double bottom at support, neckline $13.47",
        "Score 5/10 Mixed",
        "Value Cheap",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $11.20",
        "resistance $11.81",
        "daily RSI 47",
@@ -114864,11 +115483,11 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "price $11.38 within 1.4% below daily Bollinger middle band checkpoint $11.54 after +14% bounce off 20d low, daily Bollinger middle slope -2.4%/wk + lower -4.2%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
+       "price $11.38 within 1.4% below daily Bollinger middle band checkpoint $11.54 after +14% bounce off 20d low, daily Bollinger middle slope -2.4%/wk + lower -4.2%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
        "no weekly stabilization: price -5.4% vs weekly EMA10, weekly middle band falling steep (-0.70%/wk)",
        "trend still Down",
        "money flow distribution",
-       "weekly middle band falling steep (-0.70%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.70%/wk) — buy conviction -1.0",
        "timeframes bearish 3/3",
        "health dots 3/7 red",
        "fresh daily break of structure down"
@@ -115162,15 +115781,15 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "VG HOLD low \u00b7 $11.38",
+      "headline": "VG HOLD low · $11.38",
       "plan_row": "",
       "why_bullets": [
        "Price: at major support $11.20, daily double bottom at support, resistance $11.81",
        "Trend: daily RSI 47",
-       "Value: Score 5/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+       "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
       "risk_line": "Risk: price $11.38 within 1.4% below daily Bollinger middle band checkpoint $11.54 after +14% bounce off 20d low, daily Bollinger middle slope -2.4%/wk + lower -4.2%/wk sloping down steep; no weekly stabilization",
-      "changed_line": "Changed: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes",
+      "changed_line": "Changed: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -115342,7 +115961,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes"
      ],
      "insider_form4": {
@@ -115529,6 +116148,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 42.56653804557686,
      "rsi_d": 49.11403990452184,
      "rsi_4h": 52.42161654638272,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -115889,7 +116517,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 49 mid-range, 4H MACD positive and rising",
-     "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -116143,8 +116771,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 192780,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 2.75,
@@ -116248,7 +116876,7 @@ window.__BOLLINGER_TA__ = {
        "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
        "trend still Down",
        "high volatility (ATR 6.9%)",
-       "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
        "not at decent S/R area: +17.3% vs support $159.40 (key strong score 9.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.13",
@@ -116535,7 +117163,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "VRT HOLD low \u00b7 $186.97",
+      "headline": "VRT HOLD low · $186.97",
       "plan_row": "",
       "why_bullets": [
        "Price: support $159.40, resistance $228.00, in reclaim/reclaim scan",
@@ -116659,6 +117287,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 62.127110862466225,
      "rsi_d": 71.0997631759054,
      "rsi_4h": 70.7043372554474,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -117034,7 +117671,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 71 firm, daily MACD turning up, daily above upper Bollinger band (extended), pressing shelf resistance",
-     "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt",
+     "fundamentals_note": "conflict — ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -117361,7 +117998,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 48.28050022125244,
      "daily_bounce_20d_low_pct": 9.78,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $51 \u00b7 exit above $52 \u00b7 target $49 \u00b7 RR 1.5\u00d7 \u00b7 VIX 15.7 calm",
+     "trader_note": "SELL — entry $51 · exit above $52 · target $49 · RR 1.5× · VIX 15.7 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 45.65999984741211,
@@ -117378,7 +118015,7 @@ window.__BOLLINGER_TA__ = {
        "daily double bottom at support, neckline $50.93",
        "Score 2/10 Weak",
        "Value Fair",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $48.88",
        "resistance $51.67",
        "daily RSI 71",
@@ -117391,11 +118028,11 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.16",
        "daily CMF accumulation +0.30"
       ],
-      "plan": "sell/avoid \u00b7 target $48.88 \u00b7 invalidation close above $52.19",
+      "plan": "sell/avoid · target $48.88 · invalidation close above $52.19",
       "risks": [
        "health dots 4/7 red",
        "daily at upper Bollinger band",
-       "net debt/EBITDA 3.9\u00d7"
+       "net debt/EBITDA 3.9×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -117696,15 +118333,15 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "VZ SELL low \u00b7 $50.86",
+      "headline": "VZ SELL low · $50.86",
       "plan_row": "Invalid $52.19",
       "why_bullets": [
        "Price: daily double bottom at support, support $48.88, resistance $51.67",
        "Trend: daily RSI 71, monthly trend up, weekly middle band turning up",
-       "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
       "risk_line": "Risk: health dots 4/7 red; daily at upper Bollinger band",
-      "changed_line": "Changed: New \u26a0\ufe0f top warning; Trader flag set: SELL",
+      "changed_line": "Changed: New ⚠️ top warning; Trader flag set: SELL",
       "insider_form4": {
        "available": true,
        "source": "SEC EDGAR Form 4",
@@ -117852,7 +118489,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "New \u26a0\ufe0f top warning",
+      "New ⚠️ top warning",
       "Trader flag set: SELL"
      ],
      "insider_form4": {
@@ -118015,6 +118652,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 60.59298961434724,
      "rsi_d": 56.00891966764815,
      "rsi_4h": 54.155945646850924,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -118409,7 +119055,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 56 firm",
-     "fundamentals_note": "conflict \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -118753,7 +119399,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "not at decent S/R area: +12.2% vs support $32.81 (key strong score 6.7)",
-       "interest coverage -88.2\u00d7",
+       "interest coverage -88.2×",
        "P/E expensive vs own history",
        "call wall 40 overhead"
       ],
@@ -119035,7 +119681,7 @@ window.__BOLLINGER_TA__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "interest coverage -88.2\u00d7",
+      "counter_evidence": "interest coverage -88.2×",
       "sell_trend_gate": {
        "strong_uptrend": true,
        "weekly_slope_positive": true,
@@ -119047,14 +119693,14 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": true
       },
-      "headline": "ZETA HOLD low \u00b7 $36.80",
+      "headline": "ZETA HOLD low · $36.80",
       "plan_row": "",
       "why_bullets": [
        "Price: support $32.81, resistance $38.50, fresh weekly break of structure up",
        "Trend: daily RSI 56, monthly trend up, weekly middle band turning up",
        "Value: Score 5/10 Mixed, Value Fair"
       ],
-      "risk_line": "Risk: not at decent S/R area; interest coverage -88.2\u00d7",
+      "risk_line": "Risk: not at decent S/R area; interest coverage -88.2×",
       "changed_line": "Changed: Sell area tag cleared; Trader flag cleared",
       "insider_form4": {
        "available": true,
@@ -119148,6 +119794,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 49.08570729204027,
      "rsi_d": 55.915288550105466,
      "rsi_4h": 60.75439925874553,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -119798,7 +120445,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 4764112,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 0.12,
@@ -119895,7 +120542,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [],
-      "plan": "No recommendation \u2014 index / no data.",
+      "plan": "No recommendation — index / no data.",
       "risks": [],
       "zone_low": null,
       "zone_high": null,
@@ -119908,7 +120555,7 @@ window.__BOLLINGER_TA__ = {
       "trend": "Sideways",
       "index": true,
       "name_cn": null,
-      "headline": "QQQ HOLD low \u00b7 $677.26",
+      "headline": "QQQ HOLD low · $677.26",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -119916,7 +120563,7 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a"
       ],
       "risk_line": "",
-      "changed_line": "Changed: Daily bias Bearish \u2192 Neutral; No longer near the exit trigger",
+      "changed_line": "Changed: Daily bias Bearish → Neutral; No longer near the exit trigger",
       "insider_form4": {
        "available": false,
        "source": "SEC EDGAR Form 4",
@@ -119934,7 +120581,7 @@ window.__BOLLINGER_TA__ = {
       "insider_marker": null
      },
      "changes": [
-      "Daily bias Bearish \u2192 Neutral",
+      "Daily bias Bearish → Neutral",
       "No longer near the exit trigger"
      ],
      "insider_form4": {
@@ -119967,6 +120614,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 49.14129200992166,
      "rsi_d": 54.375973863917565,
      "rsi_4h": 61.26617393592169,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -120627,8 +121283,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 7314158,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 0.11,
@@ -120707,7 +121363,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [],
-      "plan": "No recommendation \u2014 index / no data.",
+      "plan": "No recommendation — index / no data.",
       "risks": [],
       "zone_low": null,
       "zone_high": null,
@@ -120720,7 +121376,7 @@ window.__BOLLINGER_TA__ = {
       "trend": "Up",
       "index": true,
       "name_cn": null,
-      "headline": "SPY HOLD low \u00b7 $734.44",
+      "headline": "SPY HOLD low · $734.44",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -120818,7 +121474,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.52,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $488 \u00b7 exit above $534 \u00b7 target $439 \u00b7 RR 1.0\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $488 · exit above $534 · target $439 · RR 1.0× · VIX 15.7 calm"
     },
     {
      "ticker": "AMZN",
@@ -120832,7 +121488,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 6.49,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $273 \u00b7 exit above $279 \u00b7 target $259 \u00b7 RR 2.6\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $273 · exit above $279 · target $259 · RR 2.6× · VIX 15.7 calm"
     },
     {
      "ticker": "AVGO",
@@ -120846,7 +121502,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 6.36,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $400 \u00b7 exit above $419 \u00b7 target $354 \u00b7 RR 2.4\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $400 · exit above $419 · target $354 · RR 2.4× · VIX 15.7 calm"
     },
     {
      "ticker": "CAT",
@@ -120860,7 +121516,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 3.69,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $586 \u00b7 exit above $606 \u00b7 target $557 \u00b7 RR 1.4\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $586 · exit above $606 · target $557 · RR 1.4× · VIX 15.7 calm"
     },
     {
      "ticker": "GRAB",
@@ -120874,7 +121530,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 0.11,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $3 \u00b7 exit above $3 \u00b7 target $2 \u00b7 RR 1.4\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $3 · exit above $3 · target $2 · RR 1.4× · VIX 15.7 calm"
     },
     {
      "ticker": "META",
@@ -120888,7 +121544,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.28,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $730 \u00b7 exit above $801 \u00b7 target $538 \u00b7 RR 2.7\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $730 · exit above $801 · target $538 · RR 2.7× · VIX 15.7 calm"
     },
     {
      "ticker": "PANW",
@@ -120902,7 +121558,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 23.1,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $497 \u00b7 exit above $504 \u00b7 target $362 \u00b7 RR 19.5\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $497 · exit above $504 · target $362 · RR 19.5× · VIX 15.7 calm"
     },
     {
      "ticker": "PLTR",
@@ -120916,7 +121572,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 11.02,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $208 \u00b7 exit above $213 \u00b7 target $157 \u00b7 RR 9.9\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $208 · exit above $213 · target $157 · RR 9.9× · VIX 15.7 calm"
     },
     {
      "ticker": "SHOP",
@@ -120930,7 +121586,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 11.24,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $178 \u00b7 exit above $183 \u00b7 target $149 \u00b7 RR 6.1\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $178 · exit above $183 · target $149 · RR 6.1× · VIX 15.7 calm"
     },
     {
      "ticker": "SOFI",
@@ -120944,7 +121600,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.61,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $13 \u00b7 exit above $14 \u00b7 target $12 \u00b7 RR 2.2\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $13 · exit above $14 · target $12 · RR 2.2× · VIX 15.7 calm"
     },
     {
      "ticker": "VZ",
@@ -120958,7 +121614,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 3.91,
      "vix_level": 15.7,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $51 \u00b7 exit above $52 \u00b7 target $49 \u00b7 RR 1.5\u00d7 \u00b7 VIX 15.7 calm"
+     "note": "SELL — entry $51 · exit above $52 · target $49 · RR 1.5× · VIX 15.7 calm"
     }
    ],
    "recos": [
@@ -120969,12 +121625,12 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "daily double bottom at support, neckline $248.30",
       "Score 5/10 Mixed",
       "Value Cheap",
       "66% below fair value",
-      "\ud83d\udc8e undervalued",
+      "💎 undervalued",
       "support $200.50",
       "resistance $281.86",
       "daily RSI 39",
@@ -120985,17 +121641,17 @@ window.__BOLLINGER_TA__ = {
       "ROIC +57%",
       "put wall 190 below"
      ],
-     "plan": "watch zone $200.50\u2013$206.52 \u00b7 not a buy yet: no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $194.61 (support \u22120.75\u00d7ATR) \u00b7 target $271.03 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $200.50–$206.52 · not a buy yet: no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $194.61 (support −0.75×ATR) · target $271.03 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
       "no weekly stabilization: price -7.9% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
       "trend still Down",
       "monthly trend down",
-      "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
       "weekly sticking to lower Bollinger band, bands sloping down",
       "timeframes bearish 3/3",
       "fresh weekly break of structure down",
-      "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent"
+      "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent"
      ],
      "zone_low": 200.5,
      "zone_high": 206.52,
@@ -121296,13 +121952,13 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent",
+     "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent",
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -3.96 (crossed down 5w ago (2026-11-16)), weekly KDJ K 16 < D 20 (J 8) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "ADBE WATCH low \u00b7 $205.06 \u00b7 watch $200.50",
-     "plan_row": "Buy zone $200.50\u2013$206.52 \u00b7 Invalid $194.61 \u00b7 Target $271.03 \u00b7 RR 5.0\u00d7",
+     "headline": "ADBE WATCH low · $205.06 · watch $200.50",
+     "plan_row": "Buy zone $200.50–$206.52 · Invalid $194.61 · Target $271.03 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, daily double bottom at support, support $200.50",
       "Trend: daily RSI 39, monthly trend down, daily MACD positive",
@@ -121483,17 +122139,17 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 53",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
+      "3rd test of key support $438.87 in 6m, bounces still strong 21%→35% — no fatigue yet",
       "timeframes bullish 3/3",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan",
       "daily CMF accumulation +0.29"
      ],
-     "plan": "trim here \u00b7 rebuy zone $438.87 \u00b7 invalidation close above $534.06",
+     "plan": "trim here · rebuy zone $438.87 · invalidation close above $534.06",
      "risks": [
       "high volatility (ATR 7.3%)",
-      "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
-      "weekly middle band falling moderate (-0.46%/wk) \u2014 buy conviction -0.5",
+      "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "weekly middle band falling moderate (-0.46%/wk) — buy conviction -0.5",
       "not at decent S/R area: +11.1% vs support $438.87 (key strong score 8.0)",
       "fresh weekly break of structure down",
       "insiders net sold $74M",
@@ -121797,8 +122453,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "AMD TRIM low-medium \u00b7 $487.62 \u00b7 rebuy $438.87",
-     "plan_row": "Rebuy $438.87 \u00b7 Invalid $534.06",
+     "headline": "AMD TRIM low-medium · $487.62 · rebuy $438.87",
+     "plan_row": "Rebuy $438.87 · Invalid $534.06",
      "why_bullets": [
       "Price: support $438.87, resistance $503.45, in sell area",
       "Trend: daily RSI 53, monthly trend up, timeframes bullish 3/3",
@@ -121833,7 +122489,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -121847,8 +122503,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 3,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-       "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $413.41 · 12-15",
+       "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -122010,8 +122666,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 3,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $413.41 \u00b7 12-15",
-      "line": "Form 4 insider cluster selling $23.8M net 30d \u2014 Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $413.41 · 12-15",
+      "line": "Form 4 insider cluster selling $23.8M net 30d — Su Lisa T (Chair, President & CEO) sold 40,000 sh @ $410.88 ($16.4M) on 12-15, filed 12-17; Norrod Forrest Eugene (EVP,Networking & Systems Strat) sold 10,000 sh @ $416.53 ($4.2M) on 12-15, filed 12-17; 3 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -122021,7 +122677,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "trim cooldown: prior trim invalidated above resistance \u2014 no re-trim for 10 sessions",
+      "trim cooldown: prior trim invalidated above resistance — no re-trim for 10 sessions",
       "daily double bottom at support, neckline $259.49",
       "Score 6/10 Mixed",
       "Value Fair",
@@ -122037,7 +122693,7 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/reclaim scan",
       "daily CMF accumulation +0.15"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $258.60 \u00b7 trim invalidation close above $278.98",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $258.60 · trim invalidation close above $278.98",
      "risks": [
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
@@ -122354,8 +123010,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "AMZN HOLD low \u00b7 $273.24 \u00b7 watch $258.60",
-     "plan_row": "Watch $258.60 \u00b7 Invalid $278.98 \u00b7 Target $258.60",
+     "headline": "AMZN HOLD low · $273.24 · watch $258.60",
+     "plan_row": "Watch $258.60 · Invalid $278.98 · Target $258.60",
      "why_bullets": [
       "Price: trim cooldown, daily double bottom at support, support $258.60",
       "Trend: daily RSI 63, monthly trend up, weekly middle band turning up",
@@ -122560,7 +123216,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "not at decent S/R area: no support data",
-      "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
       "call wall 160 overhead",
       "momentum icons 5/5 (extended)"
      ],
@@ -122766,7 +123422,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "ANT HOLD low \u00b7 $152.91",
+     "headline": "ANT HOLD low · $152.91",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -122802,7 +123458,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
+      "sell_line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -122816,8 +123472,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 1,
        "cluster": false,
        "planned_10b5_1": false,
-       "label": "Form 4 sell $90.60 \u00b7 11-27",
-       "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+       "label": "Form 4 sell $90.60 · 11-27",
+       "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
       },
       "transactions": [
        {
@@ -122907,8 +123563,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 1,
       "cluster": false,
       "planned_10b5_1": false,
-      "label": "Form 4 sell $90.60 \u00b7 11-27",
-      "line": "Form 4 insider selling $75.2M net 30d \u2014 Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
+      "label": "Form 4 sell $90.60 · 11-27",
+      "line": "Form 4 insider selling $75.2M net 30d — Rao Krishna (Chief Financial Officer) sold 830,000 sh @ $90.60 ($75.2M) on 11-27, filed 12-01"
      }
     },
     {
@@ -122931,11 +123587,11 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/both scan",
       "daily CMF accumulation +0.19"
      ],
-     "plan": "not at this price \u00b7 watch $1,241.61\u2013$1,278.85 (support)",
+     "plan": "not at this price · watch $1,241.61–$1,278.85 (support)",
      "risks": [
       "no weekly stabilization: price -4.4% vs weekly EMA10, weekly middle band falling steep (-1.14%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-1.14%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.14%/wk) — buy conviction -1.0",
       "not at decent S/R area: +9.9% vs support $1,241.61 (key strong score 8.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.09",
@@ -123249,8 +123905,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $1,241.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "ASML WATCH low-medium \u00b7 $1,365.01 \u00b7 watch $1,241.61",
-     "plan_row": "Buy zone $1,241.61\u2013$1,278.85 \u00b7 Invalid $1,229.19 \u00b7 Target $1,536.61 \u00b7 RR 1.3\u00d7",
+     "headline": "ASML WATCH low-medium · $1,365.01 · watch $1,241.61",
+     "plan_row": "Buy zone $1,241.61–$1,278.85 · Invalid $1,229.19 · Target $1,536.61 · RR 1.3×",
      "why_bullets": [
       "Price: daily Bollinger compression forming, support $1,241.61, resistance $1,536.61",
       "Trend: daily RSI 49, monthly trend up, daily CMF accumulation +0.19",
@@ -123309,16 +123965,16 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 69",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
+      "3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking — no fatigue yet",
       "timeframes bullish 3/3",
       "fresh weekly break of structure up",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "trim here \u00b7 rebuy zone $353.97 \u00b7 invalidation close above $418.77",
+     "plan": "trim here · rebuy zone $353.97 · invalidation close above $418.77",
      "risks": [
-      "weekly middle band falling moderate (-0.55%/wk) \u2014 buy conviction -0.5",
-      "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "weekly middle band falling moderate (-0.55%/wk) — buy conviction -0.5",
+      "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "not at decent S/R area: +12.9% vs support $353.97 (key strong score 12.0)",
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
@@ -123620,8 +124276,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "AVGO TRIM low-medium \u00b7 $399.65 \u00b7 rebuy $353.97",
-     "plan_row": "Rebuy $353.97 \u00b7 Invalid $418.77",
+     "headline": "AVGO TRIM low-medium · $399.65 · rebuy $353.97",
+     "plan_row": "Rebuy $353.97 · Invalid $418.77",
      "why_bullets": [
       "Price: support $353.97, resistance $414.62, in sell area",
       "Trend: daily RSI 69, monthly trend up, timeframes bullish 3/3",
@@ -123656,7 +124312,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -123670,8 +124326,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 5,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-       "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $359.52 · 12-23",
+       "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -123833,8 +124489,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 5,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $359.52 \u00b7 12-23",
-      "line": "Form 4 insider cluster selling $276.2M net 30d \u2014 Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $359.52 · 12-23",
+      "line": "Form 4 insider cluster selling $276.2M net 30d — Samueli Henry (Director) sold 701,806 sh @ $356.23 ($250.0M) on 12-14, filed 12-16; Tan Hock E (President and CEO) sold 25,000 sh @ $390.17 ($9.8M) on 12-23, filed 12-23; 5 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -123859,13 +124515,13 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.55%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.55%/wk — no buy unless major support",
       "no weekly stabilization: price -2.0% vs weekly EMA10, weekly middle band falling moderate (-0.55%/wk)",
-      "4th test of key support $299.86 in 6m, bounces 21%\u21929% shrinking \u2014 break risk higher, confirmation required",
+      "4th test of key support $299.86 in 6m, bounces 21%→9% shrinking — break risk higher, confirmation required",
       "trend still Down",
       "money flow distribution",
       "insiders net selling",
-      "weekly middle band falling moderate (-0.55%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.55%/wk) — buy conviction -0.5",
       "timeframes bearish 2/3",
       "fresh daily break of structure down",
       "weekly CMF distribution -0.23"
@@ -124160,7 +124816,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "AXP HOLD low \u00b7 $302.54",
+     "headline": "AXP HOLD low · $302.54",
      "plan_row": "",
      "why_bullets": [
       "Price: daily double bottom at support, support $299.86, resistance $376.72",
@@ -124324,12 +124980,12 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "high volatility (ATR 7.8%)",
-      "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling moderate (-0.38%/wk) \u2014 buy conviction -0.5",
+      "3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28% — no fatigue yet, rejection risk",
+      "weekly middle band falling moderate (-0.38%/wk) — buy conviction -0.5",
       "not at decent S/R area: +23.6% vs support $176.04 (strong shelf score 12.0)",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.09",
-      "interest coverage -0.6\u00d7"
+      "interest coverage -0.6×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -124623,14 +125279,14 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "BE HOLD low \u00b7 $217.51",
+     "headline": "BE HOLD low · $217.51",
      "plan_row": "",
      "why_bullets": [
       "Price: support $176.04, resistance $232.38, in reclaim/reclaim scan",
       "Trend: daily RSI 58, monthly trend up, timeframes bullish 3/3",
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
-     "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228%",
+     "risk_line": "Risk: high volatility; 3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28%",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -124798,7 +125454,7 @@ window.__BOLLINGER_TA__ = {
      "conviction": "low",
      "why": [
       "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
-      "ETH $1,521.03 \u00b7 TA Down (W Bearish/D Bearish/4H Bullish) \u00b7 RSI d 47.6 w 33.4 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.16 \u00b7 ETH washout",
+      "ETH $1,521.03 · TA Down (W Bearish/D Bearish/4H Bullish) · RSI d 47.6 w 33.4 · support $1,508.51 resistance $1,754.78 · corr 0.73 beta 1.16 · ETH washout",
       "Score n/a",
       "Value Expensive",
       "support $12.80",
@@ -124808,19 +125464,19 @@ window.__BOLLINGER_TA__ = {
       "unfilled bullish FVG below",
       "revenue growth +4801%",
       "daily MACD positive",
-      "alignment \u25b22 \u25bc0"
+      "alignment ▲2 ▼0"
      ],
-     "plan": "watch zone $12.80\u2013$13.44 \u00b7 not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) \u00b7 invalidation close below $12.00 (support \u22120.75\u00d7ATR) \u00b7 target $16.41 \u00b7 RR 2.5\u00d7",
+     "plan": "watch zone $12.80–$13.44 · not a buy yet: low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up) · invalidation close below $12.00 (support −0.75×ATR) · target $16.41 · RR 2.5×",
      "risks": [
       "no weekly stabilization: price -13.0% vs weekly EMA10, weekly middle band falling steep (-0.93%/wk)",
       "trend still Down",
       "high volatility (ATR 8.0%)",
-      "weekly middle band falling steep (-0.93%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.93%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-4.6%/wk)",
       "timeframes bearish 2/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.20",
-      "ADD blocked in Down regime: only 1 confirmation family (eth) \u2014 need >=2 independent"
+      "ADD blocked in Down regime: only 1 confirmation family (eth) — need >=2 independent"
      ],
      "zone_low": 12.8,
      "zone_high": 13.44,
@@ -125391,7 +126047,7 @@ window.__BOLLINGER_TA__ = {
       "near_support": true,
       "near_resistance": false,
       "premium_discount_pct": null,
-      "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      "premium_note": "unavailable — no reliable ETH holdings/shares data"
      },
      "sell_trend_gate": {
       "strong_uptrend": false,
@@ -125404,16 +126060,16 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (eth) \u2014 need >=2 independent",
+     "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (eth) — need >=2 independent",
      "stage": 0,
      "demoted_from": "buy_starter",
      "demotion_reason": "low-conviction starter demoted to WATCH (8w backtest low buys -10.68%, 12% up)",
      "next_trigger": "conviction rises to low-medium+ (discount / quality / confirmation improves)",
-     "headline": "BMNR WATCH low \u00b7 $13.25 \u00b7 watch $12.80",
-     "plan_row": "Buy zone $12.80\u2013$13.44 \u00b7 Invalid $12.00 \u00b7 Target $16.41 \u00b7 RR 2.5\u00d7",
+     "headline": "BMNR WATCH low · $13.25 · watch $12.80",
+     "plan_row": "Buy zone $12.80–$13.44 · Invalid $12.00 · Target $16.41 · RR 2.5×",
      "why_bullets": [
       "Price: support $12.80, resistance $16.41, unfilled bullish FVG below",
-      "Trend: ETH $1,521.03 \u00b7 TA Down \u00b7 RSI d 47.6 w 33.4 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.73 beta 1.16 \u00b7 ETH washout, daily RSI 47, daily MACD positive",
+      "Trend: ETH $1,521.03 · TA Down · RSI d 47.6 w 33.4 · support $1,508.51 resistance $1,754.78 · corr 0.73 beta 1.16 · ETH washout, daily RSI 47, daily MACD positive",
       "Value: Score n/a, Value Expensive, revenue growth +4801%"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
@@ -125489,7 +126145,7 @@ window.__BOLLINGER_TA__ = {
      "why": [
       "Score 4/10 Mixed",
       "Value Expensive",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $557.46",
       "resistance $600.44",
       "daily RSI 53",
@@ -125499,14 +126155,14 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/reclaim scan",
       "unfilled bullish FVG below",
       "daily MACD positive",
-      "alignment \u25b22 \u25bc0"
+      "alignment ▲2 ▼0"
      ],
-     "plan": "sell/avoid \u00b7 target $557.46 \u00b7 invalidation close above $606.44",
+     "plan": "sell/avoid · target $557.46 · invalidation close above $606.44",
      "risks": [
       "no weekly stabilization: price -3.0% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
       "trend still Down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
       "weekly CMF distribution -0.15",
       "P/E expensive vs own history",
       "weekly MACD negative"
@@ -125799,12 +126455,12 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "CAT SELL low-medium \u00b7 $586.40",
+     "headline": "CAT SELL low-medium · $586.40",
      "plan_row": "Invalid $606.44",
      "why_bullets": [
       "Price: support $557.46, resistance $600.44, in sell area",
       "Trend: daily RSI 53, monthly trend up, daily MACD positive",
-      "Value: Score 4/10 Mixed, Value Expensive, \u26a0\ufe0f high debt"
+      "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
      "changed_line": "",
@@ -126178,7 +126834,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "CEG HOLD low \u00b7 $281.66",
+     "headline": "CEG HOLD low · $281.66",
      "plan_row": "",
      "why_bullets": [
       "Price: support $220.41, resistance $322.10, fresh daily break of structure up",
@@ -126231,12 +126887,12 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low-medium",
      "why": [
-      "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "daily double bottom at support, neckline $175.43",
       "Score 6/10 Mixed",
       "Value Cheap",
       "64% below fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $153.46",
       "resistance $252.42",
       "daily RSI 22",
@@ -126248,10 +126904,10 @@ window.__BOLLINGER_TA__ = {
       "estimates 90d +3%",
       "FCF yield +14%"
      ],
-     "plan": "watch zone $153.46\u2013$158.07 \u00b7 not a buy yet: no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $148.12 (support \u22120.75\u00d7ATR) \u00b7 target $252.42 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $153.46–$158.07 · not a buy yet: no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $148.12 (support −0.75×ATR) · target $252.42 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-      "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
       "no weekly stabilization: price -17.1% vs weekly EMA10, weekly middle band falling shallow/flat (-0.09%/wk)",
       "trend still Down",
       "monthly trend down",
@@ -126564,10 +127220,10 @@ window.__BOLLINGER_TA__ = {
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -9.34 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -8) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "CRM WATCH low-medium \u00b7 $153.80 \u00b7 watch $153.46",
-     "plan_row": "Buy zone $153.46\u2013$158.07 \u00b7 Invalid $148.12 \u00b7 Target $252.42 \u00b7 RR 5.0\u00d7",
+     "headline": "CRM WATCH low-medium · $153.80 · watch $153.46",
+     "plan_row": "Buy zone $153.46–$158.07 · Invalid $148.12 · Target $252.42 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, daily double bottom at support, support $153.46",
       "Trend: daily RSI 22, monthly trend down",
@@ -126602,7 +127258,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
+      "sell_line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": false,
       "marker": {
@@ -126616,8 +127272,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 2,
        "cluster": false,
        "planned_10b5_1": true,
-       "label": "Form 4 sell $182.80 \u00b7 12-23",
-       "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+       "label": "Form 4 sell $182.80 · 12-23",
+       "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
       },
       "transactions": [
        {
@@ -126731,8 +127387,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 2,
       "cluster": false,
       "planned_10b5_1": true,
-      "label": "Form 4 sell $182.80 \u00b7 12-23",
-      "line": "Form 4 insider selling $25.5M net 30d \u2014 Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
+      "label": "Form 4 sell $182.80 · 12-23",
+      "line": "Form 4 insider selling $25.5M net 30d — Harris Parker (Co-Founder) sold 138,725 sh @ $182.93 ($25.4M) on 12-08, filed 12-09; Niles Sabastian (President and CLO) sold 454 sh @ $154.80 ($70k) on 12-23, filed 12-23; 2 sellers, 10b5-1 planned"
      }
     },
     {
@@ -126757,8 +127413,8 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "not at decent S/R area: +18.2% vs support $217.50 (key strong score 7.3)",
-      "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
-      "interest coverage -3.5\u00d7",
+      "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "interest coverage -3.5×",
       "insiders net sold $165M",
       "P/E expensive vs own history"
      ],
@@ -127036,7 +127692,7 @@ window.__BOLLINGER_TA__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "interest coverage -3.5\u00d7",
+     "counter_evidence": "interest coverage -3.5×",
      "sell_trend_gate": {
       "strong_uptrend": false,
       "weekly_slope_positive": true,
@@ -127048,7 +127704,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "CRWD HOLD low \u00b7 $257.07",
+     "headline": "CRWD HOLD low · $257.07",
      "plan_row": "",
      "why_bullets": [
       "Price: support $217.50, resistance $286.99, unfilled bullish FVG below",
@@ -127084,7 +127740,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -127098,8 +127754,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 6,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-       "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $248.21 · 12-22",
+       "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -127261,8 +127917,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 6,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $248.21 \u00b7 12-22",
-      "line": "Form 4 insider cluster selling $98.0M net 30d \u2014 Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $248.21 · 12-22",
+      "line": "Form 4 insider cluster selling $98.0M net 30d — Kurtz George (PRESIDENT AND CEO) sold 84,740 sh @ $255.75 ($21.7M) on 12-21, filed 12-23; Sentonas Michael (PRESIDENT) sold 48,860 sh @ $256.41 ($12.5M) on 12-21, filed 12-23; 6 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -127286,9 +127942,9 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.1% (was 9.6% 5 bars ago), -1.7% vs middle band, %B 0.29",
+      "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 8.1% (was 9.6% 5 bars ago), -1.7% vs middle band, %B 0.29",
       "trend still Down",
-      "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.05",
       "weekly MACD negative"
@@ -127570,7 +128226,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "GLD HOLD low \u00b7 $331.31",
+     "headline": "GLD HOLD low · $331.31",
      "plan_row": "",
      "why_bullets": [
       "Price: support $316.36, resistance $362.35",
@@ -127636,11 +128292,11 @@ window.__BOLLINGER_TA__ = {
       "P/E cheap vs own history",
       "unfilled bullish FVG below"
      ],
-     "plan": "trim here \u00b7 rebuy zone $271.54 \u00b7 invalidation close above $300.78",
+     "plan": "trim here · rebuy zone $271.54 · invalidation close above $300.78",
      "risks": [
       "no weekly stabilization: price -0.8% vs weekly EMA10, weekly middle band falling steep (-1.06%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-1.06%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.06%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "fresh daily break of structure down",
       "weekly CMF distribution -0.24"
@@ -127949,8 +128605,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "GOOG TRIM low-medium \u00b7 $285.50 \u00b7 rebuy $271.54",
-     "plan_row": "Rebuy $271.54 \u00b7 Invalid $300.78",
+     "headline": "GOOG TRIM low-medium · $285.50 · rebuy $271.54",
+     "plan_row": "Rebuy $271.54 · Invalid $300.78",
      "why_bullets": [
       "Price: daily double bottom at support, support $271.54, resistance $297.80",
       "Trend: daily RSI 54, monthly trend up, daily CMF accumulation +0.14",
@@ -128062,15 +128718,15 @@ window.__BOLLINGER_TA__ = {
       "FCF YoY +106%",
       "Bollinger squeeze coil"
      ],
-     "plan": "not at this price \u00b7 watch $2.19\u2013$2.26 (support)",
+     "plan": "not at this price · watch $2.19–$2.26 (support)",
      "risks": [
-      "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 13 < D 20 (J -2) (crossed down 4w ago (2026-11-23)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 13 < D 20 (J -2) (crossed down 4w ago (2026-11-23)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
       "no weekly stabilization: price -6.5% vs weekly EMA10, weekly middle band falling steep (-1.26%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 16.4% 5 bars ago), -3.5% vs middle band, %B 0.12",
+      "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 9.2% (was 16.4% 5 bars ago), -3.5% vs middle band, %B 0.12",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.26%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.26%/wk) — buy conviction -1.0",
       "not at decent S/R area: +22.4% vs support $2.19 (strong shelf score 10.0)",
       "timeframes bearish 3/3",
       "fresh daily break of structure down",
@@ -128375,8 +129031,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $2.19 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "GRAB WATCH low \u00b7 $2.68 \u00b7 watch $2.19",
-     "plan_row": "Buy zone $2.19\u2013$2.26 \u00b7 Invalid $2.17 \u00b7 Target $3.00 \u00b7 RR 0.6\u00d7",
+     "headline": "GRAB WATCH low · $2.68 · watch $2.19",
+     "plan_row": "Buy zone $2.19–$2.26 · Invalid $2.17 · Target $3.00 · RR 0.6×",
      "why_bullets": [
       "Price: support $2.19, resistance $3.00",
       "Trend: daily RSI 37, monthly trend down",
@@ -128573,7 +129229,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 5/10 Mixed",
       "Value Fair",
       "support $538.26",
@@ -128581,14 +129237,14 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 68",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
+      "3rd test of key support $538.26 in 6m, bounces still strong 28%→45% — no fatigue yet",
       "weekly middle band turning up (+0.51%/wk)",
       "timeframes bullish 3/3",
       "weekly MACD positive",
       "unfilled bullish FVG below",
       "revenue growth +26%"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $538.26 · trim invalidation close above $801.46",
      "risks": [
       "insiders net selling",
       "not at decent S/R area: +35.7% vs support $538.26 (key strong score 20.0)",
@@ -128888,8 +129544,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "META HOLD low \u00b7 $730.22 \u00b7 watch $538.26",
-     "plan_row": "Watch $538.26 \u00b7 Invalid $801.46 \u00b7 Target $538.26",
+     "headline": "META HOLD low · $730.22 · watch $538.26",
+     "plan_row": "Watch $538.26 · Invalid $801.46 · Target $538.26",
      "why_bullets": [
       "Price: support $538.26, resistance $756.28, in sell area",
       "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
@@ -129102,8 +129758,8 @@ window.__BOLLINGER_TA__ = {
       "no weekly stabilization: price -3.4% vs weekly EMA10, weekly middle band falling steep (-1.14%/wk)",
       "trend still Down",
       "high volatility (ATR 7.5%)",
-      "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling steep (-1.14%/wk) \u2014 buy conviction -1.0",
+      "3rd test of key resistance $254.60 in 6m, rejections still strong 36%→54% — no fatigue yet, rejection risk",
+      "weekly middle band falling steep (-1.14%/wk) — buy conviction -1.0",
       "not at decent S/R area: +12.7% vs support $145.97 (strong shelf score 12.0)",
       "weekly CMF distribution -0.12",
       "P/E expensive vs own history",
@@ -129401,7 +130057,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "MRVL HOLD low \u00b7 $164.58",
+     "headline": "MRVL HOLD low · $164.58",
      "plan_row": "",
      "why_bullets": [
       "Price: support $145.97, resistance $254.60, fresh daily break of structure up",
@@ -129563,7 +130219,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) \u2014 daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
+      "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) — daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
       "daily double bottom at support, neckline $517.78",
       "Score 6/10 Mixed",
       "Value Fair",
@@ -129874,7 +130530,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "MSFT HOLD low \u00b7 $460.21",
+     "headline": "MSFT HOLD low · $460.21",
      "plan_row": "",
      "why_bullets": [
       "Price: at major support $442.91, daily double bottom at support, resistance $488.60",
@@ -130003,8 +130659,8 @@ window.__BOLLINGER_TA__ = {
       "Score 3/10 Weak",
       "Value Expensive",
       ">+300% above fair value",
-      "\ud83e\udea4 trap flag",
-      "\ud83d\udcb8 burning cash",
+      "🪤 trap flag",
+      "💸 burning cash",
       "support $89.65",
       "resistance $254.92",
       "daily RSI 45",
@@ -130021,8 +130677,8 @@ window.__BOLLINGER_TA__ = {
       "trend still Down",
       "insiders net selling",
       "high volatility (ATR 11.6%)",
-      "3rd test of key resistance $254.92 in 6m, rejections still strong 43%\u219256% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling steep (-2.53%/wk) \u2014 buy conviction -1.0",
+      "3rd test of key resistance $254.92 in 6m, rejections still strong 43%→56% — no fatigue yet, rejection risk",
+      "weekly middle band falling steep (-2.53%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "health dots 4/7 red",
       "weekly CMF distribution -0.30"
@@ -130325,7 +130981,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "NBIS HOLD low \u00b7 $95.31",
+     "headline": "NBIS HOLD low · $95.31",
      "plan_row": "",
      "why_bullets": [
       "Price: support $89.65, resistance $254.92",
@@ -130524,12 +131180,12 @@ window.__BOLLINGER_TA__ = {
      "conviction": "medium",
      "why": [
       "weekly EMA10 reclaim (+4.2% vs EMA10, weekly middle slope -3.7%/5w)",
-      "4th test of key resistance $6.69 in 6m, bounces 15%\u219220% \u2014 breakout odds rising",
+      "4th test of key resistance $6.69 in 6m, bounces 15%→20% — breakout odds rising",
       "daily double bottom at support, neckline $6.65",
       "Score n/a",
-      "\ud83e\udea4 trap flag",
-      "\u26a0\ufe0f high debt",
-      "\ud83d\udcb8 burning cash",
+      "🪤 trap flag",
+      "⚠️ high debt",
+      "💸 burning cash",
       "support $6.41",
       "resistance $6.69",
       "daily RSI 59",
@@ -130541,13 +131197,13 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "RS 20d +12% leader"
      ],
-     "plan": "sell/avoid \u00b7 target $6.41 \u00b7 invalidation close above $6.76",
+     "plan": "sell/avoid · target $6.41 · invalidation close above $6.76",
      "risks": [
-      "weekly Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.4% vs middle band, %B 0.49",
+      "weekly Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.4% vs middle band, %B 0.49",
       "trend still Down",
-      "weekly middle band falling steep (-0.74%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.74%/wk) — buy conviction -1.0",
       "fresh daily break of structure down",
-      "interest coverage -3.8\u00d7",
+      "interest coverage -3.8×",
       "weekly MACD negative"
      ],
      "zone_low": null,
@@ -130865,12 +131521,12 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "NEXT SELL medium \u00b7 $6.58",
+     "headline": "NEXT SELL medium · $6.58",
      "plan_row": "Invalid $6.76",
      "why_bullets": [
-      "Price: 4th test of key resistance $6.69 in 6m, bounces 15%\u219220%, daily double bottom at support, support $6.41",
+      "Price: 4th test of key resistance $6.69 in 6m, bounces 15%→20%, daily double bottom at support, support $6.41",
       "Trend: weekly EMA10 reclaim, daily RSI 59, monthly trend mixed",
-      "Value: Score n/a, \ud83e\udea4 trap flag, \u26a0\ufe0f high debt"
+      "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
      ],
      "risk_line": "Risk: weekly Bollinger compression forming; trend still Down",
      "changed_line": "",
@@ -130934,9 +131590,9 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "not at this price \u00b7 watch $61.39\u2013$63.23 (support)",
+     "plan": "not at this price · watch $61.39–$63.23 (support)",
      "risks": [
-      "weekly middle band falling steep (-0.72%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.72%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "daily at upper Bollinger band",
       "weekly CMF distribution -0.19"
@@ -131263,8 +131919,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $61.39 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "NFLX WATCH low-medium \u00b7 $64.75 \u00b7 watch $61.39",
-     "plan_row": "Buy zone $61.39\u2013$63.23 \u00b7 Invalid $60.78 \u00b7 Target $70.58 \u00b7 RR 1.5\u00d7",
+     "headline": "NFLX WATCH low-medium · $64.75 · watch $61.39",
+     "plan_row": "Buy zone $61.39–$63.23 · Invalid $60.78 · Target $70.58 · RR 1.5×",
      "why_bullets": [
       "Price: daily double bottom at support, support $61.39, resistance $70.58",
       "Trend: weekly EMA10 reclaim, daily RSI 62, monthly trend mixed",
@@ -131414,14 +132070,14 @@ window.__BOLLINGER_TA__ = {
       "FCF yield +7%",
       "FCF YoY +32%"
      ],
-     "plan": "watch zone $70.49\u2013$72.60 \u00b7 not a buy yet: no buy: daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) \u00b7 invalidation close below $67.55 (support \u22120.75\u00d7ATR) \u00b7 target $156.43 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $70.49–$72.60 · not a buy yet: no buy: daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) · invalidation close below $67.55 (support −0.75×ATR) · target $156.43 · RR 5.0×",
      "risks": [
-      "daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down, weekly middle -1.10%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down, weekly middle -1.10%/wk — no buy unless major support",
       "no weekly stabilization: price -16.7% vs weekly EMA10, weekly middle band falling steep (-1.10%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.10%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.10%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-3.5%/wk)",
       "not at decent S/R area: +10.8% vs support $70.49 (weak shelf score 6.3)",
       "timeframes bearish 3/3",
@@ -131714,8 +132370,8 @@ window.__BOLLINGER_TA__ = {
      "demoted_from": "buy_starter",
      "demotion_reason": "no buy: daily Bollinger lower -5.3%/wk + middle -3.5%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce)",
      "next_trigger": "price reaches major support $70.49 (within 8% above it), or daily Bollinger lower+middle flatten/reclaim (bands stop sloping down)",
-     "headline": "NOW WATCH low \u00b7 $78.08 \u00b7 watch $70.49",
-     "plan_row": "Buy zone $70.49\u2013$72.60 \u00b7 Invalid $67.55 \u00b7 Target $156.43 \u00b7 RR 5.0\u00d7",
+     "headline": "NOW WATCH low · $78.08 · watch $70.49",
+     "plan_row": "Buy zone $70.49–$72.60 · Invalid $67.55 · Target $156.43 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, support $70.49, resistance $158.01",
       "Trend: daily RSI 32, monthly trend down, daily MACD positive",
@@ -131808,7 +132464,7 @@ window.__BOLLINGER_TA__ = {
       "Score 10/10 Strongest",
       "Value Cheap",
       "44% below fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $136.15",
       "resistance $173.07",
       "daily RSI 46",
@@ -131819,17 +132475,17 @@ window.__BOLLINGER_TA__ = {
       "daily CMF accumulation +0.19",
       "P/E cheap vs own history"
      ],
-     "plan": "starter zone $136.15\u2013$142.96 \u00b7 invalidation close below $129.33 (support \u22120.75\u00d7ATR) \u00b7 target $173.07 \u00b7 RR 2.8\u00d7 \u00b7 add on confirmation (reclaim / confirmed turnaround)",
+     "plan": "starter zone $136.15–$142.96 · invalidation close below $129.33 (support −0.75×ATR) · target $173.07 · RR 2.8× · add on confirmation (reclaim / confirmed turnaround)",
      "risks": [
       "no weekly stabilization: price -10.5% vs weekly EMA10, weekly middle band falling steep (-1.66%/wk)",
       "trend still Down",
       "high volatility (ATR 6.5%)",
-      "weekly middle band falling steep (-1.66%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.66%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.25",
       "weekly MACD negative",
       "conviction capped at medium: no weekly stabilization (extreme discount exception)",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 136.15,
      "zone_high": 142.96,
@@ -132124,11 +132780,11 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 1,
-     "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
-     "headline": "NVDA BUY STARTER medium \u00b7 $140.81",
-     "plan_row": "Buy zone $136.15\u2013$142.96 \u00b7 Invalid $129.33 \u00b7 Target $173.07 \u00b7 RR 2.8\u00d7",
+     "next_trigger": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
+     "headline": "NVDA BUY STARTER medium · $140.81",
+     "plan_row": "Buy zone $136.15–$142.96 · Invalid $129.33 · Target $173.07 · RR 2.8×",
      "why_bullets": [
       "Price: lower-band curl at major support $136.15, resistance $173.07, in reclaim/both scan",
       "Trend: daily RSI 46, monthly trend up, daily CMF accumulation +0.19",
@@ -132329,12 +132985,12 @@ window.__BOLLINGER_TA__ = {
       "daily double bottom at support, neckline $48.66",
       "Score 4/10 Mixed",
       "Value Cheap",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $37.75",
       "resistance $41.00",
       "daily RSI 46",
       "monthly trend down",
-      "4th test of key support $37.75 in 6m, bounces still strong 9%\u219212% \u2014 no fatigue yet",
+      "4th test of key support $37.75 in 6m, bounces still strong 9%→12% — no fatigue yet",
       "decent S/R area: +4.1% above support $37.75 (key strong score 7.3)",
       "P/E cheap vs own history",
       "weekly MACD positive",
@@ -132347,7 +133003,7 @@ window.__BOLLINGER_TA__ = {
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-0.97%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.97%/wk) — buy conviction -1.0",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.15",
       "daily CMF distribution -0.28"
@@ -132651,12 +133307,12 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "NVO HOLD low \u00b7 $39.28",
+     "headline": "NVO HOLD low · $39.28",
      "plan_row": "",
      "why_bullets": [
       "Price: lower-band curl at major support $37.75, daily double bottom at support, resistance $41.00",
       "Trend: daily RSI 46, monthly trend down, weekly MACD positive",
-      "Value: Score 4/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+      "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
      "changed_line": "",
@@ -132707,7 +133363,7 @@ window.__BOLLINGER_TA__ = {
       "weekly double bottom at support, neckline $117.67",
       "Score 2/10 Weak",
       "Value Fair",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $113.94",
       "resistance $126.22",
       "daily RSI 56",
@@ -132721,7 +133377,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "trend still Down",
-      "weekly middle band falling steep (-0.88%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.88%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.12",
       "weekly MACD negative"
@@ -133024,12 +133680,12 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "ORCL HOLD low \u00b7 $117.82",
+     "headline": "ORCL HOLD low · $117.82",
      "plan_row": "",
      "why_bullets": [
       "Price: weekly double bottom at support, support $113.94, resistance $126.22",
       "Trend: daily RSI 56, monthly trend mixed, daily CMF accumulation +0.09",
-      "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+      "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
      "risk_line": "Risk: trend still Down; weekly middle band falling steep",
      "changed_line": "",
@@ -133090,7 +133746,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 6/10 Mixed",
       "Value Expensive",
       "support $361.82",
@@ -133098,17 +133754,17 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 71",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $361.82 in 6m, bounces still strong 10%\u219212% \u2014 no fatigue yet",
+      "3rd test of key support $361.82 in 6m, bounces still strong 10%→12% — no fatigue yet",
       "weekly middle band turning up (+1.56%/wk)",
       "timeframes bullish 3/3",
       "fresh weekly break of structure up",
       "fresh daily break of structure up",
       "daily CMF accumulation +0.12"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $503.50",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $361.82 · trim invalidation close above $503.50",
      "risks": [
       "not at decent S/R area: +37.3% vs support $361.82 (key strong score 10.4)",
-      "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "weekly at upper Bollinger band",
       "health dots 3/7 red",
       "insiders net sold $91M"
@@ -133408,8 +134064,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "PANW HOLD low \u00b7 $496.60 \u00b7 watch $361.82",
-     "plan_row": "Watch $361.82 \u00b7 Invalid $503.50 \u00b7 Target $361.82",
+     "headline": "PANW HOLD low · $496.60 · watch $361.82",
+     "plan_row": "Watch $361.82 · Invalid $503.50 · Target $361.82",
      "why_bullets": [
       "Price: support $361.82, resistance $503.50, in sell area",
       "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
@@ -133444,7 +134100,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -133458,8 +134114,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $414.83 · 12-17",
+       "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -133621,8 +134277,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $414.83 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $60.0M net 30d \u2014 Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $414.83 · 12-17",
+      "line": "Form 4 insider cluster selling $60.0M net 30d — Klarich Lee (EVP Chief Product & Tech Ofcr) sold 47,197 sh @ $438.96 ($20.7M) on 12-15, filed 12-17; Goetz James J (Director) sold 47,500 sh @ $407.06 ($19.3M) on 11-30, filed 12-02; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -133632,7 +134288,7 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "Score 6/10 Mixed",
       "Value Cheap",
       "support $8.83",
@@ -133646,16 +134302,16 @@ window.__BOLLINGER_TA__ = {
       "FCF yield +9%",
       "short interest 23% (squeeze fuel)"
      ],
-     "plan": "watch zone $8.83\u2013$9.09 \u00b7 not a buy yet: no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $8.47 (support \u22120.75\u00d7ATR) \u00b7 target $14.20 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $8.83–$9.09 · not a buy yet: no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $8.47 (support −0.75×ATR) · target $14.20 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-      "daily Bollinger lower -11.2%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk \u2014 no buy unless major support",
+      "weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "daily Bollinger lower -11.2%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk — no buy unless major support",
       "no weekly stabilization: price -17.9% vs weekly EMA10, weekly middle band falling steep (-0.89%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
       "insiders net selling",
-      "weekly middle band falling steep (-0.89%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.89%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-5.9%/wk)",
       "weekly sticking to lower Bollinger band, bands sloping down",
       "timeframes bearish 3/3",
@@ -133951,10 +134607,10 @@ window.__BOLLINGER_TA__ = {
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -0.59 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "PATH WATCH low \u00b7 $8.99 \u00b7 watch $8.83",
-     "plan_row": "Buy zone $8.83\u2013$9.09 \u00b7 Invalid $8.47 \u00b7 Target $14.20 \u00b7 RR 5.0\u00d7",
+     "headline": "PATH WATCH low · $8.99 · watch $8.83",
+     "plan_row": "Buy zone $8.83–$9.09 · Invalid $8.47 · Target $14.20 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, support $8.83, resistance $14.20",
       "Trend: daily RSI 26, monthly trend down",
@@ -134103,7 +134759,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 9/10 Strongest",
       "Value Expensive",
       "support $157.31",
@@ -134117,10 +134773,10 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.10",
       "daily CMF accumulation +0.20"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $157.31 · trim invalidation close above $212.94",
      "risks": [
       "not at decent S/R area: +32.1% vs support $157.31 (strong shelf score 12.0)",
-      "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "weekly at upper Bollinger band",
       "daily at upper Bollinger band",
       "insiders net sold $126M"
@@ -134412,8 +135068,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "PLTR HOLD low \u00b7 $207.83 \u00b7 watch $157.31",
-     "plan_row": "Watch $157.31 \u00b7 Invalid $212.94 \u00b7 Target $157.31",
+     "headline": "PLTR HOLD low · $207.83 · watch $157.31",
+     "plan_row": "Watch $157.31 · Invalid $212.94 · Target $157.31",
      "why_bullets": [
       "Price: support $157.31, resistance $212.94, in sell area",
       "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
@@ -134448,7 +135104,7 @@ window.__BOLLINGER_TA__ = {
       "material_buy": false,
       "material_sell": true,
       "buy_line": null,
-      "sell_line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
+      "sell_line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned",
       "cluster_buy": false,
       "cluster_sell": true,
       "marker": {
@@ -134462,8 +135118,8 @@ window.__BOLLINGER_TA__ = {
        "people_30d": 4,
        "cluster": true,
        "planned_10b5_1": true,
-       "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-       "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+       "label": "Form 4 cluster sell $176.30 · 12-17",
+       "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
       },
       "transactions": [
        {
@@ -134625,8 +135281,8 @@ window.__BOLLINGER_TA__ = {
       "people_30d": 4,
       "cluster": true,
       "planned_10b5_1": true,
-      "label": "Form 4 cluster sell $176.30 \u00b7 12-17",
-      "line": "Form 4 insider cluster selling $25.0M net 30d \u2014 Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
+      "label": "Form 4 cluster sell $176.30 · 12-17",
+      "line": "Form 4 insider cluster selling $25.0M net 30d — Sankar Shyam sold 115,320 sh @ $175.02 ($20.2M) on 12-01, filed 12-03; Moore Alexander D. (Director) sold 16,000 sh @ $179.15 ($2.9M) on 12-15, filed 12-17; 4 sellers, partly 10b5-1 planned"
      }
     },
     {
@@ -134648,9 +135304,9 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "not at this price \u00b7 watch $91.61\u2013$94.36 (support)",
+     "plan": "not at this price · watch $91.61–$94.36 (support)",
      "risks": [
-      "weekly middle band falling steep (-2.31%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-2.31%/wk) — buy conviction -1.0",
       "not at decent S/R area: +26.0% vs support $91.61 (strong shelf score 12.0)",
       "daily at upper Bollinger band",
       "weekly CMF distribution -0.19",
@@ -134962,8 +135618,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $91.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "RDDT WATCH low-medium \u00b7 $115.46 \u00b7 watch $91.61",
-     "plan_row": "Buy zone $91.61\u2013$94.36 \u00b7 Invalid $90.69 \u00b7 Target $128.91 \u00b7 RR 0.5\u00d7",
+     "headline": "RDDT WATCH low-medium · $115.46 · watch $91.61",
+     "plan_row": "Buy zone $91.61–$94.36 · Invalid $90.69 · Target $128.91 · RR 0.5×",
      "why_bullets": [
       "Price: support $91.61, resistance $128.91, daily compression breakout",
       "Trend: weekly EMA10 reclaim, daily RSI 68, timeframes bullish 2/3",
@@ -135160,11 +135816,11 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 8/10 Solid",
       "Value Expensive",
       ">+300% above fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $149.00",
       "resistance $181.53",
       "daily RSI 69",
@@ -135176,7 +135832,7 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.18",
       "daily CMF accumulation +0.41"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $149.00 \u00b7 trim invalidation close above $183.35",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $149.00 · trim invalidation close above $183.35",
      "risks": [
       "not at decent S/R area: +19.8% vs support $149.00 (strong shelf score 10.2)",
       "weekly at upper Bollinger band",
@@ -135474,8 +136130,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "SHOP HOLD low \u00b7 $178.48 \u00b7 watch $149.00",
-     "plan_row": "Watch $149.00 \u00b7 Invalid $183.35 \u00b7 Target $149.00",
+     "headline": "SHOP HOLD low · $178.48 · watch $149.00",
+     "plan_row": "Watch $149.00 · Invalid $183.35 · Target $149.00",
      "why_bullets": [
       "Price: support $149.00, resistance $181.53, in sell area",
       "Trend: strong weekly uptrend, daily RSI 69, monthly trend up",
@@ -135539,14 +136195,14 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "short interest 18% (squeeze fuel)"
      ],
-     "plan": "sell/avoid \u00b7 target $11.95 \u00b7 invalidation close above $13.92",
+     "plan": "sell/avoid · target $11.95 · invalidation close above $13.92",
      "risks": [
-      "daily Bollinger lower -0.2%/wk + middle -1.3%/wk sloping down, weekly middle -1.30%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -0.2%/wk + middle -1.3%/wk sloping down, weekly middle -1.30%/wk — no buy unless major support",
       "no weekly stabilization: price -4.7% vs weekly EMA10, weekly middle band falling steep (-1.30%/wk)",
       "daily Bollinger compression forming (bounce risk): bandwidth 15.2% (was 17.3% 5 bars ago), +2.4% vs middle band, %B 0.66",
       "trend still Down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.30%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.30%/wk) — buy conviction -1.0",
       "not at decent S/R area: +11.3% vs support $11.95 (key strong score 6.3)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.12",
@@ -135850,7 +136506,7 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "SOFI SELL low \u00b7 $13.31",
+     "headline": "SOFI SELL low · $13.31",
      "plan_row": "Invalid $13.92",
      "why_bullets": [
       "Price: support $11.95, resistance $13.79, in sell area",
@@ -135943,7 +136599,7 @@ window.__BOLLINGER_TA__ = {
       "not at decent S/R area: +47.8% vs support $104.83 (strong shelf score 10.0)",
       "health dots 4/7 red",
       "daily at upper Bollinger band",
-      "interest coverage -1.2\u00d7"
+      "interest coverage -1.2×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -136210,7 +136866,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "SPCX HOLD low \u00b7 $154.91",
+     "headline": "SPCX HOLD low · $154.91",
      "plan_row": "",
      "why_bullets": [
       "Price: support $104.83, resistance $176.04, fresh daily break of structure up",
@@ -136340,7 +136996,7 @@ window.__BOLLINGER_TA__ = {
       "weekly double bottom at support, neckline $258.93",
       "Score 6/10 Mixed",
       "Value Fair",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $259.88",
       "resistance $278.67",
       "daily RSI 47",
@@ -136352,7 +137008,7 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "Bollinger squeeze coil"
      ],
-     "plan": "not at this price \u00b7 watch $259.88\u2013$267.68 (support)",
+     "plan": "not at this price · watch $259.88–$267.68 (support)",
      "risks": [
       "weekly MACD negative",
       "call wall 280 overhead",
@@ -136668,12 +137324,12 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $259.88 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "VEEV WATCH low-medium \u00b7 $272.27 \u00b7 watch $259.88",
-     "plan_row": "Buy zone $259.88\u2013$267.68 \u00b7 Invalid $257.28 \u00b7 Target $294.26 \u00b7 RR 1.5\u00d7",
+     "headline": "VEEV WATCH low-medium · $272.27 · watch $259.88",
+     "plan_row": "Buy zone $259.88–$267.68 · Invalid $257.28 · Target $294.26 · RR 1.5×",
      "why_bullets": [
       "Price: daily Bollinger compression forming, weekly double bottom at support, support $259.88",
       "Trend: daily RSI 47, monthly trend up, weekly middle band turning up",
-      "Value: Score 6/10 Mixed, Value Fair, \ud83c\udfaf opportunity flag"
+      "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
      ],
      "risk_line": "Risk: weekly MACD negative; call wall 280 overhead",
      "changed_line": "",
@@ -136782,11 +137438,11 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "at major support $11.20 (violent prior bounce +38% in 4w) \u2014 daily Bollinger lower -4.2%/wk + middle -2.4%/wk sloping down, major support exception",
+      "at major support $11.20 (violent prior bounce +38% in 4w) — daily Bollinger lower -4.2%/wk + middle -2.4%/wk sloping down, major support exception",
       "daily double bottom at support, neckline $13.47",
       "Score 5/10 Mixed",
       "Value Cheap",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $11.20",
       "resistance $11.81",
       "daily RSI 47",
@@ -136799,11 +137455,11 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "price $11.38 within 1.4% below daily Bollinger middle band checkpoint $11.54 after +14% bounce off 20d low, daily Bollinger middle slope -2.4%/wk + lower -4.2%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
+      "price $11.38 within 1.4% below daily Bollinger middle band checkpoint $11.54 after +14% bounce off 20d low, daily Bollinger middle slope -2.4%/wk + lower -4.2%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
       "no weekly stabilization: price -5.4% vs weekly EMA10, weekly middle band falling steep (-0.70%/wk)",
       "trend still Down",
       "money flow distribution",
-      "weekly middle band falling steep (-0.70%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.70%/wk) — buy conviction -1.0",
       "timeframes bearish 3/3",
       "health dots 3/7 red",
       "fresh daily break of structure down"
@@ -137097,12 +137753,12 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "VG HOLD low \u00b7 $11.38",
+     "headline": "VG HOLD low · $11.38",
      "plan_row": "",
      "why_bullets": [
       "Price: at major support $11.20, daily double bottom at support, resistance $11.81",
       "Trend: daily RSI 47",
-      "Value: Score 5/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+      "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
      "risk_line": "Risk: price $11.38 within 1.4% below daily Bollinger middle band checkpoint $11.54 after +14% bounce off 20d low, daily Bollinger middle slope -2.4%/wk + lower -4.2%/wk sloping down steep; no weekly stabilization",
      "changed_line": "",
@@ -137299,7 +137955,7 @@ window.__BOLLINGER_TA__ = {
       "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-1.99%/wk)",
       "trend still Down",
       "high volatility (ATR 6.9%)",
-      "weekly middle band falling steep (-1.99%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.99%/wk) — buy conviction -1.0",
       "not at decent S/R area: +17.3% vs support $159.40 (key strong score 9.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.13",
@@ -137586,7 +138242,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "VRT HOLD low \u00b7 $186.97",
+     "headline": "VRT HOLD low · $186.97",
      "plan_row": "",
      "why_bullets": [
       "Price: support $159.40, resistance $228.00, in reclaim/reclaim scan",
@@ -137655,7 +138311,7 @@ window.__BOLLINGER_TA__ = {
       "daily double bottom at support, neckline $50.93",
       "Score 2/10 Weak",
       "Value Fair",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $48.88",
       "resistance $51.67",
       "daily RSI 71",
@@ -137668,11 +138324,11 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.16",
       "daily CMF accumulation +0.30"
      ],
-     "plan": "sell/avoid \u00b7 target $48.88 \u00b7 invalidation close above $52.19",
+     "plan": "sell/avoid · target $48.88 · invalidation close above $52.19",
      "risks": [
       "health dots 4/7 red",
       "daily at upper Bollinger band",
-      "net debt/EBITDA 3.9\u00d7"
+      "net debt/EBITDA 3.9×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -137973,12 +138629,12 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "VZ SELL low \u00b7 $50.86",
+     "headline": "VZ SELL low · $50.86",
      "plan_row": "Invalid $52.19",
      "why_bullets": [
       "Price: daily double bottom at support, support $48.88, resistance $51.67",
       "Trend: daily RSI 71, monthly trend up, weekly middle band turning up",
-      "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+      "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
      "risk_line": "Risk: health dots 4/7 red; daily at upper Bollinger band",
      "changed_line": "",
@@ -138150,7 +138806,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "not at decent S/R area: +12.2% vs support $32.81 (key strong score 6.7)",
-      "interest coverage -88.2\u00d7",
+      "interest coverage -88.2×",
       "P/E expensive vs own history",
       "call wall 40 overhead"
      ],
@@ -138432,7 +139088,7 @@ window.__BOLLINGER_TA__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "interest coverage -88.2\u00d7",
+     "counter_evidence": "interest coverage -88.2×",
      "sell_trend_gate": {
       "strong_uptrend": true,
       "weekly_slope_positive": true,
@@ -138444,14 +139100,14 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": true
      },
-     "headline": "ZETA HOLD low \u00b7 $36.80",
+     "headline": "ZETA HOLD low · $36.80",
      "plan_row": "",
      "why_bullets": [
       "Price: support $32.81, resistance $38.50, fresh weekly break of structure up",
       "Trend: daily RSI 56, monthly trend up, weekly middle band turning up",
       "Value: Score 5/10 Mixed, Value Fair"
      ],
-     "risk_line": "Risk: not at decent S/R area; interest coverage -88.2\u00d7",
+     "risk_line": "Risk: not at decent S/R area; interest coverage -88.2×",
      "changed_line": "",
      "insider_form4": {
       "available": true,
@@ -138497,7 +139153,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [],
-     "plan": "No recommendation \u2014 index / no data.",
+     "plan": "No recommendation — index / no data.",
      "risks": [],
      "zone_low": null,
      "zone_high": null,
@@ -138510,7 +139166,7 @@ window.__BOLLINGER_TA__ = {
      "trend": "Sideways",
      "index": true,
      "name_cn": null,
-     "headline": "QQQ HOLD low \u00b7 $677.26",
+     "headline": "QQQ HOLD low · $677.26",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -138542,7 +139198,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [],
-     "plan": "No recommendation \u2014 index / no data.",
+     "plan": "No recommendation — index / no data.",
      "risks": [],
      "zone_low": null,
      "zone_high": null,
@@ -138555,7 +139211,7 @@ window.__BOLLINGER_TA__ = {
      "trend": "Up",
      "index": true,
      "name_cn": null,
-     "headline": "SPY HOLD low \u00b7 $734.44",
+     "headline": "SPY HOLD low · $734.44",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -138629,30 +139285,30 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "AMD",
      "changes": [
-      "Daily bias Neutral \u2192 Bullish",
+      "Daily bias Neutral → Bullish",
       "Now aligned on all 3 timeframes",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
     {
      "ticker": "AVGO",
      "changes": [
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
     {
      "ticker": "AXP",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ]
     },
     {
      "ticker": "BE",
      "changes": [
-      "Weekly bias Neutral \u2192 Bullish",
+      "Weekly bias Neutral → Bullish",
       "Now aligned on all 3 timeframes",
       "Now within 0.5x ATR of the exit trigger"
      ]
@@ -138660,7 +139316,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "BMNR",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "Now within 0.5x ATR of the exit trigger"
      ]
@@ -138668,10 +139324,10 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "CAT",
      "changes": [
-      "Daily bias Bearish \u2192 Neutral",
+      "Daily bias Bearish → Neutral",
       "Left turnaround watch",
       "Buy area tag cleared",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
@@ -138690,7 +139346,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "META",
      "changes": [
-      "\u25bc alignments 0\u21922"
+      "▼ alignments 0→2"
      ]
     },
     {
@@ -138703,7 +139359,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NBIS",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned"
      ]
     },
@@ -138722,7 +139378,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NVDA",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
       "No longer near the exit trigger"
      ]
@@ -138736,14 +139392,14 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "PLTR",
      "changes": [
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
     {
      "ticker": "QQQ",
      "changes": [
-      "Daily bias Bearish \u2192 Neutral",
+      "Daily bias Bearish → Neutral",
       "No longer near the exit trigger"
      ]
     },
@@ -138756,9 +139412,9 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "SOFI",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "No longer near the exit trigger"
      ]
     },
@@ -138771,14 +139427,14 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "VG",
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes"
      ]
     },
     {
      "ticker": "VZ",
      "changes": [
-      "New \u26a0\ufe0f top warning",
+      "New ⚠️ top warning",
       "Trader flag set: SELL"
      ]
     },
@@ -138817,7 +139473,7 @@ window.__BOLLINGER_TA__ = {
     "copper": "Down",
     "eem": "Down",
     "fxi": "Down",
-    "line": "Macro: 10Y Rising 5.01% \u00b7 3M Rising 4.33% \u00b7 curve +68bp, flattening -9bp/20d \u00b7 DXY Up \u00b7 VIX Down 17.4 calm \u00b7 credit Soft \u00b7 WTI Down \u00b7 copper Down \u00b7 EEM Down \u00b7 FXI Down"
+    "line": "Macro: 10Y Rising 5.01% · 3M Rising 4.33% · curve +68bp, flattening -9bp/20d · DXY Up · VIX Down 17.4 calm · credit Soft · WTI Down · copper Down · EEM Down · FXI Down"
    },
    "warnings": [
     {
@@ -138826,13 +139482,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 10,
      "fund_boost": 4,
      "vote": -6,
-     "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash",
+     "why": "weekly bearish; daily EMA50 rolling over; 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash",
      "confirm_level": 89.65,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); \ud83d\udcb8 burning cash"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · 🪤 TRAP flag; insiders net sold $141M (3mo); 💸 burning cash"
     },
     {
      "ticker": "AXP",
@@ -138843,10 +139499,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $38M (3mo)",
      "confirm_level": 300.03,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $38M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $38M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $38M (3mo)"
     },
     {
      "ticker": "CRM",
@@ -138857,10 +139513,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $25M (3mo)",
      "confirm_level": 153.53,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $25M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $25M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $25M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $25M (3mo)"
     },
     {
      "ticker": "NVO",
@@ -138868,13 +139524,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 1,
      "vote": -6,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 38.13,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "PATH",
@@ -138885,10 +139541,10 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over; insiders net sold $35M (3mo)",
      "confirm_level": 8.84,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 insiders net sold $35M (3mo)"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · insiders net sold $35M (3mo)"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 insiders net sold $35M (3mo)"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · insiders net sold $35M (3mo)"
     },
     {
      "ticker": "NEXT",
@@ -138896,13 +139552,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 7,
      "fund_boost": 4,
      "vote": -2,
-     "why": "weekly bearish; daily EMA50 rolling over; \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
+     "why": "weekly bearish; daily EMA50 rolling over; 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash",
      "confirm_level": 6.45,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash"
     },
     {
      "ticker": "ADBE",
@@ -138913,9 +139569,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 194.89,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "BMNR",
@@ -138926,9 +139582,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 11.73,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GLD",
@@ -138939,9 +139595,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 313.96,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GRAB",
@@ -138952,9 +139608,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 2.69,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NOW",
@@ -138965,9 +139621,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 74.24,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "NVDA",
@@ -138978,9 +139634,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 133.83,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "SOFI",
@@ -138991,9 +139647,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 12.74,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "VG",
@@ -139001,13 +139657,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 4,
      "fund_boost": 1,
      "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 11.43,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "CAT",
@@ -139015,13 +139671,13 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 4,
      "fund_boost": 1,
      "vote": -4,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; daily EMA50 rolling over; ⚠️ high debt",
      "confirm_level": 572.05,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish; daily EMA50 rolling over",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "ASML",
@@ -139032,9 +139688,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 1316.06,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "VRT",
@@ -139045,9 +139701,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 172.35,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MSFT",
@@ -139058,9 +139714,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 438.68,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "GOOG",
@@ -139071,9 +139727,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 272.0,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "MRVL",
@@ -139084,9 +139740,9 @@ window.__BOLLINGER_TA__ = {
      "why": "weekly bearish; daily EMA50 rolling over",
      "confirm_level": 157.96,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+      "Trend down · weekly bearish; daily EMA50 rolling over"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+     "grouped_why": "Trend down · weekly bearish; daily EMA50 rolling over"
     },
     {
      "ticker": "ORCL",
@@ -139094,27 +139750,27 @@ window.__BOLLINGER_TA__ = {
      "risk_score": 3,
      "fund_boost": 1,
      "vote": -2,
-     "why": "weekly bearish; \u26a0\ufe0f high debt",
+     "why": "weekly bearish; ⚠️ high debt",
      "confirm_level": 114.5,
      "grouped_lines": [
-      "Trend down \u00b7 weekly bearish",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+      "Trend down · weekly bearish",
+      "Fundamental risk · ⚠️ high debt"
      ],
-     "grouped_why": "Trend down \u00b7 weekly bearish | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
+     "grouped_why": "Trend down · weekly bearish | Fundamental risk · ⚠️ high debt"
     },
     {
      "ticker": "PANW",
      "kind": "top",
      "triggers": [
-      "extended 3.7\u00d7 ATR above daily EMA50",
+      "extended 3.7× ATR above daily EMA50",
       "overbought cluster (J 110 W, RSI 71 D)"
      ],
-     "why": "extended 3.7\u00d7 ATR above daily EMA50; overbought cluster (J 110 W, RSI 71 D)",
+     "why": "extended 3.7× ATR above daily EMA50; overbought cluster (J 110 W, RSI 71 D)",
      "grouped_lines": [
-      "Overbought \u00b7 overbought cluster (J 110 W, RSI 71 D)",
-      "Extension \u00b7 extended 3.7\u00d7 ATR above daily EMA50"
+      "Overbought · overbought cluster (J 110 W, RSI 71 D)",
+      "Extension · extended 3.7× ATR above daily EMA50"
      ],
-     "grouped_why": "Overbought \u00b7 overbought cluster (J 110 W, RSI 71 D) | Extension \u00b7 extended 3.7\u00d7 ATR above daily EMA50"
+     "grouped_why": "Overbought · overbought cluster (J 110 W, RSI 71 D) | Extension · extended 3.7× ATR above daily EMA50"
     }
    ],
    "squeeze_up": [
@@ -139124,10 +139780,10 @@ window.__BOLLINGER_TA__ = {
       "Bollinger bandwidth squeeze (lowest quartile of the past year) with momentum turning up"
      ],
      "fund_rank": 3,
-     "fund_note": "\ud83c\udfaf opportunity flag; 13F net buying $238M",
+     "fund_note": "🎯 opportunity flag; 13F net buying $238M",
      "trigger_level": 278.67,
      "trigger_note": "Trigger: a push through $278.67 resistance",
-     "wall_note": " \u00b7 call wall $280.00 within reach (3% away)"
+     "wall_note": " · call wall $280.00 within reach (3% away)"
     }
    ],
    "turnarounds": [
@@ -139253,6 +139909,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.75176314510154,
      "rsi_d": 39.706157217347545,
      "rsi_4h": 45.53530520932076,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -139576,7 +140241,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 40 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 67% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "conflict — 💎 undervalued; price 67% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -139931,12 +140596,12 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "daily double bottom at support, neckline $248.30",
        "Score 5/10 Mixed",
        "Value Cheap",
        "67% below fair value",
-       "\ud83d\udc8e undervalued",
+       "💎 undervalued",
        "support $200.50",
        "resistance $281.86",
        "daily RSI 40",
@@ -139947,17 +140612,17 @@ window.__BOLLINGER_TA__ = {
        "ROIC +57%",
        "put wall 190 below"
       ],
-      "plan": "watch zone $200.50\u2013$206.52 \u00b7 not a buy yet: no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $194.58 (support \u22120.75\u00d7ATR) \u00b7 target $271.03 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $200.50–$206.52 · not a buy yet: no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $194.58 (support −0.75×ATR) · target $271.03 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
        "no weekly stabilization: price -7.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
        "trend still Down",
        "monthly trend down",
-       "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
        "timeframes bearish 3/3",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.07",
-       "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent"
+       "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent"
       ],
       "zone_low": 200.5,
       "zone_high": 206.52,
@@ -140258,13 +140923,13 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent",
+      "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent",
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "ADBE WATCH low \u00b7 $205.89 \u00b7 watch $200.50",
-      "plan_row": "Buy zone $200.50\u2013$206.52 \u00b7 Invalid $194.58 \u00b7 Target $271.03 \u00b7 RR 5.0\u00d7",
+      "headline": "ADBE WATCH low · $205.89 · watch $200.50",
+      "plan_row": "Buy zone $200.50–$206.52 · Invalid $194.58 · Target $271.03 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, daily double bottom at support, support $200.50",
        "Trend: daily RSI 40, monthly trend down, daily MACD positive",
@@ -140289,6 +140954,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 50.096326752291645,
      "rsi_d": 51.288732148038115,
      "rsi_4h": 53.52647370822084,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -140663,7 +141337,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 51 mid-range",
-     "fundamentals_note": "conflict \u2014 insiders net sold $74M (3mo); 13F net selling $1.07B; price 206% above fair value",
+     "fundamentals_note": "conflict — insiders net sold $74M (3mo); 13F net selling $1.07B; price 206% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -140927,8 +141601,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 961783,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "wall_breaks": [],
       "wall_expiries": []
@@ -141020,7 +141694,7 @@ window.__BOLLINGER_TA__ = {
        "resistance $503.45",
        "daily RSI 51",
        "monthly trend up",
-       "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
+       "3rd test of key support $438.87 in 6m, bounces still strong 21%→35% — no fatigue yet",
        "timeframes bullish 2/3",
        "fresh daily break of structure up",
        "in reclaim/reclaim scan",
@@ -141032,7 +141706,7 @@ window.__BOLLINGER_TA__ = {
        "insiders net selling",
        "against market regime",
        "high volatility (ATR 7.6%)",
-       "weekly middle band falling moderate (-0.48%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.48%/wk) — buy conviction -0.5",
        "not at decent S/R area: +8.4% vs support $438.87 (key strong score 8.0)",
        "fresh weekly break of structure down",
        "insiders net sold $74M",
@@ -141332,18 +142006,18 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "AMD HOLD low \u00b7 $475.64",
+      "headline": "AMD HOLD low · $475.64",
       "plan_row": "",
       "why_bullets": [
-       "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235%",
+       "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%→35%",
        "Trend: daily RSI 51, monthly trend up, timeframes bullish 2/3",
        "Value: Score 6/10 Mixed, Value Expensive, 206% above fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; insiders net selling",
-      "changed_line": "Changed vs 2026-12-21: Daily bias Bullish \u2192 Neutral; No longer aligned"
+      "changed_line": "Changed vs 2026-12-21: Daily bias Bullish → Neutral; No longer aligned"
      },
      "changes": [
-      "Daily bias Bullish \u2192 Neutral",
+      "Daily bias Bullish → Neutral",
       "No longer aligned"
      ]
     },
@@ -141361,6 +142035,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 58.58792520252713,
      "rsi_d": 62.76049282228389,
      "rsi_4h": 68.95717296037012,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -141749,7 +142432,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 63 firm, daily MACD turning up, 4H MACD positive and rising, daily above upper Bollinger band (extended), pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 13F net buying $691M; P/E cheap vs own history/sector",
+     "fundamentals_note": "confirm — 13F net buying $691M; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -142063,7 +142746,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 257.1524963378906,
      "daily_bounce_20d_low_pct": 15.63,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $273 \u00b7 exit above $279 \u00b7 target $259 \u00b7 RR 2.3\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $273 · exit above $279 · target $259 · RR 2.3× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 235.9600067138672,
@@ -142077,7 +142760,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "trim cooldown: prior trim invalidated above resistance \u2014 no re-trim for 10 sessions",
+       "trim cooldown: prior trim invalidated above resistance — no re-trim for 10 sessions",
        "daily double bottom at support, neckline $259.49",
        "Score 6/10 Mixed",
        "Value Cheap",
@@ -142093,7 +142776,7 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/reclaim scan",
        "daily CMF accumulation +0.17"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $258.60 \u00b7 trim invalidation close above $278.98",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $258.60 · trim invalidation close above $278.98",
       "risks": [
        "against market regime",
        "weekly at upper Bollinger band",
@@ -142411,8 +143094,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "AMZN HOLD low \u00b7 $272.83 \u00b7 watch $258.60",
-      "plan_row": "Watch $258.60 \u00b7 Invalid $278.98 \u00b7 Target $258.60",
+      "headline": "AMZN HOLD low · $272.83 · watch $258.60",
+      "plan_row": "Watch $258.60 · Invalid $278.98 · Target $258.60",
       "why_bullets": [
        "Price: trim cooldown, daily double bottom at support, support $258.60",
        "Trend: daily RSI 63, monthly trend up, weekly middle band turning up",
@@ -142435,6 +143118,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": null,
      "rsi_d": null,
      "rsi_4h": 57.75263162670754,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "4h": -1
      },
@@ -142968,7 +143660,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "ANT HOLD low \u00b7 $137.85",
+      "headline": "ANT HOLD low · $137.85",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -142994,6 +143686,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.4264473319741,
      "rsi_d": 47.618868442020805,
      "rsi_4h": 50.00620108388434,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -143383,7 +144084,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 48 mid-range",
-     "fundamentals_note": "confirm \u2014 13F net selling $1.15B; price 40% above fair value; P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — 13F net selling $1.15B; price 40% above fair value; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -143776,11 +144477,11 @@ window.__BOLLINGER_TA__ = {
        "in reclaim/both scan",
        "daily CMF accumulation +0.20"
       ],
-      "plan": "not at this price \u00b7 watch $1,241.61\u2013$1,278.85 (support)",
+      "plan": "not at this price · watch $1,241.61–$1,278.85 (support)",
       "risks": [
        "no weekly stabilization: price -5.3% vs weekly EMA10, weekly middle band falling steep (-1.15%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-1.15%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.15%/wk) — buy conviction -1.0",
        "not at decent S/R area: +8.7% vs support $1,241.61 (key strong score 8.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.10",
@@ -144096,18 +144797,18 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $1,241.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "ASML WATCH low-medium \u00b7 $1,350.00 \u00b7 watch $1,241.61",
-      "plan_row": "Buy zone $1,241.61\u2013$1,278.85 \u00b7 Invalid $1,225.59 \u00b7 Target $1,536.61 \u00b7 RR 1.5\u00d7",
+      "headline": "ASML WATCH low-medium · $1,350.00 · watch $1,241.61",
+      "plan_row": "Buy zone $1,241.61–$1,278.85 · Invalid $1,225.59 · Target $1,536.61 · RR 1.5×",
       "why_bullets": [
        "Price: daily Bollinger compression forming, support $1,241.61, resistance $1,536.61",
        "Trend: daily RSI 48, monthly trend up, daily CMF accumulation +0.20",
        "Value: Score 10/10 Strongest, Value Fair, 40% above fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish"
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish"
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bearish"
+      "Daily bias Neutral → Bearish"
      ]
     },
     {
@@ -144124,6 +144825,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 56.91248618871903,
      "rsi_d": 64.38890546866793,
      "rsi_4h": 65.66144393916352,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -144519,7 +145229,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 64 firm",
-     "fundamentals_note": "conflict \u2014 insiders net sold $250M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $250M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -144865,7 +145575,7 @@ window.__BOLLINGER_TA__ = {
        "resistance $414.62",
        "daily RSI 64",
        "monthly trend up",
-       "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
+       "3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking — no fatigue yet",
        "timeframes bullish 3/3",
        "fresh weekly break of structure up",
        "fresh daily break of structure up",
@@ -144875,7 +145585,7 @@ window.__BOLLINGER_TA__ = {
       "risks": [
        "insiders net selling",
        "against market regime",
-       "weekly middle band falling moderate (-0.58%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.58%/wk) — buy conviction -0.5",
        "not at decent S/R area: +9.9% vs support $353.97 (key strong score 12.0)",
        "weekly CMF distribution -0.10",
        "insiders net sold $250M",
@@ -145173,10 +145883,10 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "AVGO HOLD low \u00b7 $388.94",
+      "headline": "AVGO HOLD low · $388.94",
       "plan_row": "",
       "why_bullets": [
-       "Price: support $353.97, resistance $414.62, 3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking",
+       "Price: support $353.97, resistance $414.62, 3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking",
        "Trend: daily RSI 64, monthly trend up, timeframes bullish 3/3",
        "Value: Score 5/10 Mixed, Value Fair"
       ],
@@ -145202,6 +145912,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 40.62931761627639,
      "rsi_d": 43.723866039329494,
      "rsi_4h": 47.0508712782887,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -145488,7 +146207,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 44 weak, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "confirm \u2014 insiders net sold $38M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — insiders net sold $38M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -145841,13 +146560,13 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk — no buy unless major support",
        "no weekly stabilization: price -2.6% vs weekly EMA10, weekly middle band falling moderate (-0.56%/wk)",
-       "4th test of key support $299.86 in 6m, bounces 21%\u21929% shrinking \u2014 break risk higher, confirmation required",
+       "4th test of key support $299.86 in 6m, bounces 21%→9% shrinking — break risk higher, confirmation required",
        "trend still Down",
        "money flow distribution",
        "insiders net selling",
-       "weekly middle band falling moderate (-0.56%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.56%/wk) — buy conviction -0.5",
        "timeframes bearish 3/3",
        "fresh daily break of structure down",
        "weekly CMF distribution -0.24"
@@ -146142,7 +146861,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "AXP HOLD low \u00b7 $300.29",
+      "headline": "AXP HOLD low · $300.29",
       "plan_row": "",
       "why_bullets": [
        "Price: daily double bottom at support, support $299.86, resistance $376.72",
@@ -146168,6 +146887,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 49.47610933950675,
      "rsi_d": 54.07794897545932,
      "rsi_4h": 56.450006267096235,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -146561,7 +147289,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly no weekly trend, daily RSI 54 mid-range",
-     "fundamentals_note": "conflict \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -146893,12 +147621,12 @@ window.__BOLLINGER_TA__ = {
       "risks": [
        "against market regime",
        "high volatility (ATR 8.1%)",
-       "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling moderate (-0.42%/wk) \u2014 buy conviction -0.5",
+       "3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28% — no fatigue yet, rejection risk",
+       "weekly middle band falling moderate (-0.42%/wk) — buy conviction -0.5",
        "not at decent S/R area: +17.6% vs support $176.04 (strong shelf score 12.0)",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.10",
-       "interest coverage -0.6\u00d7"
+       "interest coverage -0.6×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -147191,7 +147919,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "BE HOLD low \u00b7 $207.01",
+      "headline": "BE HOLD low · $207.01",
       "plan_row": "",
       "why_bullets": [
        "Price: support $176.04, resistance $232.38, in reclaim/reclaim scan",
@@ -147199,10 +147927,10 @@ window.__BOLLINGER_TA__ = {
        "Value: Score 6/10 Mixed, Value Expensive"
       ],
       "risk_line": "Risk: against market regime; high volatility",
-      "changed_line": "Changed vs 2026-12-21: Weekly bias Bullish \u2192 Neutral; No longer aligned"
+      "changed_line": "Changed vs 2026-12-21: Weekly bias Bullish → Neutral; No longer aligned"
      },
      "changes": [
-      "Weekly bias Bullish \u2192 Neutral",
+      "Weekly bias Bullish → Neutral",
       "No longer aligned"
      ]
     },
@@ -147220,6 +147948,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 35.87770391093059,
      "rsi_d": 43.13206397792779,
      "rsi_4h": 53.43233793829034,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -147541,7 +148278,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 43 weak, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -148190,7 +148927,7 @@ window.__BOLLINGER_TA__ = {
       "near_support": true,
       "near_resistance": false,
       "premium_discount_pct": null,
-      "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      "premium_note": "unavailable — no reliable ETH holdings/shares data"
      },
      "trader_flag": null,
      "trader_note": null,
@@ -148203,7 +148940,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "ETH $1,550.48 \u00b7 TA Down (W Bearish/D Neutral/4H Neutral) \u00b7 RSI d 50.0 w 34.2 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.72 beta 1.12 \u00b7 ETH washout",
+       "ETH $1,550.48 · TA Down (W Bearish/D Neutral/4H Neutral) · RSI d 50.0 w 34.2 · support $1,508.51 resistance $1,754.78 · corr 0.72 beta 1.12 · ETH washout",
        "Score n/a",
        "Value Expensive",
        "support $3.92",
@@ -148219,7 +148956,7 @@ window.__BOLLINGER_TA__ = {
        "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-0.95%/wk)",
        "trend still Down",
        "high volatility (ATR 8.2%)",
-       "weekly middle band falling steep (-0.95%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.95%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-4.8%/wk)",
        "not at decent S/R area: +224.7% vs support $3.92 (strong shelf score 10.0)",
        "timeframes bearish 3/3",
@@ -148793,7 +149530,7 @@ window.__BOLLINGER_TA__ = {
        "near_support": true,
        "near_resistance": false,
        "premium_discount_pct": null,
-       "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+       "premium_note": "unavailable — no reliable ETH holdings/shares data"
       },
       "sell_trend_gate": {
        "strong_uptrend": false,
@@ -148806,11 +149543,11 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "BMNR HOLD low \u00b7 $12.73",
+      "headline": "BMNR HOLD low · $12.73",
       "plan_row": "",
       "why_bullets": [
        "Price: support $3.92, resistance $16.41, unfilled bullish FVG below",
-       "Trend: ETH $1,550.48 \u00b7 TA Down \u00b7 RSI d 50.0 w 34.2 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.72 beta 1.12 \u00b7 ETH washout, daily RSI 43, daily MACD positive",
+       "Trend: ETH $1,550.48 · TA Down · RSI d 50.0 w 34.2 · support $1,508.51 resistance $1,754.78 · corr 0.72 beta 1.12 · ETH washout, daily RSI 43, daily MACD positive",
        "Value: Score n/a, Value Expensive, revenue growth +4801%"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
@@ -148832,6 +149569,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.12906956385052,
      "rsi_d": 49.700159579422625,
      "rsi_4h": 56.11965917762385,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -149186,7 +149932,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 50 mid-range, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 \u26a0\ufe0f high debt; P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — ⚠️ high debt; P/E expensive vs own history/sector",
      "turnaround": {
       "signs": [
        "RSI recovering from <35",
@@ -149569,7 +150315,7 @@ window.__BOLLINGER_TA__ = {
       "why": [
        "Score 4/10 Mixed",
        "Value Expensive",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $557.46",
        "resistance $600.44",
        "daily RSI 50",
@@ -149582,12 +150328,12 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "ROIC +18%"
       ],
-      "plan": "sell/avoid \u00b7 target $557.46 \u00b7 invalidation close above $606.44",
+      "plan": "sell/avoid · target $557.46 · invalidation close above $606.44",
       "risks": [
        "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling steep (-2.01%/wk)",
        "trend still Down",
        "money flow distribution",
-       "weekly middle band falling steep (-2.01%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-2.01%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.16",
        "P/E expensive vs own history"
@@ -149880,20 +150626,20 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "CAT SELL low-medium \u00b7 $574.32",
+      "headline": "CAT SELL low-medium · $574.32",
       "plan_row": "Invalid $606.44",
       "why_bullets": [
        "Price: support $557.46, resistance $600.44, in buy area",
        "Trend: daily RSI 50, turnaround signs, monthly trend up",
-       "Value: Score 4/10 Mixed, Value Expensive, \u26a0\ufe0f high debt"
+       "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish; Entered turnaround watch; Now in a \ud83d\udfe2 buy area"
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Entered turnaround watch; Now in a 🟢 buy area"
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
+      "Daily bias Neutral → Bearish",
       "Entered turnaround watch",
-      "Now in a \ud83d\udfe2 buy area",
+      "Now in a 🟢 buy area",
       "Sell area tag cleared"
      ]
     },
@@ -149911,6 +150657,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 52.7792634558397,
      "rsi_d": 62.19746052106634,
      "rsi_4h": 68.07308624768808,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -150264,7 +151019,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly no weekly trend, daily RSI 62 firm, daily MACD turning up",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -150524,7 +151279,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 69334,
       "thin": false,
       "confluence": [
-       "call wall \u2248 sell zone"
+       "call wall ≈ sell zone"
       ],
       "wall_breaks": [],
       "wall_expiries": []
@@ -150902,7 +151657,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "CEG HOLD low \u00b7 $279.81",
+      "headline": "CEG HOLD low · $279.81",
       "plan_row": "",
       "why_bullets": [
        "Price: support $220.41, resistance $322.10, fresh daily break of structure up",
@@ -150928,6 +151683,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 35.68173379213461,
      "rsi_d": 22.482384129519062,
      "rsi_4h": 27.862933449807656,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -150945,7 +151709,7 @@ window.__BOLLINGER_TA__ = {
        "center": 153.4627,
        "kind": "shelf",
        "score": 20.0,
-       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01\u2026 (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
+       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01… (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
        "dist_pct": -0.8,
        "touches": 11,
        "weeks_in": 3,
@@ -151135,7 +151899,7 @@ window.__BOLLINGER_TA__ = {
        "tests": 7,
        "last_touch": "2026-07-01",
        "dist_pct": -0.8,
-       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01\u2026 (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
+       "evidence": "monthly lows 2019-02-01, 2019-03-01, 2019-04-01, 2019-05-01, 2019-07-01, 2019-11-01… (8 episodes, 3 months closing in zone, 7 test episodes); formed 2019-02-01, last touch 2026-07-01 (0.5y ago)",
        "key_strong": true,
        "key_reason": "3+ bounces",
        "major_support": true,
@@ -151284,7 +152048,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 22 oversold, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.90B; price 64% below fair value; insiders net sold $25M (3mo)",
+     "fundamentals_note": "conflict — 🎯 opportunity flag; 13F net buying $1.90B; price 64% below fair value; insiders net sold $25M (3mo)",
      "turnaround": null,
      "area": {
       "buy": true,
@@ -151633,12 +152397,12 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low-medium",
       "why": [
-       "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "daily double bottom at support, neckline $175.43",
        "Score 6/10 Mixed",
        "Value Cheap",
        "64% below fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $153.46",
        "resistance $252.42",
        "daily RSI 22",
@@ -151650,9 +152414,9 @@ window.__BOLLINGER_TA__ = {
        "estimates 90d +3%",
        "FCF yield +14%"
       ],
-      "plan": "watch zone $153.46\u2013$158.07 \u00b7 not a buy yet: no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $148.04 (support \u22120.75\u00d7ATR) \u00b7 target $252.42 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $153.46–$158.07 · not a buy yet: no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $148.04 (support −0.75×ATR) · target $252.42 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
        "no weekly stabilization: price -16.7% vs weekly EMA10, weekly middle band falling shallow/flat (-0.09%/wk)",
        "trend still Down",
        "monthly trend down",
@@ -151966,10 +152730,10 @@ window.__BOLLINGER_TA__ = {
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "CRM WATCH low-medium \u00b7 $154.69 \u00b7 watch $153.46",
-      "plan_row": "Buy zone $153.46\u2013$158.07 \u00b7 Invalid $148.04 \u00b7 Target $252.42 \u00b7 RR 5.0\u00d7",
+      "headline": "CRM WATCH low-medium · $154.69 · watch $153.46",
+      "plan_row": "Buy zone $153.46–$158.07 · Invalid $148.04 · Target $252.42 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, daily double bottom at support, support $153.46",
        "Trend: daily RSI 22, monthly trend down",
@@ -151994,6 +152758,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 57.02124125447856,
      "rsi_d": 56.191380384922866,
      "rsi_4h": 57.3607537981449,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -152319,7 +153092,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 56 firm, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 insiders net sold $170M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $170M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -152647,7 +153420,7 @@ window.__BOLLINGER_TA__ = {
        "insiders net selling",
        "against market regime",
        "not at decent S/R area: +16.5% vs support $217.50 (key strong score 7.3)",
-       "interest coverage -3.5\u00d7",
+       "interest coverage -3.5×",
        "insiders net sold $170M",
        "P/E expensive vs own history"
       ],
@@ -152924,7 +153697,7 @@ window.__BOLLINGER_TA__ = {
        "vix_level",
        "vol_ratio"
       ],
-      "counter_evidence": "interest coverage -3.5\u00d7",
+      "counter_evidence": "interest coverage -3.5×",
       "sell_trend_gate": {
        "strong_uptrend": false,
        "weekly_slope_positive": true,
@@ -152936,7 +153709,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "CRWD HOLD low \u00b7 $253.46",
+      "headline": "CRWD HOLD low · $253.46",
       "plan_row": "",
       "why_bullets": [
        "Price: support $217.50, resistance $286.99, unfilled bullish FVG below",
@@ -152962,6 +153735,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 35.84496972261475,
      "rsi_d": 39.90308137287769,
      "rsi_4h": 40.188561126989846,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -153315,7 +154097,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 40 weak",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -153686,11 +154468,11 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "failed high $429.42 (2026-08-24), lower high $380.18 (2026-11-09, 11.5% below), daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling \u2014 failed-high rollover, no buy (major support does not override)",
+       "failed high $429.42 (2026-08-24), lower high $380.18 (2026-11-09, 11.5% below), daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling — failed-high rollover, no buy (major support does not override)",
        "no weekly stabilization: price -5.0% vs weekly EMA10, weekly middle band falling moderate (-0.53%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.2% (was 9.6% 5 bars ago), -2.2% vs middle band, %B 0.23",
+       "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 8.2% (was 9.6% 5 bars ago), -2.2% vs middle band, %B 0.23",
        "trend still Down",
-       "weekly middle band falling moderate (-0.53%/wk) \u2014 buy conviction -0.5",
+       "weekly middle band falling moderate (-0.53%/wk) — buy conviction -0.5",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.07",
        "weekly MACD negative"
@@ -153973,7 +154755,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "GLD HOLD low \u00b7 $329.68",
+      "headline": "GLD HOLD low · $329.68",
       "plan_row": "",
       "why_bullets": [
        "Price: support $316.36, resistance $362.35",
@@ -153999,6 +154781,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 42.92143011558782,
      "rsi_d": 53.87150320034865,
      "rsi_4h": 62.03217403179996,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -154353,7 +155144,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 54 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; 13F net selling $462M",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; 13F net selling $462M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -154647,7 +155438,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 585340,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "wall_breaks": [
        {
@@ -154756,11 +155547,11 @@ window.__BOLLINGER_TA__ = {
        "P/E cheap vs own history",
        "unfilled bullish FVG below"
       ],
-      "plan": "trim here \u00b7 rebuy zone $271.54 \u00b7 invalidation close above $300.78",
+      "plan": "trim here · rebuy zone $271.54 · invalidation close above $300.78",
       "risks": [
        "no weekly stabilization: price -0.6% vs weekly EMA10, weekly middle band falling steep (-1.05%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-1.05%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.05%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "fresh daily break of structure down",
        "weekly CMF distribution -0.24"
@@ -155069,18 +155860,18 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "GOOG TRIM low-medium \u00b7 $286.02 \u00b7 rebuy $271.54",
-      "plan_row": "Rebuy $271.54 \u00b7 Invalid $300.78",
+      "headline": "GOOG TRIM low-medium · $286.02 · rebuy $271.54",
+      "plan_row": "Rebuy $271.54 · Invalid $300.78",
       "why_bullets": [
        "Price: daily double bottom at support, support $271.54, resistance $297.80",
        "Trend: daily RSI 54, monthly trend up, daily CMF accumulation +0.15",
        "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: Now in a \ud83d\udd34 sell area"
+      "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area"
      },
      "changes": [
-      "Now in a \ud83d\udd34 sell area"
+      "Now in a 🔴 sell area"
      ]
     },
     {
@@ -155097,6 +155888,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 40.13919059166458,
      "rsi_d": 39.87872751088241,
      "rsi_4h": 43.030713701133074,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -155488,7 +156288,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 40 weak, 4H MACD positive and rising, sitting on shelf support",
-     "fundamentals_note": "mixed \u2014 no strong fundamental signals",
+     "fundamentals_note": "mixed — no strong fundamental signals",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -155825,7 +156625,7 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "Score 6/10 Mixed",
        "Value Cheap",
        "support $2.68",
@@ -155837,15 +156637,15 @@ window.__BOLLINGER_TA__ = {
        "FCF YoY +106%",
        "Bollinger squeeze coil"
       ],
-      "plan": "watch zone $2.68\u2013$2.76 \u00b7 not a buy yet: no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $2.60 (support \u22120.75\u00d7ATR) \u00b7 target $3.00 \u00b7 RR 2.7\u00d7",
+      "plan": "watch zone $2.68–$2.76 · not a buy yet: no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $2.60 (support −0.75×ATR) · target $3.00 · RR 2.7×",
       "risks": [
-       "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
        "no weekly stabilization: price -5.7% vs weekly EMA10, weekly middle band falling steep (-1.25%/wk)",
-       "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 16.4% 5 bars ago), -2.4% vs middle band, %B 0.23",
+       "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 16.4% 5 bars ago), -2.4% vs middle band, %B 0.23",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.25%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.25%/wk) — buy conviction -1.0",
        "not at decent S/R area: +1.1% vs support $2.68 (weak shelf score 7.0)",
        "timeframes bearish 3/3",
        "fresh daily break of structure down",
@@ -156157,10 +156957,10 @@ window.__BOLLINGER_TA__ = {
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "GRAB WATCH low \u00b7 $2.71 \u00b7 watch $2.68",
-      "plan_row": "Buy zone $2.68\u2013$2.76 \u00b7 Invalid $2.60 \u00b7 Target $3.00 \u00b7 RR 2.7\u00d7",
+      "headline": "GRAB WATCH low · $2.71 · watch $2.68",
+      "plan_row": "Buy zone $2.68–$2.76 · Invalid $2.60 · Target $3.00 · RR 2.7×",
       "why_bullets": [
        "Price: no buy, support $2.68, resistance $3.00",
        "Trend: daily RSI 40, monthly trend down",
@@ -156187,6 +156987,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 59.3981884325766,
      "rsi_d": 68.10528327259539,
      "rsi_4h": 70.27570558420439,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -156519,7 +157328,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 68 firm, daily MACD turning up, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "conflict \u2014 13F net buying $1.04B; insiders net sold $60M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 13F net buying $1.04B; insiders net sold $60M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -156770,7 +157579,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 807070,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "wall_breaks": [],
       "wall_expiries": []
@@ -156833,7 +157642,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 658.7124969482422,
      "daily_bounce_20d_low_pct": 28.94,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $732 \u00b7 exit above $801 \u00b7 target $538 \u00b7 RR 2.8\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $732 · exit above $801 · target $538 · RR 2.8× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 567.75,
@@ -156847,7 +157656,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 5/10 Mixed",
        "Value Fair",
        "support $538.26",
@@ -156855,14 +157664,14 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 68",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
+       "3rd test of key support $538.26 in 6m, bounces still strong 28%→45% — no fatigue yet",
        "weekly middle band turning up (+0.52%/wk)",
        "timeframes bullish 3/3",
        "weekly MACD positive",
        "unfilled bullish FVG below",
        "revenue growth +26%"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $538.26 · trim invalidation close above $801.46",
       "risks": [
        "insiders net selling",
        "against market regime",
@@ -157163,8 +157972,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "META HOLD low \u00b7 $732.04 \u00b7 watch $538.26",
-      "plan_row": "Watch $538.26 \u00b7 Invalid $801.46 \u00b7 Target $538.26",
+      "headline": "META HOLD low · $732.04 · watch $538.26",
+      "plan_row": "Watch $538.26 · Invalid $801.46 · Target $538.26",
       "why_bullets": [
        "Price: support $538.26, resistance $756.28, in sell area",
        "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
@@ -157189,6 +157998,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.91461603461035,
      "rsi_d": 50.139684592488194,
      "rsi_4h": 51.76010475908485,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -157559,7 +158377,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 50 mid-range",
-     "fundamentals_note": "mixed \u2014 13F net buying $153M; P/E expensive vs own history/sector",
+     "fundamentals_note": "mixed — 13F net buying $153M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -157802,7 +158620,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 473843,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "wall_breaks": [],
       "wall_expiries": []
@@ -157904,8 +158722,8 @@ window.__BOLLINGER_TA__ = {
        "no weekly stabilization: price -4.9% vs weekly EMA10, weekly middle band falling steep (-1.15%/wk)",
        "trend still Down",
        "high volatility (ATR 7.7%)",
-       "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling steep (-1.15%/wk) \u2014 buy conviction -1.0",
+       "3rd test of key resistance $254.60 in 6m, rejections still strong 36%→54% — no fatigue yet, rejection risk",
+       "weekly middle band falling steep (-1.15%/wk) — buy conviction -1.0",
        "not at decent S/R area: +10.7% vs support $145.97 (strong shelf score 12.0)",
        "weekly CMF distribution -0.12",
        "P/E expensive vs own history",
@@ -158203,7 +159021,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "MRVL HOLD low \u00b7 $161.53",
+      "headline": "MRVL HOLD low · $161.53",
       "plan_row": "",
       "why_bullets": [
        "Price: support $145.97, resistance $254.60, fresh daily break of structure up",
@@ -158211,12 +159029,12 @@ window.__BOLLINGER_TA__ = {
        "Value: Score 6/10 Mixed, Value Expensive, revenue growth +52%"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: Call Conflict \u2192 Down; Weekly bias Neutral \u2192 Bearish; New \u26a0\ufe0f downside warning"
+      "changed_line": "Changed vs 2026-12-21: Call Conflict → Down; Weekly bias Neutral → Bearish; New ⚠️ downside warning"
      },
      "changes": [
-      "Call Conflict \u2192 Down",
-      "Weekly bias Neutral \u2192 Bearish",
-      "New \u26a0\ufe0f downside warning",
+      "Call Conflict → Down",
+      "Weekly bias Neutral → Bearish",
+      "New ⚠️ downside warning",
       "Now within 0.5x ATR of the exit trigger"
      ]
     },
@@ -158234,6 +159052,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 45.8880460091667,
      "rsi_d": 46.08156851103615,
      "rsi_4h": 54.36135278685758,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -158574,7 +159401,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 46 mid-range, daily MACD turning up, pressing shelf resistance",
-     "fundamentals_note": "conflict \u2014 13F net buying $1.20B",
+     "fundamentals_note": "conflict — 13F net buying $1.20B",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -158906,7 +159733,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 459.5925033569336,
      "daily_bounce_20d_low_pct": 9.61,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $459 \u00b7 exit above $469 \u00b7 target $443 \u00b7 RR 1.7\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $459 · exit above $469 · target $443 · RR 1.7× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 418.6700134277344,
@@ -158920,7 +159747,7 @@ window.__BOLLINGER_TA__ = {
       "label": "TRIM",
       "conviction": "low",
       "why": [
-       "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) \u2014 daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
+       "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) — daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
        "daily double bottom at support, neckline $517.78",
        "Score 6/10 Mixed",
        "Value Fair",
@@ -158936,9 +159763,9 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "ROIC +24%"
       ],
-      "plan": "trim here \u00b7 rebuy zone $442.91 \u00b7 invalidation close above $468.57",
+      "plan": "trim here · rebuy zone $442.91 · invalidation close above $468.57",
       "risks": [
-       "price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
+       "price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
        "trend still Down",
        "money flow distribution",
        "timeframes bearish 2/3",
@@ -159240,19 +160067,19 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "MSFT TRIM low \u00b7 $458.91 \u00b7 rebuy $442.91",
-      "plan_row": "Rebuy $442.91 \u00b7 Invalid $468.57",
+      "headline": "MSFT TRIM low · $458.91 · rebuy $442.91",
+      "plan_row": "Rebuy $442.91 · Invalid $468.57",
       "why_bullets": [
        "Price: at major support $442.91, daily double bottom at support, resistance $463.93",
        "Trend: daily RSI 46, monthly trend up, weekly middle band turning up",
        "Value: Score 6/10 Mixed, Value Fair, margin trend +8%"
       ],
       "risk_line": "Risk: price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral \u2192 Bearish; Now in a \ud83d\udd34 sell area; Trader flag set: SELL"
+      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now in a 🔴 sell area; Trader flag set: SELL"
      },
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
-      "Now in a \ud83d\udd34 sell area",
+      "4H bias Neutral → Bearish",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
@@ -159270,6 +160097,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 37.82768538043586,
      "rsi_d": 43.54695557429031,
      "rsi_4h": 46.181227124408395,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -159671,7 +160507,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 44 weak",
-     "fundamentals_note": "confirm \u2014 \u2702\ufe0f buyback shrinking share count; \ud83e\udea4 TRAP flag; insiders net sold $141M (3mo); 13F net selling $781M",
+     "fundamentals_note": "confirm — ✂️ buyback shrinking share count; 🪤 TRAP flag; insiders net sold $141M (3mo); 13F net selling $781M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -160026,8 +160862,8 @@ window.__BOLLINGER_TA__ = {
        "Score 3/10 Weak",
        "Value Expensive",
        ">+300% above fair value",
-       "\ud83e\udea4 trap flag",
-       "\ud83d\udcb8 burning cash",
+       "🪤 trap flag",
+       "💸 burning cash",
        "support $89.65",
        "resistance $254.92",
        "daily RSI 44",
@@ -160035,17 +160871,17 @@ window.__BOLLINGER_TA__ = {
        "revenue growth +571%",
        "margin trend +43%",
        "daily MACD positive",
-       "\u2702\ufe0f buyback"
+       "✂️ buyback"
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "no weekly stabilization: price -20.5% vs weekly EMA10, weekly middle band falling steep (-2.54%/wk)",
-       "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 34.3% (was 37.6% 5 bars ago), -2.3% vs middle band, %B 0.43",
+       "daily Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 34.3% (was 37.6% 5 bars ago), -2.3% vs middle band, %B 0.43",
        "trend still Down",
        "insiders net selling",
        "high volatility (ATR 11.8%)",
-       "3rd test of key resistance $254.92 in 6m, rejections still strong 43%\u219256% \u2014 no fatigue yet, rejection risk",
-       "weekly middle band falling steep (-2.54%/wk) \u2014 buy conviction -1.0",
+       "3rd test of key resistance $254.92 in 6m, rejections still strong 43%→56% — no fatigue yet, rejection risk",
+       "weekly middle band falling steep (-2.54%/wk) — buy conviction -1.0",
        "timeframes bearish 3/3",
        "health dots 4/7 red",
        "weekly CMF distribution -0.31"
@@ -160345,7 +161181,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "NBIS HOLD low \u00b7 $93.03",
+      "headline": "NBIS HOLD low · $93.03",
       "plan_row": "",
       "why_bullets": [
        "Price: support $89.65, resistance $254.92",
@@ -160353,10 +161189,10 @@ window.__BOLLINGER_TA__ = {
        "Value: Score 3/10 Weak, Value Expensive, >+300% above fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
-      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes"
+      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
      },
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes"
      ]
     },
@@ -160374,6 +161210,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 49.6312815554111,
      "rsi_d": 59.58181113193836,
      "rsi_4h": 64.64545614661621,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -160765,7 +161610,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 60 firm, daily MACD turning up, 4H MACD positive and rising, pressing shelf resistance",
-     "fundamentals_note": "confirm \u2014 \ud83e\udea4 TRAP flag; \u26a0\ufe0f high debt; \ud83d\udcb8 burning cash",
+     "fundamentals_note": "confirm — 🪤 TRAP flag; ⚠️ high debt; 💸 burning cash",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -161113,7 +161958,7 @@ window.__BOLLINGER_TA__ = {
       "Oil falling (WTI down)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $7 \u00b7 exit above $7 \u00b7 target $6 \u00b7 RR 1.1\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $7 · exit above $7 · target $6 · RR 1.1× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 5.340000152587891,
@@ -161128,12 +161973,12 @@ window.__BOLLINGER_TA__ = {
       "conviction": "medium",
       "why": [
        "weekly EMA10 reclaim (+4.3% vs EMA10, weekly middle slope -3.7%/5w)",
-       "4th test of key resistance $6.69 in 6m, bounces 15%\u219220% \u2014 breakout odds rising",
+       "4th test of key resistance $6.69 in 6m, bounces 15%→20% — breakout odds rising",
        "daily double bottom at support, neckline $6.65",
        "Score n/a",
-       "\ud83e\udea4 trap flag",
-       "\u26a0\ufe0f high debt",
-       "\ud83d\udcb8 burning cash",
+       "🪤 trap flag",
+       "⚠️ high debt",
+       "💸 burning cash",
        "support $6.41",
        "resistance $6.69",
        "daily RSI 60",
@@ -161145,13 +161990,13 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "RS 20d +13% leader"
       ],
-      "plan": "sell/avoid \u00b7 target $6.41 \u00b7 invalidation close above $6.76",
+      "plan": "sell/avoid · target $6.41 · invalidation close above $6.76",
       "risks": [
-       "weekly Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.3% vs middle band, %B 0.49",
+       "weekly Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.3% vs middle band, %B 0.49",
        "trend still Down",
-       "weekly middle band falling steep (-0.74%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.74%/wk) — buy conviction -1.0",
        "fresh daily break of structure down",
-       "interest coverage -3.8\u00d7",
+       "interest coverage -3.8×",
        "weekly MACD negative"
       ],
       "zone_low": null,
@@ -161470,12 +162315,12 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "NEXT SELL medium \u00b7 $6.59",
+      "headline": "NEXT SELL medium · $6.59",
       "plan_row": "Invalid $6.76",
       "why_bullets": [
-       "Price: 4th test of key resistance $6.69 in 6m, bounces 15%\u219220%, daily double bottom at support, support $6.41",
+       "Price: 4th test of key resistance $6.69 in 6m, bounces 15%→20%, daily double bottom at support, support $6.41",
        "Trend: weekly EMA10 reclaim, daily RSI 60, monthly trend mixed",
-       "Value: Score n/a, \ud83e\udea4 trap flag, \u26a0\ufe0f high debt"
+       "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
       ],
       "risk_line": "Risk: weekly Bollinger compression forming; trend still Down",
       "changed_line": "Changed vs 2026-12-21: Trader flag set: SELL"
@@ -161498,6 +162343,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.288242310020586,
      "rsi_d": 57.59456276442977,
      "rsi_4h": 64.97828975348035,
+     "prediction": null,
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -161859,7 +162705,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 58 firm, daily MACD turning up, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "lean positive \u2014 13F net buying $154M; price 30% below fair value; P/E cheap vs own history/sector",
+     "fundamentals_note": "lean positive — 13F net buying $154M; price 30% below fair value; P/E cheap vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -162233,9 +163079,9 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "trim here \u00b7 rebuy zone $61.39 \u00b7 invalidation close above $65.13",
+      "plan": "trim here · rebuy zone $61.39 · invalidation close above $65.13",
       "risks": [
-       "weekly middle band falling steep (-0.75%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.75%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "daily at upper Bollinger band",
        "weekly CMF distribution -0.20"
@@ -162559,19 +163405,19 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "NFLX TRIM low-medium \u00b7 $63.20 \u00b7 rebuy $61.39",
-      "plan_row": "Rebuy $61.39 \u00b7 Invalid $65.13",
+      "headline": "NFLX TRIM low-medium · $63.20 · rebuy $61.39",
+      "plan_row": "Rebuy $61.39 · Invalid $65.13",
       "why_bullets": [
        "Price: lower-band curl at major support $61.39, daily double bottom at support, resistance $64.49",
        "Trend: weekly EMA10 reclaim, daily RSI 58, monthly trend mixed",
        "Value: Score 10/10 Strongest, Value Cheap, 30% below fair value"
       ],
       "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down",
-      "changed_line": "Changed vs 2026-12-21: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared"
+      "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
      },
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared"
      ]
     },
@@ -162589,6 +163435,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 36.05864223577594,
      "rsi_d": 33.09895313859863,
      "rsi_4h": 42.44330948582046,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -162919,7 +163774,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 33 weak, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "conflict \u2014 13F net buying $141M; price 20% below fair value",
+     "fundamentals_note": "conflict — 13F net buying $141M; price 20% below fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -163179,7 +164034,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 429883,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "implied_move": {
        "pct": 3.48,
@@ -163271,14 +164126,14 @@ window.__BOLLINGER_TA__ = {
        "FCF yield +7%",
        "FCF YoY +32%"
       ],
-      "plan": "watch zone $70.49\u2013$72.60 \u00b7 not a buy yet: no buy: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) \u00b7 invalidation close below $67.54 (support \u22120.75\u00d7ATR) \u00b7 target $158.01 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $70.49–$72.60 · not a buy yet: no buy: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) · invalidation close below $67.54 (support −0.75×ATR) · target $158.01 · RR 5.0×",
       "risks": [
-       "daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk — no buy unless major support",
        "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-1.09%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-1.09%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.09%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-3.4%/wk)",
        "not at decent S/R area: +11.9% vs support $70.49 (weak shelf score 6.3)",
        "timeframes bearish 3/3",
@@ -163570,8 +164425,8 @@ window.__BOLLINGER_TA__ = {
       "demoted_from": "buy_starter",
       "demotion_reason": "no buy: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce)",
       "next_trigger": "price reaches major support $70.49 (within 8% above it), or daily Bollinger lower+middle flatten/reclaim (bands stop sloping down)",
-      "headline": "NOW WATCH low \u00b7 $78.90 \u00b7 watch $70.49",
-      "plan_row": "Buy zone $70.49\u2013$72.60 \u00b7 Invalid $67.54 \u00b7 Target $158.01 \u00b7 RR 5.0\u00d7",
+      "headline": "NOW WATCH low · $78.90 · watch $70.49",
+      "plan_row": "Buy zone $70.49–$72.60 · Invalid $67.54 · Target $158.01 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, support $70.49, resistance $158.01",
        "Trend: daily RSI 33, monthly trend down, daily MACD positive",
@@ -163596,6 +164451,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 35.1854873541845,
      "rsi_d": 42.52517023035967,
      "rsi_4h": 48.58443359559163,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -163949,7 +164813,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 43 weak, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 \ud83c\udfaf opportunity flag; 13F net buying $958M; price 41% below fair value",
+     "fundamentals_note": "conflict — 🎯 opportunity flag; 13F net buying $958M; price 41% below fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -164328,7 +165192,7 @@ window.__BOLLINGER_TA__ = {
        "Score 10/10 Strongest",
        "Value Cheap",
        "41% below fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $131.53",
        "resistance $173.07",
        "daily RSI 43",
@@ -164339,16 +165203,16 @@ window.__BOLLINGER_TA__ = {
        "daily CMF accumulation +0.15",
        "P/E cheap vs own history"
       ],
-      "plan": "starter zone $131.53\u2013$137.63 \u00b7 invalidation close below $124.73 (support \u22120.75\u00d7ATR) \u00b7 target $173.07 \u00b7 RR 3.7\u00d7 \u00b7 add on confirmation (reclaim / confirmed turnaround)",
+      "plan": "starter zone $131.53–$137.63 · invalidation close below $124.73 (support −0.75×ATR) · target $173.07 · RR 3.7× · add on confirmation (reclaim / confirmed turnaround)",
       "risks": [
        "no weekly stabilization: price -13.6% vs weekly EMA10, weekly middle band falling steep (-1.69%/wk)",
        "trend still Down",
        "high volatility (ATR 6.7%)",
-       "weekly middle band falling steep (-1.69%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.69%/wk) — buy conviction -1.0",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.27",
        "weekly MACD negative",
-       "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+       "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
       ],
       "zone_low": 131.53,
       "zone_high": 137.63,
@@ -164638,21 +165502,21 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+      "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
       "stage": 1,
-      "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
-      "headline": "NVDA BUY STARTER medium \u00b7 $134.93",
-      "plan_row": "Buy zone $131.53\u2013$137.63 \u00b7 Invalid $124.73 \u00b7 Target $173.07 \u00b7 RR 3.7\u00d7",
+      "next_trigger": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
+      "headline": "NVDA BUY STARTER medium · $134.93",
+      "plan_row": "Buy zone $131.53–$137.63 · Invalid $124.73 · Target $173.07 · RR 3.7×",
       "why_bullets": [
        "Price: support $131.53, resistance $173.07, in reclaim/both scan",
        "Trend: daily RSI 43, monthly trend up, daily CMF accumulation +0.15",
        "Value: Score 10/10 Strongest, Value Cheap, 41% below fair value"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: \u25b2 alignments 2\u21920"
+      "changed_line": "Changed vs 2026-12-21: ▲ alignments 2→0"
      },
      "changes": [
-      "\u25b2 alignments 2\u21920"
+      "▲ alignments 2→0"
      ]
     },
     {
@@ -164669,6 +165533,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.83871887200085,
      "rsi_d": 42.40664479502662,
      "rsi_4h": 39.840923336538566,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": -1,
@@ -165062,7 +165935,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 42 weak",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -165398,15 +166271,15 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "at major support $37.75 (violent prior bounce +27% in 4w) \u2014 daily Bollinger lower -0.1%/wk + middle -0.1%/wk sloping down, major support exception",
+       "at major support $37.75 (violent prior bounce +27% in 4w) — daily Bollinger lower -0.1%/wk + middle -0.1%/wk sloping down, major support exception",
        "Score 4/10 Mixed",
        "Value Cheap",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $37.75",
        "resistance $41.00",
        "daily RSI 42",
        "monthly trend down",
-       "4th test of key support $37.75 in 6m, bounces still strong 9%\u219212% \u2014 no fatigue yet",
+       "4th test of key support $37.75 in 6m, bounces still strong 9%→12% — no fatigue yet",
        "decent S/R area: +2.7% above support $37.75 (key strong score 7.3)",
        "P/E cheap vs own history",
        "weekly MACD positive",
@@ -165415,12 +166288,12 @@ window.__BOLLINGER_TA__ = {
       ],
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
-       "price sticking on daily lower band (%B 0.09), middle slope -0.1%/wk + lower -0.1%/wk sloping down \u2014 continuation, no buy even at major support (capitulation small starter only)",
+       "price sticking on daily lower band (%B 0.09), middle slope -0.1%/wk + lower -0.1%/wk sloping down — continuation, no buy even at major support (capitulation small starter only)",
        "no weekly stabilization: price -3.0% vs weekly EMA10, weekly middle band falling steep (-0.99%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
-       "weekly middle band falling steep (-0.99%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.99%/wk) — buy conviction -1.0",
        "timeframes bearish 3/3",
        "daily sticking to lower Bollinger band, bands sloping down",
        "weekly CMF distribution -0.16"
@@ -165715,12 +166588,12 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "NVO HOLD low \u00b7 $38.77",
+      "headline": "NVO HOLD low · $38.77",
       "plan_row": "",
       "why_bullets": [
-       "Price: at major support $37.75, resistance $41.00, 4th test of key support $37.75 in 6m, bounces still strong 9%\u219212%",
+       "Price: at major support $37.75, resistance $41.00, 4th test of key support $37.75 in 6m, bounces still strong 9%→12%",
        "Trend: daily RSI 42, monthly trend down, weekly MACD positive",
-       "Value: Score 4/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+       "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
       "risk_line": "Risk: price sticking on daily lower band, middle slope -0.1%/wk + lower -0.1%/wk sloping down; no weekly stabilization",
       "changed_line": "Changed vs 2026-12-21: Buy area tag cleared"
@@ -165743,6 +166616,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.213808440943616,
      "rsi_d": 56.376683753703986,
      "rsi_4h": 61.27866906177481,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -166068,7 +166950,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 56 firm",
-     "fundamentals_note": "confirm \u2014 \u26a0\ufe0f high debt; 13F net selling $271M",
+     "fundamentals_note": "confirm — ⚠️ high debt; 13F net selling $271M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -166440,7 +167322,7 @@ window.__BOLLINGER_TA__ = {
        "weekly double bottom at support, neckline $117.67",
        "Score 2/10 Weak",
        "Value Fair",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $113.94",
        "resistance $126.22",
        "daily RSI 56",
@@ -166454,7 +167336,7 @@ window.__BOLLINGER_TA__ = {
       "plan": "hold if owned; no buy/sell setup at this price",
       "risks": [
        "trend still Down",
-       "weekly middle band falling steep (-0.87%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.87%/wk) — buy conviction -1.0",
        "fresh weekly break of structure down",
        "weekly CMF distribution -0.12",
        "weekly MACD negative"
@@ -166756,12 +167638,12 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "ORCL HOLD low \u00b7 $118.06",
+      "headline": "ORCL HOLD low · $118.06",
       "plan_row": "",
       "why_bullets": [
        "Price: weekly double bottom at support, support $113.94, resistance $126.22",
        "Trend: daily RSI 56, monthly trend mixed, daily CMF accumulation +0.09",
-       "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
       "risk_line": "Risk: trend still Down; weekly middle band falling steep",
       "changed_line": ""
@@ -166782,6 +167664,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 66.83874408997133,
      "rsi_d": 70.75938284538033,
      "rsi_4h": 67.8242711450676,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -167137,7 +168028,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 71 firm",
-     "fundamentals_note": "conflict \u2014 insiders net sold $91M (3mo); \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $91M (3mo); 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -167387,8 +168278,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 248225,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "implied_move": {
        "pct": 3.89,
@@ -167460,7 +168351,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $493 \u00b7 exit above $504 \u00b7 target $362 \u00b7 RR 12.3\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $493 · exit above $504 · target $362 · RR 12.3× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 337.2300109863281,
@@ -167474,7 +168365,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 6/10 Mixed",
        "Value Expensive",
        "support $361.82",
@@ -167482,14 +168373,14 @@ window.__BOLLINGER_TA__ = {
        "daily RSI 71",
        "in sell area",
        "monthly trend up",
-       "3rd test of key support $361.82 in 6m, bounces still strong 10%\u219212% \u2014 no fatigue yet",
+       "3rd test of key support $361.82 in 6m, bounces still strong 10%→12% — no fatigue yet",
        "weekly middle band turning up (+1.55%/wk)",
        "timeframes bullish 3/3",
        "fresh weekly break of structure up",
        "fresh daily break of structure up",
        "daily CMF accumulation +0.13"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $503.50",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $361.82 · trim invalidation close above $503.50",
       "risks": [
        "insiders net selling",
        "against market regime",
@@ -167793,8 +168684,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "PANW HOLD low \u00b7 $492.88 \u00b7 watch $361.82",
-      "plan_row": "Watch $361.82 \u00b7 Invalid $503.50 \u00b7 Target $361.82",
+      "headline": "PANW HOLD low · $492.88 · watch $361.82",
+      "plan_row": "Watch $361.82 · Invalid $503.50 · Target $361.82",
       "why_bullets": [
        "Price: support $361.82, resistance $503.50, in sell area",
        "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
@@ -167819,6 +168710,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 38.03715915675252,
      "rsi_d": 26.59537640326714,
      "rsi_4h": 31.313886386294953,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": -1,
@@ -168157,7 +169057,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 27 oversold, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; insiders net sold $35M (3mo)",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; insiders net sold $35M (3mo)",
      "turnaround": null,
      "area": {
       "buy": true,
@@ -168518,7 +169418,7 @@ window.__BOLLINGER_TA__ = {
       "label": "WATCH",
       "conviction": "low",
       "why": [
-       "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+       "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
        "Score 6/10 Mixed",
        "Value Cheap",
        "support $8.84",
@@ -168532,16 +169432,16 @@ window.__BOLLINGER_TA__ = {
        "FCF yield +9%",
        "short interest 23% (squeeze fuel)"
       ],
-      "plan": "watch zone $8.84\u2013$9.11 \u00b7 not a buy yet: no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $8.48 (support \u22120.75\u00d7ATR) \u00b7 target $14.20 \u00b7 RR 5.0\u00d7",
+      "plan": "watch zone $8.84–$9.11 · not a buy yet: no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $8.48 (support −0.75×ATR) · target $14.20 · RR 5.0×",
       "risks": [
-       "weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-       "daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk \u2014 no buy unless major support",
+       "weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+       "daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk — no buy unless major support",
        "no weekly stabilization: price -17.4% vs weekly EMA10, weekly middle band falling steep (-0.89%/wk)",
        "trend still Down",
        "monthly trend down",
        "money flow distribution",
        "insiders net selling",
-       "weekly middle band falling steep (-0.89%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.89%/wk) — buy conviction -1.0",
        "daily middle band falling steep (-5.9%/wk)",
        "weekly sticking to lower Bollinger band, bands sloping down",
        "timeframes bearish 3/3",
@@ -168836,20 +169736,20 @@ window.__BOLLINGER_TA__ = {
       "add_blocked": null,
       "stage": 0,
       "demoted_from": "buy_starter",
-      "demotion_reason": "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "demotion_reason": "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-      "headline": "PATH WATCH low \u00b7 $9.05 \u00b7 watch $8.84",
-      "plan_row": "Buy zone $8.84\u2013$9.11 \u00b7 Invalid $8.48 \u00b7 Target $14.20 \u00b7 RR 5.0\u00d7",
+      "headline": "PATH WATCH low · $9.05 · watch $8.84",
+      "plan_row": "Buy zone $8.84–$9.11 · Invalid $8.48 · Target $14.20 · RR 5.0×",
       "why_bullets": [
        "Price: no buy, support $8.84, resistance $14.20",
        "Trend: daily RSI 27, monthly trend down",
        "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
       ],
       "risk_line": "Risk: weekly MACD hist -0.58), weekly KDJ K 10 < D 18); daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk",
-      "changed_line": "Changed vs 2026-12-21: Now in a \ud83d\udfe2 buy area"
+      "changed_line": "Changed vs 2026-12-21: Now in a 🟢 buy area"
      },
      "changes": [
-      "Now in a \ud83d\udfe2 buy area"
+      "Now in a 🟢 buy area"
      ]
     },
     {
@@ -168866,6 +169766,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 60.19466528293288,
      "rsi_d": 67.54726752593481,
      "rsi_4h": 70.36461011136217,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -169221,7 +170130,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 68 firm, daily MACD turning up",
-     "fundamentals_note": "conflict \u2014 insiders net sold $124M (3mo); P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — insiders net sold $124M (3mo); P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -169570,7 +170479,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 9/10 Strongest",
        "Value Expensive",
        "support $157.31",
@@ -169583,7 +170492,7 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.09",
        "daily CMF accumulation +0.20"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $157.31 · trim invalidation close above $212.94",
       "risks": [
        "insiders net selling",
        "against market regime",
@@ -169879,8 +170788,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "PLTR HOLD low \u00b7 $205.75 \u00b7 watch $157.31",
-      "plan_row": "Watch $157.31 \u00b7 Invalid $212.94 \u00b7 Target $157.31",
+      "headline": "PLTR HOLD low · $205.75 · watch $157.31",
+      "plan_row": "Watch $157.31 · Invalid $212.94 · Target $157.31",
       "why_bullets": [
        "Price: support $157.31, resistance $212.94",
        "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
@@ -169908,6 +170817,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 44.0556968391273,
      "rsi_d": 66.47978603215009,
      "rsi_4h": 74.43760179238676,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -170267,7 +171177,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 66 firm, daily MACD turning up, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "lean negative \u2014 13F net selling $231M; \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "lean negative — 13F net selling $231M; 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -170636,9 +171546,9 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "in reclaim/reclaim scan"
       ],
-      "plan": "not at this price \u00b7 watch $91.61\u2013$94.36 (support)",
+      "plan": "not at this price · watch $91.61–$94.36 (support)",
       "risks": [
-       "weekly middle band falling steep (-2.32%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-2.32%/wk) — buy conviction -1.0",
        "not at decent S/R area: +24.7% vs support $91.61 (strong shelf score 12.0)",
        "daily at upper Bollinger band",
        "weekly CMF distribution -0.20",
@@ -170950,19 +171860,19 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $91.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "RDDT WATCH low-medium \u00b7 $114.23 \u00b7 watch $91.61",
-      "plan_row": "Buy zone $91.61\u2013$94.36 \u00b7 Invalid $90.69 \u00b7 Target $128.91 \u00b7 RR 0.6\u00d7",
+      "headline": "RDDT WATCH low-medium · $114.23 · watch $91.61",
+      "plan_row": "Buy zone $91.61–$94.36 · Invalid $90.69 · Target $128.91 · RR 0.6×",
       "why_bullets": [
        "Price: support $91.61, resistance $128.91, daily compression breakout",
        "Trend: weekly EMA10 reclaim, daily RSI 66, timeframes bullish 2/3",
        "Value: Score 9/10 Strongest, Value Fair, health dots 6/7 green"
       ],
       "risk_line": "Risk: weekly middle band falling steep; not at decent S/R area",
-      "changed_line": "Changed vs 2026-12-21: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared"
+      "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
      },
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared",
       "Trader flag cleared"
      ]
@@ -170981,6 +171891,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 62.28795671429319,
      "rsi_d": 68.22000045188145,
      "rsi_4h": 71.63652809897039,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -171348,7 +172267,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 68 firm, 4H MACD positive and rising",
-     "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $1.29B; price >300% above fair value",
+     "fundamentals_note": "confirm — 🎯 opportunity flag; 13F net buying $1.29B; price >300% above fair value",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -171671,7 +172590,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $176 \u00b7 exit above $183 \u00b7 target $149 \u00b7 RR 3.7\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $176 · exit above $183 · target $149 · RR 3.7× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 123.73999786376953,
@@ -171688,7 +172607,7 @@ window.__BOLLINGER_TA__ = {
        "Score 8/10 Solid",
        "Value Expensive",
        ">+300% above fair value",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $149.00",
        "resistance $181.53",
        "daily RSI 68",
@@ -171700,7 +172619,7 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.19",
        "daily CMF accumulation +0.41"
       ],
-      "plan": "trim here \u00b7 rebuy zone $149.00 \u00b7 invalidation close above $183.35",
+      "plan": "trim here · rebuy zone $149.00 · invalidation close above $183.35",
       "risks": [
        "against market regime",
        "not at decent S/R area: +18.1% vs support $149.00 (strong shelf score 10.2)",
@@ -171998,18 +172917,18 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "rebuy at support zone",
-      "headline": "SHOP TRIM low-medium \u00b7 $176.01 \u00b7 rebuy $149.00",
-      "plan_row": "Rebuy $149.00 \u00b7 Invalid $183.35",
+      "headline": "SHOP TRIM low-medium · $176.01 · rebuy $149.00",
+      "plan_row": "Rebuy $149.00 · Invalid $183.35",
       "why_bullets": [
        "Price: support $149.00, resistance $181.53, in sell area",
        "Trend: daily RSI 68, monthly trend up, weekly middle band turning up",
        "Value: Score 8/10 Solid, Value Expensive, >+300% above fair value"
       ],
       "risk_line": "Risk: against market regime; not at decent S/R area",
-      "changed_line": "Changed vs 2026-12-21: Now in a \ud83d\udd34 sell area; Trader flag set: SELL"
+      "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area; Trader flag set: SELL"
      },
      "changes": [
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
@@ -172027,6 +172946,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 37.36929724929879,
      "rsi_d": 45.16038322512377,
      "rsi_4h": 51.01677410755976,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -172394,7 +173322,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 45 mid-range, daily MACD turning up",
-     "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -172740,7 +173668,7 @@ window.__BOLLINGER_TA__ = {
      "daily_boll_mid": 12.978499794006348,
      "daily_bounce_20d_low_pct": 10.94,
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $13 \u00b7 exit above $14 \u00b7 target $12 \u00b7 RR 1.1\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $13 · exit above $14 · target $12 · RR 1.1× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 11.699999809265137,
@@ -172765,13 +173693,13 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "Bollinger squeeze coil"
       ],
-      "plan": "sell/avoid \u00b7 target $11.95 \u00b7 invalidation close above $13.92",
+      "plan": "sell/avoid · target $11.95 · invalidation close above $13.92",
       "risks": [
-       "daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk \u2014 no buy unless major support",
+       "daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk — no buy unless major support",
        "no weekly stabilization: price -6.6% vs weekly EMA10, weekly middle band falling steep (-1.32%/wk)",
        "daily Bollinger compression forming (bounce risk): bandwidth 15.1% (was 17.3% 5 bars ago), +0.0% vs middle band, %B 0.50",
        "trend still Down",
-       "weekly middle band falling steep (-1.32%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-1.32%/wk) — buy conviction -1.0",
        "not at decent S/R area: +8.6% vs support $11.95 (key strong score 6.3)",
        "timeframes bearish 3/3",
        "weekly CMF distribution -0.14",
@@ -173074,7 +174002,7 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "SOFI SELL low-medium \u00b7 $12.98",
+      "headline": "SOFI SELL low-medium · $12.98",
       "plan_row": "Invalid $13.92",
       "why_bullets": [
        "Price: support $11.95, resistance $13.79",
@@ -173082,10 +174010,10 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a, Value Fair, revenue growth +44%"
       ],
       "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk; no weekly stabilization",
-      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes"
+      "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
      },
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes"
      ]
     },
@@ -173102,6 +174030,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": null,
      "rsi_d": 58.17830334317267,
      "rsi_4h": 58.841950720869825,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "daily": 1,
       "4h": -1
@@ -173335,7 +174272,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "daily RSI 58 firm, 4H MACD negative and falling",
-     "fundamentals_note": "conflict \u2014 13F net selling $727M; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 13F net selling $727M; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -173629,7 +174566,7 @@ window.__BOLLINGER_TA__ = {
        "against market regime",
        "not at decent S/R area: +43.4% vs support $104.83 (strong shelf score 10.0)",
        "health dots 4/7 red",
-       "interest coverage -1.2\u00d7",
+       "interest coverage -1.2×",
        "P/E expensive vs own history"
       ],
       "zone_low": null,
@@ -173897,7 +174834,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "SPCX HOLD low \u00b7 $150.35",
+      "headline": "SPCX HOLD low · $150.35",
       "plan_row": "",
       "why_bullets": [
        "Price: support $104.83, resistance $176.04, fresh daily break of structure up",
@@ -173923,6 +174860,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 54.6559873926446,
      "rsi_d": 47.86983137835239,
      "rsi_4h": 53.961270522736676,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -174289,7 +175235,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 48 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "confirm \u2014 \ud83c\udfaf opportunity flag; 13F net buying $238M",
+     "fundamentals_note": "confirm — 🎯 opportunity flag; 13F net buying $238M",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -174568,7 +175514,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 11832,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance"
+       "call wall ≈ resistance"
       ],
       "implied_move": {
        "pct": 7.0,
@@ -174672,7 +175618,7 @@ window.__BOLLINGER_TA__ = {
        "weekly double bottom at support, neckline $258.93",
        "Score 6/10 Mixed",
        "Value Fair",
-       "\ud83c\udfaf opportunity flag",
+       "🎯 opportunity flag",
        "support $259.88",
        "resistance $278.67",
        "daily RSI 48",
@@ -174684,7 +175630,7 @@ window.__BOLLINGER_TA__ = {
        "daily MACD positive",
        "Bollinger squeeze coil"
       ],
-      "plan": "not at this price \u00b7 watch $259.88\u2013$267.68 (support)",
+      "plan": "not at this price · watch $259.88–$267.68 (support)",
       "risks": [
        "against market regime",
        "weekly MACD negative",
@@ -175001,20 +175947,20 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": 0,
       "next_trigger": "washout at watch price $259.88 (RSI/KDJ extreme, divergence, engulfing+volume)",
-      "headline": "VEEV WATCH low-medium \u00b7 $273.02 \u00b7 watch $259.88",
-      "plan_row": "Buy zone $259.88\u2013$267.68 \u00b7 Invalid $257.28 \u00b7 Target $294.26 \u00b7 RR 1.4\u00d7",
+      "headline": "VEEV WATCH low-medium · $273.02 · watch $259.88",
+      "plan_row": "Buy zone $259.88–$267.68 · Invalid $257.28 · Target $294.26 · RR 1.4×",
       "why_bullets": [
        "Price: daily Bollinger compression forming, weekly double bottom at support, support $259.88",
        "Trend: daily RSI 48, monthly trend up, weekly middle band turning up",
-       "Value: Score 6/10 Mixed, Value Fair, \ud83c\udfaf opportunity flag"
+       "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
       ],
       "risk_line": "Risk: against market regime; weekly MACD negative",
-      "changed_line": "Changed vs 2026-12-21: Call Conflict \u2192 Up; Daily bias Bearish \u2192 Neutral; Entered \ud83d\ude80 squeeze-up list"
+      "changed_line": "Changed vs 2026-12-21: Call Conflict → Up; Daily bias Bearish → Neutral; Entered 🚀 squeeze-up list"
      },
      "changes": [
-      "Call Conflict \u2192 Up",
-      "Daily bias Bearish \u2192 Neutral",
-      "Entered \ud83d\ude80 squeeze-up list"
+      "Call Conflict → Up",
+      "Daily bias Bearish → Neutral",
+      "Entered 🚀 squeeze-up list"
      ]
     },
     {
@@ -175031,6 +175977,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 45.662553188407706,
      "rsi_d": 49.054049127050284,
      "rsi_4h": 57.29219423927399,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -175414,7 +176369,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 49 mid-range, daily MACD turning up, 4H MACD positive and rising",
-     "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; \u26a0\ufe0f high debt",
+     "fundamentals_note": "mixed — P/E cheap vs own history/sector; ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -175782,11 +176737,11 @@ window.__BOLLINGER_TA__ = {
       "label": "SELL",
       "conviction": "low-medium",
       "why": [
-       "at major support $11.20 (violent prior bounce +38% in 4w) \u2014 daily Bollinger lower -4.1%/wk + middle -2.3%/wk sloping down, major support exception",
+       "at major support $11.20 (violent prior bounce +38% in 4w) — daily Bollinger lower -4.1%/wk + middle -2.3%/wk sloping down, major support exception",
        "daily double bottom at support, neckline $13.47",
        "Score 5/10 Mixed",
        "Value Cheap",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $11.20",
        "resistance $11.81",
        "daily RSI 49",
@@ -175797,12 +176752,12 @@ window.__BOLLINGER_TA__ = {
        "revenue growth +43%",
        "margin trend +45%"
       ],
-      "plan": "sell/avoid \u00b7 target $11.20 \u00b7 invalidation close above $11.93",
+      "plan": "sell/avoid · target $11.20 · invalidation close above $11.93",
       "risks": [
-       "price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
+       "price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
        "no weekly stabilization: price -4.1% vs weekly EMA10, weekly middle band falling steep (-0.68%/wk)",
        "trend still Down",
-       "weekly middle band falling steep (-0.68%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-0.68%/wk) — buy conviction -1.0",
        "timeframes bearish 2/3",
        "health dots 3/7 red",
        "fresh daily break of structure down"
@@ -176099,20 +177054,20 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "VG SELL low-medium \u00b7 $11.56",
+      "headline": "VG SELL low-medium · $11.56",
       "plan_row": "Invalid $11.93",
       "why_bullets": [
        "Price: at major support $11.20, daily double bottom at support, resistance $11.81",
        "Trend: daily RSI 49",
-       "Value: Score 5/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+       "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
       ],
       "risk_line": "Risk: price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep; no weekly stabilization",
-      "changed_line": "Changed vs 2026-12-21: 4H bias Bearish \u2192 Neutral; No longer aligned; Now in a \ud83d\udd34 sell area"
+      "changed_line": "Changed vs 2026-12-21: 4H bias Bearish → Neutral; No longer aligned; Now in a 🔴 sell area"
      },
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag cleared"
      ]
     },
@@ -176130,6 +177085,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 41.750052143010514,
      "rsi_d": 46.829223414567984,
      "rsi_4h": 47.83658757551361,
+     "prediction": {
+      "call": "Down",
+      "horizon": "next_day",
+      "up_pct": 52,
+      "down_pct": 48,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 52% up / 48% down next day",
+      "label_cn": "预测 Prediction: 52% 上涨 up / 48% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -176487,7 +177451,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "falling",
      "rs_bench": "SPY",
      "rationale": "weekly downtrend, daily RSI 47 mid-range",
-     "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
+     "fundamentals_note": "confirm — P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -176740,8 +177704,8 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 185768,
       "thin": false,
       "confluence": [
-       "call wall \u2248 resistance",
-       "call wall \u2248 sell zone"
+       "call wall ≈ resistance",
+       "call wall ≈ sell zone"
       ],
       "wall_breaks": [],
       "wall_expiries": []
@@ -176839,7 +177803,7 @@ window.__BOLLINGER_TA__ = {
        "no weekly stabilization: price -6.6% vs weekly EMA10, weekly middle band falling steep (-2.01%/wk)",
        "trend still Down",
        "high volatility (ATR 7.1%)",
-       "weekly middle band falling steep (-2.01%/wk) \u2014 buy conviction -1.0",
+       "weekly middle band falling steep (-2.01%/wk) — buy conviction -1.0",
        "not at decent S/R area: +14.0% vs support $159.40 (key strong score 9.0)",
        "timeframes bearish 2/3",
        "weekly CMF distribution -0.14",
@@ -177126,7 +178090,7 @@ window.__BOLLINGER_TA__ = {
        "trim_cooldown": null,
        "gated": false
       },
-      "headline": "VRT HOLD low \u00b7 $181.71",
+      "headline": "VRT HOLD low · $181.71",
       "plan_row": "",
       "why_bullets": [
        "Price: support $159.40, resistance $228.00, in reclaim/reclaim scan",
@@ -177134,11 +178098,11 @@ window.__BOLLINGER_TA__ = {
        "Value: Score 6/10 Mixed, Value Fair, revenue growth +61%"
       ],
       "risk_line": "Risk: no weekly stabilization; trend still Down",
-      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish; 4H bias Bullish \u2192 Neutral"
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; 4H bias Bullish → Neutral"
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
-      "4H bias Bullish \u2192 Neutral"
+      "Daily bias Neutral → Bearish",
+      "4H bias Bullish → Neutral"
      ]
     },
     {
@@ -177155,6 +178119,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 61.06693122064281,
      "rsi_d": 69.20681382728878,
      "rsi_4h": 68.8831574496418,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -177530,7 +178503,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 69 firm, daily MACD turning up, 4H MACD positive and rising, daily above upper Bollinger band (extended)",
-     "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt",
+     "fundamentals_note": "conflict — ⚠️ high debt",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -177873,7 +178846,7 @@ window.__BOLLINGER_TA__ = {
        "daily double bottom at support, neckline $50.93",
        "Score 2/10 Weak",
        "Value Fair",
-       "\u26a0\ufe0f high debt",
+       "⚠️ high debt",
        "support $48.88",
        "resistance $51.67",
        "daily RSI 69",
@@ -177886,12 +178859,12 @@ window.__BOLLINGER_TA__ = {
        "weekly CMF accumulation +0.16",
        "daily CMF accumulation +0.30"
       ],
-      "plan": "sell/avoid \u00b7 target $48.88 \u00b7 invalidation close above $52.19",
+      "plan": "sell/avoid · target $48.88 · invalidation close above $52.19",
       "risks": [
        "against market regime",
        "health dots 4/7 red",
        "daily at upper Bollinger band",
-       "net debt/EBITDA 3.9\u00d7"
+       "net debt/EBITDA 3.9×"
       ],
       "zone_low": null,
       "zone_high": null,
@@ -178192,12 +179165,12 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "reclaim above invalidation",
-      "headline": "VZ SELL low \u00b7 $50.41",
+      "headline": "VZ SELL low · $50.41",
       "plan_row": "Invalid $52.19",
       "why_bullets": [
        "Price: daily double bottom at support, support $48.88, resistance $51.67",
        "Trend: daily RSI 69, monthly trend up, weekly middle band turning up",
-       "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+       "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
       ],
       "risk_line": "Risk: against market regime; health dots 4/7 red",
       "changed_line": ""
@@ -178218,6 +179191,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 62.96545009180514,
      "rsi_d": 60.690737445042075,
      "rsi_4h": 62.61110262991757,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": 1,
       "daily": 1,
@@ -178617,7 +179599,7 @@ window.__BOLLINGER_TA__ = {
      "rs_3m_trend": "rising",
      "rs_bench": "SPY",
      "rationale": "weekly uptrend intact, daily RSI 61 firm, pressing shelf resistance",
-     "fundamentals_note": "conflict \u2014 \ud83d\udca7 diluting shareholders; P/E expensive vs own history/sector",
+     "fundamentals_note": "conflict — 💧 diluting shareholders; P/E expensive vs own history/sector",
      "turnaround": null,
      "area": {
       "buy": false,
@@ -178940,7 +179922,7 @@ window.__BOLLINGER_TA__ = {
       "Rates headwind (10Y rising)"
      ],
      "trader_flag": "sell",
-     "trader_note": "SELL \u2014 entry $38 \u00b7 exit above $39 \u00b7 target $33 \u00b7 RR 6.3\u00d7 \u00b7 VIX 17.4 calm",
+     "trader_note": "SELL — entry $38 · exit above $39 · target $33 · RR 6.3× · VIX 17.4 calm",
      "trader_lt": false,
      "trader_shadow": {
       "target": 29.31999969482422,
@@ -178954,7 +179936,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [
-       "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+       "strong weekly uptrend — overbought alone is strength, no trim without rejection",
        "Score 5/10 Mixed",
        "Value Fair",
        "support $32.81",
@@ -178968,12 +179950,12 @@ window.__BOLLINGER_TA__ = {
        "fresh daily break of structure up",
        "weekly CMF accumulation +0.11"
       ],
-      "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $32.81 \u00b7 trim invalidation close above $38.88",
+      "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $32.81 · trim invalidation close above $38.88",
       "risks": [
        "against market regime",
        "not at decent S/R area: +16.0% vs support $32.81 (key strong score 6.7)",
        "weekly at upper Bollinger band",
-       "interest coverage -88.2\u00d7",
+       "interest coverage -88.2×",
        "P/E expensive vs own history"
       ],
       "zone_low": null,
@@ -179270,8 +180252,8 @@ window.__BOLLINGER_TA__ = {
       },
       "stage": null,
       "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-      "headline": "ZETA HOLD low \u00b7 $38.05 \u00b7 watch $32.81",
-      "plan_row": "Watch $32.81 \u00b7 Invalid $38.88 \u00b7 Target $32.81",
+      "headline": "ZETA HOLD low · $38.05 · watch $32.81",
+      "plan_row": "Watch $32.81 · Invalid $38.88 · Target $32.81",
       "why_bullets": [
        "Price: support $32.81, resistance $38.50, in sell area",
        "Trend: strong weekly uptrend, daily RSI 61, monthly trend up",
@@ -179296,6 +180278,7 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 47.68598178647371,
      "rsi_d": 53.03249695782609,
      "rsi_4h": 57.043563409517596,
+     "prediction": null,
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -180035,7 +181018,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [],
-      "plan": "No recommendation \u2014 index / no data.",
+      "plan": "No recommendation — index / no data.",
       "risks": [],
       "zone_low": null,
       "zone_high": null,
@@ -180048,7 +181031,7 @@ window.__BOLLINGER_TA__ = {
       "trend": "Sideways",
       "index": true,
       "name_cn": null,
-      "headline": "QQQ HOLD low \u00b7 $669.19",
+      "headline": "QQQ HOLD low · $669.19",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -180056,10 +181039,10 @@ window.__BOLLINGER_TA__ = {
        "Value: Score n/a"
       ],
       "risk_line": "",
-      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish; Now within 0.5x ATR of the exit trigger"
+      "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Now within 0.5x ATR of the exit trigger"
      },
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
+      "Daily bias Neutral → Bearish",
       "Now within 0.5x ATR of the exit trigger"
      ]
     },
@@ -180077,6 +181060,15 @@ window.__BOLLINGER_TA__ = {
      "rsi_w": 47.70535168477556,
      "rsi_d": 51.837487185179086,
      "rsi_4h": 57.62870554483421,
+     "prediction": {
+      "call": "Up",
+      "horizon": "next_day",
+      "up_pct": 57,
+      "down_pct": 43,
+      "basis": "recent_4w_next_day",
+      "label": "Prediction: 57% up / 43% down next day",
+      "label_cn": "预测 Prediction: 57% 上涨 up / 43% 下跌 down 次日 next day"
+     },
      "macd_sign": {
       "weekly": -1,
       "daily": 1,
@@ -180726,7 +181718,7 @@ window.__BOLLINGER_TA__ = {
       "total_oi": 5998835,
       "thin": false,
       "confluence": [
-       "put wall \u2248 support"
+       "put wall ≈ support"
       ],
       "implied_move": {
        "pct": 0.85,
@@ -180805,7 +181797,7 @@ window.__BOLLINGER_TA__ = {
       "label": "HOLD",
       "conviction": "low",
       "why": [],
-      "plan": "No recommendation \u2014 index / no data.",
+      "plan": "No recommendation — index / no data.",
       "risks": [],
       "zone_low": null,
       "zone_high": null,
@@ -180818,7 +181810,7 @@ window.__BOLLINGER_TA__ = {
       "trend": "Up",
       "index": true,
       "name_cn": null,
-      "headline": "SPY HOLD low \u00b7 $728.70",
+      "headline": "SPY HOLD low · $728.70",
       "plan_row": "",
       "why_bullets": [
        "Price: no buy/sell setup at this price",
@@ -180844,7 +181836,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 6.0,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $273 \u00b7 exit above $279 \u00b7 target $259 \u00b7 RR 2.3\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $273 · exit above $279 · target $259 · RR 2.3× · VIX 17.4 calm"
     },
     {
      "ticker": "META",
@@ -180858,7 +181850,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 2.37,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $732 \u00b7 exit above $801 \u00b7 target $538 \u00b7 RR 2.8\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $732 · exit above $801 · target $538 · RR 2.8× · VIX 17.4 calm"
     },
     {
      "ticker": "MSFT",
@@ -180872,7 +181864,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 4.17,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $459 \u00b7 exit above $469 \u00b7 target $443 \u00b7 RR 1.7\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $459 · exit above $469 · target $443 · RR 1.7× · VIX 17.4 calm"
     },
     {
      "ticker": "NEXT",
@@ -180886,7 +181878,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 7.35,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $7 \u00b7 exit above $7 \u00b7 target $6 \u00b7 RR 1.1\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $7 · exit above $7 · target $6 · RR 1.1× · VIX 17.4 calm"
     },
     {
      "ticker": "PANW",
@@ -180900,7 +181892,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 14.66,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $493 \u00b7 exit above $504 \u00b7 target $362 \u00b7 RR 12.3\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $493 · exit above $504 · target $362 · RR 12.3× · VIX 17.4 calm"
     },
     {
      "ticker": "SHOP",
@@ -180914,7 +181906,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 7.12,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $176 \u00b7 exit above $183 \u00b7 target $149 \u00b7 RR 3.7\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $176 · exit above $183 · target $149 · RR 3.7× · VIX 17.4 calm"
     },
     {
      "ticker": "SOFI",
@@ -180928,7 +181920,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 1.36,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $13 \u00b7 exit above $14 \u00b7 target $12 \u00b7 RR 1.1\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $13 · exit above $14 · target $12 · RR 1.1× · VIX 17.4 calm"
     },
     {
      "ticker": "ZETA",
@@ -180942,7 +181934,7 @@ window.__BOLLINGER_TA__ = {
      "shadow_rr": 10.52,
      "vix_level": 17.4,
      "vix_band": "calm",
-     "note": "SELL \u2014 entry $38 \u00b7 exit above $39 \u00b7 target $33 \u00b7 RR 6.3\u00d7 \u00b7 VIX 17.4 calm"
+     "note": "SELL — entry $38 · exit above $39 · target $33 · RR 6.3× · VIX 17.4 calm"
     }
    ],
    "recos": [
@@ -180953,12 +181945,12 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "daily double bottom at support, neckline $248.30",
       "Score 5/10 Mixed",
       "Value Cheap",
       "67% below fair value",
-      "\ud83d\udc8e undervalued",
+      "💎 undervalued",
       "support $200.50",
       "resistance $281.86",
       "daily RSI 40",
@@ -180969,17 +181961,17 @@ window.__BOLLINGER_TA__ = {
       "ROIC +57%",
       "put wall 190 below"
      ],
-     "plan": "watch zone $200.50\u2013$206.52 \u00b7 not a buy yet: no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $194.58 (support \u22120.75\u00d7ATR) \u00b7 target $271.03 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $200.50–$206.52 · not a buy yet: no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $194.58 (support −0.75×ATR) · target $271.03 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
       "no weekly stabilization: price -7.6% vs weekly EMA10, weekly middle band falling moderate (-0.52%/wk)",
       "trend still Down",
       "monthly trend down",
-      "weekly middle band falling moderate (-0.52%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.52%/wk) — buy conviction -0.5",
       "timeframes bearish 3/3",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.07",
-      "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent"
+      "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent"
      ],
      "zone_low": 200.5,
      "zone_high": 206.52,
@@ -181280,13 +182272,13 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) \u2014 need >=2 independent",
+     "add_blocked": "ADD blocked in Down regime: only 1 confirmation family (momentum) — need >=2 independent",
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -3.91 (crossed down 5w ago (2026-11-16)), weekly KDJ K 17 < D 20 (J 9) (crossed down 15w ago (2026-09-07)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "ADBE WATCH low \u00b7 $205.89 \u00b7 watch $200.50",
-     "plan_row": "Buy zone $200.50\u2013$206.52 \u00b7 Invalid $194.58 \u00b7 Target $271.03 \u00b7 RR 5.0\u00d7",
+     "headline": "ADBE WATCH low · $205.89 · watch $200.50",
+     "plan_row": "Buy zone $200.50–$206.52 · Invalid $194.58 · Target $271.03 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, daily double bottom at support, support $200.50",
       "Trend: daily RSI 40, monthly trend down, daily MACD positive",
@@ -181309,7 +182301,7 @@ window.__BOLLINGER_TA__ = {
       "resistance $503.45",
       "daily RSI 51",
       "monthly trend up",
-      "3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235% \u2014 no fatigue yet",
+      "3rd test of key support $438.87 in 6m, bounces still strong 21%→35% — no fatigue yet",
       "timeframes bullish 2/3",
       "fresh daily break of structure up",
       "in reclaim/reclaim scan",
@@ -181321,7 +182313,7 @@ window.__BOLLINGER_TA__ = {
       "insiders net selling",
       "against market regime",
       "high volatility (ATR 7.6%)",
-      "weekly middle band falling moderate (-0.48%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.48%/wk) — buy conviction -0.5",
       "not at decent S/R area: +8.4% vs support $438.87 (key strong score 8.0)",
       "fresh weekly break of structure down",
       "insiders net sold $74M",
@@ -181621,15 +182613,15 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "AMD HOLD low \u00b7 $475.64",
+     "headline": "AMD HOLD low · $475.64",
      "plan_row": "",
      "why_bullets": [
-      "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%\u219235%",
+      "Price: support $438.87, resistance $503.45, 3rd test of key support $438.87 in 6m, bounces still strong 21%→35%",
       "Trend: daily RSI 51, monthly trend up, timeframes bullish 2/3",
       "Value: Score 6/10 Mixed, Value Expensive, 206% above fair value"
      ],
      "risk_line": "Risk: no weekly stabilization; insiders net selling",
-     "changed_line": "Changed vs 2026-12-21: Daily bias Bullish \u2192 Neutral; No longer aligned"
+     "changed_line": "Changed vs 2026-12-21: Daily bias Bullish → Neutral; No longer aligned"
     },
     {
      "ticker": "AMZN",
@@ -181638,7 +182630,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "trim cooldown: prior trim invalidated above resistance \u2014 no re-trim for 10 sessions",
+      "trim cooldown: prior trim invalidated above resistance — no re-trim for 10 sessions",
       "daily double bottom at support, neckline $259.49",
       "Score 6/10 Mixed",
       "Value Cheap",
@@ -181654,7 +182646,7 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/reclaim scan",
       "daily CMF accumulation +0.17"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $258.60 \u00b7 trim invalidation close above $278.98",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $258.60 · trim invalidation close above $278.98",
      "risks": [
       "against market regime",
       "weekly at upper Bollinger band",
@@ -181972,8 +182964,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "AMZN HOLD low \u00b7 $272.83 \u00b7 watch $258.60",
-     "plan_row": "Watch $258.60 \u00b7 Invalid $278.98 \u00b7 Target $258.60",
+     "headline": "AMZN HOLD low · $272.83 · watch $258.60",
+     "plan_row": "Watch $258.60 · Invalid $278.98 · Target $258.60",
      "why_bullets": [
       "Price: trim cooldown, daily double bottom at support, support $258.60",
       "Trend: daily RSI 63, monthly trend up, weekly middle band turning up",
@@ -182202,7 +183194,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "ANT HOLD low \u00b7 $137.85",
+     "headline": "ANT HOLD low · $137.85",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -182232,11 +183224,11 @@ window.__BOLLINGER_TA__ = {
       "in reclaim/both scan",
       "daily CMF accumulation +0.20"
      ],
-     "plan": "not at this price \u00b7 watch $1,241.61\u2013$1,278.85 (support)",
+     "plan": "not at this price · watch $1,241.61–$1,278.85 (support)",
      "risks": [
       "no weekly stabilization: price -5.3% vs weekly EMA10, weekly middle band falling steep (-1.15%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-1.15%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.15%/wk) — buy conviction -1.0",
       "not at decent S/R area: +8.7% vs support $1,241.61 (key strong score 8.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.10",
@@ -182552,15 +183544,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $1,241.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "ASML WATCH low-medium \u00b7 $1,350.00 \u00b7 watch $1,241.61",
-     "plan_row": "Buy zone $1,241.61\u2013$1,278.85 \u00b7 Invalid $1,225.59 \u00b7 Target $1,536.61 \u00b7 RR 1.5\u00d7",
+     "headline": "ASML WATCH low-medium · $1,350.00 · watch $1,241.61",
+     "plan_row": "Buy zone $1,241.61–$1,278.85 · Invalid $1,225.59 · Target $1,536.61 · RR 1.5×",
      "why_bullets": [
       "Price: daily Bollinger compression forming, support $1,241.61, resistance $1,536.61",
       "Trend: daily RSI 48, monthly trend up, daily CMF accumulation +0.20",
       "Value: Score 10/10 Strongest, Value Fair, 40% above fair value"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish"
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish"
     },
     {
      "ticker": "AVGO",
@@ -182575,7 +183567,7 @@ window.__BOLLINGER_TA__ = {
       "resistance $414.62",
       "daily RSI 64",
       "monthly trend up",
-      "3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking \u2014 no fatigue yet",
+      "3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking — no fatigue yet",
       "timeframes bullish 3/3",
       "fresh weekly break of structure up",
       "fresh daily break of structure up",
@@ -182585,7 +183577,7 @@ window.__BOLLINGER_TA__ = {
      "risks": [
       "insiders net selling",
       "against market regime",
-      "weekly middle band falling moderate (-0.58%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.58%/wk) — buy conviction -0.5",
       "not at decent S/R area: +9.9% vs support $353.97 (key strong score 12.0)",
       "weekly CMF distribution -0.10",
       "insiders net sold $250M",
@@ -182883,10 +183875,10 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "AVGO HOLD low \u00b7 $388.94",
+     "headline": "AVGO HOLD low · $388.94",
      "plan_row": "",
      "why_bullets": [
-      "Price: support $353.97, resistance $414.62, 3rd test of key support $353.97 in 6m, bounces 22%\u21928% shrinking",
+      "Price: support $353.97, resistance $414.62, 3rd test of key support $353.97 in 6m, bounces 22%→8% shrinking",
       "Trend: daily RSI 64, monthly trend up, timeframes bullish 3/3",
       "Value: Score 5/10 Mixed, Value Fair"
      ],
@@ -182915,13 +183907,13 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, weekly middle -0.56%/wk — no buy unless major support",
       "no weekly stabilization: price -2.6% vs weekly EMA10, weekly middle band falling moderate (-0.56%/wk)",
-      "4th test of key support $299.86 in 6m, bounces 21%\u21929% shrinking \u2014 break risk higher, confirmation required",
+      "4th test of key support $299.86 in 6m, bounces 21%→9% shrinking — break risk higher, confirmation required",
       "trend still Down",
       "money flow distribution",
       "insiders net selling",
-      "weekly middle band falling moderate (-0.56%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.56%/wk) — buy conviction -0.5",
       "timeframes bearish 3/3",
       "fresh daily break of structure down",
       "weekly CMF distribution -0.24"
@@ -183216,7 +184208,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "AXP HOLD low \u00b7 $300.29",
+     "headline": "AXP HOLD low · $300.29",
      "plan_row": "",
      "why_bullets": [
       "Price: daily double bottom at support, support $299.86, resistance $376.72",
@@ -183248,12 +184240,12 @@ window.__BOLLINGER_TA__ = {
      "risks": [
       "against market regime",
       "high volatility (ATR 8.1%)",
-      "3rd test of key resistance $232.38 in 6m, rejections still strong 20%\u219228% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling moderate (-0.42%/wk) \u2014 buy conviction -0.5",
+      "3rd test of key resistance $232.38 in 6m, rejections still strong 20%→28% — no fatigue yet, rejection risk",
+      "weekly middle band falling moderate (-0.42%/wk) — buy conviction -0.5",
       "not at decent S/R area: +17.6% vs support $176.04 (strong shelf score 12.0)",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.10",
-      "interest coverage -0.6\u00d7"
+      "interest coverage -0.6×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -183546,7 +184538,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "BE HOLD low \u00b7 $207.01",
+     "headline": "BE HOLD low · $207.01",
      "plan_row": "",
      "why_bullets": [
       "Price: support $176.04, resistance $232.38, in reclaim/reclaim scan",
@@ -183554,7 +184546,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score 6/10 Mixed, Value Expensive"
      ],
      "risk_line": "Risk: against market regime; high volatility",
-     "changed_line": "Changed vs 2026-12-21: Weekly bias Bullish \u2192 Neutral; No longer aligned"
+     "changed_line": "Changed vs 2026-12-21: Weekly bias Bullish → Neutral; No longer aligned"
     },
     {
      "ticker": "BMNR",
@@ -183563,7 +184555,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "ETH $1,550.48 \u00b7 TA Down (W Bearish/D Neutral/4H Neutral) \u00b7 RSI d 50.0 w 34.2 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.72 beta 1.12 \u00b7 ETH washout",
+      "ETH $1,550.48 · TA Down (W Bearish/D Neutral/4H Neutral) · RSI d 50.0 w 34.2 · support $1,508.51 resistance $1,754.78 · corr 0.72 beta 1.12 · ETH washout",
       "Score n/a",
       "Value Expensive",
       "support $3.92",
@@ -183579,7 +184571,7 @@ window.__BOLLINGER_TA__ = {
       "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-0.95%/wk)",
       "trend still Down",
       "high volatility (ATR 8.2%)",
-      "weekly middle band falling steep (-0.95%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.95%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-4.8%/wk)",
       "not at decent S/R area: +224.7% vs support $3.92 (strong shelf score 10.0)",
       "timeframes bearish 3/3",
@@ -184153,7 +185145,7 @@ window.__BOLLINGER_TA__ = {
       "near_support": true,
       "near_resistance": false,
       "premium_discount_pct": null,
-      "premium_note": "unavailable \u2014 no reliable ETH holdings/shares data"
+      "premium_note": "unavailable — no reliable ETH holdings/shares data"
      },
      "sell_trend_gate": {
       "strong_uptrend": false,
@@ -184166,11 +185158,11 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "BMNR HOLD low \u00b7 $12.73",
+     "headline": "BMNR HOLD low · $12.73",
      "plan_row": "",
      "why_bullets": [
       "Price: support $3.92, resistance $16.41, unfilled bullish FVG below",
-      "Trend: ETH $1,550.48 \u00b7 TA Down \u00b7 RSI d 50.0 w 34.2 \u00b7 support $1,508.51 resistance $1,754.78 \u00b7 corr 0.72 beta 1.12 \u00b7 ETH washout, daily RSI 43, daily MACD positive",
+      "Trend: ETH $1,550.48 · TA Down · RSI d 50.0 w 34.2 · support $1,508.51 resistance $1,754.78 · corr 0.72 beta 1.12 · ETH washout, daily RSI 43, daily MACD positive",
       "Value: Score n/a, Value Expensive, revenue growth +4801%"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
@@ -184185,7 +185177,7 @@ window.__BOLLINGER_TA__ = {
      "why": [
       "Score 4/10 Mixed",
       "Value Expensive",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $557.46",
       "resistance $600.44",
       "daily RSI 50",
@@ -184198,12 +185190,12 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "ROIC +18%"
      ],
-     "plan": "sell/avoid \u00b7 target $557.46 \u00b7 invalidation close above $606.44",
+     "plan": "sell/avoid · target $557.46 · invalidation close above $606.44",
      "risks": [
       "no weekly stabilization: price -4.6% vs weekly EMA10, weekly middle band falling steep (-2.01%/wk)",
       "trend still Down",
       "money flow distribution",
-      "weekly middle band falling steep (-2.01%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-2.01%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.16",
       "P/E expensive vs own history"
@@ -184496,15 +185488,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "CAT SELL low-medium \u00b7 $574.32",
+     "headline": "CAT SELL low-medium · $574.32",
      "plan_row": "Invalid $606.44",
      "why_bullets": [
       "Price: support $557.46, resistance $600.44, in buy area",
       "Trend: daily RSI 50, turnaround signs, monthly trend up",
-      "Value: Score 4/10 Mixed, Value Expensive, \u26a0\ufe0f high debt"
+      "Value: Score 4/10 Mixed, Value Expensive, ⚠️ high debt"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish; Entered turnaround watch; Now in a \ud83d\udfe2 buy area"
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Entered turnaround watch; Now in a 🟢 buy area"
     },
     {
      "ticker": "CEG",
@@ -184815,7 +185807,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "CEG HOLD low \u00b7 $279.81",
+     "headline": "CEG HOLD low · $279.81",
      "plan_row": "",
      "why_bullets": [
       "Price: support $220.41, resistance $322.10, fresh daily break of structure up",
@@ -184832,12 +185824,12 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low-medium",
      "why": [
-      "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "daily double bottom at support, neckline $175.43",
       "Score 6/10 Mixed",
       "Value Cheap",
       "64% below fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $153.46",
       "resistance $252.42",
       "daily RSI 22",
@@ -184849,9 +185841,9 @@ window.__BOLLINGER_TA__ = {
       "estimates 90d +3%",
       "FCF yield +14%"
      ],
-     "plan": "watch zone $153.46\u2013$158.07 \u00b7 not a buy yet: no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $148.04 (support \u22120.75\u00d7ATR) \u00b7 target $252.42 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $153.46–$158.07 · not a buy yet: no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $148.04 (support −0.75×ATR) · target $252.42 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
       "no weekly stabilization: price -16.7% vs weekly EMA10, weekly middle band falling shallow/flat (-0.09%/wk)",
       "trend still Down",
       "monthly trend down",
@@ -185165,10 +186157,10 @@ window.__BOLLINGER_TA__ = {
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -9.28 (crossed down 6w ago (2026-11-09)), weekly KDJ K 7 < D 15 (J -7) (crossed down 13w ago (2026-09-21)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "CRM WATCH low-medium \u00b7 $154.69 \u00b7 watch $153.46",
-     "plan_row": "Buy zone $153.46\u2013$158.07 \u00b7 Invalid $148.04 \u00b7 Target $252.42 \u00b7 RR 5.0\u00d7",
+     "headline": "CRM WATCH low-medium · $154.69 · watch $153.46",
+     "plan_row": "Buy zone $153.46–$158.07 · Invalid $148.04 · Target $252.42 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, daily double bottom at support, support $153.46",
       "Trend: daily RSI 22, monthly trend down",
@@ -185201,7 +186193,7 @@ window.__BOLLINGER_TA__ = {
       "insiders net selling",
       "against market regime",
       "not at decent S/R area: +16.5% vs support $217.50 (key strong score 7.3)",
-      "interest coverage -3.5\u00d7",
+      "interest coverage -3.5×",
       "insiders net sold $170M",
       "P/E expensive vs own history"
      ],
@@ -185478,7 +186470,7 @@ window.__BOLLINGER_TA__ = {
       "vix_level",
       "vol_ratio"
      ],
-     "counter_evidence": "interest coverage -3.5\u00d7",
+     "counter_evidence": "interest coverage -3.5×",
      "sell_trend_gate": {
       "strong_uptrend": false,
       "weekly_slope_positive": true,
@@ -185490,7 +186482,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "CRWD HOLD low \u00b7 $253.46",
+     "headline": "CRWD HOLD low · $253.46",
      "plan_row": "",
      "why_bullets": [
       "Price: support $217.50, resistance $286.99, unfilled bullish FVG below",
@@ -185520,11 +186512,11 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "failed high $429.42 (2026-08-24), lower high $380.18 (2026-11-09, 11.5% below), daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling \u2014 failed-high rollover, no buy (major support does not override)",
+      "failed high $429.42 (2026-08-24), lower high $380.18 (2026-11-09, 11.5% below), daily MACD hist shrinking 3+ bars +1.15 -> +0.83 -> +0.46 -> +0.15, daily KDJ K 15 < D 26 falling — failed-high rollover, no buy (major support does not override)",
       "no weekly stabilization: price -5.0% vs weekly EMA10, weekly middle band falling moderate (-0.53%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.2% (was 9.6% 5 bars ago), -2.2% vs middle band, %B 0.23",
+      "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 8.2% (was 9.6% 5 bars ago), -2.2% vs middle band, %B 0.23",
       "trend still Down",
-      "weekly middle band falling moderate (-0.53%/wk) \u2014 buy conviction -0.5",
+      "weekly middle band falling moderate (-0.53%/wk) — buy conviction -0.5",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.07",
       "weekly MACD negative"
@@ -185807,7 +186799,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "GLD HOLD low \u00b7 $329.68",
+     "headline": "GLD HOLD low · $329.68",
      "plan_row": "",
      "why_bullets": [
       "Price: support $316.36, resistance $362.35",
@@ -185838,11 +186830,11 @@ window.__BOLLINGER_TA__ = {
       "P/E cheap vs own history",
       "unfilled bullish FVG below"
      ],
-     "plan": "trim here \u00b7 rebuy zone $271.54 \u00b7 invalidation close above $300.78",
+     "plan": "trim here · rebuy zone $271.54 · invalidation close above $300.78",
      "risks": [
       "no weekly stabilization: price -0.6% vs weekly EMA10, weekly middle band falling steep (-1.05%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-1.05%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.05%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "fresh daily break of structure down",
       "weekly CMF distribution -0.24"
@@ -186151,15 +187143,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "GOOG TRIM low-medium \u00b7 $286.02 \u00b7 rebuy $271.54",
-     "plan_row": "Rebuy $271.54 \u00b7 Invalid $300.78",
+     "headline": "GOOG TRIM low-medium · $286.02 · rebuy $271.54",
+     "plan_row": "Rebuy $271.54 · Invalid $300.78",
      "why_bullets": [
       "Price: daily double bottom at support, support $271.54, resistance $297.80",
       "Trend: daily RSI 54, monthly trend up, daily CMF accumulation +0.15",
       "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: Now in a \ud83d\udd34 sell area"
+     "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area"
     },
     {
      "ticker": "GRAB",
@@ -186168,7 +187160,7 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "Score 6/10 Mixed",
       "Value Cheap",
       "support $2.68",
@@ -186180,15 +187172,15 @@ window.__BOLLINGER_TA__ = {
       "FCF YoY +106%",
       "Bollinger squeeze coil"
      ],
-     "plan": "watch zone $2.68\u2013$2.76 \u00b7 not a buy yet: no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $2.60 (support \u22120.75\u00d7ATR) \u00b7 target $3.00 \u00b7 RR 2.7\u00d7",
+     "plan": "watch zone $2.68–$2.76 · not a buy yet: no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $2.60 (support −0.75×ATR) · target $3.00 · RR 2.7×",
      "risks": [
-      "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
       "no weekly stabilization: price -5.7% vs weekly EMA10, weekly middle band falling steep (-1.25%/wk)",
-      "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 16.4% 5 bars ago), -2.4% vs middle band, %B 0.23",
+      "daily Bollinger compression forming (lower half of band — down-break risk, no buy credit until reclaim): bandwidth 8.9% (was 16.4% 5 bars ago), -2.4% vs middle band, %B 0.23",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.25%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.25%/wk) — buy conviction -1.0",
       "not at decent S/R area: +1.1% vs support $2.68 (weak shelf score 7.0)",
       "timeframes bearish 3/3",
       "fresh daily break of structure down",
@@ -186500,10 +187492,10 @@ window.__BOLLINGER_TA__ = {
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -0.00 (crossed down 1w ago (2026-12-14)), weekly KDJ K 14 < D 20 (J 1) (crossed down 4w ago (2026-11-23)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "GRAB WATCH low \u00b7 $2.71 \u00b7 watch $2.68",
-     "plan_row": "Buy zone $2.68\u2013$2.76 \u00b7 Invalid $2.60 \u00b7 Target $3.00 \u00b7 RR 2.7\u00d7",
+     "headline": "GRAB WATCH low · $2.71 · watch $2.68",
+     "plan_row": "Buy zone $2.68–$2.76 · Invalid $2.60 · Target $3.00 · RR 2.7×",
      "why_bullets": [
       "Price: no buy, support $2.68, resistance $3.00",
       "Trend: daily RSI 40, monthly trend down",
@@ -186519,7 +187511,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 5/10 Mixed",
       "Value Fair",
       "support $538.26",
@@ -186527,14 +187519,14 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 68",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $538.26 in 6m, bounces still strong 28%\u219245% \u2014 no fatigue yet",
+      "3rd test of key support $538.26 in 6m, bounces still strong 28%→45% — no fatigue yet",
       "weekly middle band turning up (+0.52%/wk)",
       "timeframes bullish 3/3",
       "weekly MACD positive",
       "unfilled bullish FVG below",
       "revenue growth +26%"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $538.26 \u00b7 trim invalidation close above $801.46",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $538.26 · trim invalidation close above $801.46",
      "risks": [
       "insiders net selling",
       "against market regime",
@@ -186835,8 +187827,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "META HOLD low \u00b7 $732.04 \u00b7 watch $538.26",
-     "plan_row": "Watch $538.26 \u00b7 Invalid $801.46 \u00b7 Target $538.26",
+     "headline": "META HOLD low · $732.04 · watch $538.26",
+     "plan_row": "Watch $538.26 · Invalid $801.46 · Target $538.26",
      "why_bullets": [
       "Price: support $538.26, resistance $756.28, in sell area",
       "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
@@ -186868,8 +187860,8 @@ window.__BOLLINGER_TA__ = {
       "no weekly stabilization: price -4.9% vs weekly EMA10, weekly middle band falling steep (-1.15%/wk)",
       "trend still Down",
       "high volatility (ATR 7.7%)",
-      "3rd test of key resistance $254.60 in 6m, rejections still strong 36%\u219254% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling steep (-1.15%/wk) \u2014 buy conviction -1.0",
+      "3rd test of key resistance $254.60 in 6m, rejections still strong 36%→54% — no fatigue yet, rejection risk",
+      "weekly middle band falling steep (-1.15%/wk) — buy conviction -1.0",
       "not at decent S/R area: +10.7% vs support $145.97 (strong shelf score 12.0)",
       "weekly CMF distribution -0.12",
       "P/E expensive vs own history",
@@ -187167,7 +188159,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "MRVL HOLD low \u00b7 $161.53",
+     "headline": "MRVL HOLD low · $161.53",
      "plan_row": "",
      "why_bullets": [
       "Price: support $145.97, resistance $254.60, fresh daily break of structure up",
@@ -187175,7 +188167,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score 6/10 Mixed, Value Expensive, revenue growth +52%"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: Call Conflict \u2192 Down; Weekly bias Neutral \u2192 Bearish; New \u26a0\ufe0f downside warning"
+     "changed_line": "Changed vs 2026-12-21: Call Conflict → Down; Weekly bias Neutral → Bearish; New ⚠️ downside warning"
     },
     {
      "ticker": "MSFT",
@@ -187184,7 +188176,7 @@ window.__BOLLINGER_TA__ = {
      "label": "TRIM",
      "conviction": "low",
      "why": [
-      "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) \u2014 daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
+      "at major support $442.91 (long weekly consolidation; old weekly base zone, origin 2024-09-16) — daily Bollinger lower -1.8%/wk + middle -2.7%/wk sloping down, major support exception",
       "daily double bottom at support, neckline $517.78",
       "Score 6/10 Mixed",
       "Value Fair",
@@ -187200,9 +188192,9 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "ROIC +24%"
      ],
-     "plan": "trim here \u00b7 rebuy zone $442.91 \u00b7 invalidation close above $468.57",
+     "plan": "trim here · rebuy zone $442.91 · invalidation close above $468.57",
      "risks": [
-      "price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
+      "price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
       "trend still Down",
       "money flow distribution",
       "timeframes bearish 2/3",
@@ -187504,15 +188496,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "MSFT TRIM low \u00b7 $458.91 \u00b7 rebuy $442.91",
-     "plan_row": "Rebuy $442.91 \u00b7 Invalid $468.57",
+     "headline": "MSFT TRIM low · $458.91 · rebuy $442.91",
+     "plan_row": "Rebuy $442.91 · Invalid $468.57",
      "why_bullets": [
       "Price: at major support $442.91, daily double bottom at support, resistance $463.93",
       "Trend: daily RSI 46, monthly trend up, weekly middle band turning up",
       "Value: Score 6/10 Mixed, Value Fair, margin trend +8%"
      ],
      "risk_line": "Risk: price $458.91 within 0.1% below daily Bollinger middle band checkpoint $459.59 after +10% bounce off 20d low, daily Bollinger middle slope -2.7%/wk + lower -1.8%/wk sloping down steep; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral \u2192 Bearish; Now in a \ud83d\udd34 sell area; Trader flag set: SELL"
+     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now in a 🔴 sell area; Trader flag set: SELL"
     },
     {
      "ticker": "NBIS",
@@ -187524,8 +188516,8 @@ window.__BOLLINGER_TA__ = {
       "Score 3/10 Weak",
       "Value Expensive",
       ">+300% above fair value",
-      "\ud83e\udea4 trap flag",
-      "\ud83d\udcb8 burning cash",
+      "🪤 trap flag",
+      "💸 burning cash",
       "support $89.65",
       "resistance $254.92",
       "daily RSI 44",
@@ -187533,17 +188525,17 @@ window.__BOLLINGER_TA__ = {
       "revenue growth +571%",
       "margin trend +43%",
       "daily MACD positive",
-      "\u2702\ufe0f buyback"
+      "✂️ buyback"
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "no weekly stabilization: price -20.5% vs weekly EMA10, weekly middle band falling steep (-2.54%/wk)",
-      "daily Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 34.3% (was 37.6% 5 bars ago), -2.3% vs middle band, %B 0.43",
+      "daily Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 34.3% (was 37.6% 5 bars ago), -2.3% vs middle band, %B 0.43",
       "trend still Down",
       "insiders net selling",
       "high volatility (ATR 11.8%)",
-      "3rd test of key resistance $254.92 in 6m, rejections still strong 43%\u219256% \u2014 no fatigue yet, rejection risk",
-      "weekly middle band falling steep (-2.54%/wk) \u2014 buy conviction -1.0",
+      "3rd test of key resistance $254.92 in 6m, rejections still strong 43%→56% — no fatigue yet, rejection risk",
+      "weekly middle band falling steep (-2.54%/wk) — buy conviction -1.0",
       "timeframes bearish 3/3",
       "health dots 4/7 red",
       "weekly CMF distribution -0.31"
@@ -187843,7 +188835,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "NBIS HOLD low \u00b7 $93.03",
+     "headline": "NBIS HOLD low · $93.03",
      "plan_row": "",
      "why_bullets": [
       "Price: support $89.65, resistance $254.92",
@@ -187851,7 +188843,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score 3/10 Weak, Value Expensive, >+300% above fair value"
      ],
      "risk_line": "Risk: no weekly stabilization; daily Bollinger compression forming",
-     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes"
+     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
     },
     {
      "ticker": "NEXT",
@@ -187861,12 +188853,12 @@ window.__BOLLINGER_TA__ = {
      "conviction": "medium",
      "why": [
       "weekly EMA10 reclaim (+4.3% vs EMA10, weekly middle slope -3.7%/5w)",
-      "4th test of key resistance $6.69 in 6m, bounces 15%\u219220% \u2014 breakout odds rising",
+      "4th test of key resistance $6.69 in 6m, bounces 15%→20% — breakout odds rising",
       "daily double bottom at support, neckline $6.65",
       "Score n/a",
-      "\ud83e\udea4 trap flag",
-      "\u26a0\ufe0f high debt",
-      "\ud83d\udcb8 burning cash",
+      "🪤 trap flag",
+      "⚠️ high debt",
+      "💸 burning cash",
       "support $6.41",
       "resistance $6.69",
       "daily RSI 60",
@@ -187878,13 +188870,13 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "RS 20d +13% leader"
      ],
-     "plan": "sell/avoid \u00b7 target $6.41 \u00b7 invalidation close above $6.76",
+     "plan": "sell/avoid · target $6.41 · invalidation close above $6.76",
      "risks": [
-      "weekly Bollinger compression forming (at key support \u2014 pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.3% vs middle band, %B 0.49",
+      "weekly Bollinger compression forming (at key support — pressing the level, down-break risk until reclaim): bandwidth 34.0% (was 34.6% 5 bars ago), -0.3% vs middle band, %B 0.49",
       "trend still Down",
-      "weekly middle band falling steep (-0.74%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.74%/wk) — buy conviction -1.0",
       "fresh daily break of structure down",
-      "interest coverage -3.8\u00d7",
+      "interest coverage -3.8×",
       "weekly MACD negative"
      ],
      "zone_low": null,
@@ -188203,12 +189195,12 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "NEXT SELL medium \u00b7 $6.59",
+     "headline": "NEXT SELL medium · $6.59",
      "plan_row": "Invalid $6.76",
      "why_bullets": [
-      "Price: 4th test of key resistance $6.69 in 6m, bounces 15%\u219220%, daily double bottom at support, support $6.41",
+      "Price: 4th test of key resistance $6.69 in 6m, bounces 15%→20%, daily double bottom at support, support $6.41",
       "Trend: weekly EMA10 reclaim, daily RSI 60, monthly trend mixed",
-      "Value: Score n/a, \ud83e\udea4 trap flag, \u26a0\ufe0f high debt"
+      "Value: Score n/a, 🪤 trap flag, ⚠️ high debt"
      ],
      "risk_line": "Risk: weekly Bollinger compression forming; trend still Down",
      "changed_line": "Changed vs 2026-12-21: Trader flag set: SELL"
@@ -188238,9 +189230,9 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "trim here \u00b7 rebuy zone $61.39 \u00b7 invalidation close above $65.13",
+     "plan": "trim here · rebuy zone $61.39 · invalidation close above $65.13",
      "risks": [
-      "weekly middle band falling steep (-0.75%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.75%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "daily at upper Bollinger band",
       "weekly CMF distribution -0.20"
@@ -188564,15 +189556,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "NFLX TRIM low-medium \u00b7 $63.20 \u00b7 rebuy $61.39",
-     "plan_row": "Rebuy $61.39 \u00b7 Invalid $65.13",
+     "headline": "NFLX TRIM low-medium · $63.20 · rebuy $61.39",
+     "plan_row": "Rebuy $61.39 · Invalid $65.13",
      "why_bullets": [
       "Price: lower-band curl at major support $61.39, daily double bottom at support, resistance $64.49",
       "Trend: weekly EMA10 reclaim, daily RSI 58, monthly trend mixed",
       "Value: Score 10/10 Strongest, Value Cheap, 30% below fair value"
      ],
      "risk_line": "Risk: weekly middle band falling steep; fresh weekly break of structure down",
-     "changed_line": "Changed vs 2026-12-21: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared"
+     "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
     },
     {
      "ticker": "NOW",
@@ -188594,14 +189586,14 @@ window.__BOLLINGER_TA__ = {
       "FCF yield +7%",
       "FCF YoY +32%"
      ],
-     "plan": "watch zone $70.49\u2013$72.60 \u00b7 not a buy yet: no buy: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) \u00b7 invalidation close below $67.54 (support \u22120.75\u00d7ATR) \u00b7 target $158.01 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $70.49–$72.60 · not a buy yet: no buy: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce) · invalidation close below $67.54 (support −0.75×ATR) · target $158.01 · RR 5.0×",
      "risks": [
-      "daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down, weekly middle -1.09%/wk — no buy unless major support",
       "no weekly stabilization: price -15.9% vs weekly EMA10, weekly middle band falling steep (-1.09%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-1.09%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.09%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-3.4%/wk)",
       "not at decent S/R area: +11.9% vs support $70.49 (weak shelf score 6.3)",
       "timeframes bearish 3/3",
@@ -188893,8 +189885,8 @@ window.__BOLLINGER_TA__ = {
      "demoted_from": "buy_starter",
      "demotion_reason": "no buy: daily Bollinger lower -5.1%/wk + middle -3.4%/wk sloping down and not at major support (long weekly consolidation / violent prior bounce)",
      "next_trigger": "price reaches major support $70.49 (within 8% above it), or daily Bollinger lower+middle flatten/reclaim (bands stop sloping down)",
-     "headline": "NOW WATCH low \u00b7 $78.90 \u00b7 watch $70.49",
-     "plan_row": "Buy zone $70.49\u2013$72.60 \u00b7 Invalid $67.54 \u00b7 Target $158.01 \u00b7 RR 5.0\u00d7",
+     "headline": "NOW WATCH low · $78.90 · watch $70.49",
+     "plan_row": "Buy zone $70.49–$72.60 · Invalid $67.54 · Target $158.01 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, support $70.49, resistance $158.01",
       "Trend: daily RSI 33, monthly trend down, daily MACD positive",
@@ -188913,7 +189905,7 @@ window.__BOLLINGER_TA__ = {
       "Score 10/10 Strongest",
       "Value Cheap",
       "41% below fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $131.53",
       "resistance $173.07",
       "daily RSI 43",
@@ -188924,16 +189916,16 @@ window.__BOLLINGER_TA__ = {
       "daily CMF accumulation +0.15",
       "P/E cheap vs own history"
      ],
-     "plan": "starter zone $131.53\u2013$137.63 \u00b7 invalidation close below $124.73 (support \u22120.75\u00d7ATR) \u00b7 target $173.07 \u00b7 RR 3.7\u00d7 \u00b7 add on confirmation (reclaim / confirmed turnaround)",
+     "plan": "starter zone $131.53–$137.63 · invalidation close below $124.73 (support −0.75×ATR) · target $173.07 · RR 3.7× · add on confirmation (reclaim / confirmed turnaround)",
      "risks": [
       "no weekly stabilization: price -13.6% vs weekly EMA10, weekly middle band falling steep (-1.69%/wk)",
       "trend still Down",
       "high volatility (ATR 6.7%)",
-      "weekly middle band falling steep (-1.69%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.69%/wk) — buy conviction -1.0",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.27",
       "weekly MACD negative",
-      "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required"
+      "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required"
      ],
      "zone_low": 131.53,
      "zone_high": 137.63,
@@ -189223,18 +190215,18 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "add_blocked": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required",
+     "add_blocked": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required",
      "stage": 1,
-     "next_trigger": "ADD blocked: no weekly stabilization \u2014 reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
-     "headline": "NVDA BUY STARTER medium \u00b7 $134.93",
-     "plan_row": "Buy zone $131.53\u2013$137.63 \u00b7 Invalid $124.73 \u00b7 Target $173.07 \u00b7 RR 3.7\u00d7",
+     "next_trigger": "ADD blocked: no weekly stabilization — reclaim weekly EMA10 or positive/flattening weekly middle slope required; second independent confirmation family required",
+     "headline": "NVDA BUY STARTER medium · $134.93",
+     "plan_row": "Buy zone $131.53–$137.63 · Invalid $124.73 · Target $173.07 · RR 3.7×",
      "why_bullets": [
       "Price: support $131.53, resistance $173.07, in reclaim/both scan",
       "Trend: daily RSI 43, monthly trend up, daily CMF accumulation +0.15",
       "Value: Score 10/10 Strongest, Value Cheap, 41% below fair value"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: \u25b2 alignments 2\u21920"
+     "changed_line": "Changed vs 2026-12-21: ▲ alignments 2→0"
     },
     {
      "ticker": "NVO",
@@ -189243,15 +190235,15 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "at major support $37.75 (violent prior bounce +27% in 4w) \u2014 daily Bollinger lower -0.1%/wk + middle -0.1%/wk sloping down, major support exception",
+      "at major support $37.75 (violent prior bounce +27% in 4w) — daily Bollinger lower -0.1%/wk + middle -0.1%/wk sloping down, major support exception",
       "Score 4/10 Mixed",
       "Value Cheap",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $37.75",
       "resistance $41.00",
       "daily RSI 42",
       "monthly trend down",
-      "4th test of key support $37.75 in 6m, bounces still strong 9%\u219212% \u2014 no fatigue yet",
+      "4th test of key support $37.75 in 6m, bounces still strong 9%→12% — no fatigue yet",
       "decent S/R area: +2.7% above support $37.75 (key strong score 7.3)",
       "P/E cheap vs own history",
       "weekly MACD positive",
@@ -189260,12 +190252,12 @@ window.__BOLLINGER_TA__ = {
      ],
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
-      "price sticking on daily lower band (%B 0.09), middle slope -0.1%/wk + lower -0.1%/wk sloping down \u2014 continuation, no buy even at major support (capitulation small starter only)",
+      "price sticking on daily lower band (%B 0.09), middle slope -0.1%/wk + lower -0.1%/wk sloping down — continuation, no buy even at major support (capitulation small starter only)",
       "no weekly stabilization: price -3.0% vs weekly EMA10, weekly middle band falling steep (-0.99%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
-      "weekly middle band falling steep (-0.99%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.99%/wk) — buy conviction -1.0",
       "timeframes bearish 3/3",
       "daily sticking to lower Bollinger band, bands sloping down",
       "weekly CMF distribution -0.16"
@@ -189560,12 +190552,12 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "NVO HOLD low \u00b7 $38.77",
+     "headline": "NVO HOLD low · $38.77",
      "plan_row": "",
      "why_bullets": [
-      "Price: at major support $37.75, resistance $41.00, 4th test of key support $37.75 in 6m, bounces still strong 9%\u219212%",
+      "Price: at major support $37.75, resistance $41.00, 4th test of key support $37.75 in 6m, bounces still strong 9%→12%",
       "Trend: daily RSI 42, monthly trend down, weekly MACD positive",
-      "Value: Score 4/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+      "Value: Score 4/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
      "risk_line": "Risk: price sticking on daily lower band, middle slope -0.1%/wk + lower -0.1%/wk sloping down; no weekly stabilization",
      "changed_line": "Changed vs 2026-12-21: Buy area tag cleared"
@@ -189580,7 +190572,7 @@ window.__BOLLINGER_TA__ = {
       "weekly double bottom at support, neckline $117.67",
       "Score 2/10 Weak",
       "Value Fair",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $113.94",
       "resistance $126.22",
       "daily RSI 56",
@@ -189594,7 +190586,7 @@ window.__BOLLINGER_TA__ = {
      "plan": "hold if owned; no buy/sell setup at this price",
      "risks": [
       "trend still Down",
-      "weekly middle band falling steep (-0.87%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.87%/wk) — buy conviction -1.0",
       "fresh weekly break of structure down",
       "weekly CMF distribution -0.12",
       "weekly MACD negative"
@@ -189896,12 +190888,12 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "ORCL HOLD low \u00b7 $118.06",
+     "headline": "ORCL HOLD low · $118.06",
      "plan_row": "",
      "why_bullets": [
       "Price: weekly double bottom at support, support $113.94, resistance $126.22",
       "Trend: daily RSI 56, monthly trend mixed, daily CMF accumulation +0.09",
-      "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+      "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
      "risk_line": "Risk: trend still Down; weekly middle band falling steep",
      "changed_line": ""
@@ -189913,7 +190905,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 6/10 Mixed",
       "Value Expensive",
       "support $361.82",
@@ -189921,14 +190913,14 @@ window.__BOLLINGER_TA__ = {
       "daily RSI 71",
       "in sell area",
       "monthly trend up",
-      "3rd test of key support $361.82 in 6m, bounces still strong 10%\u219212% \u2014 no fatigue yet",
+      "3rd test of key support $361.82 in 6m, bounces still strong 10%→12% — no fatigue yet",
       "weekly middle band turning up (+1.55%/wk)",
       "timeframes bullish 3/3",
       "fresh weekly break of structure up",
       "fresh daily break of structure up",
       "daily CMF accumulation +0.13"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $361.82 \u00b7 trim invalidation close above $503.50",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $361.82 · trim invalidation close above $503.50",
      "risks": [
       "insiders net selling",
       "against market regime",
@@ -190232,8 +191224,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "PANW HOLD low \u00b7 $492.88 \u00b7 watch $361.82",
-     "plan_row": "Watch $361.82 \u00b7 Invalid $503.50 \u00b7 Target $361.82",
+     "headline": "PANW HOLD low · $492.88 · watch $361.82",
+     "plan_row": "Watch $361.82 · Invalid $503.50 · Target $361.82",
      "why_bullets": [
       "Price: support $361.82, resistance $503.50, in sell area",
       "Trend: strong weekly uptrend, daily RSI 71, monthly trend up",
@@ -190249,7 +191241,7 @@ window.__BOLLINGER_TA__ = {
      "label": "WATCH",
      "conviction": "low",
      "why": [
-      "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+      "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
       "Score 6/10 Mixed",
       "Value Cheap",
       "support $8.84",
@@ -190263,16 +191255,16 @@ window.__BOLLINGER_TA__ = {
       "FCF yield +9%",
       "short interest 23% (squeeze fuel)"
      ],
-     "plan": "watch zone $8.84\u2013$9.11 \u00b7 not a buy yet: no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only) \u00b7 invalidation close below $8.48 (support \u22120.75\u00d7ATR) \u00b7 target $14.20 \u00b7 RR 5.0\u00d7",
+     "plan": "watch zone $8.84–$9.11 · not a buy yet: no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only) · invalidation close below $8.48 (support −0.75×ATR) · target $14.20 · RR 5.0×",
      "risks": [
-      "weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
-      "daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk \u2014 no buy unless major support",
+      "weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+      "daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk — no buy unless major support",
       "no weekly stabilization: price -17.4% vs weekly EMA10, weekly middle band falling steep (-0.89%/wk)",
       "trend still Down",
       "monthly trend down",
       "money flow distribution",
       "insiders net selling",
-      "weekly middle band falling steep (-0.89%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.89%/wk) — buy conviction -1.0",
       "daily middle band falling steep (-5.9%/wk)",
       "weekly sticking to lower Bollinger band, bands sloping down",
       "timeframes bearish 3/3",
@@ -190567,17 +191559,17 @@ window.__BOLLINGER_TA__ = {
      "add_blocked": null,
      "stage": 0,
      "demoted_from": "buy_starter",
-     "demotion_reason": "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) \u2014 weekly momentum just rolled over (major support does not override; capitulation small starter only)",
+     "demotion_reason": "no buy: weekly MACD hist -0.58 (crossed down 12w ago (2026-09-28)), weekly KDJ K 10 < D 18 (J -6) (crossed down 3w ago (2026-11-30)) — weekly momentum just rolled over (major support does not override; capitulation small starter only)",
      "next_trigger": "weekly MACD histogram back above 0 or weekly KDJ K crosses back above D (weekly momentum rollover ends), or capitulation print at support after prior downtrend (small starter)",
-     "headline": "PATH WATCH low \u00b7 $9.05 \u00b7 watch $8.84",
-     "plan_row": "Buy zone $8.84\u2013$9.11 \u00b7 Invalid $8.48 \u00b7 Target $14.20 \u00b7 RR 5.0\u00d7",
+     "headline": "PATH WATCH low · $9.05 · watch $8.84",
+     "plan_row": "Buy zone $8.84–$9.11 · Invalid $8.48 · Target $14.20 · RR 5.0×",
      "why_bullets": [
       "Price: no buy, support $8.84, resistance $14.20",
       "Trend: daily RSI 27, monthly trend down",
       "Value: Score 6/10 Mixed, Value Cheap, P/E cheap vs own history"
      ],
      "risk_line": "Risk: weekly MACD hist -0.58), weekly KDJ K 10 < D 18); daily Bollinger lower -11.1%/wk + middle -5.9%/wk sloping down, weekly middle -0.89%/wk",
-     "changed_line": "Changed vs 2026-12-21: Now in a \ud83d\udfe2 buy area"
+     "changed_line": "Changed vs 2026-12-21: Now in a 🟢 buy area"
     },
     {
      "ticker": "PLTR",
@@ -190586,7 +191578,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 9/10 Strongest",
       "Value Expensive",
       "support $157.31",
@@ -190599,7 +191591,7 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.09",
       "daily CMF accumulation +0.20"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $157.31 \u00b7 trim invalidation close above $212.94",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $157.31 · trim invalidation close above $212.94",
      "risks": [
       "insiders net selling",
       "against market regime",
@@ -190895,8 +191887,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "PLTR HOLD low \u00b7 $205.75 \u00b7 watch $157.31",
-     "plan_row": "Watch $157.31 \u00b7 Invalid $212.94 \u00b7 Target $157.31",
+     "headline": "PLTR HOLD low · $205.75 · watch $157.31",
+     "plan_row": "Watch $157.31 · Invalid $212.94 · Target $157.31",
      "why_bullets": [
       "Price: support $157.31, resistance $212.94",
       "Trend: strong weekly uptrend, daily RSI 68, monthly trend up",
@@ -190924,9 +191916,9 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "in reclaim/reclaim scan"
      ],
-     "plan": "not at this price \u00b7 watch $91.61\u2013$94.36 (support)",
+     "plan": "not at this price · watch $91.61–$94.36 (support)",
      "risks": [
-      "weekly middle band falling steep (-2.32%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-2.32%/wk) — buy conviction -1.0",
       "not at decent S/R area: +24.7% vs support $91.61 (strong shelf score 12.0)",
       "daily at upper Bollinger band",
       "weekly CMF distribution -0.20",
@@ -191238,15 +192230,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $91.61 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "RDDT WATCH low-medium \u00b7 $114.23 \u00b7 watch $91.61",
-     "plan_row": "Buy zone $91.61\u2013$94.36 \u00b7 Invalid $90.69 \u00b7 Target $128.91 \u00b7 RR 0.6\u00d7",
+     "headline": "RDDT WATCH low-medium · $114.23 · watch $91.61",
+     "plan_row": "Buy zone $91.61–$94.36 · Invalid $90.69 · Target $128.91 · RR 0.6×",
      "why_bullets": [
       "Price: support $91.61, resistance $128.91, daily compression breakout",
       "Trend: weekly EMA10 reclaim, daily RSI 66, timeframes bullish 2/3",
       "Value: Score 9/10 Strongest, Value Fair, health dots 6/7 green"
      ],
      "risk_line": "Risk: weekly middle band falling steep; not at decent S/R area",
-     "changed_line": "Changed vs 2026-12-21: Call Down \u2192 Conflict; Daily bias Neutral \u2192 Bullish; Downside warning cleared"
+     "changed_line": "Changed vs 2026-12-21: Call Down → Conflict; Daily bias Neutral → Bullish; Downside warning cleared"
     },
     {
      "ticker": "SHOP",
@@ -191258,7 +192250,7 @@ window.__BOLLINGER_TA__ = {
       "Score 8/10 Solid",
       "Value Expensive",
       ">+300% above fair value",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $149.00",
       "resistance $181.53",
       "daily RSI 68",
@@ -191270,7 +192262,7 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.19",
       "daily CMF accumulation +0.41"
      ],
-     "plan": "trim here \u00b7 rebuy zone $149.00 \u00b7 invalidation close above $183.35",
+     "plan": "trim here · rebuy zone $149.00 · invalidation close above $183.35",
      "risks": [
       "against market regime",
       "not at decent S/R area: +18.1% vs support $149.00 (strong shelf score 10.2)",
@@ -191568,15 +192560,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "rebuy at support zone",
-     "headline": "SHOP TRIM low-medium \u00b7 $176.01 \u00b7 rebuy $149.00",
-     "plan_row": "Rebuy $149.00 \u00b7 Invalid $183.35",
+     "headline": "SHOP TRIM low-medium · $176.01 · rebuy $149.00",
+     "plan_row": "Rebuy $149.00 · Invalid $183.35",
      "why_bullets": [
       "Price: support $149.00, resistance $181.53, in sell area",
       "Trend: daily RSI 68, monthly trend up, weekly middle band turning up",
       "Value: Score 8/10 Solid, Value Expensive, >+300% above fair value"
      ],
      "risk_line": "Risk: against market regime; not at decent S/R area",
-     "changed_line": "Changed vs 2026-12-21: Now in a \ud83d\udd34 sell area; Trader flag set: SELL"
+     "changed_line": "Changed vs 2026-12-21: Now in a 🔴 sell area; Trader flag set: SELL"
     },
     {
      "ticker": "SOFI",
@@ -191596,13 +192588,13 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "Bollinger squeeze coil"
      ],
-     "plan": "sell/avoid \u00b7 target $11.95 \u00b7 invalidation close above $13.92",
+     "plan": "sell/avoid · target $11.95 · invalidation close above $13.92",
      "risks": [
-      "daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk \u2014 no buy unless major support",
+      "daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk — no buy unless major support",
       "no weekly stabilization: price -6.6% vs weekly EMA10, weekly middle band falling steep (-1.32%/wk)",
       "daily Bollinger compression forming (bounce risk): bandwidth 15.1% (was 17.3% 5 bars ago), +0.0% vs middle band, %B 0.50",
       "trend still Down",
-      "weekly middle band falling steep (-1.32%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-1.32%/wk) — buy conviction -1.0",
       "not at decent S/R area: +8.6% vs support $11.95 (key strong score 6.3)",
       "timeframes bearish 3/3",
       "weekly CMF distribution -0.14",
@@ -191905,7 +192897,7 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "SOFI SELL low-medium \u00b7 $12.98",
+     "headline": "SOFI SELL low-medium · $12.98",
      "plan_row": "Invalid $13.92",
      "why_bullets": [
       "Price: support $11.95, resistance $13.79",
@@ -191913,7 +192905,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score n/a, Value Fair, revenue growth +44%"
      ],
      "risk_line": "Risk: daily Bollinger lower -0.2%/wk + middle -1.4%/wk sloping down, weekly middle -1.32%/wk; no weekly stabilization",
-     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral \u2192 Bearish; Now aligned on all 3 timeframes"
+     "changed_line": "Changed vs 2026-12-21: 4H bias Neutral → Bearish; Now aligned on all 3 timeframes"
     },
     {
      "ticker": "SPCX",
@@ -191937,7 +192929,7 @@ window.__BOLLINGER_TA__ = {
       "against market regime",
       "not at decent S/R area: +43.4% vs support $104.83 (strong shelf score 10.0)",
       "health dots 4/7 red",
-      "interest coverage -1.2\u00d7",
+      "interest coverage -1.2×",
       "P/E expensive vs own history"
      ],
      "zone_low": null,
@@ -192205,7 +193197,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "SPCX HOLD low \u00b7 $150.35",
+     "headline": "SPCX HOLD low · $150.35",
      "plan_row": "",
      "why_bullets": [
       "Price: support $104.83, resistance $176.04, fresh daily break of structure up",
@@ -192226,7 +193218,7 @@ window.__BOLLINGER_TA__ = {
       "weekly double bottom at support, neckline $258.93",
       "Score 6/10 Mixed",
       "Value Fair",
-      "\ud83c\udfaf opportunity flag",
+      "🎯 opportunity flag",
       "support $259.88",
       "resistance $278.67",
       "daily RSI 48",
@@ -192238,7 +193230,7 @@ window.__BOLLINGER_TA__ = {
       "daily MACD positive",
       "Bollinger squeeze coil"
      ],
-     "plan": "not at this price \u00b7 watch $259.88\u2013$267.68 (support)",
+     "plan": "not at this price · watch $259.88–$267.68 (support)",
      "risks": [
       "against market regime",
       "weekly MACD negative",
@@ -192555,15 +193547,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": 0,
      "next_trigger": "washout at watch price $259.88 (RSI/KDJ extreme, divergence, engulfing+volume)",
-     "headline": "VEEV WATCH low-medium \u00b7 $273.02 \u00b7 watch $259.88",
-     "plan_row": "Buy zone $259.88\u2013$267.68 \u00b7 Invalid $257.28 \u00b7 Target $294.26 \u00b7 RR 1.4\u00d7",
+     "headline": "VEEV WATCH low-medium · $273.02 · watch $259.88",
+     "plan_row": "Buy zone $259.88–$267.68 · Invalid $257.28 · Target $294.26 · RR 1.4×",
      "why_bullets": [
       "Price: daily Bollinger compression forming, weekly double bottom at support, support $259.88",
       "Trend: daily RSI 48, monthly trend up, weekly middle band turning up",
-      "Value: Score 6/10 Mixed, Value Fair, \ud83c\udfaf opportunity flag"
+      "Value: Score 6/10 Mixed, Value Fair, 🎯 opportunity flag"
      ],
      "risk_line": "Risk: against market regime; weekly MACD negative",
-     "changed_line": "Changed vs 2026-12-21: Call Conflict \u2192 Up; Daily bias Bearish \u2192 Neutral; Entered \ud83d\ude80 squeeze-up list"
+     "changed_line": "Changed vs 2026-12-21: Call Conflict → Up; Daily bias Bearish → Neutral; Entered 🚀 squeeze-up list"
     },
     {
      "ticker": "VG",
@@ -192572,11 +193564,11 @@ window.__BOLLINGER_TA__ = {
      "label": "SELL",
      "conviction": "low-medium",
      "why": [
-      "at major support $11.20 (violent prior bounce +38% in 4w) \u2014 daily Bollinger lower -4.1%/wk + middle -2.3%/wk sloping down, major support exception",
+      "at major support $11.20 (violent prior bounce +38% in 4w) — daily Bollinger lower -4.1%/wk + middle -2.3%/wk sloping down, major support exception",
       "daily double bottom at support, neckline $13.47",
       "Score 5/10 Mixed",
       "Value Cheap",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $11.20",
       "resistance $11.81",
       "daily RSI 49",
@@ -192587,12 +193579,12 @@ window.__BOLLINGER_TA__ = {
       "revenue growth +43%",
       "margin trend +45%"
      ],
-     "plan": "sell/avoid \u00b7 target $11.20 \u00b7 invalidation close above $11.93",
+     "plan": "sell/avoid · target $11.20 · invalidation close above $11.93",
      "risks": [
-      "price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep \u2014 buying into overhead supply, no buy (major support below does not override)",
+      "price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep — buying into overhead supply, no buy (major support below does not override)",
       "no weekly stabilization: price -4.1% vs weekly EMA10, weekly middle band falling steep (-0.68%/wk)",
       "trend still Down",
-      "weekly middle band falling steep (-0.68%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-0.68%/wk) — buy conviction -1.0",
       "timeframes bearish 2/3",
       "health dots 3/7 red",
       "fresh daily break of structure down"
@@ -192889,15 +193881,15 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "VG SELL low-medium \u00b7 $11.56",
+     "headline": "VG SELL low-medium · $11.56",
      "plan_row": "Invalid $11.93",
      "why_bullets": [
       "Price: at major support $11.20, daily double bottom at support, resistance $11.81",
       "Trend: daily RSI 49",
-      "Value: Score 5/10 Mixed, Value Cheap, \u26a0\ufe0f high debt"
+      "Value: Score 5/10 Mixed, Value Cheap, ⚠️ high debt"
      ],
      "risk_line": "Risk: price $11.56 within 2.2% below resistance checkpoint $11.81 after +16% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -4.1%/wk sloping down steep; no weekly stabilization",
-     "changed_line": "Changed vs 2026-12-21: 4H bias Bearish \u2192 Neutral; No longer aligned; Now in a \ud83d\udd34 sell area"
+     "changed_line": "Changed vs 2026-12-21: 4H bias Bearish → Neutral; No longer aligned; Now in a 🔴 sell area"
     },
     {
      "ticker": "VRT",
@@ -192922,7 +193914,7 @@ window.__BOLLINGER_TA__ = {
       "no weekly stabilization: price -6.6% vs weekly EMA10, weekly middle band falling steep (-2.01%/wk)",
       "trend still Down",
       "high volatility (ATR 7.1%)",
-      "weekly middle band falling steep (-2.01%/wk) \u2014 buy conviction -1.0",
+      "weekly middle band falling steep (-2.01%/wk) — buy conviction -1.0",
       "not at decent S/R area: +14.0% vs support $159.40 (key strong score 9.0)",
       "timeframes bearish 2/3",
       "weekly CMF distribution -0.14",
@@ -193209,7 +194201,7 @@ window.__BOLLINGER_TA__ = {
       "trim_cooldown": null,
       "gated": false
      },
-     "headline": "VRT HOLD low \u00b7 $181.71",
+     "headline": "VRT HOLD low · $181.71",
      "plan_row": "",
      "why_bullets": [
       "Price: support $159.40, resistance $228.00, in reclaim/reclaim scan",
@@ -193217,7 +194209,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score 6/10 Mixed, Value Fair, revenue growth +61%"
      ],
      "risk_line": "Risk: no weekly stabilization; trend still Down",
-     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish; 4H bias Bullish \u2192 Neutral"
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; 4H bias Bullish → Neutral"
     },
     {
      "ticker": "VZ",
@@ -193229,7 +194221,7 @@ window.__BOLLINGER_TA__ = {
       "daily double bottom at support, neckline $50.93",
       "Score 2/10 Weak",
       "Value Fair",
-      "\u26a0\ufe0f high debt",
+      "⚠️ high debt",
       "support $48.88",
       "resistance $51.67",
       "daily RSI 69",
@@ -193242,12 +194234,12 @@ window.__BOLLINGER_TA__ = {
       "weekly CMF accumulation +0.16",
       "daily CMF accumulation +0.30"
      ],
-     "plan": "sell/avoid \u00b7 target $48.88 \u00b7 invalidation close above $52.19",
+     "plan": "sell/avoid · target $48.88 · invalidation close above $52.19",
      "risks": [
       "against market regime",
       "health dots 4/7 red",
       "daily at upper Bollinger band",
-      "net debt/EBITDA 3.9\u00d7"
+      "net debt/EBITDA 3.9×"
      ],
      "zone_low": null,
      "zone_high": null,
@@ -193548,12 +194540,12 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "reclaim above invalidation",
-     "headline": "VZ SELL low \u00b7 $50.41",
+     "headline": "VZ SELL low · $50.41",
      "plan_row": "Invalid $52.19",
      "why_bullets": [
       "Price: daily double bottom at support, support $48.88, resistance $51.67",
       "Trend: daily RSI 69, monthly trend up, weekly middle band turning up",
-      "Value: Score 2/10 Weak, Value Fair, \u26a0\ufe0f high debt"
+      "Value: Score 2/10 Weak, Value Fair, ⚠️ high debt"
      ],
      "risk_line": "Risk: against market regime; health dots 4/7 red",
      "changed_line": ""
@@ -193565,7 +194557,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [
-      "strong weekly uptrend \u2014 overbought alone is strength, no trim without rejection",
+      "strong weekly uptrend — overbought alone is strength, no trim without rejection",
       "Score 5/10 Mixed",
       "Value Fair",
       "support $32.81",
@@ -193579,12 +194571,12 @@ window.__BOLLINGER_TA__ = {
       "fresh daily break of structure up",
       "weekly CMF accumulation +0.11"
      ],
-     "plan": "hold \u2014 strong uptrend, no trim without rejection \u00b7 rebuy zone $32.81 \u00b7 trim invalidation close above $38.88",
+     "plan": "hold — strong uptrend, no trim without rejection · rebuy zone $32.81 · trim invalidation close above $38.88",
      "risks": [
       "against market regime",
       "not at decent S/R area: +16.0% vs support $32.81 (key strong score 6.7)",
       "weekly at upper Bollinger band",
-      "interest coverage -88.2\u00d7",
+      "interest coverage -88.2×",
       "P/E expensive vs own history"
      ],
      "zone_low": null,
@@ -193881,8 +194873,8 @@ window.__BOLLINGER_TA__ = {
      },
      "stage": null,
      "next_trigger": "trim only on rejection: shooting star / bearish engulfing+volume / bearish divergence / blow-off",
-     "headline": "ZETA HOLD low \u00b7 $38.05 \u00b7 watch $32.81",
-     "plan_row": "Watch $32.81 \u00b7 Invalid $38.88 \u00b7 Target $32.81",
+     "headline": "ZETA HOLD low · $38.05 · watch $32.81",
+     "plan_row": "Watch $32.81 · Invalid $38.88 · Target $32.81",
      "why_bullets": [
       "Price: support $32.81, resistance $38.50, in sell area",
       "Trend: strong weekly uptrend, daily RSI 61, monthly trend up",
@@ -193898,7 +194890,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [],
-     "plan": "No recommendation \u2014 index / no data.",
+     "plan": "No recommendation — index / no data.",
      "risks": [],
      "zone_low": null,
      "zone_high": null,
@@ -193911,7 +194903,7 @@ window.__BOLLINGER_TA__ = {
      "trend": "Sideways",
      "index": true,
      "name_cn": null,
-     "headline": "QQQ HOLD low \u00b7 $669.19",
+     "headline": "QQQ HOLD low · $669.19",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -193919,7 +194911,7 @@ window.__BOLLINGER_TA__ = {
       "Value: Score n/a"
      ],
      "risk_line": "",
-     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral \u2192 Bearish; Now within 0.5x ATR of the exit trigger"
+     "changed_line": "Changed vs 2026-12-21: Daily bias Neutral → Bearish; Now within 0.5x ATR of the exit trigger"
     },
     {
      "ticker": "SPY",
@@ -193928,7 +194920,7 @@ window.__BOLLINGER_TA__ = {
      "label": "HOLD",
      "conviction": "low",
      "why": [],
-     "plan": "No recommendation \u2014 index / no data.",
+     "plan": "No recommendation — index / no data.",
      "risks": [],
      "zone_low": null,
      "zone_high": null,
@@ -193941,7 +194933,7 @@ window.__BOLLINGER_TA__ = {
      "trend": "Up",
      "index": true,
      "name_cn": null,
-     "headline": "SPY HOLD low \u00b7 $728.70",
+     "headline": "SPY HOLD low · $728.70",
      "plan_row": "",
      "why_bullets": [
       "Price: no buy/sell setup at this price",
@@ -193979,25 +194971,25 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "MRVL",
      "changes": [
-      "Call Conflict \u2192 Down",
-      "Weekly bias Neutral \u2192 Bearish",
-      "New \u26a0\ufe0f downside warning",
+      "Call Conflict → Down",
+      "Weekly bias Neutral → Bearish",
+      "New ⚠️ downside warning",
       "Now within 0.5x ATR of the exit trigger"
      ]
     },
     {
      "ticker": "NFLX",
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared"
      ]
     },
     {
      "ticker": "RDDT",
      "changes": [
-      "Call Down \u2192 Conflict",
-      "Daily bias Neutral \u2192 Bullish",
+      "Call Down → Conflict",
+      "Daily bias Neutral → Bullish",
       "Downside warning cleared",
       "Trader flag cleared"
      ]
@@ -194005,22 +194997,22 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "VEEV",
      "changes": [
-      "Call Conflict \u2192 Up",
-      "Daily bias Bearish \u2192 Neutral",
-      "Entered \ud83d\ude80 squeeze-up list"
+      "Call Conflict → Up",
+      "Daily bias Bearish → Neutral",
+      "Entered 🚀 squeeze-up list"
      ]
     },
     {
      "ticker": "AMD",
      "changes": [
-      "Daily bias Bullish \u2192 Neutral",
+      "Daily bias Bullish → Neutral",
       "No longer aligned"
      ]
     },
     {
      "ticker": "ASML",
      "changes": [
-      "Daily bias Neutral \u2192 Bearish"
+      "Daily bias Neutral → Bearish"
      ]
     },
     {
@@ -194033,23 +195025,23 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "BE",
      "changes": [
-      "Weekly bias Bullish \u2192 Neutral",
+      "Weekly bias Bullish → Neutral",
       "No longer aligned"
      ]
     },
     {
      "ticker": "CAT",
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
+      "Daily bias Neutral → Bearish",
       "Entered turnaround watch",
-      "Now in a \ud83d\udfe2 buy area",
+      "Now in a 🟢 buy area",
       "Sell area tag cleared"
      ]
     },
     {
      "ticker": "GOOG",
      "changes": [
-      "Now in a \ud83d\udd34 sell area"
+      "Now in a 🔴 sell area"
      ]
     },
     {
@@ -194061,15 +195053,15 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "MSFT",
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
-      "Now in a \ud83d\udd34 sell area",
+      "4H bias Neutral → Bearish",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
     {
      "ticker": "NBIS",
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes"
      ]
     },
@@ -194082,7 +195074,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "NVDA",
      "changes": [
-      "\u25b2 alignments 2\u21920"
+      "▲ alignments 2→0"
      ]
     },
     {
@@ -194094,7 +195086,7 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "PATH",
      "changes": [
-      "Now in a \ud83d\udfe2 buy area"
+      "Now in a 🟢 buy area"
      ]
     },
     {
@@ -194107,38 +195099,38 @@ window.__BOLLINGER_TA__ = {
     {
      "ticker": "QQQ",
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
+      "Daily bias Neutral → Bearish",
       "Now within 0.5x ATR of the exit trigger"
      ]
     },
     {
      "ticker": "SHOP",
      "changes": [
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag set: SELL"
      ]
     },
     {
      "ticker": "SOFI",
      "changes": [
-      "4H bias Neutral \u2192 Bearish",
+      "4H bias Neutral → Bearish",
       "Now aligned on all 3 timeframes"
      ]
     },
     {
      "ticker": "VG",
      "changes": [
-      "4H bias Bearish \u2192 Neutral",
+      "4H bias Bearish → Neutral",
       "No longer aligned",
-      "Now in a \ud83d\udd34 sell area",
+      "Now in a 🔴 sell area",
       "Trader flag cleared"
      ]
     },
     {
      "ticker": "VRT",
      "changes": [
-      "Daily bias Neutral \u2192 Bearish",
-      "4H bias Bullish \u2192 Neutral"
+      "Daily bias Neutral → Bearish",
+      "4H bias Bullish → Neutral"
      ]
     }
    ],
