@@ -1,11 +1,14 @@
 window.__BOLLINGER_SECTOR_TREND__ = {
+ "region": "us",
+ "universe": "US universe",
  "as_of": "2026-12-21",
- "generated": "2026-12-25T19:30:47+08:00",
+ "generated": "2026-12-26T10:27:49+08:00",
  "basis": "Yahoo sector, median stock return, adjusted weekly closes",
  "mapped": 516,
  "sectors": [
   {
    "sector": "Communication Services",
+   "sector_zh": "\u901a\u4fe1\u670d\u52a1",
    "n": 23,
    "w4": {
     "median_pct": 7.9,
@@ -117,6 +120,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Technology",
+   "sector_zh": "\u79d1\u6280",
    "n": 93,
    "w4": {
     "median_pct": 4.2,
@@ -228,6 +232,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Industrials",
+   "sector_zh": "\u5de5\u4e1a",
    "n": 80,
    "w4": {
     "median_pct": 1.4,
@@ -339,6 +344,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Real Estate",
+   "sector_zh": "\u623f\u5730\u4ea7",
    "n": 30,
    "w4": {
     "median_pct": 0.6,
@@ -450,6 +456,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Healthcare",
+   "sector_zh": "\u533b\u7597\u4fdd\u5065",
    "n": 60,
    "w4": {
     "median_pct": 0.4,
@@ -478,7 +485,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
      },
      {
       "ticker": "HUM",
-      "pct": 7.3
+      "pct": 7.5
      }
     ],
     "losers": [
@@ -561,6 +568,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Energy",
+   "sector_zh": "\u80fd\u6e90",
    "n": 21,
    "w4": {
     "median_pct": -0.0,
@@ -672,6 +680,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Utilities",
+   "sector_zh": "\u516c\u7528\u4e8b\u4e1a",
    "n": 30,
    "w4": {
     "median_pct": -1.2,
@@ -783,6 +792,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Basic Materials",
+   "sector_zh": "\u57fa\u7840\u6750\u6599",
    "n": 19,
    "w4": {
     "median_pct": -3.1,
@@ -894,6 +904,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Consumer Cyclical",
+   "sector_zh": "\u53ef\u9009\u6d88\u8d39",
    "n": 57,
    "w4": {
     "median_pct": -3.4,
@@ -1005,6 +1016,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Consumer Defensive",
+   "sector_zh": "\u5fc5\u9700\u6d88\u8d39",
    "n": 32,
    "w4": {
     "median_pct": -4.0,
@@ -1108,7 +1120,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
      },
      {
       "ticker": "PM",
-      "pct": -2.4
+      "pct": -1.5
      }
     ]
    },
@@ -1116,6 +1128,7 @@ window.__BOLLINGER_SECTOR_TREND__ = {
   },
   {
    "sector": "Financial Services",
+   "sector_zh": "\u91d1\u878d\u670d\u52a1",
    "n": 71,
    "w4": {
     "median_pct": -4.5,
