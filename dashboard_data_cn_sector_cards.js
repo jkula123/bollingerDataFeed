@@ -1,10 +1,10 @@
 window.__BOLLINGER_CN_SECTOR_CARDS__ = {
  "region": "cn",
  "as_of": "2026-12-21",
- "generated_date": "2026-12-25",
+ "generated_date": "2026-12-26",
  "leaders": 137,
- "reused": 41,
- "built": 96,
+ "reused": 137,
+ "built": 0,
  "missing": [],
  "stocks": [
   {
