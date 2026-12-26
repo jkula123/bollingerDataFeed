@@ -1,10 +1,10 @@
 window.__BOLLINGER_SECTOR_CARDS__ = {
  "region": "us",
  "as_of": "2026-12-21",
- "generated_date": "2026-12-25",
+ "generated_date": "2026-12-26",
  "leaders": 175,
- "reused": 59,
- "built": 116,
+ "reused": 175,
+ "built": 0,
  "missing": [],
  "stocks": [
   {
@@ -39893,6 +39893,5 @@ window.__BOLLINGER_SECTOR_CARDS__ = {
    "is_new": true,
    "news": []
   }
- ],
- "f13_quarter": "Q3 2026"
+ ]
 };
