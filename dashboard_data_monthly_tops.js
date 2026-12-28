@@ -1,6 +1,6 @@
 window.__BOLLINGER_MONTHLY_TOPS__ = {
  "read_type": "intra-month",
- "check_date": "2026-12-20",
+ "check_date": "2026-12-28",
  "as_of": "Dec 2026 (in progress)",
  "confirmed_as_of": "Nov 2026 close",
  "confirmed_touching": [
@@ -83,36 +83,36 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   "YUM",
   "ZBH"
  ],
- "next_update": "Next check: 28 Dec 2026 (intra-month); confirmed check 1 Jan 2027",
+ "next_update": "Next check: 01 Jan 2027 (confirmed check, November close)",
  "stocks": [
   {
    "ticker": "A",
    "status": "touch",
-   "latest": 184.58,
+   "latest": 185.35,
    "month_of": "2026-12",
    "mid": 135.79,
    "upper": 179.46,
-   "dist_to_upper_pct": 2.9,
+   "dist_to_upper_pct": 3.3,
    "months_touching": 4,
    "rsi": 66.4,
    "rsi_prev": 64.6,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.97,
-   "market_cap": 52023762944,
+   "market_cap": 52240789504,
    "pe": 36.0,
-   "forward_pe": 24.5,
-   "ps": 6.89,
-   "fcf_yield": 2.0,
+   "forward_pe": 24.6,
+   "ps": 6.92,
+   "fcf_yield": 2.2,
    "revenue_growth": 9.6,
-   "rule40": 35.8,
-   "rule40_fcf": 23.1,
-   "ebitda_margin": 26.2,
+   "rule40": 39.4,
+   "rule40_fcf": 24.7,
+   "ebitda_margin": 29.8,
    "r40_driver": "margin",
-   "debt_to_equity": 0.47,
+   "debt_to_equity": 0.49,
    "cash": 1847000064,
-   "debt": 3649999872,
-   "net_cash": -1802999808,
+   "debt": 3855000064,
+   "net_cash": -2008000000,
    "sector": "Healthcare",
    "name": "Agilent Technologies, Inc.",
    "analyst_rec": "buy",
@@ -121,8 +121,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 201.61,
    "beta": 1.21,
    "logo": "https://assets.parqet.com/logos/symbol/A",
-   "short_pct": 1.9,
-   "days_to_cover": 2.2,
+   "short_pct": 1.8,
+   "days_to_cover": 2.3,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -131,19 +131,19 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_selling": false,
    "insider_buy_shares_6m": 268655,
    "insider_buy_trans_6m": 17,
-   "insider_sell_shares_6m": 8626,
-   "insider_sell_trans_6m": 2,
-   "insider_net_shares_6m": 260029,
+   "insider_sell_shares_6m": 11237,
+   "insider_sell_trans_6m": 3,
+   "insider_net_shares_6m": 257418,
    "insider_pct_buy_6m": 48.6,
    "insider_buy_dollars_3m": 1378,
-   "insider_sell_dollars_3m": 1450548,
-   "insider_net_dollars_3m": -1449170,
+   "insider_sell_dollars_3m": 1934360,
+   "insider_net_dollars_3m": -1932982,
    "insider_buy_trans_3m": 1,
-   "insider_sell_trans_3m": 1,
+   "insider_sell_trans_3m": 2,
    "insider_buy_shares_3m": 8,
-   "insider_sell_shares_3m": 7992,
+   "insider_sell_shares_3m": 10603,
    "insider_avg_buy_price_3m": 172.25,
-   "insider_avg_sell_price_3m": 181.5,
+   "insider_avg_sell_price_3m": 182.44,
    "insider_dollars_partial": false,
    "fcf_ttm": 1267000000,
    "fcf_qoq": 16.6,
@@ -164,63 +164,16 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe10y": 32.2,
    "pe10y_years": 10,
    "pe15y_vs": 16,
-   "fv_growth": 15.9,
+   "fv_growth": 14.4,
    "fv_window": 10,
-   "fair_pe": 15.9,
-   "fair_value": 108.05,
-   "fv_pct": 70.8,
+   "fair_pe": 15.0,
+   "fair_value": 101.94,
+   "fv_pct": 81.8,
    "fv_eps": 6.8,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-10-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 3.305
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.643
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.455
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.709
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.479
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.435
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.044
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.132
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.303
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -291,17 +244,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.303,
       "yoy": 1.1
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 3.305
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.643
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.455
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.709
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.479
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.435
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.044
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.132
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.303
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 188.99,
    "ttm_high_date": "2026-11-01",
    "vs_ttm_high": -2,
-   "pe_ttm_high": 36.9,
-   "put_call": 0.74,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 36.7,
+   "put_call": 0.87,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    167.53,
     170.54,
     172.97,
     173.07,
@@ -312,7 +311,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     180.05,
     184.37,
     176.13,
-    184.58
+    184.58,
+    185.35
    ],
    "earn_surprise": [
     7.7,
@@ -342,7 +342,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 36.0 vs its 15y median of 31.1, forward P/E 24.5.",
+   "overvalued_tip": "Overvalued \u2014 P/E 36.0 vs its 15y median of 31.1, forward P/E 24.6.",
    "pe_vs_own_pct": 15.8,
    "pe_highlight": null,
    "score": 8,
@@ -351,7 +351,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Solid",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "A scores 8/10 \u2014 Solid (company quality).\nHealth dots: ROIC 14.9% \u00b7 Gross margin 53.8% (+4.4pp) \u00b7 Margin trend +1.9pp \u00b7 FCF margin 17.2% \u00b7 FCF YoY +69.5% \u00b7 conversion 0.88\u00d7 \u00b7 R40 23 \u00b7 Revenue +9.6% \u00b7 Net debt/EBITDA 0.9\u00d7 \u00b7 interest coverage 13.8\u00d7 \u00b7 SBC 1.8% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 36.0 vs its 15y median of 31.1, forward P/E 24.5.\nScore scaled to /10 from the 7 quality points (raw 5.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "A scores 8/10 \u2014 Solid (company quality).\nHealth dots: ROIC 14.4% \u00b7 Gross margin 53.8% (+4.4pp) \u00b7 Margin trend +1.9pp \u00b7 FCF margin 17.2% \u00b7 FCF YoY +69.5% \u00b7 conversion 0.88\u00d7 \u00b7 R40 25 \u00b7 Revenue +9.6% \u00b7 Net debt/EBITDA 1.0\u00d7 \u00b7 interest coverage 13.8\u00d7 \u00b7 SBC 1.8% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 36.0 vs its 15y median of 31.1, forward P/E 24.6.\nScore scaled to /10 from the 7 quality points (raw 5.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
     "g",
@@ -361,25 +361,25 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "g",
     "g"
    ],
-   "health_tip": "Health \u2014 ROIC 14.9% \u00b7 Gross margin 53.8% (+4.4pp) \u00b7 Margin trend +1.9pp \u00b7 FCF margin 17.2% \u00b7 FCF YoY +69.5% \u00b7 conversion 0.88\u00d7 \u00b7 R40 23 \u00b7 Revenue +9.6% \u00b7 Net debt/EBITDA 0.9\u00d7 \u00b7 interest coverage 13.8\u00d7 \u00b7 SBC 1.8% of revenue",
+   "health_tip": "Health \u2014 ROIC 14.4% \u00b7 Gross margin 53.8% (+4.4pp) \u00b7 Margin trend +1.9pp \u00b7 FCF margin 17.2% \u00b7 FCF YoY +69.5% \u00b7 conversion 0.88\u00d7 \u00b7 R40 25 \u00b7 Revenue +9.6% \u00b7 Net debt/EBITDA 1.0\u00d7 \u00b7 interest coverage 13.8\u00d7 \u00b7 SBC 1.8% of revenue",
    "health_vals": {
-    "roic": 14.9,
+    "roic": 14.4,
     "gm": 53.8,
     "gm_trend": 4.4,
     "margin_trend": 1.9,
     "fcf_margin": 17.2,
     "fcf_yoy": 69.5,
     "fcf_conv": 0.88,
-    "r40": 23.1,
+    "r40": 24.7,
     "rev_growth": 9.6,
     "earn_surprise": null,
-    "nd_ebitda": 0.89,
+    "nd_ebitda": 0.99,
     "int_coverage": 13.8,
     "sbc_pct": 1.8
    },
-   "peg_read": 1.54,
+   "peg_read": 1.71,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +16% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 24 vs growth 16%",
+   "value_tip": "Value \u2014 P/E +16% vs own history \u00b7 FCF yield 2.2% \u00b7 Fwd P/E 25 vs growth 14%",
    "news": [
     {
      "title": "Agilent earnings analysis: questions answered and next catalysts",
@@ -391,24 +391,312 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "ABBV",
+   "status": "touch",
+   "latest": 292.62,
+   "month_of": "2026-12",
+   "mid": 229.01,
+   "upper": 291.53,
+   "dist_to_upper_pct": 0.4,
+   "months_touching": 1,
+   "rsi": 74.0,
+   "rsi_prev": 75.9,
+   "rsi_dir": "down",
+   "overbought": true,
+   "vol_ratio": 0.91,
+   "market_cap": 517239865344,
+   "pe": 50.7,
+   "forward_pe": 18.0,
+   "ps": 7.84,
+   "fcf_yield": 3.4,
+   "revenue_growth": 10.3,
+   "rule40": 58.5,
+   "rule40_fcf": 37.1,
+   "ebitda_margin": 48.2,
+   "r40_driver": "margin",
+   "cash": 10773999616,
+   "debt": 81317003264,
+   "net_cash": -70543003648,
+   "sector": "Healthcare",
+   "name": "AbbVie Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.7,
+   "analyst_count": 28,
+   "analyst_target": 318.64,
+   "beta": 0.2,
+   "logo": "https://assets.parqet.com/logos/symbol/ABBV",
+   "short_pct": 1.2,
+   "days_to_cover": 3.4,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 100714,
+   "insider_buy_trans_6m": 4,
+   "insider_sell_shares_6m": 73329,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 27385,
+   "insider_pct_buy_6m": 3.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 11925738,
+   "insider_net_dollars_3m": -11925738,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 40619,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 293.6,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 18872000000,
+   "fcf_qoq": 3.6,
+   "fcf_yoy": 10.0,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "EXIT",
+     "shares": -366836,
+     "dollars": -96411840,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": -96411840,
+   "pe15y": 25.2,
+   "pe15y_years": 13,
+   "pe10y": 27.2,
+   "pe10y_years": 10,
+   "pe15y_vs": 101,
+   "fv_growth": -3.6,
+   "fv_window": 10,
+   "fair_pe": 8.5,
+   "fair_value": 118.88,
+   "fv_pct": 146.1,
+   "fv_eps": 13.99,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 61.16
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 18.204
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 42.956
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 9.096
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 14.01
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 19.85
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 13.253
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 6.597
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 2.364
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 4.233
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 18.204
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 42.956
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 9.096
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 14.01
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 19.85
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 6.597
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 13.253
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.364
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 4.233
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 302.98,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 52.5,
+   "put_call": 1.03,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    274.78,
+    285.42,
+    285.64,
+    294.89,
+    291.31,
+    295.03,
+    286.2,
+    291.88,
+    289.55,
+    290.78,
+    285.17,
+    292.62
+   ],
+   "earn_surprise": [
+    1.5,
+    1.1,
+    -0.8
+   ],
+   "est_rev_pct": -0.2,
+   "est_rev_up": 15,
+   "est_rev_down": 10,
+   "est_rev_state": "flat",
+   "int_coverage": 3.3,
+   "shares_3y": -0.3,
+   "margin_trend": 20.8,
+   "month_change_pct": -1.29,
+   "trap_count": 0,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": true,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 101.2,
+   "pe_highlight": "red",
+   "score": 6,
+   "score_raw": 4.5,
+   "score_h": 4.5,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 1,
+   "score_tip": "ABBV scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 73.7% (+9.0pp) \u00b7 Margin trend +20.8pp \u00b7 FCF margin 28.6% \u00b7 FCF YoY +10.0% \u00b7 conversion 1.82\u00d7 \u00b7 R40 37 \u00b7 Revenue +10.3% \u00b7 Net debt/EBITDA 3.0\u00d7 \u00b7 interest coverage 3.3\u00d7 \u00b7 SBC 1.4% of revenue\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    "g",
+    "g",
+    "a",
+    "g",
+    "r",
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Gross margin 73.7% (+9.0pp) \u00b7 Margin trend +20.8pp \u00b7 FCF margin 28.6% \u00b7 FCF YoY +10.0% \u00b7 conversion 1.82\u00d7 \u00b7 R40 37 \u00b7 Revenue +10.3% \u00b7 Net debt/EBITDA 3.0\u00d7 \u00b7 interest coverage 3.3\u00d7 \u00b7 SBC 1.4% of revenue",
+   "health_vals": {
+    "roic": null,
+    "gm": 73.7,
+    "gm_trend": 9.0,
+    "margin_trend": 20.8,
+    "fcf_margin": 28.6,
+    "fcf_yoy": 10.0,
+    "fcf_conv": 1.82,
+    "r40": 37.1,
+    "rev_growth": 10.3,
+    "earn_surprise": null,
+    "nd_ebitda": 3.01,
+    "int_coverage": 3.3,
+    "sbc_pct": 1.4
+   },
+   "peg_read": null,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +101% vs own history \u00b7 FCF yield 3.4% \u00b7 Fwd P/E 18 vs growth -4%",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "ABNB",
    "status": "touch",
-   "latest": 184.37,
+   "latest": 184.62,
    "month_of": "2026-12",
    "mid": 139.61,
    "upper": 176.83,
-   "dist_to_upper_pct": 4.3,
+   "dist_to_upper_pct": 4.4,
    "months_touching": 2,
    "rsi": 62.1,
    "rsi_prev": 58.4,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.13,
-   "market_cap": 110021361664,
-   "pe": 34.6,
-   "forward_pe": 29.0,
-   "ps": 7.9,
-   "fcf_yield": 3.0,
+   "market_cap": 110170546176,
+   "pe": 34.8,
+   "forward_pe": 29.1,
+   "ps": 7.91,
+   "fcf_yield": 2.9,
    "revenue_growth": 18.9,
    "rule40": 41.5,
    "rule40_fcf": 42.2,
@@ -423,32 +711,32 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.82,
    "analyst_count": 40,
-   "analyst_target": 208.38,
+   "analyst_target": 208.25,
    "beta": 1.23,
    "logo": "https://assets.parqet.com/logos/symbol/ABNB",
    "short_pct": 3.2,
-   "days_to_cover": 2.9,
+   "days_to_cover": 3.0,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 16074719,
-   "insider_buy_trans_6m": 46,
-   "insider_sell_shares_6m": 4987391,
-   "insider_sell_trans_6m": 37,
+   "insider_buy_shares_6m": 15984240,
+   "insider_buy_trans_6m": 45,
+   "insider_sell_shares_6m": 4896912,
+   "insider_sell_trans_6m": 36,
    "insider_net_shares_6m": 11087328,
    "insider_pct_buy_6m": 0.0,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 119967767,
-   "insider_net_dollars_3m": -119967767,
+   "insider_sell_dollars_3m": 117832595,
+   "insider_net_dollars_3m": -117832595,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 11,
+   "insider_sell_trans_3m": 10,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 649437,
+   "insider_sell_shares_3m": 635822,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 184.73,
+   "insider_avg_sell_price_3m": 185.32,
    "insider_dollars_partial": false,
    "fcf_ttm": 5012000000,
    "fcf_qoq": 3.1,
@@ -465,60 +753,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ],
    "f13_net_dollars": 63421603,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.086
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 10.155
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 2.354
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 3.93
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.327
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.544
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.544
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.593
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.626
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 2.511
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -597,17 +833,68 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 2.511,
       "yoy": -5.2
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.086
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 10.155
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 2.354
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 3.93
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.327
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.544
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.544
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.593
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.626
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 2.511
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "flat",
    "ttm_high": 197.87,
    "ttm_high_date": "2026-11-01",
    "vs_ttm_high": -7,
-   "pe_ttm_high": 37.1,
-   "put_call": 0.27,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "pe_ttm_high": 37.3,
+   "put_call": 0.85,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    162.43,
     165.87,
     173.7,
     172.01,
@@ -618,7 +905,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     179.16,
     180.46,
     189.61,
-    184.37
+    184.37,
+    184.62
    ],
    "earn_surprise": [
     11.0,
@@ -682,10 +970,10 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": 12.7
    },
-   "pe_vs_sector_pct": 74.7,
-   "peg_read": 1.53,
+   "pe_vs_sector_pct": 75.8,
+   "peg_read": 1.54,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 35 vs sector 20 (+75%) \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 29 vs growth 19%",
+   "value_tip": "Value \u2014 P/E 35 vs sector 20 (+76%) \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 29 vs growth 19%",
    "news": [
     {
      "title": "Airbnb\u2019s New $12 Billion Buyback Is Backed by a 35% Free Cash Flow Margin. Here\u2019s What It Means for Shareholders.",
@@ -704,23 +992,260 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "ALL",
+   "status": "near",
+   "latest": 264.27,
+   "month_of": "2026-12",
+   "mid": 219.76,
+   "upper": 267.3,
+   "dist_to_upper_pct": -1.1,
+   "months_touching": 0,
+   "rsi": 63.9,
+   "rsi_prev": 62.8,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.97,
+   "market_cap": 65393479680,
+   "pe": 6.0,
+   "forward_pe": 9.1,
+   "ps": 0.93,
+   "fcf_yield": 13.5,
+   "revenue_growth": 0.5,
+   "rule40": 22.7,
+   "rule40_fcf": 13.1,
+   "ebitda_margin": 22.2,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.23,
+   "cash": 6328000000,
+   "debt": 7494000128,
+   "net_cash": -1166000128,
+   "sector": "Financial Services",
+   "name": "The Allstate Corporation",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.44,
+   "analyst_count": 22,
+   "analyst_target": 278.73,
+   "beta": 0.11,
+   "logo": "https://assets.parqet.com/logos/symbol/ALL",
+   "short_pct": 0.0,
+   "days_to_cover": 0.0,
+   "high_debt": false,
+   "undervalued": true,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 347343,
+   "insider_buy_trans_6m": 18,
+   "insider_sell_shares_6m": 292142,
+   "insider_sell_trans_6m": 6,
+   "insider_net_shares_6m": 55201,
+   "insider_pct_buy_6m": 28.7,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 52820610,
+   "insider_net_dollars_3m": -52820610,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 4,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 202921,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 260.3,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 12734000000,
+   "fcf_qoq": 4.0,
+   "fcf_yoy": 15.0,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "ADD",
+     "shares": 180788,
+     "dollars": 40449508,
+     "pct": 164.2,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 40449508,
+   "pe15y": 11.3,
+   "pe15y_years": 13,
+   "pe10y": 11.2,
+   "pe10y_years": 10,
+   "pe15y_vs": -47,
+   "fv_growth": 18.6,
+   "fv_window": 10,
+   "fair_pe": 18.6,
+   "fair_value": 737.88,
+   "fv_pct": -64.2,
+   "fv_eps": 39.67,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 67.069,
+      "yoy": 5.6
+     },
+     {
+      "id": "opex",
+      "label": "Operating expenses",
+      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "value": 53.913,
+      "yoy": -6.7
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 13.156,
+      "yoy": 128.4
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 2.89,
+      "yoy": 148.7
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 10.266,
+      "yoy": 123.2
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "opex",
+      "value": 53.913
+     },
+     {
+      "from": "rev",
+      "to": "pre",
+      "value": 13.156
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.89
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 10.266
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 281.11,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 6.4,
+   "spark": [
+    228.52,
+    246.9,
+    252.19,
+    258.84,
+    253.8,
+    266.58,
+    265.94,
+    271.43,
+    267.39,
+    251.04,
+    256.24,
+    264.27
+   ],
+   "earn_surprise": [
+    40.2,
+    48.0,
+    47.0
+   ],
+   "est_rev_pct": 12.0,
+   "est_rev_up": 21,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "int_coverage": 34.0,
+   "shares_3y": -1.5,
+   "margin_trend": null,
+   "month_change_pct": 2.34,
+   "trap_count": 2,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": -46.9,
+   "pe_highlight": "green",
+   "score": 1,
+   "score_raw": 0.5,
+   "score_h": 0.5,
+   "score_tier": "Weak",
+   "score_na": true,
+   "score_missing": 6,
+   "score_tip": "ALL scores 1/10 \u2014 Weak (company quality).\nInsufficient comparable data (6/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +15.0% \u00b7 conversion 1.09\u00d7 \u00b7 R40 n/a \u00b7 Revenue +0.5% \u00b7 Leverage n/a \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    null,
+    null,
+    null,
+    "a",
+    null,
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +15.0% \u00b7 conversion 1.09\u00d7 \u00b7 R40 n/a \u00b7 Revenue +0.5% \u00b7 Leverage n/a \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": null,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 15.0,
+    "fcf_conv": 1.09,
+    "r40": null,
+    "rev_growth": 0.5,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 34.0,
+    "sbc_pct": null
+   },
+   "peg_read": 0.49,
+   "value_verdict": "cheap",
+   "value_tip": "Value \u2014 P/E -47% vs own history \u00b7 FCF yield 13.5% \u00b7 Fwd P/E 9 vs growth 19%",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "AMGN",
    "status": "touch",
-   "latest": 475.54,
+   "latest": 476.44,
    "month_of": "2026-12",
    "mid": 349.53,
    "upper": 469.74,
-   "dist_to_upper_pct": 1.2,
+   "dist_to_upper_pct": 1.4,
    "months_touching": 1,
    "rsi": 71.8,
    "rsi_prev": 71.8,
    "rsi_dir": "flat",
    "overbought": true,
    "vol_ratio": 1.04,
-   "market_cap": 257225048064,
-   "pe": 27.4,
+   "market_cap": 257711865856,
+   "pe": 27.6,
    "forward_pe": 18.9,
-   "ps": 6.61,
+   "ps": 6.62,
    "fcf_yield": 2.9,
    "revenue_growth": 8.5,
    "rule40": 53.8,
@@ -739,7 +1264,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 445.71,
    "beta": 0.42,
    "logo": "https://assets.parqet.com/logos/symbol/AMGN",
-   "short_pct": 2.8,
+   "short_pct": 2.7,
    "days_to_cover": 5.2,
    "high_debt": true,
    "undervalued": false,
@@ -772,64 +1297,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 21.8,
    "pe10y_years": 10,
-   "pe15y_vs": 47,
+   "pe15y_vs": 48,
    "fv_growth": 6.1,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 353.33,
-   "fv_pct": 34.6,
+   "fv_pct": 34.8,
    "fv_eps": 23.56,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 12.037
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 24.714
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 7.272
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 7.05
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.312
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 9.08
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 9.08
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.265
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 7.711
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -900,17 +1378,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 7.711,
       "yoy": 88.5
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 12.037
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 24.714
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 7.272
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 7.05
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.312
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 9.08
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 9.08
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 1.265
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 7.711
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 488.53,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 28.1,
-   "put_call": 1.01,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 28.3,
+   "put_call": 0.59,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    400.73,
     412.49,
     430.01,
     436.74,
@@ -921,7 +1445,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     474.08,
     485.35,
     472.32,
-    475.54
+    475.54,
+    476.44
    ],
    "earn_surprise": [
     11.6,
@@ -952,7 +1477,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": true,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 46.5,
+   "pe_vs_own_pct": 47.6,
    "pe_highlight": "red",
    "score": 6,
    "score_raw": 4.5,
@@ -988,28 +1513,28 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    },
    "peg_read": 3.1,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +46% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 19 vs growth 6%",
+   "value_tip": "Value \u2014 P/E +48% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 19 vs growth 6%",
    "news": []
   },
   {
    "ticker": "ANET",
    "status": "touch",
-   "latest": 226.2,
+   "latest": 234.54,
    "month_of": "2026-12",
    "mid": 146.34,
    "upper": 213.88,
-   "dist_to_upper_pct": 5.8,
+   "dist_to_upper_pct": 9.7,
    "months_touching": 1,
    "rsi": 62.2,
    "rsi_prev": 59.4,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.08,
-   "market_cap": 285781622784,
-   "pe": 60.6,
-   "forward_pe": 37.3,
-   "ps": 24.04,
-   "fcf_yield": 1.1,
+   "market_cap": 296318369792,
+   "pe": 62.9,
+   "forward_pe": 38.7,
+   "ps": 24.92,
+   "fcf_yield": 1.0,
    "revenue_growth": 58.5,
    "rule40": 103.1,
    "rule40_fcf": 83.7,
@@ -1026,7 +1551,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 249.65,
    "beta": 1.6,
    "logo": "https://assets.parqet.com/logos/symbol/ANET",
-   "short_pct": 1.3,
+   "short_pct": 1.4,
    "days_to_cover": 1.9,
    "high_debt": false,
    "undervalued": false,
@@ -1036,19 +1561,19 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_selling": true,
    "insider_buy_shares_6m": 1721469,
    "insider_buy_trans_6m": 29,
-   "insider_sell_shares_6m": 8224206,
-   "insider_sell_trans_6m": 43,
-   "insider_net_shares_6m": -6502737,
+   "insider_sell_shares_6m": 8270013,
+   "insider_sell_trans_6m": 46,
+   "insider_net_shares_6m": -6548544,
    "insider_pct_buy_6m": 0.8,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 746433470,
-   "insider_net_dollars_3m": -746433470,
+   "insider_sell_dollars_3m": 734886444,
+   "insider_net_dollars_3m": -734886444,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 23,
+   "insider_sell_trans_3m": 24,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 3847845,
+   "insider_sell_shares_3m": 3787697,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 193.99,
+   "insider_avg_sell_price_3m": 194.02,
    "insider_dollars_partial": false,
    "fcf_ttm": 5017400000,
    "fcf_qoq": -2.7,
@@ -1068,23 +1593,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 12,
    "pe10y": 41.4,
    "pe10y_years": 10,
-   "pe15y_vs": 34,
+   "pe15y_vs": 39,
    "fv_growth": 35.5,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 109.41,
-   "fv_pct": 106.7,
+   "fv_pct": 114.4,
    "fv_eps": 4.38,
    "fv_eps_src": "est",
    "sma4h": "up",
-   "ttm_high": 229.68,
+   "ttm_high": 236.23,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -2,
-   "pe_ttm_high": 61.5,
-   "put_call": 0.78,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 63.4,
+   "put_call": 0.98,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    207.35,
     216.74,
     176.98,
     172.37,
@@ -1095,7 +1619,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     174.73,
     196.05,
     189.56,
-    226.2
+    226.2,
+    234.54
    ],
    "earn_surprise": [
     11.0,
@@ -1123,8 +1648,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 60.6 vs its 12y median of 45.3, forward P/E 37.3.",
-   "pe_vs_own_pct": 33.8,
+   "overvalued_tip": "Overvalued \u2014 P/E 62.9 vs its 12y median of 45.3, forward P/E 38.7.",
+   "pe_vs_own_pct": 38.9,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 3.0,
@@ -1132,7 +1657,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": true,
    "score_missing": 4,
-   "score_tip": "ANET scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -11.1% \u00b7 conversion 1.06\u00d7 \u00b7 R40 84 \u00b7 Revenue +58.5% \u00b7 Net cash \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 60.6 vs its 12y median of 45.3, forward P/E 37.3.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "score_tip": "ANET scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -11.1% \u00b7 conversion 1.06\u00d7 \u00b7 R40 84 \u00b7 Revenue +58.5% \u00b7 Net cash \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 62.9 vs its 12y median of 45.3, forward P/E 38.7.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     null,
@@ -1158,27 +1683,26 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 1.49,
+   "peg_read": 1.55,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +34% vs own history \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 37 vs growth 36%",
-   "is_new": true,
+   "value_tip": "Value \u2014 P/E +39% vs own history \u00b7 FCF yield 1.0% \u00b7 Fwd P/E 39 vs growth 36%",
    "news": []
   },
   {
    "ticker": "AWK",
    "status": "touch",
-   "latest": 153.86,
+   "latest": 153.79,
    "month_of": "2026-12",
    "mid": 136.22,
    "upper": 151.2,
-   "dist_to_upper_pct": 1.8,
+   "dist_to_upper_pct": 1.7,
    "months_touching": 2,
    "rsi": 59.1,
    "rsi_prev": 54.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.17,
-   "market_cap": 30634242048,
+   "market_cap": 30620303360,
    "pe": 26.6,
    "forward_pe": 23.3,
    "ps": 5.73,
@@ -1200,8 +1724,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 142.8,
    "beta": 0.52,
    "logo": "https://assets.parqet.com/logos/symbol/AWK",
-   "short_pct": 10.6,
-   "days_to_cover": 8.1,
+   "short_pct": 10.2,
+   "days_to_cover": 7.9,
    "high_debt": true,
    "undervalued": false,
    "squeeze": true,
@@ -1238,54 +1762,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 91.38,
-   "fv_pct": 68.4,
+   "fv_pct": 68.3,
    "fv_eps": 6.09,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.019
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.121
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.242
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.879
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.422
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.457
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.311
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.111
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -1350,17 +1832,58 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.111,
       "yoy": 5.7
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.019
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.121
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.242
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.879
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.422
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.457
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.311
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.111
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "down",
    "ttm_high": 160.49,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -4,
-   "pe_ttm_high": 27.7,
-   "put_call": 1.93,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 27.8,
+   "put_call": 0.02,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    129.47,
     128.11,
     134.13,
     141.9,
@@ -1371,7 +1894,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     153.76,
     157.04,
     157.89,
-    153.86
+    153.86,
+    153.79
    ],
    "earn_surprise": [
     -1.8,
@@ -1452,22 +1976,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "BDX",
    "status": "touch",
-   "latest": 207.93,
+   "latest": 212.41,
    "month_of": "2026-12",
    "mid": 160.35,
    "upper": 203.41,
-   "dist_to_upper_pct": 2.2,
+   "dist_to_upper_pct": 4.4,
    "months_touching": 3,
    "rsi": 66.2,
    "rsi_prev": 61.5,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.74,
-   "market_cap": 56475111424,
-   "pe": 40.9,
-   "forward_pe": 14.6,
-   "ps": 2.9,
-   "fcf_yield": 7.9,
+   "market_cap": 57691910144,
+   "pe": 42.0,
+   "forward_pe": 14.9,
+   "ps": 2.97,
+   "fcf_yield": 7.7,
    "revenue_growth": 5.4,
    "rule40": 33.4,
    "rule40_fcf": 28.2,
@@ -1485,8 +2009,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 228.06,
    "beta": 0.24,
    "logo": "https://assets.parqet.com/logos/symbol/BDX",
-   "short_pct": 3.0,
-   "days_to_cover": 4.0,
+   "short_pct": 3.4,
+   "days_to_cover": 4.5,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -1495,19 +2019,19 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_selling": false,
    "insider_buy_shares_6m": 172892,
    "insider_buy_trans_6m": 13,
-   "insider_sell_shares_6m": 11353,
-   "insider_sell_trans_6m": 10,
-   "insider_net_shares_6m": 161539,
-   "insider_pct_buy_6m": 15.7,
+   "insider_sell_shares_6m": 10178,
+   "insider_sell_trans_6m": 8,
+   "insider_net_shares_6m": 162714,
+   "insider_pct_buy_6m": 14.0,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 702254,
-   "insider_net_dollars_3m": -702254,
+   "insider_sell_dollars_3m": 688293,
+   "insider_net_dollars_3m": -688293,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 4,
+   "insider_sell_trans_3m": 3,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 3348,
+   "insider_sell_shares_3m": 3272,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 209.75,
+   "insider_avg_sell_price_3m": 210.36,
    "insider_dollars_partial": false,
    "fcf_ttm": 2534000000,
    "fcf_qoq": -17.8,
@@ -1527,69 +2051,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 43.2,
    "pe10y_years": 10,
-   "pe15y_vs": 3,
+   "pe15y_vs": 6,
    "fv_growth": 15.7,
    "fv_window": 10,
    "fair_pe": 15.7,
-   "fair_value": 207.52,
-   "fv_pct": 0.2,
+   "fair_value": 207.6,
+   "fv_pct": 2.3,
    "fv_eps": 13.22,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-09-30",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 11.915
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 9.925
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.265
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 5.278
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.396
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.986
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.881
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 1.105
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.203
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.678
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -1668,17 +2140,66 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.678,
       "yoy": -1.6
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 11.915
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 9.925
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.265
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 5.278
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.396
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.986
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.881
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 1.105
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.203
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.678
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 222.78,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -7,
-   "pe_ttm_high": 43.8,
-   "put_call": 1.24,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -5,
+   "pe_ttm_high": 44.1,
    "spark": [
-    175.91,
     182.83,
     190.79,
     197.91,
@@ -1689,14 +2210,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     218.26,
     216.49,
     209.73,
-    207.93
+    207.93,
+    212.41
    ],
    "earn_surprise": [
     2.0,
     2.9,
     4.5
    ],
-   "est_rev_pct": -0.6,
+   "est_rev_pct": -0.5,
    "est_rev_up": 7,
    "est_rev_down": 4,
    "est_rev_state": "flat",
@@ -1720,7 +2242,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 3.3,
+   "pe_vs_own_pct": 6.1,
    "pe_highlight": "red",
    "score": 3,
    "score_raw": 2.0,
@@ -1754,9 +2276,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 4.1,
     "sbc_pct": 1.2
    },
-   "peg_read": 0.93,
+   "peg_read": 0.95,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E +3% vs own history \u00b7 FCF yield 7.9% \u00b7 Fwd P/E 15 vs growth 16%",
+   "value_tip": "Value \u2014 P/E +6% vs own history \u00b7 FCF yield 7.7% \u00b7 Fwd P/E 15 vs growth 16%",
    "news": [
     {
      "title": "What Is Becton Dickinson (BDX) Gaining From This New Hospital Software Link?",
@@ -1770,21 +2292,21 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "BIIB",
    "status": "touch",
-   "latest": 298.74,
+   "latest": 304.43,
    "month_of": "2026-12",
    "mid": 180.27,
    "upper": 264.81,
-   "dist_to_upper_pct": 12.8,
+   "dist_to_upper_pct": 15.0,
    "months_touching": 1,
    "rsi": 69.4,
    "rsi_prev": 68.0,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.74,
-   "market_cap": 44159811584,
-   "pe": 129.3,
-   "forward_pe": 18.4,
-   "ps": 4.29,
+   "market_cap": 45000908800,
+   "pe": 131.8,
+   "forward_pe": 18.7,
+   "ps": 4.37,
    "fcf_yield": 1.8,
    "revenue_growth": 10.6,
    "rule40": 42.7,
@@ -1800,11 +2322,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.78,
    "analyst_count": 32,
-   "analyst_target": 296.88,
+   "analyst_target": 299.32,
    "beta": 0.08,
    "logo": "https://assets.parqet.com/logos/symbol/BIIB",
-   "short_pct": 3.9,
-   "days_to_cover": 3.8,
+   "short_pct": 3.7,
+   "days_to_cover": 3.7,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -1845,69 +2367,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 15.4,
    "pe10y_years": 10,
-   "pe15y_vs": 547,
+   "pe15y_vs": 559,
    "fv_growth": -7.8,
    "fv_window": 10,
    "fair_pe": 8.5,
    "fair_value": 106.55,
-   "fv_pct": 180.4,
+   "fv_pct": 185.7,
    "fv_eps": 12.54,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.405
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 7.486
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.779
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 2.434
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.804
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.469
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.556
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.913
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.264
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.292
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -1986,17 +2456,68 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.292,
       "yoy": -20.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.405
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 7.486
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.779
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.434
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.804
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.469
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.556
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.913
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.264
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.292
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 310.84,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
-   "pe_ttm_high": 134.5,
-   "put_call": 0.96,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 134.6,
+   "put_call": 0.16,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    219.88,
     225.71,
     232.65,
     250.69,
@@ -2007,7 +2528,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     264.2,
     301.54,
     301.84,
-    298.74
+    298.74,
+    304.43
    ],
    "earn_surprise": [
     31.5,
@@ -2038,7 +2560,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 546.5,
+   "pe_vs_own_pct": 559.0,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 2.5,
@@ -2074,28 +2596,28 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    },
    "peg_read": null,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +546% vs own history \u00b7 FCF yield 1.8% \u00b7 Fwd P/E 18 vs growth -8%",
+   "value_tip": "Value \u2014 P/E +559% vs own history \u00b7 FCF yield 1.8% \u00b7 Fwd P/E 19 vs growth -8%",
    "news": []
   },
   {
    "ticker": "BRK-B",
    "status": "touch",
-   "latest": 576.17,
+   "latest": 587.84,
    "month_of": "2026-12",
    "mid": 501.89,
    "upper": 552.98,
-   "dist_to_upper_pct": 4.2,
+   "dist_to_upper_pct": 6.3,
    "months_touching": 3,
    "rsi": 67.7,
    "rsi_prev": 63.5,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.09,
-   "market_cap": 1224084291584,
-   "pe": 15.9,
-   "forward_pe": 25.3,
-   "ps": 3.1,
-   "fcf_yield": 4.3,
+   "market_cap": 1248877477888,
+   "pe": 16.5,
+   "forward_pe": 25.8,
+   "ps": 3.16,
+   "fcf_yield": 4.2,
    "revenue_growth": 11.2,
    "rule40": 41.4,
    "rule40_fcf": 24.5,
@@ -2107,8 +2629,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "net_cash": 246651994112,
    "sector": "Financial Services",
    "name": "Berkshire Hathaway Inc.",
-   "analyst_rec": "hold",
-   "analyst_mean": 2.75,
+   "analyst_rec": "none",
    "analyst_count": 3,
    "analyst_target": 564.67,
    "beta": 0.55,
@@ -2128,14 +2649,14 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_net_shares_6m": 0,
    "insider_pct_buy_6m": 0.0,
    "insider_buy_dollars_3m": 250207,
-   "insider_sell_dollars_3m": 19972776,
-   "insider_net_dollars_3m": -19722569,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 250207,
    "insider_buy_trans_3m": 1,
-   "insider_sell_trans_3m": 1,
+   "insider_sell_trans_3m": 0,
    "insider_buy_shares_3m": 421,
-   "insider_sell_shares_3m": 39700,
+   "insider_sell_shares_3m": 0,
    "insider_avg_buy_price_3m": 594.32,
-   "insider_avg_sell_price_3m": 503.09,
+   "insider_avg_sell_price_3m": null,
    "insider_dollars_partial": false,
    "fcf_ttm": 22767000000,
    "fcf_qoq": 7.2,
@@ -2143,30 +2664,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "f13_moves": [],
    "f13_net_dollars": 0,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 328.063
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 82.459
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 15.199
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 67.26
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -2203,17 +2702,38 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 67.26,
       "yoy": -24.9
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "opex",
+      "value": 328.063
+     },
+     {
+      "from": "rev",
+      "to": "pre",
+      "value": 82.459
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 15.199
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 67.26
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 596.92,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 16.5,
-   "put_call": 1.09,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 16.8,
+   "put_call": 1.1,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    502.65,
     515.62,
     532.02,
     542.19,
@@ -2224,7 +2744,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     580.79,
     581.95,
     560.72,
-    576.17
+    576.17,
+    587.84
    ],
    "earn_surprise": [
     -3.2,
@@ -2289,30 +2810,304 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 17.3,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 27.2,
-   "peg_read": 2.26,
+   "pe_vs_sector_pct": 26.0,
+   "peg_read": 2.3,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E 16 vs sector 12 (+27%) \u00b7 FCF yield 4.3% \u00b7 Fwd P/E 25 vs growth 11%",
+   "value_tip": "Value \u2014 P/E 16 vs sector 13 (+26%) \u00b7 FCF yield 4.2% \u00b7 Fwd P/E 26 vs growth 11%",
+   "news": []
+  },
+  {
+   "ticker": "CAH",
+   "status": "touch",
+   "latest": 278.85,
+   "month_of": "2026-12",
+   "mid": 201.72,
+   "upper": 277.94,
+   "dist_to_upper_pct": 0.3,
+   "months_touching": 2,
+   "rsi": 74.8,
+   "rsi_prev": 70.2,
+   "rsi_dir": "up",
+   "overbought": true,
+   "vol_ratio": 0.78,
+   "market_cap": 64452456448,
+   "pe": 36.1,
+   "forward_pe": 19.3,
+   "ps": 0.25,
+   "fcf_yield": 7.8,
+   "revenue_growth": 5.5,
+   "rule40": 7.2,
+   "rule40_fcf": 7.4,
+   "ebitda_margin": 1.7,
+   "r40_driver": "growth",
+   "cash": 5264000000,
+   "debt": 8814999552,
+   "net_cash": -3550999552,
+   "sector": "Healthcare",
+   "name": "Cardinal Health, Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.53,
+   "analyst_count": 15,
+   "analyst_target": 301.2,
+   "beta": 0.48,
+   "logo": "https://assets.parqet.com/logos/symbol/CAH",
+   "short_pct": 3.7,
+   "days_to_cover": 4.1,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 489753,
+   "insider_buy_trans_6m": 26,
+   "insider_sell_shares_6m": 252271,
+   "insider_sell_trans_6m": 7,
+   "insider_net_shares_6m": 237482,
+   "insider_pct_buy_6m": 97.3,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 0,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": null,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 4901000000,
+   "fcf_qoq": 8.3,
+   "fcf_yoy": 43.5,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 26.0,
+   "pe15y_years": 13,
+   "pe10y": 26.7,
+   "pe10y_years": 10,
+   "pe15y_vs": 39,
+   "fv_growth": 10.7,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 194.83,
+   "fv_pct": 43.1,
+   "fv_eps": 12.99,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2026-06-30",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 254.248,
+      "yoy": 14.2
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 244.474,
+      "yoy": 14.0
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 9.774,
+      "yoy": 19.7
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 6.132,
+      "yoy": 13.9
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 3.642,
+      "yoy": 30.7
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 1.468
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 2.174,
+      "yoy": -22.0
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.469,
+      "yoy": -11.8
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 1.705,
+      "yoy": 8.7
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 244.474
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 9.774
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 6.132
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 3.642
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.174
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 1.468
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.469
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.705
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 286.29,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 37.1,
+   "spark": [
+    237.57,
+    254.06,
+    249.57,
+    250.48,
+    271.72,
+    281.1,
+    272.81,
+    282.86,
+    270.11,
+    267.29,
+    268.2,
+    278.85
+   ],
+   "earn_surprise": [
+    10.9,
+    7.4,
+    13.7
+   ],
+   "est_rev_pct": 3.4,
+   "est_rev_up": 16,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "int_coverage": 7.2,
+   "shares_3y": -9.5,
+   "margin_trend": 0.1,
+   "month_change_pct": 12.11,
+   "trap_count": 0,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": true,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 38.8,
+   "pe_highlight": "red",
+   "score": 4,
+   "score_raw": 3.0,
+   "score_h": 3.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 1,
+   "score_tip": "CAH scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 3.9% (+0.2pp) \u00b7 Margin trend +0.1pp \u00b7 FCF margin 1.9% \u00b7 FCF YoY +43.5% \u00b7 conversion 2.70\u00d7 \u00b7 R40 7 \u00b7 Revenue +5.5% \u00b7 Net debt/EBITDA 1.0\u00d7 \u00b7 interest coverage 7.2\u00d7 \u00b7 SBC 0.1% of revenue\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    "a",
+    "r",
+    "r",
+    "a",
+    "g",
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Gross margin 3.9% (+0.2pp) \u00b7 Margin trend +0.1pp \u00b7 FCF margin 1.9% \u00b7 FCF YoY +43.5% \u00b7 conversion 2.70\u00d7 \u00b7 R40 7 \u00b7 Revenue +5.5% \u00b7 Net debt/EBITDA 1.0\u00d7 \u00b7 interest coverage 7.2\u00d7 \u00b7 SBC 0.1% of revenue",
+   "health_vals": {
+    "roic": null,
+    "gm": 3.9,
+    "gm_trend": 0.2,
+    "margin_trend": 0.1,
+    "fcf_margin": 1.9,
+    "fcf_yoy": 43.5,
+    "fcf_conv": 2.7,
+    "r40": 7.4,
+    "rev_growth": 5.5,
+    "earn_surprise": null,
+    "nd_ebitda": 0.99,
+    "int_coverage": 7.2,
+    "sbc_pct": 0.1
+   },
+   "peg_read": 1.8,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +39% vs own history \u00b7 FCF yield 7.8% \u00b7 Fwd P/E 19 vs growth 11%",
+   "is_new": true,
    "news": []
   },
   {
    "ticker": "CBOE",
    "status": "touch",
-   "latest": 370.69,
+   "latest": 373.37,
    "month_of": "2026-12",
    "mid": 273.16,
    "upper": 353.01,
-   "dist_to_upper_pct": 5.0,
+   "dist_to_upper_pct": 5.8,
    "months_touching": 2,
    "rsi": 65.4,
    "rsi_prev": 62.9,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.1,
-   "market_cap": 38674173952,
-   "pe": 25.9,
-   "forward_pe": 23.6,
-   "ps": 7.33,
+   "market_cap": 38953779200,
+   "pe": 26.6,
+   "forward_pe": 23.8,
+   "ps": 7.38,
    "fcf_yield": 2.2,
    "revenue_growth": 19.0,
    "rule40": 57.5,
@@ -2373,64 +3168,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 26.8,
    "pe10y_years": 10,
-   "pe15y_vs": -2,
+   "pe15y_vs": 1,
    "fv_growth": 13.2,
    "fv_window": 10,
    "fair_pe": 15.0,
-   "fair_value": 218.5,
-   "fv_pct": 69.6,
+   "fair_value": 218.54,
+   "fv_pct": 70.8,
    "fv_eps": 14.57,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.786
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.928
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.134
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.28
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.514
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.514
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.053
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.467
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.1
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -2501,17 +3249,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.1,
       "yoy": 43.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.786
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.928
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.134
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.28
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.514
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.514
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.053
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.467
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.1
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "flat",
    "ttm_high": 391.37,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -5,
-   "pe_ttm_high": 27.3,
-   "put_call": 1.21,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "pe_ttm_high": 27.9,
+   "put_call": 1.12,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    270.6,
     303.42,
     314.21,
     339.59,
@@ -2522,7 +3316,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     350.26,
     371.25,
     374.47,
-    370.69
+    370.69,
+    373.37
    ],
    "earn_surprise": [
     5.7,
@@ -2549,11 +3344,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "overvalued": false,
+   "overvalued": true,
    "screaming_sell": false,
-   "near_screaming_sell": false,
-   "overvalued_tip": null,
-   "pe_vs_own_pct": -1.9,
+   "near_screaming_sell": true,
+   "overvalued_tip": "Overvalued \u2014 P/E 26.6 vs its 15y median of 26.4, forward P/E 23.8.",
+   "pe_vs_own_pct": 0.8,
    "pe_highlight": "red",
    "score": 3,
    "score_raw": 2.0,
@@ -2561,7 +3356,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Weak",
    "score_na": true,
    "score_missing": 5,
-   "score_tip": "CBOE scores 3/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +475.1% \u00b7 conversion 1.71\u00d7 \u00b7 R40 n/a \u00b7 Revenue +19.0% \u00b7 Leverage n/a \u00b7 SBC 1.0% of revenue\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
+   "score_tip": "CBOE scores 3/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +475.1% \u00b7 conversion 1.71\u00d7 \u00b7 R40 n/a \u00b7 Revenue +19.0% \u00b7 Leverage n/a \u00b7 SBC 1.0% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 26.6 vs its 15y median of 26.4, forward P/E 23.8.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     null,
@@ -2587,29 +3382,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 31.0,
     "sbc_pct": 1.0
    },
-   "peg_read": 1.79,
+   "peg_read": 1.8,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -2% vs own history \u00b7 FCF yield 2.2% \u00b7 Fwd P/E 24 vs growth 13%",
+   "value_tip": "Value \u2014 P/E +1% vs own history \u00b7 FCF yield 2.2% \u00b7 Fwd P/E 24 vs growth 13%",
    "news": []
   },
   {
    "ticker": "CCEP",
    "status": "touch",
-   "latest": 116.08,
+   "latest": 116.32,
    "month_of": "2026-12",
    "mid": 97.48,
    "upper": 115.66,
-   "dist_to_upper_pct": 0.4,
+   "dist_to_upper_pct": 0.6,
    "months_touching": 3,
    "rsi": 65.2,
    "rsi_prev": 63.6,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.93,
-   "market_cap": 50879508480,
-   "pe": 22.1,
+   "market_cap": 50984706048,
+   "pe": 22.5,
    "forward_pe": 20.9,
-   "ps": 2.38,
+   "ps": 2.39,
    "fcf_yield": 3.1,
    "revenue_growth": 4.4,
    "rule40": 20.9,
@@ -2625,11 +3420,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 2.08,
    "analyst_count": 12,
-   "analyst_target": 117.87,
+   "analyst_target": 118.35,
    "beta": 0.44,
    "logo": "https://assets.parqet.com/logos/symbol/CCEP",
-   "short_pct": 9.2,
-   "days_to_cover": 7.3,
+   "short_pct": 8.4,
+   "days_to_cover": 6.8,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -2649,55 +3444,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "f13_moves": [],
    "f13_net_dollars": 0,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 13.461
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 7.44
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 2.351
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 2.297
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.792
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.569
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.223
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.59
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.979
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -2769,15 +3517,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.979,
       "yoy": 37.0
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 13.461
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 7.44
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.351
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 2.297
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.792
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.569
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.223
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.59
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.979
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "flat",
    "ttm_high": 123.02,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -6,
-   "pe_ttm_high": 23.4,
+   "vs_ttm_high": -5,
+   "pe_ttm_high": 23.8,
+   "put_call": 0.09,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    99.68,
     102.82,
     110.86,
     109.32,
@@ -2788,7 +3584,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     118.06,
     121.01,
     117.3,
-    116.08
+    116.08,
+    116.32
    ],
    "earn_surprise": [
     -69.3,
@@ -2853,10 +3650,10 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 10.4,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 10.0,
+   "pe_vs_sector_pct": 11.4,
    "peg_read": 4.75,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 22 vs sector 20 (+10%) \u00b7 FCF yield 3.1% \u00b7 Fwd P/E 21 vs growth 4%",
+   "value_tip": "Value \u2014 P/E 22 vs sector 20 (+11%) \u00b7 FCF yield 3.1% \u00b7 Fwd P/E 21 vs growth 4%",
    "news": [
     {
      "title": "EU Probes Coca-Cola Bottler, Citing Antitrust Concerns",
@@ -2869,22 +3666,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   },
   {
    "ticker": "CDW",
-   "status": "near",
-   "latest": 186.1,
+   "status": "touch",
+   "latest": 188.06,
    "month_of": "2026-12",
    "mid": 149.11,
    "upper": 187.37,
-   "dist_to_upper_pct": -0.7,
-   "months_touching": 0,
+   "dist_to_upper_pct": 0.4,
+   "months_touching": 1,
    "rsi": 52.8,
    "rsi_prev": 47.7,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.94,
-   "market_cap": 23227015168,
-   "pe": 21.7,
-   "forward_pe": 15.0,
-   "ps": 0.95,
+   "market_cap": 23471640576,
+   "pe": 22.0,
+   "forward_pe": 15.1,
+   "ps": 0.96,
    "fcf_yield": 3.7,
    "revenue_growth": 17.7,
    "rule40": 26.3,
@@ -2897,25 +3694,24 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "net_cash": -6328100096,
    "sector": "Technology",
    "name": "CDW Corporation",
-   "analyst_rec": "buy",
-   "analyst_mean": 1.8,
+   "analyst_rec": "none",
    "analyst_count": 9,
    "analyst_target": 187.22,
    "beta": 0.88,
    "logo": "https://assets.parqet.com/logos/symbol/CDW",
-   "short_pct": 7.7,
-   "days_to_cover": 5.5,
+   "short_pct": 6.5,
+   "days_to_cover": 4.7,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 32959,
-   "insider_buy_trans_6m": 38,
+   "insider_buy_shares_6m": 33229,
+   "insider_buy_trans_6m": 39,
    "insider_sell_shares_6m": 26695,
    "insider_sell_trans_6m": 1,
-   "insider_net_shares_6m": 6264,
+   "insider_net_shares_6m": 6534,
    "insider_pct_buy_6m": 5.9,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 0,
@@ -2945,59 +3741,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 13,
    "pe10y": 21.9,
    "pe10y_years": 10,
-   "pe15y_vs": -1,
+   "pe15y_vs": 0,
    "fv_growth": 13.9,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 169.51,
-   "fv_pct": 9.8,
+   "fv_pct": 10.9,
    "fv_eps": 11.3,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 17.551
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 4.873
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 3.218
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.655
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.427
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.228
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.361
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.066
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -3062,17 +3816,58 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.066,
       "yoy": -1.0
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 17.551
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 4.873
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 3.218
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.655
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.427
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.228
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.361
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.066
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 191.35,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 22.3,
-   "put_call": 0.32,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 22.4,
+   "put_call": 0.35,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    132.74,
     141.58,
     149.86,
     164.43,
@@ -3083,7 +3878,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     179.1,
     183.99,
     167.82,
-    186.1
+    186.1,
+    188.06
    ],
    "earn_surprise": [
     9.4,
@@ -3114,8 +3910,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -1.4,
-   "pe_highlight": null,
+   "pe_vs_own_pct": 0.0,
+   "pe_highlight": "green",
    "score": 4,
    "score_raw": 3.0,
    "score_h": 3.0,
@@ -3148,29 +3944,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 7.3,
     "sbc_pct": 0.4
    },
-   "peg_read": 1.08,
+   "peg_read": 1.09,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -1% vs own history \u00b7 FCF yield 3.7% \u00b7 Fwd P/E 15 vs growth 14%",
+   "value_tip": "Value \u2014 P/E +0% vs own history \u00b7 FCF yield 3.7% \u00b7 Fwd P/E 15 vs growth 14%",
    "news": []
   },
   {
    "ticker": "CHD",
    "status": "touch",
-   "latest": 110.41,
+   "latest": 110.75,
    "month_of": "2026-12",
    "mid": 96.02,
    "upper": 109.87,
-   "dist_to_upper_pct": 0.5,
+   "dist_to_upper_pct": 0.8,
    "months_touching": 2,
    "rsi": 60.1,
    "rsi_prev": 57.3,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.89,
-   "market_cap": 26060300288,
-   "pe": 33.7,
-   "forward_pe": 27.2,
-   "ps": 4.17,
+   "market_cap": 26140549120,
+   "pe": 34.0,
+   "forward_pe": 27.3,
+   "ps": 4.19,
    "fcf_yield": 3.0,
    "revenue_growth": 1.0,
    "rule40": 23.3,
@@ -3189,8 +3985,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 112.67,
    "beta": 0.43,
    "logo": "https://assets.parqet.com/logos/symbol/CHD",
-   "short_pct": 5.1,
-   "days_to_cover": 5.0,
+   "short_pct": 6.0,
+   "days_to_cover": 5.9,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -3222,59 +4018,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 28.9,
    "pe10y_years": 10,
-   "pe15y_vs": 21,
+   "pe15y_vs": 22,
    "fv_growth": 2.4,
    "fv_window": 10,
    "fair_pe": 13.3,
    "fair_value": 50.2,
-   "fv_pct": 119.9,
+   "fv_pct": 120.6,
    "fv_eps": 3.77,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 3.428
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.775
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.697
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.078
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.957
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.121
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.22
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.737
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -3339,17 +4093,56 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.737,
       "yoy": 26.0
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 3.428
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.775
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.697
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.078
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.957
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.121
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.22
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.737
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 115.5,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -4,
-   "pe_ttm_high": 35.3,
-   "put_call": 0.04,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 35.5,
    "spark": [
-    94.05,
     97.84,
     104.24,
     104.9,
@@ -3360,7 +4153,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     112.62,
     114.27,
     111.59,
-    110.41
+    110.41,
+    110.75
    ],
    "earn_surprise": [
     2.3,
@@ -3390,8 +4184,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 33.7 vs its 15y median of 27.8, forward P/E 27.2.",
-   "pe_vs_own_pct": 21.2,
+   "overvalued_tip": "Overvalued \u2014 P/E 34.0 vs its 15y median of 27.8, forward P/E 27.3.",
+   "pe_vs_own_pct": 22.3,
    "pe_highlight": "red",
    "score": 7,
    "score_raw": 5.0,
@@ -3399,7 +4193,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Solid",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "CHD scores 7/10 \u2014 Solid (company quality).\nHealth dots: ROIC 13.4% \u00b7 Gross margin 46.0% (+3.8pp) \u00b7 Margin trend +0.6pp \u00b7 FCF margin 19.2% \u00b7 FCF YoY +67.9% \u00b7 conversion 1.60\u00d7 \u00b7 R40 13 \u00b7 Revenue +1.0% \u00b7 Net debt/EBITDA 1.5\u00d7 \u00b7 interest coverage 11.1\u00d7 \u00b7 SBC 1.1% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 33.7 vs its 15y median of 27.8, forward P/E 27.2.\nScore scaled to /10 from the 7 quality points (raw 5/7). Value vs price is the separate Value pill.",
+   "score_tip": "CHD scores 7/10 \u2014 Solid (company quality).\nHealth dots: ROIC 13.4% \u00b7 Gross margin 46.0% (+3.8pp) \u00b7 Margin trend +0.6pp \u00b7 FCF margin 19.2% \u00b7 FCF YoY +67.9% \u00b7 conversion 1.60\u00d7 \u00b7 R40 13 \u00b7 Revenue +1.0% \u00b7 Net debt/EBITDA 1.5\u00d7 \u00b7 interest coverage 11.1\u00d7 \u00b7 SBC 1.1% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 34.0 vs its 15y median of 27.8, forward P/E 27.3.\nScore scaled to /10 from the 7 quality points (raw 5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
     "g",
@@ -3425,9 +4219,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 11.1,
     "sbc_pct": 1.1
    },
-   "peg_read": 11.33,
+   "peg_read": 11.38,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +21% vs own history \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 27 vs growth 2%",
+   "value_tip": "Value \u2014 P/E +22% vs own history \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 27 vs growth 2%",
    "news": [
     {
      "title": "Church & Dwight to Acquire 45 Percent of Bali Treatment for Close to $225M",
@@ -3453,23 +4247,496 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "CME",
+   "status": "near",
+   "latest": 321.96,
+   "month_of": "2026-12",
+   "mid": 279.92,
+   "upper": 322.35,
+   "dist_to_upper_pct": -0.1,
+   "months_touching": 0,
+   "rsi": 60.5,
+   "rsi_prev": 58.2,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.81,
+   "market_cap": 115240394752,
+   "pe": 25.9,
+   "forward_pe": 24.3,
+   "ps": 16.57,
+   "fcf_yield": 2.6,
+   "revenue_growth": 13.0,
+   "rule40": 84.0,
+   "rule40_fcf": 56.9,
+   "ebitda_margin": 71.0,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.15,
+   "cash": 2329499904,
+   "debt": 3852999936,
+   "net_cash": -1523500032,
+   "sector": "Financial Services",
+   "name": "CME Group Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.41,
+   "analyst_count": 16,
+   "analyst_target": 323.31,
+   "beta": 0.17,
+   "logo": "https://assets.parqet.com/logos/symbol/CME",
+   "short_pct": 1.6,
+   "days_to_cover": 2.6,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 19807,
+   "insider_buy_trans_6m": 22,
+   "insider_sell_shares_6m": 77307,
+   "insider_sell_trans_6m": 13,
+   "insider_net_shares_6m": -57500,
+   "insider_pct_buy_6m": 1.2,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 19101340,
+   "insider_net_dollars_3m": -19101340,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 11,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 61807,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 309.05,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 4333100000,
+   "fcf_qoq": 2.9,
+   "fcf_yoy": 12.7,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "TRIM",
+     "shares": -302369,
+     "dollars": -79565383,
+     "pct": -40.7,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Viking",
+     "action": "EXIT",
+     "shares": -152980,
+     "dollars": -40255159,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": -119820542,
+   "pe15y": 24.6,
+   "pe15y_years": 15,
+   "pe10y": 25.0,
+   "pe10y_years": 10,
+   "pe15y_vs": 5,
+   "fv_growth": 6.1,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 186.31,
+   "fv_pct": 72.8,
+   "fv_eps": 12.42,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 6.521,
+      "yoy": 6.4
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 0.907,
+      "yoy": 6.7
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 5.614,
+      "yoy": 6.3
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 0.15,
+      "yoy": 12.8
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 1.234,
+      "yoy": 1.6
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 4.23,
+      "yoy": 7.6
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "value": 1.1,
+      "yoy": 80.6
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 5.33,
+      "yoy": 17.4
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 1.258,
+      "yoy": 23.8
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 4.072,
+      "yoy": 15.5
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.907
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 5.614
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.15
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.234
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 4.23
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 4.23
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 1.1
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 1.258
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 4.072
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 329.16,
+   "ttm_high_date": "2026-03-01",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 26.5,
+   "put_call": 0.51,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    279.42,
+    292.68,
+    304.47,
+    301.91,
+    304.65,
+    316.68,
+    306.31,
+    311.83,
+    318.13,
+    314.63,
+    312.28,
+    321.96
+   ],
+   "earn_surprise": [
+    1.0,
+    2.8,
+    -0.2
+   ],
+   "est_rev_pct": 1.4,
+   "est_rev_up": 2,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
+   "int_coverage": 31.7,
+   "shares_3y": 0.3,
+   "margin_trend": 0.5,
+   "month_change_pct": 4.63,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": true,
+   "screaming_sell": false,
+   "near_screaming_sell": true,
+   "overvalued_tip": "Overvalued \u2014 P/E 25.9 vs its 15y median of 24.6, forward P/E 24.3.",
+   "pe_vs_own_pct": 5.3,
+   "pe_highlight": "red",
+   "score": 3,
+   "score_raw": 2.0,
+   "score_h": 2.0,
+   "score_tier": "Weak",
+   "score_na": true,
+   "score_missing": 5,
+   "score_tip": "CME scores 3/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +12.7% \u00b7 conversion 0.98\u00d7 \u00b7 R40 n/a \u00b7 Revenue +13.0% \u00b7 Leverage n/a \u00b7 SBC 1.4% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 25.9 vs its 15y median of 24.6, forward P/E 24.3.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    null,
+    null,
+    null,
+    "g",
+    null,
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +12.7% \u00b7 conversion 0.98\u00d7 \u00b7 R40 n/a \u00b7 Revenue +13.0% \u00b7 Leverage n/a \u00b7 SBC 1.4% of revenue",
+   "health_vals": {
+    "roic": null,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 12.7,
+    "fcf_conv": 0.98,
+    "r40": null,
+    "rev_growth": 13.0,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 31.7,
+    "sbc_pct": 1.4
+   },
+   "peg_read": 3.98,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +5% vs own history \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 24 vs growth 6%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "COST",
+   "status": "near",
+   "latest": 1051.81,
+   "month_of": "2026-12",
+   "mid": 963.63,
+   "upper": 1068.18,
+   "dist_to_upper_pct": -1.5,
+   "months_touching": 1,
+   "rsi": 64.5,
+   "rsi_prev": 59.9,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 1.12,
+   "market_cap": 466765152256,
+   "pe": 48.0,
+   "forward_pe": 42.0,
+   "ps": 1.5,
+   "fcf_yield": 4.2,
+   "revenue_growth": 12.6,
+   "rule40": 17.2,
+   "rule40_fcf": 18.9,
+   "ebitda_margin": 4.6,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.36,
+   "cash": 23197999104,
+   "debt": 8501000192,
+   "net_cash": 14696998912,
+   "sector": "Consumer Defensive",
+   "name": "Costco Wholesale Corporation",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.07,
+   "analyst_count": 36,
+   "analyst_target": 1119.47,
+   "beta": 0.82,
+   "logo": "https://assets.parqet.com/logos/symbol/COST",
+   "short_pct": 2.0,
+   "days_to_cover": 3.8,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 70176,
+   "insider_buy_trans_6m": 39,
+   "insider_sell_shares_6m": 15355,
+   "insider_sell_trans_6m": 9,
+   "insider_net_shares_6m": 54821,
+   "insider_pct_buy_6m": 20.4,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 15515255,
+   "insider_net_dollars_3m": -15515255,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 9,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 15353,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 1010.57,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 9382000000,
+   "fcf_qoq": 6.5,
+   "fcf_yoy": 30.3,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 35.7,
+   "pe15y_years": 15,
+   "pe10y": 39.3,
+   "pe10y_years": 10,
+   "pe15y_vs": 34,
+   "fv_growth": 14.7,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 342.85,
+   "fv_pct": 206.8,
+   "fv_eps": 22.86,
+   "fv_eps_src": "est",
+   "sma4h": "up",
+   "ttm_high": 1123.67,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 51.3,
+   "put_call": 1.1,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    919.69,
+    960.66,
+    974.46,
+    984.62,
+    1024.77,
+    1075.98,
+    1072.03,
+    1097.81,
+    1105.04,
+    1048.88,
+    1041.02,
+    1051.81
+   ],
+   "earn_surprise": [
+    14.5,
+    3.4,
+    0.1
+   ],
+   "est_rev_pct": 0.8,
+   "est_rev_up": 8,
+   "est_rev_down": 5,
+   "est_rev_state": "flat",
+   "int_coverage": 85.5,
+   "margin_trend": null,
+   "month_change_pct": 6.66,
+   "trap_count": 0,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": true,
+   "screaming_sell": false,
+   "near_screaming_sell": true,
+   "overvalued_tip": "Overvalued \u2014 P/E 48.0 vs its 15y median of 35.7, forward P/E 42.0.",
+   "pe_vs_own_pct": 34.5,
+   "pe_highlight": "red",
+   "score": 4,
+   "score_raw": 3.0,
+   "score_h": 3.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "COST scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 98.7% \u00b7 Margins n/a \u00b7 FCF YoY +30.3% \u00b7 conversion 1.02\u00d7 \u00b7 R40 19 \u00b7 Revenue +12.6% \u00b7 Net cash \u00b7 interest coverage 85.5\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 48.0 vs its 15y median of 35.7, forward P/E 42.0.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    null,
+    null,
+    "r",
+    "g",
+    "g",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 98.7% \u00b7 Margins n/a \u00b7 FCF YoY +30.3% \u00b7 conversion 1.02\u00d7 \u00b7 R40 19 \u00b7 Revenue +12.6% \u00b7 Net cash \u00b7 interest coverage 85.5\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 98.7,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 30.3,
+    "fcf_conv": 1.02,
+    "r40": 18.9,
+    "rev_growth": 12.6,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 85.5,
+    "sbc_pct": null
+   },
+   "peg_read": 2.86,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +34% vs own history \u00b7 FCF yield 4.2% \u00b7 Fwd P/E 42 vs growth 15%",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "CPAY",
    "status": "touch",
-   "latest": 471.49,
+   "latest": 470.85,
    "month_of": "2026-12",
    "mid": 336.87,
    "upper": 432.03,
-   "dist_to_upper_pct": 9.1,
+   "dist_to_upper_pct": 9.0,
    "months_touching": 2,
    "rsi": 67.6,
    "rsi_prev": 61.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.92,
-   "market_cap": 30162075648,
+   "market_cap": 30121136128,
    "pe": 25.9,
    "forward_pe": 14.8,
-   "ps": 5.77,
+   "ps": 5.76,
    "fcf_yield": 6.6,
    "revenue_growth": 17.9,
    "rule40": 74.6,
@@ -3485,11 +4752,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.63,
    "analyst_count": 18,
-   "analyst_target": 512.89,
+   "analyst_target": 515.94,
    "beta": 0.87,
    "logo": "https://assets.parqet.com/logos/symbol/CPAY",
    "short_pct": 5.9,
-   "days_to_cover": 6.6,
+   "days_to_cover": 6.4,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
@@ -3526,59 +4793,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 419.87,
-   "fv_pct": 12.3,
+   "fv_pct": 12.1,
    "fv_eps": 27.99,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.969
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.559
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.212
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.395
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.952
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.542
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.41
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.47
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.072
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -3650,17 +4870,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.072,
       "yoy": 6.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.969
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.559
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.212
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.395
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.952
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.542
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.41
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.47
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.072
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 479.53,
    "ttm_high_date": "2026-11-01",
    "vs_ttm_high": -2,
-   "pe_ttm_high": 26.3,
-   "put_call": 0.95,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 26.4,
+   "put_call": 0.5,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    394.6,
     397.92,
     399.84,
     408.46,
@@ -3671,7 +4937,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     458.3,
     465.63,
     436.07,
-    471.49
+    471.49,
+    470.85
    ],
    "earn_surprise": [
     4.7,
@@ -3759,22 +5026,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "CRL",
    "status": "touch",
-   "latest": 345.66,
+   "latest": 360.28,
    "month_of": "2026-12",
    "mid": 205.54,
    "upper": 339.95,
-   "dist_to_upper_pct": 1.7,
+   "dist_to_upper_pct": 6.0,
    "months_touching": 7,
    "rsi": 70.1,
    "rsi_prev": 73.1,
    "rsi_dir": "down",
    "overbought": true,
    "vol_ratio": 0.89,
-   "market_cap": 16563151872,
-   "pe": 371.7,
-   "forward_pe": 26.7,
-   "ps": 4.16,
-   "fcf_yield": 2.7,
+   "market_cap": 17263706112,
+   "pe": 391.6,
+   "forward_pe": 27.8,
+   "ps": 4.34,
+   "fcf_yield": 2.6,
    "revenue_growth": -2.2,
    "rule40": 20.7,
    "rule40_fcf": 8.9,
@@ -3792,29 +5059,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 359.6,
    "beta": 1.33,
    "logo": "https://assets.parqet.com/logos/symbol/CRL",
-   "short_pct": 7.3,
-   "days_to_cover": 2.9,
+   "short_pct": 7.5,
+   "days_to_cover": 3.1,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 118488,
-   "insider_buy_trans_6m": 15,
-   "insider_sell_shares_6m": 205049,
-   "insider_sell_trans_6m": 15,
+   "insider_buy_shares_6m": 118699,
+   "insider_buy_trans_6m": 16,
+   "insider_sell_shares_6m": 205260,
+   "insider_sell_trans_6m": 16,
    "insider_net_shares_6m": -86561,
-   "insider_pct_buy_6m": 38.2,
+   "insider_pct_buy_6m": 38.3,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 13463160,
-   "insider_net_dollars_3m": -13463160,
+   "insider_sell_dollars_3m": 13536900,
+   "insider_net_dollars_3m": -13536900,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 5,
+   "insider_sell_trans_3m": 6,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 39059,
+   "insider_sell_shares_3m": 39270,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 344.69,
+   "insider_avg_sell_price_3m": 344.71,
    "insider_dollars_partial": false,
    "fcf_ttm": 399634000,
    "fcf_qoq": 7.8,
@@ -3825,64 +5092,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 27.8,
    "pe10y_years": 10,
-   "pe15y_vs": 1363,
+   "pe15y_vs": 1442,
    "fv_growth": -8.6,
    "fv_window": 10,
    "fair_pe": 8.5,
    "fair_value": 97.51,
-   "fv_pct": 254.5,
+   "fv_pct": 269.5,
    "fv_eps": 11.47,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2024-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.718
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.332
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.751
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.139
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.442
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.093
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.349
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.068
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.025
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -3954,17 +5174,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.025,
       "yoy": -94.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.718
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.332
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.751
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.139
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.442
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.093
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.349
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.068
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.025
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 379.63,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -9,
-   "pe_ttm_high": 408.2,
-   "put_call": 3.88,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -5,
+   "pe_ttm_high": 412.6,
+   "put_call": 0.34,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    290.19,
     301.79,
     300.15,
     345.37,
@@ -3975,7 +5241,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     337.39,
     363.49,
     326.71,
-    345.66
+    345.66,
+    360.28
    ],
    "earn_surprise": [
     3.5,
@@ -4005,8 +5272,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": true,
    "near_screaming_sell": false,
-   "overvalued_tip": "Overvalued \u2014 P/E 371.7 vs its 14y median of 25.4, forward P/E 26.7.",
-   "pe_vs_own_pct": 1363.4,
+   "overvalued_tip": "Overvalued \u2014 P/E 391.6 vs its 14y median of 25.4, forward P/E 27.8.",
+   "pe_vs_own_pct": 1441.7,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 2.5,
@@ -4014,7 +5281,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "CRL scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 7.1% \u00b7 Gross margin 33.3% (+2.7pp) \u00b7 Margin trend +7.9pp \u00b7 FCF margin 10.0% \u00b7 FCF YoY +16.3% \u00b7 conversion 9.94\u00d7 \u00b7 R40 9 \u00b7 Revenue -2.2% \u00b7 Net debt/EBITDA 9.0\u00d7 \u00b7 interest coverage 0.1\u00d7 \u00b7 SBC 2.0% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 371.7 vs its 14y median of 25.4, forward P/E 26.7.\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "CRL scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 7.1% \u00b7 Gross margin 33.3% (+2.7pp) \u00b7 Margin trend +7.9pp \u00b7 FCF margin 10.0% \u00b7 FCF YoY +16.3% \u00b7 conversion 9.94\u00d7 \u00b7 R40 9 \u00b7 Revenue -2.2% \u00b7 Net debt/EBITDA 9.0\u00d7 \u00b7 interest coverage 0.1\u00d7 \u00b7 SBC 2.0% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 391.6 vs its 14y median of 25.4, forward P/E 27.8.\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "r",
     "g",
@@ -4042,27 +5309,196 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    },
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value \u2014 P/E +1363% vs own history \u00b7 FCF yield 2.7% \u00b7 Fwd P/E 27 vs growth -9% \u00b7 Revenue shrinking (-2.2%) \u2014 no PEG read; multiple alone would read Fair",
+   "value_tip": "Value \u2014 P/E +1442% vs own history \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 28 vs growth -9% \u00b7 Revenue shrinking (-2.2%) \u2014 no PEG read; multiple alone would read Fair",
+   "news": []
+  },
+  {
+   "ticker": "CRWD",
+   "status": "near",
+   "latest": 259.64,
+   "month_of": "2026-12",
+   "mid": 151.65,
+   "upper": 263.73,
+   "dist_to_upper_pct": -1.6,
+   "months_touching": 0,
+   "rsi": 71.1,
+   "rsi_prev": 76.2,
+   "rsi_dir": "down",
+   "overbought": true,
+   "vol_ratio": 0.92,
+   "market_cap": 267584094208,
+   "pe": 2163.7,
+   "forward_pe": 156.4,
+   "ps": 46.57,
+   "fcf_yield": 0.8,
+   "revenue_growth": 28.3,
+   "rule40": 31.6,
+   "rule40_fcf": 64.5,
+   "ebitda_margin": 3.3,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.14,
+   "cash": 5366650880,
+   "debt": 823556992,
+   "net_cash": 4543093888,
+   "sector": "Technology",
+   "name": "CrowdStrike Holdings, Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.57,
+   "analyst_count": 50,
+   "analyst_target": 257.89,
+   "beta": 1.17,
+   "logo": "https://assets.parqet.com/logos/symbol/CRWD",
+   "short_pct": 3.1,
+   "days_to_cover": 3.1,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 100805,
+   "insider_buy_trans_6m": 15,
+   "insider_sell_shares_6m": 1890368,
+   "insider_sell_trans_6m": 87,
+   "insider_net_shares_6m": -1789563,
+   "insider_pct_buy_6m": 0.7,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 203888980,
+   "insider_net_dollars_3m": -203888980,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 37,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 823515,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 247.58,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 1522603000,
+   "fcf_qoq": 6.4,
+   "fcf_yoy": 32.0,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "NEW",
+     "shares": 83000,
+     "dollars": 22413321,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 22413321,
+   "pe15y": 975.0,
+   "pe15y_years": 1,
+   "pe10y": 975.0,
+   "pe10y_years": 1,
+   "pe15y_vs": 122,
+   "sma4h": "up",
+   "ttm_high": 286.99,
+   "ttm_high_date": "2026-10-01",
+   "vs_ttm_high": -10,
+   "pe_ttm_high": 2391.6,
+   "put_call": 1.77,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    275.04,
+    227.39,
+    257.57,
+    250.43,
+    216.9,
+    226.61,
+    229.44,
+    217.2,
+    267.31,
+    231.4,
+    255.14,
+    259.64
+   ],
+   "earn_surprise": [
+    9.2,
+    6.4,
+    3.0
+   ],
+   "est_rev_pct": 2.2,
+   "est_rev_up": 48,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "int_coverage": -3.5,
+   "margin_trend": null,
+   "month_change_pct": -6.07,
+   "trap_count": 2,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": "red",
+   "score": 3,
+   "score_raw": 2.0,
+   "score_h": 2.0,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "CRWD scores 3/10 \u2014 Weak (company quality).\nHealth dots: ROIC -8.9% \u00b7 Margins n/a \u00b7 FCF YoY +32.0% \u00b7 conversion 26.05\u00d7 \u00b7 R40 64 \u00b7 Revenue +28.3% \u00b7 Net cash \u00b7 interest coverage -3.5\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    null,
+    null,
+    "g",
+    "g",
+    "r",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC -8.9% \u00b7 Margins n/a \u00b7 FCF YoY +32.0% \u00b7 conversion 26.05\u00d7 \u00b7 R40 64 \u00b7 Revenue +28.3% \u00b7 Net cash \u00b7 interest coverage -3.5\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": -8.9,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 32.0,
+    "fcf_conv": 26.05,
+    "r40": 64.5,
+    "rev_growth": 28.3,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": -3.5,
+    "sbc_pct": null
+   },
+   "fwd_pe_guardrail": true,
+   "peg_read": 6.26,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 Fwd P/E 156 \u00b7 FCF yield 0.8% \u00b7 Fwd P/E 156 vs growth 28%",
+   "is_new": true,
    "news": []
   },
   {
    "ticker": "CSCO",
    "status": "touch",
-   "latest": 130.97,
+   "latest": 133.23,
    "month_of": "2026-12",
    "mid": 86.22,
    "upper": 126.43,
-   "dist_to_upper_pct": 3.6,
+   "dist_to_upper_pct": 5.4,
    "months_touching": 1,
    "rsi": 61.8,
    "rsi_prev": 68.7,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 1.06,
-   "market_cap": 516342448128,
-   "pe": 34.8,
-   "forward_pe": 21.7,
-   "ps": 7.71,
+   "market_cap": 525252362240,
+   "pe": 35.4,
+   "forward_pe": 22.0,
+   "ps": 7.84,
    "fcf_yield": 2.0,
    "revenue_growth": 24.4,
    "rule40": 55.3,
@@ -4081,20 +5517,20 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 129.04,
    "beta": 1.01,
    "logo": "https://assets.parqet.com/logos/symbol/CSCO",
-   "short_pct": 1.8,
-   "days_to_cover": 3.2,
+   "short_pct": 1.7,
+   "days_to_cover": 2.9,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 5232,
-   "insider_buy_trans_6m": 3,
+   "insider_buy_shares_6m": 9790,
+   "insider_buy_trans_6m": 5,
    "insider_sell_shares_6m": 573675,
    "insider_sell_trans_6m": 21,
-   "insider_net_shares_6m": -568443,
-   "insider_pct_buy_6m": 0.1,
+   "insider_net_shares_6m": -563885,
+   "insider_pct_buy_6m": 0.3,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 49800059,
    "insider_net_dollars_3m": -49800059,
@@ -4123,146 +5559,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 20.3,
    "pe10y_years": 10,
-   "pe15y_vs": 100,
+   "pe15y_vs": 103,
    "fv_growth": 18.2,
    "fv_window": 10,
    "fair_pe": 18.2,
    "fair_value": 99.66,
-   "fv_pct": 31.4,
+   "fv_pct": 33.7,
    "fv_eps": 5.48,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2026-07-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 22.465
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 40.86
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 9.563
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 14.32
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.916
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 16.061
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 16.061
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.742
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 13.267
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 63.325,
-      "yoy": 11.8
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 22.465,
-      "yoy": 13.1
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 40.86,
-      "yoy": 11.1
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 9.563,
-      "yoy": 2.8
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 14.32,
-      "yoy": 2.6
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.916,
-      "yoy": -10.9
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 16.061,
-      "yoy": 28.4
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 16.061,
-      "yoy": 44.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 2.742,
-      "yoy": 198.0
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 13.267,
-      "yoy": 30.3
-     }
-    ]
-   },
    "sma4h": "up",
-   "ttm_high": 132.32,
+   "ttm_high": 133.97,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -1,
-   "pe_ttm_high": 35.2,
-   "put_call": 0.43,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "pe_ttm_high": 35.6,
+   "put_call": 1.09,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    112.2,
     118.39,
     107.39,
     106.5,
@@ -4273,7 +5585,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     97.04,
     109.46,
     117.58,
-    130.97
+    130.97,
+    133.23
    ],
    "earn_surprise": [
     5.7,
@@ -4302,8 +5615,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 34.8 vs its 15y median of 17.4, forward P/E 21.7.",
-   "pe_vs_own_pct": 100.0,
+   "overvalued_tip": "Overvalued \u2014 P/E 35.4 vs its 15y median of 17.4, forward P/E 22.0.",
+   "pe_vs_own_pct": 103.4,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 3.0,
@@ -4311,7 +5624,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "CSCO scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 22.3% \u00b7 Margins n/a \u00b7 FCF YoY +33.4% \u00b7 conversion 0.92\u00d7 \u00b7 R40 40 \u00b7 Revenue +24.4% \u00b7 Net debt \u00b7 interest coverage 11.9\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 34.8 vs its 15y median of 17.4, forward P/E 21.7.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "score_tip": "CSCO scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 22.3% \u00b7 Margins n/a \u00b7 FCF YoY +33.4% \u00b7 conversion 0.92\u00d7 \u00b7 R40 40 \u00b7 Revenue +24.4% \u00b7 Net debt \u00b7 interest coverage 11.9\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 35.4 vs its 15y median of 17.4, forward P/E 22.0.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     null,
@@ -4337,30 +5650,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 11.9,
     "sbc_pct": null
    },
-   "peg_read": 1.19,
+   "peg_read": 1.21,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +100% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 22 vs growth 18%",
-   "is_new": true,
+   "value_tip": "Value \u2014 P/E +103% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 22 vs growth 18%",
    "news": []
   },
   {
    "ticker": "DGX",
    "status": "touch",
-   "latest": 271.81,
+   "latest": 271.21,
    "month_of": "2026-12",
    "mid": 201.33,
    "upper": 258.34,
-   "dist_to_upper_pct": 5.2,
+   "dist_to_upper_pct": 5.0,
    "months_touching": 3,
    "rsi": 72.7,
    "rsi_prev": 70.6,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 0.87,
-   "market_cap": 29904283648,
-   "pe": 27.1,
-   "forward_pe": 22.7,
-   "ps": 2.53,
+   "market_cap": 29838272512,
+   "pe": 27.0,
+   "forward_pe": 22.6,
+   "ps": 2.52,
    "fcf_yield": 2.9,
    "revenue_growth": 10.0,
    "rule40": 29.9,
@@ -4379,8 +5691,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 268.31,
    "beta": 0.53,
    "logo": "https://assets.parqet.com/logos/symbol/DGX",
-   "short_pct": 3.7,
-   "days_to_cover": 3.9,
+   "short_pct": 3.4,
+   "days_to_cover": 3.8,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -4412,64 +5724,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 18.1,
    "pe10y_years": 10,
-   "pe15y_vs": 54,
+   "pe15y_vs": 53,
    "fv_growth": 7.0,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 169.77,
-   "fv_pct": 60.1,
+   "fv_pct": 59.8,
    "fv_eps": 11.32,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 7.37
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.665
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.967
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.142
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.556
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.318
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.238
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.314
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.004
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -4541,17 +5806,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.004,
       "yoy": 11.3
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 7.37
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.665
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.967
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.142
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.556
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.318
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.238
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.314
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.004
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 274.88,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -1,
    "pe_ttm_high": 27.4,
-   "put_call": 1.13,
-   "put_call_expiry": "2027-01-15",
+   "put_call": 2.43,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    232.47,
     230.97,
     235.0,
     241.89,
@@ -4562,7 +5873,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     263.29,
     270.37,
     264.44,
-    271.81
+    271.81,
+    271.21
    ],
    "earn_surprise": [
     4.4,
@@ -4592,8 +5904,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": true,
    "near_screaming_sell": false,
-   "overvalued_tip": "Overvalued \u2014 P/E 27.1 vs its 15y median of 17.6, forward P/E 22.7.",
-   "pe_vs_own_pct": 54.0,
+   "overvalued_tip": "Overvalued \u2014 P/E 27.0 vs its 15y median of 17.6, forward P/E 22.6.",
+   "pe_vs_own_pct": 53.4,
    "pe_highlight": "red",
    "score": 5,
    "score_raw": 3.5,
@@ -4601,7 +5913,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "DGX scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 9.8% \u00b7 Gross margin 33.1% (-0.1pp) \u00b7 Margin trend +1.2pp \u00b7 FCF margin 11.6% \u00b7 FCF YoY +6.2% \u00b7 conversion 1.22\u00d7 \u00b7 R40 17 \u00b7 Revenue +10.0% \u00b7 Net debt/EBITDA 2.4\u00d7 \u00b7 interest coverage 5.8\u00d7 \u00b7 SBC 0.7% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 27.1 vs its 15y median of 17.6, forward P/E 22.7.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "DGX scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 9.8% \u00b7 Gross margin 33.1% (-0.1pp) \u00b7 Margin trend +1.2pp \u00b7 FCF margin 11.6% \u00b7 FCF YoY +6.2% \u00b7 conversion 1.22\u00d7 \u00b7 R40 17 \u00b7 Revenue +10.0% \u00b7 Net debt/EBITDA 2.4\u00d7 \u00b7 interest coverage 5.8\u00d7 \u00b7 SBC 0.7% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 27.0 vs its 15y median of 17.6, forward P/E 22.6.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
     "a",
@@ -4627,9 +5939,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 5.8,
     "sbc_pct": 0.7
    },
-   "peg_read": 3.24,
+   "peg_read": 3.23,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +54% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 23 vs growth 7%",
+   "value_tip": "Value \u2014 P/E +53% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 23 vs growth 7%",
    "news": [
     {
      "title": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom",
@@ -4641,24 +5953,239 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "DHR",
+   "status": "touch",
+   "latest": 239.49,
+   "month_of": "2026-12",
+   "mid": 206.08,
+   "upper": 239.07,
+   "dist_to_upper_pct": 0.2,
+   "months_touching": 1,
+   "rsi": 55.0,
+   "rsi_prev": 56.4,
+   "rsi_dir": "down",
+   "overbought": false,
+   "vol_ratio": 0.77,
+   "market_cap": 168488599552,
+   "pe": 39.5,
+   "forward_pe": 25.7,
+   "ps": 6.58,
+   "fcf_yield": 2.8,
+   "revenue_growth": 8.3,
+   "rule40": 40.5,
+   "rule40_fcf": 26.8,
+   "ebitda_margin": 32.2,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.52,
+   "cash": 5681999872,
+   "debt": 27782000640,
+   "net_cash": -22100000768,
+   "sector": "Healthcare",
+   "name": "Danaher Corporation",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.42,
+   "analyst_count": 23,
+   "analyst_target": 263.57,
+   "beta": 0.8,
+   "logo": "https://assets.parqet.com/logos/symbol/DHR",
+   "short_pct": 1.3,
+   "days_to_cover": 2.2,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 1112247,
+   "insider_buy_trans_6m": 13,
+   "insider_sell_shares_6m": 96503,
+   "insider_sell_trans_6m": 6,
+   "insider_net_shares_6m": 1015744,
+   "insider_pct_buy_6m": 1.5,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 8910411,
+   "insider_net_dollars_3m": -8910411,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 5,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 38248,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 232.96,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 5727000000,
+   "fcf_qoq": 4.8,
+   "fcf_yoy": 19.1,
+   "f13_moves": [
+    {
+     "mgr": "Lone Pine",
+     "action": "NEW",
+     "shares": 4943211,
+     "dollars": 1058143735,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Viking",
+     "action": "NEW",
+     "shares": 1043570,
+     "dollars": 223386592,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Tiger",
+     "action": "ADD",
+     "shares": 812800,
+     "dollars": 173987966,
+     "pct": 178.2,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "D1",
+     "action": "ADD",
+     "shares": 732978,
+     "dollars": 156901269,
+     "pct": 32.1,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Third Point",
+     "action": "EXIT",
+     "shares": -540000,
+     "dollars": -115592399,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Druckenmiller",
+     "action": "EXIT",
+     "shares": -50300,
+     "dollars": -10767218,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 1486059945,
+   "pe15y": 26.3,
+   "pe15y_years": 15,
+   "pe10y": 35.1,
+   "pe10y_years": 10,
+   "pe15y_vs": 50,
+   "fv_growth": 9.3,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 128.88,
+   "fv_pct": 85.8,
+   "fv_eps": 8.59,
+   "fv_eps_src": "est",
+   "sma4h": "up",
+   "ttm_high": 242.8,
+   "ttm_high_date": "2026-01-01",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 40.0,
+   "put_call": 1.61,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    219.44,
+    228.65,
+    230.11,
+    231.84,
+    229.86,
+    232.63,
+    219.99,
+    228.5,
+    232.21,
+    222.0,
+    232.78,
+    239.49
+   ],
+   "earn_surprise": [
+    10.0,
+    5.3,
+    6.5
+   ],
+   "est_rev_pct": 1.0,
+   "est_rev_up": 23,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
+   "int_coverage": 17.0,
+   "margin_trend": null,
+   "month_change_pct": -1.4,
+   "trap_count": 0,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": true,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": "Overvalued \u2014 P/E 39.5 vs its 15y median of 26.3, forward P/E 25.7.",
+   "pe_vs_own_pct": 50.2,
+   "pe_highlight": "red",
+   "score": 2,
+   "score_raw": 1.5,
+   "score_h": 1.5,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "DHR scores 2/10 \u2014 Weak (company quality).\nHealth dots: ROIC 6.2% \u00b7 Margins n/a \u00b7 FCF YoY +19.1% \u00b7 conversion 1.32\u00d7 \u00b7 R40 27 \u00b7 Revenue +8.3% \u00b7 Net debt \u00b7 interest coverage 17.0\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 39.5 vs its 15y median of 26.3, forward P/E 25.7.\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    null,
+    null,
+    "a",
+    "a",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 6.2% \u00b7 Margins n/a \u00b7 FCF YoY +19.1% \u00b7 conversion 1.32\u00d7 \u00b7 R40 27 \u00b7 Revenue +8.3% \u00b7 Net debt \u00b7 interest coverage 17.0\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 6.2,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 19.1,
+    "fcf_conv": 1.32,
+    "r40": 26.8,
+    "rev_growth": 8.3,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 17.0,
+    "sbc_pct": null
+   },
+   "peg_read": 2.76,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +50% vs own history \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 26 vs growth 9%",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "DIS",
    "status": "touch",
-   "latest": 129.12,
+   "latest": 136.27,
    "month_of": "2026-12",
    "mid": 108.8,
    "upper": 128.47,
-   "dist_to_upper_pct": 0.5,
+   "dist_to_upper_pct": 6.1,
    "months_touching": 2,
    "rsi": 62.0,
    "rsi_prev": 53.7,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.11,
-   "market_cap": 220540780544,
-   "pe": 22.5,
-   "forward_pe": 15.0,
-   "ps": 2.15,
-   "fcf_yield": 3.4,
+   "market_cap": 232753217536,
+   "pe": 24.2,
+   "forward_pe": 15.8,
+   "ps": 2.27,
+   "fcf_yield": 3.2,
    "revenue_growth": 15.5,
    "rule40": 37.5,
    "rule40_fcf": 22.8,
@@ -4673,23 +6200,23 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.58,
    "analyst_count": 32,
-   "analyst_target": 138.43,
+   "analyst_target": 139.9,
    "beta": 1.35,
    "logo": "https://assets.parqet.com/logos/symbol/DIS",
-   "short_pct": 1.4,
-   "days_to_cover": 2.3,
+   "short_pct": 1.8,
+   "days_to_cover": 3.0,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 418383,
+   "insider_buy_shares_6m": 414843,
    "insider_buy_trans_6m": 35,
    "insider_sell_shares_6m": 371686,
    "insider_sell_trans_6m": 14,
-   "insider_net_shares_6m": 46697,
-   "insider_pct_buy_6m": 14.8,
+   "insider_net_shares_6m": 43157,
+   "insider_pct_buy_6m": 14.6,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 43870013,
    "insider_net_dollars_3m": -43870013,
@@ -4726,64 +6253,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 9,
    "pe10y": 19.6,
    "pe10y_years": 9,
-   "pe15y_vs": 15,
+   "pe15y_vs": 23,
    "fv_growth": -5.2,
    "fv_window": 10,
    "fair_pe": 8.5,
-   "fair_value": 64.8,
-   "fv_pct": 99.3,
-   "fv_eps": 7.62,
+   "fair_value": 64.83,
+   "fv_pct": 110.2,
+   "fv_eps": 7.63,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2026-09-30",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 63.43
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 38.914
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 16.812
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 5.605
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 16.497
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 14.212
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 2.285
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 3.564
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 10.648
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -4845,17 +6325,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "label_zh": "\u51c0\u5229\u6da6",
       "value": 10.648
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 63.43
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 38.914
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 16.812
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 5.605
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 16.497
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 14.212
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 2.285
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 3.564
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 10.648
+     }
     ]
    },
-   "sma4h": "down",
-   "ttm_high": 134.39,
+   "sma4h": "up",
+   "ttm_high": 136.64,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
-   "pe_ttm_high": 23.4,
-   "put_call": 0.2,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": 0,
+   "pe_ttm_high": 24.3,
+   "put_call": 0.95,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    101.4,
     107.22,
     109.74,
     111.65,
@@ -4866,7 +6392,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     126.26,
     129.03,
     130.68,
-    129.12
+    129.12,
+    136.27
    ],
    "earn_surprise": [
     5.4,
@@ -4897,7 +6424,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 14.8,
+   "pe_vs_own_pct": 23.5,
    "pe_highlight": "red",
    "score": 6,
    "score_raw": 4.5,
@@ -4933,28 +6460,28 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    },
    "peg_read": null,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +15% vs own history \u00b7 FCF yield 3.4% \u00b7 Fwd P/E 15 vs growth -5%",
+   "value_tip": "Value \u2014 P/E +24% vs own history \u00b7 FCF yield 3.2% \u00b7 Fwd P/E 16 vs growth -5%",
    "news": []
   },
   {
    "ticker": "DLTR",
    "status": "touch",
-   "latest": 151.14,
+   "latest": 147.31,
    "month_of": "2026-12",
    "mid": 112.91,
    "upper": 144.99,
-   "dist_to_upper_pct": 4.2,
+   "dist_to_upper_pct": 1.6,
    "months_touching": 2,
    "rsi": 62.7,
    "rsi_prev": 58.9,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.71,
-   "market_cap": 28099876864,
-   "pe": 18.3,
-   "forward_pe": 18.9,
-   "ps": 1.38,
-   "fcf_yield": 4.1,
+   "market_cap": 27387803648,
+   "pe": 17.8,
+   "forward_pe": 18.5,
+   "ps": 1.34,
+   "fcf_yield": 4.2,
    "revenue_growth": 6.9,
    "rule40": 19.1,
    "rule40_fcf": 12.6,
@@ -4967,34 +6494,34 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "sector": "Consumer Defensive",
    "name": "Dollar Tree, Inc.",
    "analyst_rec": "hold",
-   "analyst_mean": 2.53,
-   "analyst_count": 27,
-   "analyst_target": 153.85,
+   "analyst_mean": 2.59,
+   "analyst_count": 26,
+   "analyst_target": 153.42,
    "beta": 0.64,
    "logo": "https://assets.parqet.com/logos/symbol/DLTR",
-   "short_pct": 6.7,
-   "days_to_cover": 4.3,
+   "short_pct": 6.3,
+   "days_to_cover": 4.2,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 610885,
-   "insider_buy_trans_6m": 9,
-   "insider_sell_shares_6m": 2238406,
+   "insider_buy_shares_6m": 8715,
+   "insider_buy_trans_6m": 8,
+   "insider_sell_shares_6m": 11012,
    "insider_sell_trans_6m": 5,
-   "insider_net_shares_6m": -1627521,
-   "insider_pct_buy_6m": 31.9,
+   "insider_net_shares_6m": -2297,
+   "insider_pct_buy_6m": 3.0,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 636919,
-   "insider_net_dollars_3m": -636919,
+   "insider_sell_dollars_3m": 1095243,
+   "insider_net_dollars_3m": -1095243,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 2,
+   "insider_sell_trans_3m": 3,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 4266,
+   "insider_sell_shares_3m": 7327,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 149.3,
+   "insider_avg_sell_price_3m": 149.48,
    "insider_dollars_partial": false,
    "fcf_ttm": 1977100000,
    "fcf_qoq": 27.0,
@@ -5005,54 +6532,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 12,
    "pe10y": 20.2,
    "pe10y_years": 10,
-   "pe15y_vs": -9,
+   "pe15y_vs": -12,
    "fv_growth": 4.3,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 122.45,
-   "fv_pct": 23.4,
+   "fv_pct": 20.3,
    "fv_eps": 8.16,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2026-01-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 12.345
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 7.067
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 5.469
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.598
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.598
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.404
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.226
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -5110,17 +6600,53 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.226,
       "yoy": 17.5
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 12.345
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 7.067
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 5.469
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.598
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.598
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.404
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.226
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 156.99,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -4,
+   "vs_ttm_high": -6,
    "pe_ttm_high": 19.0,
-   "put_call": 0.81,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "put_call": 3.07,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    112.16,
     118.64,
     124.18,
     125.31,
@@ -5131,7 +6657,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     148.53,
     152.82,
     147.88,
-    151.14
+    151.14,
+    147.31
    ],
    "earn_surprise": [
     25.4,
@@ -5162,7 +6689,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -9.4,
+   "pe_vs_own_pct": -11.9,
    "pe_highlight": null,
    "score": 6,
    "score_raw": 4.0,
@@ -5196,9 +6723,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 20.1,
     "sbc_pct": 0.3
    },
-   "peg_read": 4.4,
+   "peg_read": 4.3,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -9% vs own history \u00b7 FCF yield 4.1% \u00b7 Fwd P/E 19 vs growth 4%",
+   "value_tip": "Value \u2014 P/E -12% vs own history \u00b7 FCF yield 4.2% \u00b7 Fwd P/E 18 vs growth 4%",
    "news": [
     {
      "title": "Dollar Tree Just Crushed Earnings Expectations. 3 Reasons DLTR Stock Could Keep Climbing in 2027",
@@ -5226,41 +6753,41 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "DRI",
    "status": "touch",
-   "latest": 245.37,
+   "latest": 244.86,
    "month_of": "2026-12",
    "mid": 203.54,
    "upper": 233.88,
-   "dist_to_upper_pct": 4.9,
+   "dist_to_upper_pct": 4.7,
    "months_touching": 2,
    "rsi": 66.5,
    "rsi_prev": 60.4,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.71,
-   "market_cap": 27761952768,
-   "pe": 23.8,
-   "forward_pe": 19.8,
-   "ps": 2.08,
-   "fcf_yield": 2.9,
-   "revenue_growth": 5.1,
-   "rule40": 21.1,
-   "rule40_fcf": 11.0,
+   "market_cap": 27704250368,
+   "pe": 23.2,
+   "forward_pe": 19.6,
+   "ps": 2.04,
+   "fcf_yield": 4.4,
+   "revenue_growth": 6.0,
+   "rule40": 22.0,
+   "rule40_fcf": 15.0,
    "ebitda_margin": 16.0,
    "r40_driver": "margin",
-   "debt_to_equity": 4.15,
-   "cash": 220500000,
-   "debt": 8590100480,
-   "net_cash": -8369600480,
+   "debt_to_equity": 4.31,
+   "cash": 199700000,
+   "debt": 8615100416,
+   "net_cash": -8415400416,
    "sector": "Consumer Cyclical",
    "name": "Darden Restaurants, Inc.",
    "analyst_rec": "buy",
    "analyst_mean": 1.9,
    "analyst_count": 26,
-   "analyst_target": 252.88,
+   "analyst_target": 259.27,
    "beta": 0.59,
    "logo": "https://assets.parqet.com/logos/symbol/DRI",
-   "short_pct": 9.2,
-   "days_to_cover": 6.8,
+   "short_pct": 8.6,
+   "days_to_cover": 6.7,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
@@ -5272,7 +6799,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_sell_shares_6m": 76767,
    "insider_sell_trans_6m": 8,
    "insider_net_shares_6m": 66041,
-   "insider_pct_buy_6m": 52.0,
+   "insider_pct_buy_6m": 52.1,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 447565,
    "insider_net_dollars_3m": -447565,
@@ -5292,146 +6819,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 20.6,
    "pe10y_years": 10,
-   "pe15y_vs": 20,
+   "pe15y_vs": 17,
    "fv_growth": 10.8,
    "fv_window": 10,
    "fair_pe": 15.0,
-   "fair_value": 169.15,
-   "fv_pct": 45.1,
-   "fv_eps": 11.28,
+   "fair_value": 169.3,
+   "fv_pct": 44.6,
+   "fv_eps": 11.29,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2026-05-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 10.349
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.862
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.695
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.56
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.607
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.389
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.218
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.175
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.214
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 13.211,
-      "yoy": 9.4
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 10.349,
-      "yoy": 9.7
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 2.862,
-      "yoy": 8.3
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.695,
-      "yoy": 0.7
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.56,
-      "yoy": 8.3
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 1.607,
-      "yoy": 11.9
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 0.218,
-      "yoy": -12.4
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 1.389,
-      "yoy": 17.0
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.175,
-      "yoy": 28.7
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 1.214,
-      "yoy": 15.5
-     }
-    ]
-   },
    "sma4h": "up",
    "ttm_high": 250.53,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -2,
-   "pe_ttm_high": 24.3,
-   "put_call": 0.65,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 23.7,
+   "put_call": 0.12,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    198.71,
     197.66,
     216.35,
     212.4,
@@ -5442,23 +6845,23 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     243.26,
     243.13,
     231.92,
-    245.37
+    245.37,
+    244.86
    ],
    "earn_surprise": [
+    -2.0,
     -0.2,
-    0.6,
-    0.3
+    0.6
    ],
-   "est_rev_pct": -0.0,
+   "est_rev_pct": 0.0,
    "est_rev_up": 4,
    "est_rev_down": 0,
    "est_rev_state": "flat",
    "int_coverage": 8.1,
-   "shares_3y": -5.4,
-   "margin_trend": 0.2,
+   "margin_trend": null,
    "month_change_pct": 10.94,
    "trap_count": 1,
-   "opp_count": 1,
+   "opp_count": 0,
    "trap_flag": false,
    "opp_flag": false,
    "trap_tip": null,
@@ -5473,43 +6876,43 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 19.6,
+   "pe_vs_own_pct": 16.6,
    "pe_highlight": null,
-   "score": 4,
-   "score_raw": 2.5,
-   "score_h": 2.5,
-   "score_tier": "Mixed",
+   "score": 1,
+   "score_raw": 1.0,
+   "score_h": 1.0,
+   "score_tier": "Weak",
    "score_na": false,
-   "score_missing": 0,
-   "score_tip": "DRI scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 13.6% \u00b7 Gross margin 21.7% (+0.0pp) \u00b7 Margin trend +0.2pp \u00b7 FCF margin 7.6% \u00b7 FCF YoY -40.7% \u00b7 conversion 0.86\u00d7 \u00b7 R40 11 \u00b7 Revenue +5.1% \u00b7 Net debt/EBITDA 3.8\u00d7 \u00b7 interest coverage 8.1\u00d7 \u00b7 SBC 0.6% of revenue\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.",
+   "score_missing": 3,
+   "score_tip": "DRI scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 13.6% \u00b7 Margins n/a \u00b7 FCF YoY -40.7% \u00b7 conversion 0.86\u00d7 \u00b7 R40 15 \u00b7 Revenue +6.0% \u00b7 Net debt \u00b7 interest coverage 8.1\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
+    null,
+    null,
+    "r",
     "a",
     "r",
-    "r",
-    "a",
-    "r",
-    "g"
+    null
    ],
-   "health_tip": "Health \u2014 ROIC 13.6% \u00b7 Gross margin 21.7% (+0.0pp) \u00b7 Margin trend +0.2pp \u00b7 FCF margin 7.6% \u00b7 FCF YoY -40.7% \u00b7 conversion 0.86\u00d7 \u00b7 R40 11 \u00b7 Revenue +5.1% \u00b7 Net debt/EBITDA 3.8\u00d7 \u00b7 interest coverage 8.1\u00d7 \u00b7 SBC 0.6% of revenue",
+   "health_tip": "Health \u2014 ROIC 13.6% \u00b7 Margins n/a \u00b7 FCF YoY -40.7% \u00b7 conversion 0.86\u00d7 \u00b7 R40 15 \u00b7 Revenue +6.0% \u00b7 Net debt \u00b7 interest coverage 8.1\u00d7 \u00b7 Dilution n/a",
    "health_vals": {
     "roic": 13.6,
-    "gm": 21.7,
-    "gm_trend": 0.0,
-    "margin_trend": 0.2,
-    "fcf_margin": 7.6,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
     "fcf_yoy": -40.7,
     "fcf_conv": 0.86,
-    "r40": 11.0,
-    "rev_growth": 5.1,
+    "r40": 15.0,
+    "rev_growth": 6.0,
     "earn_surprise": null,
-    "nd_ebitda": 3.85,
+    "nd_ebitda": null,
     "int_coverage": 8.1,
-    "sbc_pct": 0.6
+    "sbc_pct": null
    },
-   "peg_read": 1.83,
+   "peg_read": 1.81,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +20% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 20 vs growth 11%",
+   "value_tip": "Value \u2014 P/E +17% vs own history \u00b7 FCF yield 4.4% \u00b7 Fwd P/E 20 vs growth 11%",
    "news": [
     {
      "title": "Darden (DRI) Stock Looks Fully Valued On Its 8% Dividend Raise",
@@ -5523,21 +6926,21 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "ECL",
    "status": "near",
-   "latest": 302.02,
+   "latest": 306.82,
    "month_of": "2026-12",
    "mid": 274.65,
    "upper": 307.86,
-   "dist_to_upper_pct": -1.9,
+   "dist_to_upper_pct": -0.3,
    "months_touching": 2,
    "rsi": 62.4,
    "rsi_prev": 61.0,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.11,
-   "market_cap": 84706877440,
-   "pe": 41.1,
-   "forward_pe": 32.0,
-   "ps": 4.88,
+   "market_cap": 86053126144,
+   "pe": 41.7,
+   "forward_pe": 32.5,
+   "ps": 4.95,
    "fcf_yield": 1.7,
    "revenue_growth": 12.7,
    "rule40": 37.4,
@@ -5556,20 +6959,20 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 347.33,
    "beta": 0.84,
    "logo": "https://assets.parqet.com/logos/symbol/ECL",
-   "short_pct": 1.5,
-   "days_to_cover": 2.5,
+   "short_pct": 1.6,
+   "days_to_cover": 2.7,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 48766,
-   "insider_buy_trans_6m": 21,
+   "insider_buy_shares_6m": 53264,
+   "insider_buy_trans_6m": 22,
    "insider_sell_shares_6m": 43060,
    "insider_sell_trans_6m": 4,
-   "insider_net_shares_6m": 5706,
-   "insider_pct_buy_6m": 5.7,
+   "insider_net_shares_6m": 10204,
+   "insider_pct_buy_6m": 6.2,
    "insider_buy_dollars_3m": 184875,
    "insider_sell_dollars_3m": 5358651,
    "insider_net_dollars_3m": -5173776,
@@ -5598,59 +7001,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 35.3,
    "pe10y_years": 10,
-   "pe15y_vs": 27,
+   "pe15y_vs": 29,
    "fv_growth": 3.9,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 122.75,
-   "fv_pct": 146.1,
+   "fv_pct": 150.0,
    "fv_eps": 8.18,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 8.931
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 7.15
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 4.258
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.892
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.548
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.344
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.455
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 2.093
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -5714,17 +7075,56 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 2.093,
       "yoy": -1.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 8.931
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 7.15
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 4.258
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.892
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.548
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.344
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.455
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 2.093
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 318.93,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -5,
-   "pe_ttm_high": 43.4,
-   "put_call": 0.24,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 43.3,
    "spark": [
-    272.95,
     281.06,
     288.1,
     287.74,
@@ -5735,7 +7135,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     310.81,
     312.47,
     302.21,
-    302.02
+    302.02,
+    306.82
    ],
    "earn_surprise": [
     0.3,
@@ -5765,8 +7166,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 41.1 vs its 14y median of 32.4, forward P/E 32.0.",
-   "pe_vs_own_pct": 26.9,
+   "overvalued_tip": "Overvalued \u2014 P/E 41.7 vs its 14y median of 32.4, forward P/E 32.5.",
+   "pe_vs_own_pct": 28.7,
    "pe_highlight": "red",
    "score": 5,
    "score_raw": 3.5,
@@ -5774,7 +7175,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "ECL scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 10.7% \u00b7 Gross margin 43.9% (-0.7pp) \u00b7 Margin trend -1.0pp \u00b7 FCF margin 10.3% \u00b7 FCF YoY -15.0% \u00b7 conversion 0.86\u00d7 \u00b7 R40 21 \u00b7 Revenue +12.7% \u00b7 Net debt/EBITDA 3.3\u00d7 \u00b7 interest coverage 9.3\u00d7 \u00b7 SBC 0.8% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 41.1 vs its 14y median of 32.4, forward P/E 32.0.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "ECL scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 10.7% \u00b7 Gross margin 43.9% (-0.7pp) \u00b7 Margin trend -1.0pp \u00b7 FCF margin 10.3% \u00b7 FCF YoY -15.0% \u00b7 conversion 0.86\u00d7 \u00b7 R40 21 \u00b7 Revenue +12.7% \u00b7 Net debt/EBITDA 3.3\u00d7 \u00b7 interest coverage 9.3\u00d7 \u00b7 SBC 0.8% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 41.7 vs its 14y median of 32.4, forward P/E 32.5.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
     "r",
@@ -5800,9 +7201,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 9.3,
     "sbc_pct": 0.8
    },
-   "peg_read": 8.21,
+   "peg_read": 8.33,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +27% vs own history \u00b7 FCF yield 1.7% \u00b7 Fwd P/E 32 vs growth 4%",
+   "value_tip": "Value \u2014 P/E +29% vs own history \u00b7 FCF yield 1.7% \u00b7 Fwd P/E 32 vs growth 4%",
    "news": [
     {
      "title": "Ecolab Raises Long-Term Targets as AI Infrastructure Opens a $60 Billion Opportunity",
@@ -5814,23 +7215,526 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "ED",
+   "status": "near",
+   "latest": 118.09,
+   "month_of": "2026-12",
+   "mid": 106.54,
+   "upper": 119.31,
+   "dist_to_upper_pct": -1.0,
+   "months_touching": 0,
+   "rsi": 61.9,
+   "rsi_prev": 60.3,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 1.3,
+   "market_cap": 43833118720,
+   "pe": 18.8,
+   "forward_pe": 18.2,
+   "ps": 2.43,
+   "fcf_yield": -3.1,
+   "revenue_growth": 8.5,
+   "rule40": 43.4,
+   "rule40_fcf": 1.1,
+   "ebitda_margin": 34.9,
+   "r40_driver": "margin",
+   "debt_to_equity": 1.06,
+   "cash": 100000000,
+   "debt": 27989000192,
+   "net_cash": -27889000192,
+   "sector": "Utilities",
+   "name": "Consolidated Edison, Inc.",
+   "analyst_rec": "hold",
+   "analyst_mean": 3.21,
+   "analyst_count": 17,
+   "analyst_target": 114.32,
+   "beta": 0.22,
+   "logo": "https://assets.parqet.com/logos/symbol/ED",
+   "short_pct": 3.8,
+   "days_to_cover": 4.3,
+   "high_debt": true,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 0,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": null,
+   "insider_dollars_partial": false,
+   "fcf_ttm": -1050000000,
+   "fcf_qoq": -21.8,
+   "fcf_yoy": -35.1,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 17.4,
+   "pe15y_years": 15,
+   "pe10y": 17.8,
+   "pe10y_years": 10,
+   "pe15y_vs": 8,
+   "fv_growth": 3.9,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 91.69,
+   "fv_pct": 28.8,
+   "fv_eps": 6.11,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 16.918,
+      "yoy": 10.9
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 7.909,
+      "yoy": 11.6
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 9.009,
+      "yoy": 10.3
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 6.009,
+      "yoy": 10.6
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 3.0,
+      "yoy": 9.8
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.403,
+      "yoy": -32.2
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 2.597,
+      "yoy": 21.5
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.574,
+      "yoy": 80.5
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 2.023,
+      "yoy": 11.2
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 7.909
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 9.009
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 6.009
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 3.0
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.597
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.403
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.574
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 2.023
+     }
+    ]
+   },
+   "sma4h": "flat",
+   "ttm_high": 122.75,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 19.5,
+   "put_call": 0.71,
+   "put_call_expiry": "2027-02-19",
+   "spark": [
+    105.31,
+    111.42,
+    114.88,
+    115.77,
+    117.68,
+    120.1,
+    119.36,
+    120.18,
+    121.69,
+    116.56,
+    114.96,
+    118.09
+   ],
+   "earn_surprise": [
+    2.0,
+    7.4,
+    -3.8
+   ],
+   "est_rev_pct": 0.1,
+   "est_rev_up": 3,
+   "est_rev_down": 1,
+   "est_rev_state": "flat",
+   "int_coverage": 3.1,
+   "shares_3y": 0.8,
+   "margin_trend": -0.2,
+   "month_change_pct": 2.1,
+   "trap_count": 1,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 8.0,
+   "pe_highlight": null,
+   "score": 1,
+   "score_raw": 1.0,
+   "score_h": 1.0,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 1,
+   "score_tip": "ED scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 4.8% \u00b7 Gross margin 53.7% (+1.2pp) \u00b7 Margin trend -0.2pp \u00b7 FCF margin -5.8% \u00b7 FCF YoY -35.1% \u00b7 conversion -0.46\u00d7 \u00b7 R40 1 \u00b7 Revenue +8.5% \u00b7 Net debt/EBITDA 4.2\u00d7 \u00b7 interest coverage 3.1\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    "a",
+    "r",
+    "r",
+    "a",
+    "r",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 4.8% \u00b7 Gross margin 53.7% (+1.2pp) \u00b7 Margin trend -0.2pp \u00b7 FCF margin -5.8% \u00b7 FCF YoY -35.1% \u00b7 conversion -0.46\u00d7 \u00b7 R40 1 \u00b7 Revenue +8.5% \u00b7 Net debt/EBITDA 4.2\u00d7 \u00b7 interest coverage 3.1\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 4.8,
+    "gm": 53.7,
+    "gm_trend": 1.2,
+    "margin_trend": -0.2,
+    "fcf_margin": -5.8,
+    "fcf_yoy": -35.1,
+    "fcf_conv": -0.46,
+    "r40": 1.1,
+    "rev_growth": 8.5,
+    "earn_surprise": null,
+    "nd_ebitda": 4.21,
+    "int_coverage": 3.1,
+    "sbc_pct": null
+   },
+   "peg_read": 4.67,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +8% vs own history \u00b7 FCF yield -3.1% \u00b7 Fwd P/E 18 vs growth 4%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "EG",
+   "status": "near",
+   "latest": 403.25,
+   "month_of": "2026-12",
+   "mid": 351.47,
+   "upper": 410.58,
+   "dist_to_upper_pct": -1.8,
+   "months_touching": 2,
+   "rsi": 65.7,
+   "rsi_prev": 62.7,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 1.06,
+   "market_cap": 14937587712,
+   "pe": 8.4,
+   "forward_pe": 6.6,
+   "ps": 0.92,
+   "fcf_yield": 10.9,
+   "revenue_growth": -14.4,
+   "rule40_fcf": -4.4,
+   "debt_to_equity": 0.25,
+   "cash": 4041999872,
+   "debt": 3590000128,
+   "net_cash": 451999744,
+   "sector": "Financial Services",
+   "name": "Everest Group, Ltd.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.47,
+   "analyst_count": 16,
+   "analyst_target": 440.69,
+   "beta": 0.21,
+   "logo": "https://assets.parqet.com/logos/symbol/EG",
+   "short_pct": 4.3,
+   "days_to_cover": 3.2,
+   "high_debt": false,
+   "undervalued": true,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 598,
+   "insider_buy_trans_6m": 7,
+   "insider_sell_shares_6m": 7644,
+   "insider_sell_trans_6m": 3,
+   "insider_net_shares_6m": -7046,
+   "insider_pct_buy_6m": 0.2,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 3158079,
+   "insider_net_dollars_3m": -3158079,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 3,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 7644,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 413.14,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 2377000000,
+   "fcf_qoq": -14.8,
+   "fcf_yoy": -38.2,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 9.1,
+   "pe15y_years": 14,
+   "pe10y": 11.3,
+   "pe10y_years": 10,
+   "pe15y_vs": -8,
+   "fv_growth": 18.0,
+   "fv_window": 10,
+   "fair_pe": 18.0,
+   "fair_value": 982.94,
+   "fv_pct": -59.0,
+   "fv_eps": 54.61,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 17.218,
+      "yoy": 0.8
+     },
+     {
+      "id": "opex",
+      "label": "Operating expenses",
+      "label_zh": "\u8fd0\u8425\u652f\u51fa",
+      "value": 15.331,
+      "yoy": -1.6
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 1.887,
+      "yoy": 26.4
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.296,
+      "yoy": 146.7
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 1.591,
+      "yoy": 15.9
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "opex",
+      "value": 15.331
+     },
+     {
+      "from": "rev",
+      "to": "pre",
+      "value": 1.887
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.296
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.591
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 437.77,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -8,
+   "pe_ttm_high": 9.1,
+   "spark": [
+    366.6,
+    387.23,
+    396.69,
+    409.0,
+    409.14,
+    425.14,
+    419.96,
+    433.91,
+    416.28,
+    388.3,
+    389.61,
+    403.25
+   ],
+   "earn_surprise": [
+    -4.4,
+    2.2,
+    15.2
+   ],
+   "est_rev_pct": 1.6,
+   "est_rev_up": 5,
+   "est_rev_down": 5,
+   "est_rev_state": "flat",
+   "int_coverage": 13.5,
+   "shares_3y": 8.5,
+   "margin_trend": null,
+   "month_change_pct": 4.83,
+   "trap_count": 2,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": -7.7,
+   "pe_highlight": "green",
+   "score": 1,
+   "score_raw": 1.0,
+   "score_h": 1.0,
+   "score_tier": "Weak",
+   "score_na": true,
+   "score_missing": 5,
+   "score_tip": "EG scores 1/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -38.2% \u00b7 conversion 1.50\u00d7 \u00b7 R40 n/a \u00b7 Revenue -14.4% \u00b7 Leverage n/a \u00b7 SBC 0.4% of revenue\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    null,
+    null,
+    null,
+    "r",
+    null,
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -38.2% \u00b7 conversion 1.50\u00d7 \u00b7 R40 n/a \u00b7 Revenue -14.4% \u00b7 Leverage n/a \u00b7 SBC 0.4% of revenue",
+   "health_vals": {
+    "roic": null,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": -38.2,
+    "fcf_conv": 1.5,
+    "r40": null,
+    "rev_growth": -14.4,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 13.5,
+    "sbc_pct": 0.4
+   },
+   "peg_read": 0.37,
+   "value_verdict": "shrinking",
+   "value_tip": "Value \u2014 P/E -8% vs own history \u00b7 FCF yield 10.9% \u00b7 Fwd P/E 7 vs growth 18% \u00b7 Revenue shrinking (-14.4%) \u2014 no PEG read; multiple alone would read Cheap",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "EW",
    "status": "touch",
-   "latest": 105.9,
+   "latest": 106.12,
    "month_of": "2026-12",
    "mid": 84.66,
    "upper": 97.99,
-   "dist_to_upper_pct": 8.1,
+   "dist_to_upper_pct": 8.3,
    "months_touching": 2,
    "rsi": 66.0,
    "rsi_prev": 58.1,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.09,
-   "market_cap": 60892499968,
-   "pe": 61.6,
-   "forward_pe": 31.1,
-   "ps": 9.12,
+   "market_cap": 61019000832,
+   "pe": 61.7,
+   "forward_pe": 31.2,
+   "ps": 9.14,
    "fcf_yield": 1.9,
    "revenue_growth": 10.5,
    "rule40": 41.9,
@@ -5849,8 +7753,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 118.8,
    "beta": 0.77,
    "logo": "https://assets.parqet.com/logos/symbol/EW",
-   "short_pct": 1.9,
-   "days_to_cover": 2.3,
+   "short_pct": 2.1,
+   "days_to_cover": 2.6,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -5896,59 +7800,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "fv_window": 10,
    "fair_pe": 17.3,
    "fair_value": 52.16,
-   "fv_pct": 103.0,
+   "fv_pct": 103.5,
    "fv_eps": 3.02,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2024-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.118
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 4.322
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.053
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.789
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.48
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.48
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.068
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.152
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.396
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -6019,17 +7876,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.396,
       "yoy": 14.4
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.118
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 4.322
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.053
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.789
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.48
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.48
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.068
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.152
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.396
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 108.94,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -3,
-   "pe_ttm_high": 63.4,
-   "put_call": 0.08,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 63.3,
+   "put_call": 4.19,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    85.15,
     85.21,
     86.6,
     89.07,
@@ -6040,7 +7943,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     106.0,
     107.67,
     105.83,
-    105.9
+    105.9,
+    106.12
    ],
    "earn_surprise": [
     8.6,
@@ -6070,8 +7974,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 61.6 vs its 15y median of 35.9, forward P/E 31.1.",
-   "pe_vs_own_pct": 71.6,
+   "overvalued_tip": "Overvalued \u2014 P/E 61.7 vs its 15y median of 35.9, forward P/E 31.2.",
+   "pe_vs_own_pct": 71.9,
    "pe_highlight": "red",
    "score": 9,
    "score_raw": 6.5,
@@ -6079,7 +7983,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Strongest",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "EW scores 9/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 18.5% \u00b7 Gross margin 78.1% (+1.0pp) \u00b7 Margin trend +2.2pp \u00b7 FCF margin 20.9% \u00b7 FCF YoY +110.3% \u00b7 conversion 1.27\u00d7 \u00b7 R40 28 \u00b7 Revenue +10.5% \u00b7 Net cash \u00b7 interest coverage 63.4\u00d7 \u00b7 SBC 2.6% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 61.6 vs its 15y median of 35.9, forward P/E 31.1.\nScore scaled to /10 from the 7 quality points (raw 6.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "EW scores 9/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 18.5% \u00b7 Gross margin 78.1% (+1.0pp) \u00b7 Margin trend +2.2pp \u00b7 FCF margin 20.9% \u00b7 FCF YoY +110.3% \u00b7 conversion 1.27\u00d7 \u00b7 R40 28 \u00b7 Revenue +10.5% \u00b7 Net cash \u00b7 interest coverage 63.4\u00d7 \u00b7 SBC 2.6% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 61.7 vs its 15y median of 35.9, forward P/E 31.2.\nScore scaled to /10 from the 7 quality points (raw 6.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     "g",
@@ -6111,24 +8015,309 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "news": []
   },
   {
-   "ticker": "EXR",
+   "ticker": "EXPD",
    "status": "near",
-   "latest": 155.89,
+   "latest": 202.91,
+   "month_of": "2026-12",
+   "mid": 148.6,
+   "upper": 206.83,
+   "dist_to_upper_pct": -1.9,
+   "months_touching": 0,
+   "rsi": 74.3,
+   "rsi_prev": 74.2,
+   "rsi_dir": "flat",
+   "overbought": true,
+   "vol_ratio": 1.18,
+   "market_cap": 26197846016,
+   "pe": 25.6,
+   "forward_pe": 21.0,
+   "ps": 1.98,
+   "fcf_yield": 3.0,
+   "revenue_growth": 41.9,
+   "rule40": 52.6,
+   "rule40_fcf": 47.9,
+   "ebitda_margin": 10.7,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.25,
+   "cash": 1092464000,
+   "debt": 575835008,
+   "net_cash": 516628992,
+   "sector": "Industrials",
+   "name": "Expeditors International of Washington, Inc.",
+   "analyst_rec": "none",
+   "analyst_count": 16,
+   "analyst_target": 206.5,
+   "beta": 1.06,
+   "logo": "https://assets.parqet.com/logos/symbol/EXPD",
+   "short_pct": 3.8,
+   "days_to_cover": 3.4,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 1400,
+   "insider_buy_trans_6m": 1,
+   "insider_sell_shares_6m": 2500,
+   "insider_sell_trans_6m": 1,
+   "insider_net_shares_6m": -1100,
+   "insider_pct_buy_6m": 0.2,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 480325,
+   "insider_net_dollars_3m": -480325,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 2500,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 192.13,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 927871000,
+   "fcf_qoq": 0.4,
+   "fcf_yoy": 2.1,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "ADD",
+     "shares": 112383,
+     "dollars": 21630356,
+     "pct": 46.7,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 21630356,
+   "pe15y": 23.0,
+   "pe15y_years": 15,
+   "pe10y": 22.7,
+   "pe10y_years": 10,
+   "pe15y_vs": 11,
+   "fv_growth": 12.1,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 137.53,
+   "fv_pct": 47.5,
+   "fv_eps": 9.17,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 11.069,
+      "yoy": 4.4
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 9.639,
+      "yoy": 4.2
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 1.43,
+      "yoy": 6.0
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 0.04,
+      "yoy": 21.2
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 0.337,
+      "yoy": 22.5
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 1.053,
+      "yoy": 1.2
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 1.094,
+      "yoy": -0.1
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.282,
+      "yoy": -0.4
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 0.812,
+      "yoy": 0.0
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 9.639
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.43
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.04
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.337
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.053
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.053
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.282
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.812
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 209.38,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 26.4,
+   "put_call": 0.08,
+   "put_call_expiry": "2027-02-19",
+   "spark": [
+    192.45,
+    195.11,
+    195.41,
+    198.04,
+    183.86,
+    194.01,
+    191.78,
+    198.65,
+    206.97,
+    201.22,
+    199.45,
+    202.91
+   ],
+   "earn_surprise": [
+    18.9,
+    19.9,
+    27.8
+   ],
+   "est_rev_pct": 18.8,
+   "est_rev_up": 15,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "shares_3y": -17.1,
+   "margin_trend": 0.7,
+   "month_change_pct": 0.15,
+   "trap_count": 0,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": true,
+   "share_flag_tip": "Buying back shares \u2014 shares outstanding down 17.1% over 3 years, so each share owns a bigger slice of the company.",
+   "overvalued": true,
+   "screaming_sell": true,
+   "near_screaming_sell": false,
+   "overvalued_tip": "Overvalued \u2014 P/E 25.6 vs its 15y median of 23.0, forward P/E 21.0.",
+   "pe_vs_own_pct": 11.3,
+   "pe_highlight": null,
+   "score": 9,
+   "score_raw": 6.0,
+   "score_h": 6.0,
+   "score_tier": "Strongest",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "EXPD scores 9/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 56.9% \u00b7 Gross margin 12.9% (-0.0pp) \u00b7 Margin trend +0.7pp \u00b7 FCF margin 7.0% \u00b7 FCF YoY +2.1% \u00b7 conversion 0.89\u00d7 \u00b7 R40 48 \u00b7 Revenue +41.9% \u00b7 Net cash \u00b7 SBC 0.6% of revenue \u00b7 buyback\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 17.1% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 25.6 vs its 15y median of 23.0, forward P/E 21.0.\nScore scaled to /10 from the 7 quality points (raw 6/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    "a",
+    "a",
+    "g",
+    "g",
+    "g",
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC 56.9% \u00b7 Gross margin 12.9% (-0.0pp) \u00b7 Margin trend +0.7pp \u00b7 FCF margin 7.0% \u00b7 FCF YoY +2.1% \u00b7 conversion 0.89\u00d7 \u00b7 R40 48 \u00b7 Revenue +41.9% \u00b7 Net cash \u00b7 SBC 0.6% of revenue \u00b7 buyback",
+   "health_vals": {
+    "roic": 56.9,
+    "gm": 12.9,
+    "gm_trend": -0.0,
+    "margin_trend": 0.7,
+    "fcf_margin": 7.0,
+    "fcf_yoy": 2.1,
+    "fcf_conv": 0.89,
+    "r40": 47.9,
+    "rev_growth": 41.9,
+    "earn_surprise": null,
+    "nd_ebitda": -0.37,
+    "int_coverage": null,
+    "sbc_pct": 0.6
+   },
+   "peg_read": 1.74,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +11% vs own history \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 21 vs growth 12%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "EXR",
+   "status": "touch",
+   "latest": 159.13,
    "month_of": "2026-12",
    "mid": 142.29,
    "upper": 158.61,
-   "dist_to_upper_pct": -1.7,
-   "months_touching": 1,
+   "dist_to_upper_pct": 0.3,
+   "months_touching": 2,
    "rsi": 55.2,
    "rsi_prev": 51.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.07,
-   "market_cap": 34007842816,
-   "pe": 31.7,
-   "forward_pe": 31.6,
-   "ps": 9.66,
-   "fcf_yield": 4.7,
+   "market_cap": 34714656768,
+   "pe": 32.1,
+   "forward_pe": 32.2,
+   "ps": 9.86,
+   "fcf_yield": 4.6,
    "revenue_growth": 1.1,
    "rule40": 66.8,
    "rule40_fcf": 46.5,
@@ -6143,11 +8332,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 2.19,
    "analyst_count": 20,
-   "analyst_target": 167.4,
+   "analyst_target": 168.3,
    "beta": 1.05,
    "logo": "https://assets.parqet.com/logos/symbol/EXR",
-   "short_pct": 2.5,
-   "days_to_cover": 2.8,
+   "short_pct": 2.6,
+   "days_to_cover": 3.0,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -6188,64 +8377,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 29.8,
    "pe10y_years": 10,
-   "pe15y_vs": -1,
+   "pe15y_vs": 1,
    "fv_growth": 5.6,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 70.05,
-   "fv_pct": 122.5,
+   "fv_pct": 127.2,
    "fv_eps": 4.67,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.987
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.391
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.186
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.716
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.489
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.064
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.425
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.042
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.022
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -6317,17 +8459,61 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.022,
       "yoy": 13.4
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.987
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.391
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.186
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.716
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.489
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.064
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.425
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.042
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.022
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 163.74,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -5,
-   "pe_ttm_high": 33.3,
-   "put_call": 0.38,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 33.0,
    "spark": [
-    131.86,
     133.25,
     138.16,
     141.92,
@@ -6338,14 +8524,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     160.1,
     159.95,
     155.99,
-    155.89
+    155.89,
+    159.13
    ],
    "earn_surprise": [
     -0.8,
     8.6,
     3.4
    ],
-   "est_rev_pct": 1.2,
+   "est_rev_pct": 0.4,
    "est_rev_up": 0,
    "est_rev_down": 2,
    "est_rev_state": "flat",
@@ -6365,11 +8552,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "diluting": true,
    "buyback": false,
    "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 49.5% over 3 years, so each share owns a smaller slice of the company.",
-   "overvalued": false,
+   "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": false,
-   "overvalued_tip": null,
-   "pe_vs_own_pct": -0.6,
+   "overvalued_tip": "Overvalued \u2014 P/E 32.1 vs its 15y median of 31.9, forward P/E 32.2.",
+   "pe_vs_own_pct": 0.6,
    "pe_highlight": null,
    "score": 4,
    "score_raw": 2.5,
@@ -6377,7 +8564,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "EXR scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 5.3% \u00b7 Gross margin 70.7% (+0.2pp) \u00b7 Margin trend -2.5pp \u00b7 FCF margin 50.9% \u00b7 FCF YoY -14.2% \u00b7 conversion 1.87\u00d7 \u00b7 R40 46 \u00b7 Revenue +1.1% \u00b7 Net debt/EBITDA 5.8\u00d7 \u00b7 interest coverage 2.7\u00d7 \u00b7 SBC 1.1% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 49.5% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "EXR scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 5.3% \u00b7 Gross margin 70.7% (+0.2pp) \u00b7 Margin trend -2.5pp \u00b7 FCF margin 50.9% \u00b7 FCF YoY -14.2% \u00b7 conversion 1.87\u00d7 \u00b7 R40 46 \u00b7 Revenue +1.1% \u00b7 Net debt/EBITDA 5.8\u00d7 \u00b7 interest coverage 2.7\u00d7 \u00b7 SBC 1.1% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 49.5% over 3 years, so each share owns a smaller slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 32.1 vs its 15y median of 31.9, forward P/E 32.2.\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "r",
     "r",
@@ -6403,30 +8590,30 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 2.7,
     "sbc_pct": 1.1
    },
-   "peg_read": 5.64,
+   "peg_read": 5.75,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -1% vs own history \u00b7 FCF yield 4.7% \u00b7 Fwd P/E 32 vs growth 6%",
+   "value_tip": "Value \u2014 P/E +1% vs own history \u00b7 FCF yield 4.6% \u00b7 Fwd P/E 32 vs growth 6%",
    "news": []
   },
   {
    "ticker": "FFIV",
    "status": "touch",
-   "latest": 453.9,
+   "latest": 450.1,
    "month_of": "2026-12",
    "mid": 321.16,
    "upper": 441.87,
-   "dist_to_upper_pct": 2.7,
+   "dist_to_upper_pct": 1.9,
    "months_touching": 1,
    "rsi": 52.8,
    "rsi_prev": 54.3,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 1.15,
-   "market_cap": 25843290112,
-   "pe": 35.2,
-   "forward_pe": 23.5,
-   "ps": 7.56,
-   "fcf_yield": 2.3,
+   "market_cap": 25626933248,
+   "pe": 34.9,
+   "forward_pe": 23.3,
+   "ps": 7.5,
+   "fcf_yield": 2.4,
    "revenue_growth": 13.3,
    "rule40": 40.3,
    "rule40_fcf": 31.0,
@@ -6438,14 +8625,13 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "net_cash": 1344943008,
    "sector": "Technology",
    "name": "F5, Inc.",
-   "analyst_rec": "hold",
-   "analyst_mean": 2.77,
+   "analyst_rec": "none",
    "analyst_count": 9,
    "analyst_target": 439.67,
    "beta": 1.09,
    "logo": "https://assets.parqet.com/logos/symbol/FFIV",
-   "short_pct": 3.3,
-   "days_to_cover": 1.4,
+   "short_pct": 4.7,
+   "days_to_cover": 1.9,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -6486,146 +8672,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 25.9,
    "pe10y_years": 10,
-   "pe15y_vs": 43,
+   "pe15y_vs": 42,
    "fv_growth": 7.2,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 263.89,
-   "fv_pct": 72.0,
+   "fv_pct": 70.6,
    "fv_eps": 17.59,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2026-09-30",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.62
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.797
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.621
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.351
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.825
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.825
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.043
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.146
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.722
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 3.417,
-      "yoy": 10.7
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 0.62,
-      "yoy": 8.0
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 2.797,
-      "yoy": 11.3
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.621,
-      "yoy": 15.0
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 1.351,
-      "yoy": 14.2
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 0.825,
-      "yoy": 4.3
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 0.043,
-      "yoy": 152.9
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 0.868,
-      "yoy": 7.4
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.146,
-      "yoy": 25.9
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 0.722,
-      "yoy": 4.3
-     }
-    ]
-   },
    "sma4h": "up",
    "ttm_high": 483.3,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -6,
+   "vs_ttm_high": -7,
    "pe_ttm_high": 37.5,
-   "put_call": 0.85,
-   "put_call_expiry": "2027-01-15",
+   "put_call": 1.35,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    454.04,
     479.83,
     442.03,
     455.42,
@@ -6636,7 +8698,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     322.86,
     395.9,
     398.95,
-    453.9
+    453.9,
+    450.1
    ],
    "earn_surprise": [
     3.9,
@@ -6664,8 +8727,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": false,
-   "overvalued_tip": "Overvalued \u2014 P/E 35.2 vs its 15y median of 24.6, forward P/E 23.5.",
-   "pe_vs_own_pct": 43.1,
+   "overvalued_tip": "Overvalued \u2014 P/E 34.9 vs its 15y median of 24.6, forward P/E 23.3.",
+   "pe_vs_own_pct": 41.9,
    "pe_highlight": "red",
    "score": 5,
    "score_raw": 3.5,
@@ -6673,7 +8736,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "FFIV scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 25.0% \u00b7 Margins n/a \u00b7 FCF YoY -52.4% \u00b7 conversion 1.20\u00d7 \u00b7 R40 31 \u00b7 Revenue +13.3% \u00b7 Net cash \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 35.2 vs its 15y median of 24.6, forward P/E 23.5.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "FFIV scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 25.0% \u00b7 Margins n/a \u00b7 FCF YoY -52.4% \u00b7 conversion 1.20\u00d7 \u00b7 R40 31 \u00b7 Revenue +13.3% \u00b7 Net cash \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 34.9 vs its 15y median of 24.6, forward P/E 23.3.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     null,
@@ -6699,31 +8762,366 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 3.26,
+   "peg_read": 3.24,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +43% vs own history \u00b7 FCF yield 2.3% \u00b7 Fwd P/E 24 vs growth 7%",
+   "value_tip": "Value \u2014 P/E +42% vs own history \u00b7 FCF yield 2.4% \u00b7 Fwd P/E 23 vs growth 7%",
+   "news": []
+  },
+  {
+   "ticker": "FOX",
+   "status": "touch",
+   "latest": 66.17,
+   "month_of": "2026-12",
+   "mid": 55.43,
+   "upper": 65.8,
+   "dist_to_upper_pct": 0.6,
+   "months_touching": 1,
+   "rsi": 58.5,
+   "rsi_prev": 55.5,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.72,
+   "market_cap": 27910598656,
+   "pe": 14.1,
+   "forward_pe": 13.9,
+   "ps": 1.55,
+   "fcf_yield": 4.3,
+   "revenue_growth": 22.3,
+   "rule40": 47.0,
+   "rule40_fcf": 29.0,
+   "ebitda_margin": 24.7,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.6,
+   "cash": 4536000000,
+   "debt": 7578999808,
+   "net_cash": -3042999808,
+   "sector": "Communication Services",
+   "name": "Fox Corporation",
+   "analyst_rec": "none",
+   "beta": 0.6,
+   "logo": "https://assets.parqet.com/logos/symbol/FOX",
+   "short_pct": 4.1,
+   "days_to_cover": 8.7,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 0,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": null,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 2205000000,
+   "fcf_qoq": 50.2,
+   "fcf_yoy": 315.0,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 12.9,
+   "pe15y_years": 8,
+   "pe10y": 12.9,
+   "pe10y_years": 8,
+   "pe15y_vs": 9,
+   "fv_growth": 5.4,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 70.39,
+   "fv_pct": -6.0,
+   "fv_eps": 4.69,
+   "fv_eps_src": "gaap",
+   "sma4h": "up",
+   "ttm_high": 68.18,
+   "ttm_high_date": "2026-01-01",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 14.5,
+   "spark": [
+    55.89,
+    57.22,
+    59.46,
+    56.2,
+    59.5,
+    61.11,
+    56.14,
+    58.87,
+    61.31,
+    63.19,
+    61.15,
+    66.17
+   ],
+   "earn_surprise": [
+    19.5,
+    31.6,
+    22.2
+   ],
+   "est_rev_pct": null,
+   "est_rev_up": null,
+   "est_rev_down": null,
+   "est_rev_state": null,
+   "int_coverage": 6.7,
+   "margin_trend": null,
+   "month_change_pct": 6.01,
+   "trap_count": 0,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 9.3,
+   "pe_highlight": null,
+   "score": 4,
+   "score_raw": 3.0,
+   "score_h": 3.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "FOX scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 19.4% \u00b7 Margins n/a \u00b7 FCF YoY +315.0% \u00b7 conversion 1.09\u00d7 \u00b7 R40 29 \u00b7 Revenue +22.3% \u00b7 Net debt \u00b7 interest coverage 6.7\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    null,
+    null,
+    "a",
+    "g",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 19.4% \u00b7 Margins n/a \u00b7 FCF YoY +315.0% \u00b7 conversion 1.09\u00d7 \u00b7 R40 29 \u00b7 Revenue +22.3% \u00b7 Net debt \u00b7 interest coverage 6.7\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 19.4,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 315.0,
+    "fcf_conv": 1.09,
+    "r40": 29.0,
+    "rev_growth": 22.3,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 6.7,
+    "sbc_pct": null
+   },
+   "peg_read": 2.57,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +9% vs own history \u00b7 FCF yield 4.3% \u00b7 Fwd P/E 14 vs growth 5%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "FOXA",
+   "status": "touch",
+   "latest": 74.13,
+   "month_of": "2026-12",
+   "mid": 61.4,
+   "upper": 73.93,
+   "dist_to_upper_pct": 0.3,
+   "months_touching": 1,
+   "rsi": 59.0,
+   "rsi_prev": 56.3,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 2.04,
+   "market_cap": 42098855936,
+   "pe": 15.8,
+   "forward_pe": 13.9,
+   "ps": 2.34,
+   "fcf_yield": 2.8,
+   "revenue_growth": 22.3,
+   "rule40": 47.0,
+   "rule40_fcf": 29.0,
+   "ebitda_margin": 24.7,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.6,
+   "cash": 4536000000,
+   "debt": 7578999808,
+   "net_cash": -3042999808,
+   "sector": "Communication Services",
+   "name": "Fox Corporation",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.68,
+   "analyst_count": 21,
+   "analyst_target": 81.48,
+   "beta": 0.6,
+   "logo": "https://assets.parqet.com/logos/symbol/FOXA",
+   "short_pct": 6.4,
+   "days_to_cover": 3.4,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 3932608,
+   "insider_buy_trans_6m": 10,
+   "insider_sell_shares_6m": 155036,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 3777572,
+   "insider_pct_buy_6m": 798.6,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 350609,
+   "insider_net_dollars_3m": -350609,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 5102,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 68.72,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 2205000000,
+   "fcf_qoq": 50.2,
+   "fcf_yoy": 315.0,
+   "f13_moves": [
+    {
+     "mgr": "Druckenmiller",
+     "action": "ADD",
+     "shares": 841450,
+     "dollars": 52405505,
+     "pct": 38.2,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 52405505,
+   "pe15y": 13.9,
+   "pe15y_years": 8,
+   "pe10y": 13.9,
+   "pe10y_years": 8,
+   "pe15y_vs": 14,
+   "fv_growth": 5.4,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 70.95,
+   "fv_pct": 4.5,
+   "fv_eps": 4.73,
+   "fv_eps_src": "est",
+   "sma4h": "up",
+   "ttm_high": 76.39,
+   "ttm_high_date": "2026-01-01",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 16.3,
+   "put_call": 1.1,
+   "put_call_expiry": "2027-02-19",
+   "spark": [
+    62.41,
+    64.15,
+    66.6,
+    63.24,
+    66.64,
+    68.42,
+    62.91,
+    65.62,
+    68.37,
+    70.47,
+    68.42,
+    74.13
+   ],
+   "earn_surprise": [
+    25.6,
+    29.3,
+    36.4
+   ],
+   "est_rev_pct": -21.4,
+   "est_rev_up": 1,
+   "est_rev_down": 3,
+   "est_rev_state": "down",
+   "int_coverage": 6.7,
+   "margin_trend": null,
+   "month_change_pct": 5.68,
+   "trap_count": 0,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 13.7,
+   "pe_highlight": null,
+   "score": 4,
+   "score_raw": 3.0,
+   "score_h": 3.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "FOXA scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 19.4% \u00b7 Margins n/a \u00b7 FCF YoY +315.0% \u00b7 conversion 1.09\u00d7 \u00b7 R40 29 \u00b7 Revenue +22.3% \u00b7 Net debt \u00b7 interest coverage 6.7\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    null,
+    null,
+    "a",
+    "g",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 19.4% \u00b7 Margins n/a \u00b7 FCF YoY +315.0% \u00b7 conversion 1.09\u00d7 \u00b7 R40 29 \u00b7 Revenue +22.3% \u00b7 Net debt \u00b7 interest coverage 6.7\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 19.4,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 315.0,
+    "fcf_conv": 1.09,
+    "r40": 29.0,
+    "rev_growth": 22.3,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 6.7,
+    "sbc_pct": null
+   },
+   "peg_read": 2.57,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +14% vs own history \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 14 vs growth 5%",
    "is_new": true,
    "news": []
   },
   {
    "ticker": "FTNT",
    "status": "touch",
-   "latest": 189.82,
+   "latest": 202.14,
    "month_of": "2026-12",
    "mid": 111.55,
    "upper": 181.26,
-   "dist_to_upper_pct": 4.7,
+   "dist_to_upper_pct": 11.5,
    "months_touching": 1,
    "rsi": 62.0,
    "rsi_prev": 59.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.92,
-   "market_cap": 139462606848,
-   "pe": 62.0,
-   "forward_pe": 48.7,
-   "ps": 17.7,
-   "fcf_yield": 1.8,
+   "market_cap": 148514226176,
+   "pe": 66.1,
+   "forward_pe": 51.8,
+   "ps": 18.84,
+   "fcf_yield": 1.7,
    "revenue_growth": 20.5,
    "rule40": 55.4,
    "rule40_fcf": 52.1,
@@ -6736,13 +9134,13 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "sector": "Technology",
    "name": "Fortinet, Inc.",
    "analyst_rec": "hold",
-   "analyst_mean": 2.86,
+   "analyst_mean": 2.89,
    "analyst_count": 37,
-   "analyst_target": 152.76,
+   "analyst_target": 154.52,
    "beta": 1.01,
    "logo": "https://assets.parqet.com/logos/symbol/FTNT",
-   "short_pct": 2.1,
-   "days_to_cover": 2.3,
+   "short_pct": 2.0,
+   "days_to_cover": 2.2,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -6783,23 +9181,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 48.7,
    "pe10y_years": 10,
-   "pe15y_vs": 10,
+   "pe15y_vs": 18,
    "fv_growth": 59.3,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 89.11,
-   "fv_pct": 113.0,
+   "fv_pct": 126.8,
    "fv_eps": 3.56,
    "fv_eps_src": "est",
    "sma4h": "up",
-   "ttm_high": 197.13,
-   "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -4,
-   "pe_ttm_high": 64.4,
-   "put_call": 0.47,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "ttm_high": 204.5,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 66.9,
+   "put_call": 0.69,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    180.95,
     194.75,
     169.13,
     179.99,
@@ -6810,7 +9207,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     139.48,
     178.25,
     173.11,
-    189.82
+    189.82,
+    202.14
    ],
    "earn_surprise": [
     6.0,
@@ -6839,8 +9237,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 62.0 vs its 15y median of 56.2, forward P/E 48.7.",
-   "pe_vs_own_pct": 10.3,
+   "overvalued_tip": "Overvalued \u2014 P/E 66.1 vs its 15y median of 56.2, forward P/E 51.8.",
+   "pe_vs_own_pct": 17.6,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 3.0,
@@ -6848,7 +9246,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": true,
    "score_missing": 4,
-   "score_tip": "FTNT scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +55.4% \u00b7 conversion 1.50\u00d7 \u00b7 R40 52 \u00b7 Revenue +20.5% \u00b7 Net cash \u00b7 interest coverage 114.5\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 62.0 vs its 15y median of 56.2, forward P/E 48.7.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "score_tip": "FTNT scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +55.4% \u00b7 conversion 1.50\u00d7 \u00b7 R40 52 \u00b7 Revenue +20.5% \u00b7 Net cash \u00b7 interest coverage 114.5\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 66.1 vs its 15y median of 56.2, forward P/E 51.8.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     null,
@@ -6874,49 +9272,336 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 114.5,
     "sbc_pct": null
    },
-   "peg_read": 1.95,
+   "peg_read": 2.07,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +18% vs own history \u00b7 FCF yield 1.7% \u00b7 Fwd P/E 52 vs growth 59%",
+   "news": []
+  },
+  {
+   "ticker": "FTV",
+   "status": "near",
+   "latest": 65.05,
+   "month_of": "2026-12",
+   "mid": 55.63,
+   "upper": 66.27,
+   "dist_to_upper_pct": -1.8,
+   "months_touching": 2,
+   "rsi": 60.5,
+   "rsi_prev": 59.2,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.78,
+   "market_cap": 19361771520,
+   "pe": 30.8,
+   "forward_pe": 19.5,
+   "ps": 4.4,
+   "fcf_yield": 5.1,
+   "revenue_growth": 7.8,
+   "rule40": 37.7,
+   "rule40_fcf": 30.2,
+   "ebitda_margin": 29.9,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.6,
+   "cash": 377300000,
+   "debt": 3600100096,
+   "net_cash": -3222800096,
+   "sector": "Technology",
+   "name": "Fortive Corporation",
+   "analyst_rec": "hold",
+   "analyst_mean": 2.75,
+   "analyst_count": 14,
+   "analyst_target": 67.93,
+   "beta": 0.92,
+   "logo": "https://assets.parqet.com/logos/symbol/FTV",
+   "short_pct": 4.7,
+   "days_to_cover": 3.8,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 69897,
+   "insider_buy_trans_6m": 5,
+   "insider_sell_shares_6m": 83159,
+   "insider_sell_trans_6m": 3,
+   "insider_net_shares_6m": -13262,
+   "insider_pct_buy_6m": 5.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 4837600,
+   "insider_net_dollars_3m": -4837600,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 2,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 74497,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 64.94,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 1190600000,
+   "fcf_qoq": 13.3,
+   "fcf_yoy": 155.3,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 24.1,
+   "pe15y_years": 10,
+   "pe10y": 24.1,
+   "pe10y_years": 10,
+   "pe15y_vs": 28,
+   "fv_growth": -1.8,
+   "fv_window": 10,
+   "fair_pe": 8.5,
+   "fair_value": 26.5,
+   "fv_pct": 145.4,
+   "fv_eps": 3.12,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 4.159,
+      "yoy": 1.9
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 1.518,
+      "yoy": 3.8
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 2.641,
+      "yoy": 0.8
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 0.259,
+      "yoy": 3.2
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 1.662,
+      "yoy": 0.6
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 0.72,
+      "yoy": 0.6
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.118,
+      "yoy": -43.8
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 0.602,
+      "yoy": 19.0
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.07,
+      "yoy": 191.7
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 0.532,
+      "yoy": 10.4
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.518
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.641
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.259
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.662
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.72
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.602
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.118
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.07
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.532
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 68.94,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 32.6,
+   "spark": [
+    57.2,
+    57.73,
+    60.19,
+    65.16,
+    65.3,
+    67.85,
+    64.09,
+    66.03,
+    68.43,
+    63.91,
+    64.46,
+    65.05
+   ],
+   "earn_surprise": [
+    9.4,
+    4.9,
+    8.9
+   ],
+   "est_rev_pct": 3.4,
+   "est_rev_up": 15,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "int_coverage": 6.0,
+   "shares_3y": -7.3,
+   "margin_trend": 5.2,
+   "month_change_pct": 2.16,
+   "trap_count": 0,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 27.8,
+   "pe_highlight": "red",
+   "score": 7,
+   "score_raw": 5.0,
+   "score_h": 5.0,
+   "score_tier": "Solid",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "FTV scores 7/10 \u2014 Solid (company quality).\nHealth dots: ROIC 8.3% \u00b7 Gross margin 63.5% (+1.0pp) \u00b7 Margin trend +5.2pp \u00b7 FCF margin 27.1% \u00b7 FCF YoY +155.3% \u00b7 conversion 1.83\u00d7 \u00b7 R40 30 \u00b7 Revenue +7.8% \u00b7 Net debt/EBITDA 2.4\u00d7 \u00b7 interest coverage 6.0\u00d7 \u00b7 SBC 2.0% of revenue\nScore scaled to /10 from the 7 quality points (raw 5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "a",
+    "g",
+    "g",
+    "a",
+    "a",
+    "a",
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC 8.3% \u00b7 Gross margin 63.5% (+1.0pp) \u00b7 Margin trend +5.2pp \u00b7 FCF margin 27.1% \u00b7 FCF YoY +155.3% \u00b7 conversion 1.83\u00d7 \u00b7 R40 30 \u00b7 Revenue +7.8% \u00b7 Net debt/EBITDA 2.4\u00d7 \u00b7 interest coverage 6.0\u00d7 \u00b7 SBC 2.0% of revenue",
+   "health_vals": {
+    "roic": 8.3,
+    "gm": 63.5,
+    "gm_trend": 1.0,
+    "margin_trend": 5.2,
+    "fcf_margin": 27.1,
+    "fcf_yoy": 155.3,
+    "fcf_conv": 1.83,
+    "r40": 30.2,
+    "rev_growth": 7.8,
+    "earn_surprise": null,
+    "nd_ebitda": 2.44,
+    "int_coverage": 6.0,
+    "sbc_pct": 2.0
+   },
+   "peg_read": null,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +10% vs own history \u00b7 FCF yield 1.8% \u00b7 Fwd P/E 49 vs growth 59%",
+   "value_tip": "Value \u2014 P/E +28% vs own history \u00b7 FCF yield 5.1% \u00b7 Fwd P/E 20 vs growth -2%",
    "is_new": true,
    "news": []
   },
   {
-   "ticker": "HAS",
+   "ticker": "GEN",
    "status": "near",
-   "latest": 112.37,
+   "latest": 32.82,
    "month_of": "2026-12",
-   "mid": 86.47,
-   "upper": 114.5,
-   "dist_to_upper_pct": -1.9,
+   "mid": 26.34,
+   "upper": 33.37,
+   "dist_to_upper_pct": -1.6,
    "months_touching": 0,
-   "rsi": 65.4,
-   "rsi_prev": 70.5,
-   "rsi_dir": "down",
+   "rsi": 56.6,
+   "rsi_prev": 55.6,
+   "rsi_dir": "up",
    "overbought": false,
-   "vol_ratio": 0.98,
-   "market_cap": 15716360192,
+   "vol_ratio": 1.5,
+   "market_cap": 19471321088,
    "pe": 16.7,
-   "forward_pe": 16.0,
-   "ps": 3.03,
-   "fcf_yield": 5.1,
-   "revenue_growth": 15.0,
-   "rule40": 44.9,
-   "rule40_fcf": 30.5,
-   "ebitda_margin": 29.9,
+   "forward_pe": 9.8,
+   "ps": 3.72,
+   "fcf_yield": 9.3,
+   "revenue_growth": 12.2,
+   "rule40": 60.0,
+   "rule40_fcf": 46.8,
+   "ebitda_margin": 47.8,
    "r40_driver": "margin",
-   "debt_to_equity": 4.1,
-   "cash": 1426899968,
-   "debt": 3849900032,
-   "net_cash": -2423000064,
-   "sector": "Consumer Cyclical",
-   "name": "Hasbro, Inc.",
+   "debt_to_equity": 2.96,
+   "cash": 583000000,
+   "debt": 8115999744,
+   "net_cash": -7532999744,
+   "sector": "Technology",
+   "name": "Gen Digital Inc.",
    "analyst_rec": "buy",
-   "analyst_mean": 1.64,
-   "analyst_count": 12,
-   "analyst_target": 128.33,
-   "beta": 0.38,
-   "logo": "https://assets.parqet.com/logos/symbol/HAS",
-   "short_pct": 5.6,
+   "analyst_mean": 2.18,
+   "analyst_count": 10,
+   "analyst_target": 33.08,
+   "beta": 1.21,
+   "logo": "https://assets.parqet.com/logos/symbol/GEN",
+   "short_pct": 5.7,
    "days_to_cover": 2.9,
    "high_debt": true,
    "undervalued": false,
@@ -6924,206 +9609,73 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 26128,
-   "insider_buy_trans_6m": 5,
-   "insider_sell_shares_6m": 89075,
-   "insider_sell_trans_6m": 12,
-   "insider_net_shares_6m": -62947,
-   "insider_pct_buy_6m": 3.0,
+   "insider_buy_shares_6m": 105336,
+   "insider_buy_trans_6m": 12,
+   "insider_sell_shares_6m": 672774,
+   "insider_sell_trans_6m": 10,
+   "insider_net_shares_6m": -567438,
+   "insider_pct_buy_6m": 0.2,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 1852603,
-   "insider_net_dollars_3m": -1852603,
+   "insider_sell_dollars_3m": 3557710,
+   "insider_net_dollars_3m": -3557710,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 4,
+   "insider_sell_trans_3m": 3,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 15781,
+   "insider_sell_shares_3m": 114266,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 117.39,
+   "insider_avg_sell_price_3m": 31.14,
    "insider_dollars_partial": false,
-   "fcf_ttm": 1111900000,
-   "fcf_qoq": 2.3,
-   "fcf_yoy": 11.4,
-   "f13_moves": [
-    {
-     "mgr": "Viking",
-     "action": "ADD",
-     "shares": 1991929,
-     "dollars": 178357324,
-     "pct": 64.1,
-     "period": "2026-09-30"
-    }
-   ],
-   "f13_net_dollars": 178357324,
-   "pe15y": 25.1,
-   "pe15y_years": 13,
-   "pe10y": 27.6,
+   "fcf_ttm": 1764000000,
+   "fcf_qoq": 14.0,
+   "fcf_yoy": 201.9,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 17.1,
+   "pe15y_years": 14,
+   "pe10y": 17.1,
    "pe10y_years": 10,
-   "pe15y_vs": -33,
-   "fv_growth": -5.9,
+   "pe15y_vs": -2,
+   "fv_growth": 10.4,
    "fv_window": 10,
-   "fair_pe": 8.5,
-   "fair_value": 60.44,
-   "fv_pct": 85.9,
-   "fv_eps": 7.11,
+   "fair_pe": 15.0,
+   "fair_value": 44.36,
+   "fv_pct": -26.0,
+   "fv_eps": 2.96,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2024-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.464
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.672
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.294
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.533
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.118
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.727
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.497
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.23
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.103
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.394
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 4.136
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 1.464
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 2.672
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.294
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 1.533
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.118
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 0.727
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 0.23
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 0.497
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.103
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 0.394
-     }
-    ]
-   },
-   "sma4h": "down",
-   "ttm_high": 124.62,
-   "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -10,
-   "pe_ttm_high": 18.5,
-   "put_call": 0.39,
-   "put_call_expiry": "2027-01-15",
+   "sma4h": "up",
+   "ttm_high": 33.07,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 16.8,
+   "put_call": 1.65,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    89.01,
-    92.77,
-    98.18,
-    116.75,
-    118.39,
-    118.21,
-    119.84,
-    112.41,
-    109.09,
-    112.62,
-    118.85,
-    112.37
+    23.15,
+    24.06,
+    24.78,
+    29.01,
+    29.67,
+    30.27,
+    29.19,
+    30.47,
+    32.27,
+    31.32,
+    32.0,
+    32.82
    ],
    "earn_surprise": [
-    56.6,
-    12.8,
-    29.5
+    3.0,
+    3.0,
+    3.4
    ],
-   "est_rev_pct": 15.5,
-   "est_rev_up": 0,
+   "est_rev_pct": 1.2,
+   "est_rev_up": 10,
    "est_rev_down": 0,
-   "est_rev_state": "up",
-   "int_coverage": 0.4,
+   "est_rev_state": "flat",
+   "int_coverage": 3.7,
    "margin_trend": null,
-   "month_change_pct": -5.9,
-   "trap_count": 1,
+   "month_change_pct": 2.99,
+   "trap_count": 0,
    "opp_count": 3,
    "trap_flag": false,
    "opp_flag": false,
@@ -7139,62 +9691,962 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -33.5,
+   "pe_vs_own_pct": -2.3,
    "pe_highlight": "green",
    "score": 4,
-   "score_raw": 2.5,
-   "score_h": 2.5,
+   "score_raw": 3.0,
+   "score_h": 3.0,
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "HAS scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 31.5% \u00b7 Margins n/a \u00b7 FCF YoY +11.4% \u00b7 conversion 1.16\u00d7 \u00b7 R40 30 \u00b7 Revenue +15.0% \u00b7 Net debt \u00b7 interest coverage 0.4\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "GEN scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 15.6% \u00b7 Margins n/a \u00b7 FCF YoY +201.9% \u00b7 conversion 1.46\u00d7 \u00b7 R40 47 \u00b7 Revenue +12.2% \u00b7 Net debt \u00b7 interest coverage 3.7\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     null,
     null,
-    "a",
+    "g",
     "g",
     "r",
     null
    ],
-   "health_tip": "Health \u2014 ROIC 31.5% \u00b7 Margins n/a \u00b7 FCF YoY +11.4% \u00b7 conversion 1.16\u00d7 \u00b7 R40 30 \u00b7 Revenue +15.0% \u00b7 Net debt \u00b7 interest coverage 0.4\u00d7 \u00b7 Dilution n/a",
+   "health_tip": "Health \u2014 ROIC 15.6% \u00b7 Margins n/a \u00b7 FCF YoY +201.9% \u00b7 conversion 1.46\u00d7 \u00b7 R40 47 \u00b7 Revenue +12.2% \u00b7 Net debt \u00b7 interest coverage 3.7\u00d7 \u00b7 Dilution n/a",
    "health_vals": {
-    "roic": 31.5,
+    "roic": 15.6,
     "gm": null,
     "gm_trend": null,
     "margin_trend": null,
     "fcf_margin": null,
-    "fcf_yoy": 11.4,
-    "fcf_conv": 1.16,
-    "r40": 30.5,
-    "rev_growth": 15.0,
+    "fcf_yoy": 201.9,
+    "fcf_conv": 1.46,
+    "r40": 46.8,
+    "rev_growth": 12.2,
     "earn_surprise": null,
     "nd_ebitda": null,
-    "int_coverage": 0.4,
+    "int_coverage": 3.7,
     "sbc_pct": null
    },
-   "peg_read": null,
+   "peg_read": 0.94,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -34% vs own history \u00b7 FCF yield 5.1% \u00b7 Fwd P/E 16 vs growth -6%",
+   "value_tip": "Value \u2014 P/E -2% vs own history \u00b7 FCF yield 9.3% \u00b7 Fwd P/E 10 vs growth 10%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "GWW",
+   "status": "near",
+   "latest": 1433.16,
+   "month_of": "2026-12",
+   "mid": 1144.77,
+   "upper": 1456.8,
+   "dist_to_upper_pct": -1.6,
+   "months_touching": 0,
+   "rsi": 68.6,
+   "rsi_prev": 65.7,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 1.21,
+   "market_cap": 67092164608,
+   "pe": 31.5,
+   "forward_pe": 27.5,
+   "ps": 3.46,
+   "fcf_yield": 2.0,
+   "revenue_growth": 11.3,
+   "rule40": 28.6,
+   "rule40_fcf": 18.2,
+   "ebitda_margin": 17.3,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.65,
+   "cash": 768000000,
+   "debt": 3068000000,
+   "net_cash": -2300000000,
+   "sector": "Industrials",
+   "name": "W.W. Grainger, Inc.",
+   "analyst_rec": "hold",
+   "analyst_mean": 2.74,
+   "analyst_count": 14,
+   "analyst_target": 1493.5,
+   "beta": 0.93,
+   "logo": "https://assets.parqet.com/logos/symbol/GWW",
+   "short_pct": 3.8,
+   "days_to_cover": 5.2,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 1670,
+   "insider_buy_trans_6m": 1,
+   "insider_sell_shares_6m": 300,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 1370,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 447660,
+   "insider_net_dollars_3m": -447660,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 2,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 300,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 1492.2,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 1717000000,
+   "fcf_qoq": 13.7,
+   "fcf_yoy": 61.1,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 22.9,
+   "pe15y_years": 15,
+   "pe10y": 23.6,
+   "pe10y_years": 10,
+   "pe15y_vs": 38,
+   "fv_growth": 18.7,
+   "fv_window": 10,
+   "fair_pe": 18.7,
+   "fair_value": 892.18,
+   "fv_pct": 60.6,
+   "fv_eps": 47.71,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 17.942,
+      "yoy": 4.5
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 10.933,
+      "yoy": 5.0
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 7.009,
+      "yoy": 3.7
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 4.514,
+      "yoy": 9.5
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 2.495,
+      "yoy": -5.4
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 2.495,
+      "yoy": -5.4
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.622,
+      "yoy": 4.5
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 1.808,
+      "yoy": -9.1
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 10.933
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 7.009
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 4.514
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.495
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.495
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.622
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.808
+     }
+    ]
+   },
+   "sma4h": "flat",
+   "ttm_high": 1521.41,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 33.4,
+   "spark": [
+    1287.56,
+    1328.4,
+    1347.57,
+    1356.82,
+    1438.21,
+    1489.3,
+    1357.35,
+    1431.87,
+    1480.64,
+    1425.41,
+    1427.24,
+    1433.16
+   ],
+   "earn_surprise": [
+    7.5,
+    6.3,
+    14.1
+   ],
+   "est_rev_pct": 2.7,
+   "est_rev_up": 18,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "int_coverage": 31.0,
+   "shares_3y": -6.1,
+   "margin_trend": 5.0,
+   "month_change_pct": 5.39,
+   "trap_count": 0,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": true,
+   "screaming_sell": false,
+   "near_screaming_sell": true,
+   "overvalued_tip": "Overvalued \u2014 P/E 31.5 vs its 15y median of 22.9, forward P/E 27.5.",
+   "pe_vs_own_pct": 37.6,
+   "pe_highlight": "red",
+   "score": 7,
+   "score_raw": 5.0,
+   "score_h": 5.0,
+   "score_tier": "Solid",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "GWW scores 7/10 \u2014 Solid (company quality).\nHealth dots: ROIC 33.0% \u00b7 Gross margin 39.4% (+0.2pp) \u00b7 Margin trend +5.0pp \u00b7 FCF margin 8.9% \u00b7 FCF YoY +61.1% \u00b7 conversion 0.79\u00d7 \u00b7 R40 18 \u00b7 Revenue +11.3% \u00b7 Net debt/EBITDA 0.7\u00d7 \u00b7 interest coverage 31.0\u00d7 \u00b7 SBC 0.4% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 31.5 vs its 15y median of 22.9, forward P/E 27.5.\nScore scaled to /10 from the 7 quality points (raw 5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    "a",
+    "a",
+    "r",
+    "g",
+    "g",
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC 33.0% \u00b7 Gross margin 39.4% (+0.2pp) \u00b7 Margin trend +5.0pp \u00b7 FCF margin 8.9% \u00b7 FCF YoY +61.1% \u00b7 conversion 0.79\u00d7 \u00b7 R40 18 \u00b7 Revenue +11.3% \u00b7 Net debt/EBITDA 0.7\u00d7 \u00b7 interest coverage 31.0\u00d7 \u00b7 SBC 0.4% of revenue",
+   "health_vals": {
+    "roic": 33.0,
+    "gm": 39.4,
+    "gm_trend": 0.2,
+    "margin_trend": 5.0,
+    "fcf_margin": 8.9,
+    "fcf_yoy": 61.1,
+    "fcf_conv": 0.79,
+    "r40": 18.2,
+    "rev_growth": 11.3,
+    "earn_surprise": null,
+    "nd_ebitda": 0.69,
+    "int_coverage": 31.0,
+    "sbc_pct": 0.4
+   },
+   "peg_read": 1.47,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +38% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 28 vs growth 19%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "HPQ",
+   "status": "touch",
+   "latest": 32.94,
+   "month_of": "2026-12",
+   "mid": 25.27,
+   "upper": 32.93,
+   "dist_to_upper_pct": 0.0,
+   "months_touching": 1,
+   "rsi": 54.9,
+   "rsi_prev": 52.1,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 1.02,
+   "market_cap": 29178697728,
+   "pe": 12.3,
+   "forward_pe": 9.3,
+   "ps": 0.48,
+   "fcf_yield": 9.4,
+   "revenue_growth": 9.3,
+   "rule40": 16.6,
+   "rule40_fcf": 13.9,
+   "ebitda_margin": 7.3,
+   "r40_driver": "growth",
+   "debt_to_equity": 19.76,
+   "cash": 4392000000,
+   "debt": 10412999680,
+   "net_cash": -6020999680,
+   "sector": "Technology",
+   "name": "HP Inc.",
+   "analyst_rec": "underperform",
+   "analyst_mean": 3.56,
+   "analyst_count": 17,
+   "analyst_target": 27.85,
+   "beta": 1.17,
+   "logo": "https://assets.parqet.com/logos/symbol/HPQ",
+   "short_pct": 10.3,
+   "days_to_cover": 5.8,
+   "high_debt": true,
+   "undervalued": false,
+   "squeeze": true,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 835171,
+   "insider_buy_trans_6m": 13,
+   "insider_sell_shares_6m": 135285,
+   "insider_sell_trans_6m": 6,
+   "insider_net_shares_6m": 699886,
+   "insider_pct_buy_6m": 37.5,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 2604823,
+   "insider_net_dollars_3m": -2604823,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 3,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 82665,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 31.51,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 3881000000,
+   "fcf_qoq": 2.7,
+   "fcf_yoy": 7.1,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 8.8,
+   "pe15y_years": 14,
+   "pe10y": 9.2,
+   "pe10y_years": 10,
+   "pe15y_vs": 40,
+   "fv_growth": 3.8,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 48.74,
+   "fv_pct": -32.4,
+   "fv_eps": 3.25,
+   "fv_eps_src": "est",
+   "sma4h": "up",
+   "ttm_high": 36.23,
+   "ttm_high_date": "2026-09-01",
+   "vs_ttm_high": -9,
+   "pe_ttm_high": 13.5,
+   "put_call": 1.56,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    29.9,
+    29.71,
+    33.31,
+    28.49,
+    28.18,
+    29.07,
+    27.68,
+    31.83,
+    31.19,
+    28.39,
+    29.85,
+    32.94
+   ],
+   "earn_surprise": [
+    12.0,
+    20.0,
+    20.3
+   ],
+   "est_rev_pct": 3.4,
+   "est_rev_up": 9,
+   "est_rev_down": 5,
+   "est_rev_state": "up",
+   "int_coverage": 5.8,
+   "margin_trend": null,
+   "month_change_pct": 6.53,
+   "trap_count": 0,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 39.8,
+   "pe_highlight": null,
+   "score": 2,
+   "score_raw": 1.5,
+   "score_h": 1.5,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "HPQ scores 2/10 \u2014 Weak (company quality).\nHealth dots: ROIC 52.0% \u00b7 Margins n/a \u00b7 FCF YoY +7.1% \u00b7 conversion 1.58\u00d7 \u00b7 R40 14 \u00b7 Revenue +9.3% \u00b7 Net debt \u00b7 interest coverage 5.8\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    null,
+    null,
+    "r",
+    "a",
+    "r",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 52.0% \u00b7 Margins n/a \u00b7 FCF YoY +7.1% \u00b7 conversion 1.58\u00d7 \u00b7 R40 14 \u00b7 Revenue +9.3% \u00b7 Net debt \u00b7 interest coverage 5.8\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 52.0,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 7.1,
+    "fcf_conv": 1.58,
+    "r40": 13.9,
+    "rev_growth": 9.3,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 5.8,
+    "sbc_pct": null
+   },
+   "peg_read": 2.45,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +40% vs own history \u00b7 FCF yield 9.4% \u00b7 Fwd P/E 9 vs growth 4%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "HUM",
+   "status": "near",
+   "latest": 435.11,
+   "month_of": "2026-12",
+   "mid": 289.4,
+   "upper": 443.14,
+   "dist_to_upper_pct": -1.8,
+   "months_touching": 0,
+   "rsi": 62.2,
+   "rsi_prev": 62.4,
+   "rsi_dir": "flat",
+   "overbought": false,
+   "vol_ratio": 1.04,
+   "market_cap": 52258123776,
+   "pe": 42.4,
+   "forward_pe": 21.2,
+   "ps": 0.34,
+   "fcf_yield": 6.3,
+   "revenue_growth": 26.1,
+   "rule40": 28.1,
+   "rule40_fcf": 28.2,
+   "ebitda_margin": 2.0,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.71,
+   "cash": 25109000192,
+   "debt": 13374999552,
+   "net_cash": 11734000640,
+   "sector": "Healthcare",
+   "name": "Humana Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.62,
+   "analyst_count": 25,
+   "analyst_target": 530.24,
+   "beta": 0.64,
+   "logo": "https://assets.parqet.com/logos/symbol/HUM",
+   "short_pct": 3.3,
+   "days_to_cover": 2.2,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 8971,
+   "insider_buy_trans_6m": 5,
+   "insider_sell_shares_6m": 5935,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 3036,
+   "insider_pct_buy_6m": 3.2,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 2577866,
+   "insider_net_dollars_3m": -2577866,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 2,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 5935,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 434.35,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 3139000000,
+   "fcf_qoq": 61.1,
+   "fcf_yoy": 142.3,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "ADD",
+     "shares": 108822,
+     "dollars": 42262110,
+     "pct": 110.5,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Druckenmiller",
+     "action": "NEW",
+     "shares": 65220,
+     "dollars": 25328838,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 67590948,
+   "pe15y": 20.5,
+   "pe15y_years": 15,
+   "pe10y": 23.0,
+   "pe10y_years": 10,
+   "pe15y_vs": 107,
+   "fv_growth": 4.3,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 144.91,
+   "fv_pct": 200.3,
+   "fv_eps": 9.66,
+   "fv_eps_src": "est",
+   "sma4h": "up",
+   "ttm_high": 462.87,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 45.1,
+   "put_call": 0.73,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    430.08,
+    411.45,
+    420.32,
+    413.66,
+    432.86,
+    449.08,
+    389.21,
+    404.63,
+    428.74,
+    413.93,
+    430.87,
+    435.11
+   ],
+   "earn_surprise": [
+    30.3,
+    8.8,
+    1.1
+   ],
+   "est_rev_pct": 5.5,
+   "est_rev_up": 23,
+   "est_rev_down": 1,
+   "est_rev_state": "up",
+   "int_coverage": 3.5,
+   "margin_trend": null,
+   "month_change_pct": -0.34,
+   "trap_count": 0,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": true,
+   "screaming_sell": false,
+   "near_screaming_sell": true,
+   "overvalued_tip": "Overvalued \u2014 P/E 42.4 vs its 15y median of 20.5, forward P/E 21.2.",
+   "pe_vs_own_pct": 106.8,
+   "pe_highlight": "red",
+   "score": 3,
+   "score_raw": 2.0,
+   "score_h": 2.0,
+   "score_tier": "Weak",
+   "score_na": true,
+   "score_missing": 4,
+   "score_tip": "HUM scores 3/10 \u2014 Weak (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +142.3% \u00b7 conversion 2.52\u00d7 \u00b7 R40 28 \u00b7 Revenue +26.1% \u00b7 Net cash \u00b7 interest coverage 3.5\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 42.4 vs its 15y median of 20.5, forward P/E 21.2.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    null,
+    null,
+    "a",
+    "g",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +142.3% \u00b7 conversion 2.52\u00d7 \u00b7 R40 28 \u00b7 Revenue +26.1% \u00b7 Net cash \u00b7 interest coverage 3.5\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": null,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 142.3,
+    "fcf_conv": 2.52,
+    "r40": 28.2,
+    "rev_growth": 26.1,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 3.5,
+    "sbc_pct": null
+   },
+   "peg_read": 4.93,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +107% vs own history \u00b7 FCF yield 6.3% \u00b7 Fwd P/E 21 vs growth 4%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "KO",
+   "status": "near",
+   "latest": 94.07,
+   "month_of": "2026-12",
+   "mid": 77.72,
+   "upper": 95.48,
+   "dist_to_upper_pct": -1.5,
+   "months_touching": 2,
+   "rsi": 73.4,
+   "rsi_prev": 72.2,
+   "rsi_dir": "up",
+   "overbought": true,
+   "vol_ratio": 1.17,
+   "market_cap": 404679950336,
+   "pe": 27.6,
+   "forward_pe": 26.6,
+   "ps": 7.93,
+   "fcf_yield": 1.1,
+   "revenue_growth": 7.4,
+   "rule40": 41.6,
+   "rule40_fcf": 15.9,
+   "ebitda_margin": 34.2,
+   "r40_driver": "margin",
+   "debt_to_equity": 1.07,
+   "cash": 16595000320,
+   "debt": 42477998080,
+   "net_cash": -25882997760,
+   "sector": "Consumer Defensive",
+   "name": "The Coca-Cola Company",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.81,
+   "analyst_count": 25,
+   "analyst_target": 101.04,
+   "beta": 0.26,
+   "logo": "https://assets.parqet.com/logos/symbol/KO",
+   "short_pct": 1.3,
+   "days_to_cover": 3.0,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 1113063,
+   "insider_buy_trans_6m": 11,
+   "insider_sell_shares_6m": 1124717,
+   "insider_sell_trans_6m": 11,
+   "insider_net_shares_6m": -11654,
+   "insider_pct_buy_6m": 0.3,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 25614701,
+   "insider_net_dollars_3m": -25614701,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 6,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 263665,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 97.15,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 14282000000,
+   "fcf_qoq": -0.1,
+   "fcf_yoy": -0.3,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "ADD",
+     "shares": 2198621,
+     "dollars": 188311892,
+     "pct": 955.6,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 188311892,
+   "pe15y": 26.3,
+   "pe15y_years": 15,
+   "pe10y": 27.2,
+   "pe10y_years": 10,
+   "pe15y_vs": 5,
+   "fv_growth": 15.8,
+   "fv_window": 10,
+   "fair_pe": 15.8,
+   "fair_value": 52.91,
+   "fv_pct": 77.8,
+   "fv_eps": 3.35,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 47.941,
+      "yoy": 1.9
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 18.397,
+      "yoy": 0.4
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 29.544,
+      "yoy": 2.8
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 14.521,
+      "yoy": -0.4
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 15.023,
+      "yoy": 6.1
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "value": 0.975
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 15.998,
+      "yoy": 22.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 2.861,
+      "yoy": 17.4
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 13.137,
+      "yoy": 23.4
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 18.397
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 29.544
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 14.521
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 15.023
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 15.023
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.975
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.861
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 13.137
+     }
+    ]
+   },
+   "sma4h": "flat",
+   "ttm_high": 100.56,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 29.5,
+   "put_call": 0.68,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    87.56,
+    93.38,
+    92.2,
+    93.56,
+    95.14,
+    98.7,
+    96.45,
+    96.86,
+    95.72,
+    94.18,
+    93.38,
+    94.07
+   ],
+   "earn_surprise": [
+    3.3,
+    4.0,
+    5.9
+   ],
+   "est_rev_pct": 1.4,
+   "est_rev_up": 1,
+   "est_rev_down": 3,
+   "est_rev_state": "flat",
+   "int_coverage": 10.7,
+   "shares_3y": -0.9,
+   "margin_trend": 1.8,
+   "month_change_pct": 1.98,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": true,
+   "screaming_sell": true,
+   "near_screaming_sell": false,
+   "overvalued_tip": "Overvalued \u2014 P/E 27.6 vs its 15y median of 26.3, forward P/E 26.6.",
+   "pe_vs_own_pct": 4.9,
+   "pe_highlight": "red",
+   "score": 8,
+   "score_raw": 5.5,
+   "score_h": 5.5,
+   "score_tier": "Solid",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "KO scores 8/10 \u2014 Solid (company quality).\nHealth dots: ROIC 20.7% \u00b7 Gross margin 62.3% (+1.7pp) \u00b7 Margin trend +1.8pp \u00b7 FCF margin 28.0% \u00b7 FCF YoY -0.3% \u00b7 conversion 0.98\u00d7 \u00b7 R40 16 \u00b7 Revenue +7.4% \u00b7 Net debt/EBITDA 1.3\u00d7 \u00b7 interest coverage 10.7\u00d7 \u00b7 SBC 0.5% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 27.6 vs its 15y median of 26.3, forward P/E 26.6.\nScore scaled to /10 from the 7 quality points (raw 5.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    "g",
+    "g",
+    "r",
+    "a",
+    "g",
+    "g"
+   ],
+   "health_tip": "Health \u2014 ROIC 20.7% \u00b7 Gross margin 62.3% (+1.7pp) \u00b7 Margin trend +1.8pp \u00b7 FCF margin 28.0% \u00b7 FCF YoY -0.3% \u00b7 conversion 0.98\u00d7 \u00b7 R40 16 \u00b7 Revenue +7.4% \u00b7 Net debt/EBITDA 1.3\u00d7 \u00b7 interest coverage 10.7\u00d7 \u00b7 SBC 0.5% of revenue",
+   "health_vals": {
+    "roic": 20.7,
+    "gm": 62.3,
+    "gm_trend": 1.7,
+    "margin_trend": 1.8,
+    "fcf_margin": 28.0,
+    "fcf_yoy": -0.3,
+    "fcf_conv": 0.98,
+    "r40": 15.9,
+    "rev_growth": 7.4,
+    "earn_surprise": null,
+    "nd_ebitda": 1.27,
+    "int_coverage": 10.7,
+    "sbc_pct": 0.5
+   },
+   "peg_read": 1.68,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +5% vs own history \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 27 vs growth 16%",
+   "is_new": true,
    "news": []
   },
   {
    "ticker": "LH",
    "status": "touch",
-   "latest": 380.37,
+   "latest": 381.27,
    "month_of": "2026-12",
    "mid": 282.87,
    "upper": 355.72,
-   "dist_to_upper_pct": 6.9,
+   "dist_to_upper_pct": 7.2,
    "months_touching": 3,
    "rsi": 69.8,
    "rsi_prev": 68.6,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.92,
-   "market_cap": 30886043648,
-   "pe": 31.2,
-   "forward_pe": 19.4,
+   "market_cap": 30959122432,
+   "pe": 31.3,
+   "forward_pe": 19.5,
    "ps": 2.12,
    "fcf_yield": 3.4,
    "revenue_growth": 6.9,
@@ -7214,8 +10666,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 401.0,
    "beta": 0.82,
    "logo": "https://assets.parqet.com/logos/symbol/LH",
-   "short_pct": 2.6,
-   "days_to_cover": 3.0,
+   "short_pct": 2.9,
+   "days_to_cover": 3.4,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -7260,60 +10712,13 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "fv_growth": 2.9,
    "fv_window": 10,
    "fair_pe": 14.3,
-   "fair_value": 264.59,
-   "fv_pct": 43.8,
-   "fv_eps": 18.5,
+   "fair_value": 264.72,
+   "fv_pct": 44.0,
+   "fv_eps": 18.51,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 9.94
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 4.012
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 2.216
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.28
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.516
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.108
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.408
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.23
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.878
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -7385,6 +10790,53 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.878,
       "yoy": 17.4
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 9.94
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 4.012
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.216
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.28
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.516
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.108
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.408
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.23
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.878
+     }
     ]
    },
    "sma4h": "flat",
@@ -7392,10 +10844,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -2,
    "pe_ttm_high": 31.9,
-   "put_call": 2.04,
-   "put_call_expiry": "2027-01-15",
+   "put_call": 4.17,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    307.89,
     311.55,
     317.34,
     328.31,
@@ -7406,7 +10857,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     370.42,
     381.83,
     377.94,
-    380.37
+    380.37,
+    381.27
    ],
    "earn_surprise": [
     2.9,
@@ -7437,7 +10889,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 85.7,
+   "pe_vs_own_pct": 86.3,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 2.5,
@@ -7471,29 +10923,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 5.9,
     "sbc_pct": 0.9
    },
-   "peg_read": 6.69,
+   "peg_read": 6.72,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +86% vs own history \u00b7 FCF yield 3.4% \u00b7 Fwd P/E 19 vs growth 3%",
+   "value_tip": "Value \u2014 P/E +86% vs own history \u00b7 FCF yield 3.4% \u00b7 Fwd P/E 20 vs growth 3%",
    "news": []
   },
   {
    "ticker": "LYV",
-   "status": "near",
-   "latest": 190.57,
+   "status": "touch",
+   "latest": 197.5,
    "month_of": "2026-12",
    "mid": 158.83,
    "upper": 191.96,
-   "dist_to_upper_pct": -0.7,
-   "months_touching": 0,
+   "dist_to_upper_pct": 2.9,
+   "months_touching": 1,
    "rsi": 64.5,
    "rsi_prev": 62.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.17,
-   "market_cap": 44916690944,
-   "forward_pe": 100.5,
-   "ps": 1.61,
-   "fcf_yield": 2.8,
+   "market_cap": 46550069248,
+   "forward_pe": 104.2,
+   "ps": 1.67,
+   "fcf_yield": 2.7,
    "revenue_growth": 18.9,
    "rule40": 26.6,
    "rule40_fcf": 23.5,
@@ -7511,8 +10963,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 204.33,
    "beta": 1.14,
    "logo": "https://assets.parqet.com/logos/symbol/LYV",
-   "short_pct": 17.2,
-   "days_to_cover": 10.9,
+   "short_pct": 18.2,
+   "days_to_cover": 11.5,
    "high_debt": true,
    "undervalued": false,
    "squeeze": true,
@@ -7667,13 +11119,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     ]
    },
    "sma4h": "flat",
-   "ttm_high": 197.56,
+   "ttm_high": 198.03,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
-   "put_call": 0.58,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": 0,
+   "put_call": 2.06,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    168.77,
     170.33,
     170.51,
     173.44,
@@ -7684,7 +11135,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     182.39,
     191.65,
     195.93,
-    190.57
+    190.57,
+    197.5
    ],
    "earn_surprise": [
     12.6,
@@ -7750,30 +11202,30 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "sbc_pct": 0.6
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 5.32,
+   "peg_read": 5.51,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 100 \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 100 vs growth 19%",
+   "value_tip": "Value \u2014 Fwd P/E 104 \u00b7 FCF yield 2.7% \u00b7 Fwd P/E 104 vs growth 19%",
    "news": []
   },
   {
    "ticker": "MA",
    "status": "touch",
-   "latest": 654.8,
+   "latest": 685.49,
    "month_of": "2026-12",
    "mid": 559.07,
    "upper": 646.21,
-   "dist_to_upper_pct": 1.3,
+   "dist_to_upper_pct": 6.1,
    "months_touching": 3,
    "rsi": 67.2,
    "rsi_prev": 64.7,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.96,
-   "market_cap": 570446118912,
-   "pe": 34.3,
-   "forward_pe": 28.2,
-   "ps": 15.72,
-   "fcf_yield": 2.9,
+   "market_cap": 597182513152,
+   "pe": 35.9,
+   "forward_pe": 29.6,
+   "ps": 16.46,
+   "fcf_yield": 2.8,
    "revenue_growth": 14.0,
    "rule40": 77.5,
    "rule40_fcf": 59.8,
@@ -7792,19 +11244,19 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "beta": 0.75,
    "logo": "https://assets.parqet.com/logos/symbol/MA",
    "short_pct": 0.9,
-   "days_to_cover": 2.6,
+   "days_to_cover": 2.5,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 101109,
-   "insider_buy_trans_6m": 21,
+   "insider_buy_shares_6m": 95844,
+   "insider_buy_trans_6m": 11,
    "insider_sell_shares_6m": 125034,
    "insider_sell_trans_6m": 16,
-   "insider_net_shares_6m": -23925,
-   "insider_pct_buy_6m": 6.1,
+   "insider_net_shares_6m": -29190,
+   "insider_pct_buy_6m": 5.7,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 8653168,
    "insider_net_dollars_3m": -8653168,
@@ -7857,64 +11309,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 36.9,
    "pe10y_years": 10,
-   "pe15y_vs": 1,
+   "pe15y_vs": 6,
    "fv_growth": 18.3,
    "fv_window": 10,
    "fair_pe": 18.3,
-   "fair_value": 366.97,
-   "fv_pct": 78.4,
-   "fv_eps": 20.05,
+   "fair_value": 366.68,
+   "fv_pct": 86.9,
+   "fv_eps": 20.04,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 7.251
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 25.54
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 4.883
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.143
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 19.514
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 18.578
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.936
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 3.61
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 14.968
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -7986,17 +11391,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 14.968,
       "yoy": 16.3
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 7.251
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 25.54
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 4.883
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.143
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 19.514
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 18.578
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.936
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 3.61
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 14.968
+     }
     ]
    },
-   "sma4h": "down",
-   "ttm_high": 682.16,
+   "sma4h": "up",
+   "ttm_high": 685.49,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
-   "pe_ttm_high": 35.7,
-   "put_call": 0.98,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": 0,
+   "pe_ttm_high": 35.9,
+   "put_call": 0.97,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    551.42,
     589.14,
     617.42,
     623.6,
@@ -8007,14 +11458,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     666.96,
     668.06,
     661.33,
-    654.8
+    654.8,
+    685.49
    ],
    "earn_surprise": [
     2.7,
     5.5,
     4.2
    ],
-   "est_rev_pct": 0.6,
+   "est_rev_pct": 0.5,
    "est_rev_up": 3,
    "est_rev_down": 3,
    "est_rev_state": "flat",
@@ -8037,8 +11489,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 34.3 vs its 15y median of 34.0, forward P/E 28.2.",
-   "pe_vs_own_pct": 0.9,
+   "overvalued_tip": "Overvalued \u2014 P/E 35.9 vs its 15y median of 34.0, forward P/E 29.6.",
+   "pe_vs_own_pct": 5.6,
    "pe_highlight": "red",
    "score": 3,
    "score_raw": 2.0,
@@ -8046,7 +11498,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Weak",
    "score_na": true,
    "score_missing": 5,
-   "score_tip": "MA scores 3/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -10.3% \u00b7 conversion 0.91\u00d7 \u00b7 R40 n/a \u00b7 Revenue +14.0% \u00b7 Leverage n/a \u00b7 SBC 1.8% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 34.3 vs its 15y median of 34.0, forward P/E 28.2.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
+   "score_tip": "MA scores 3/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -10.3% \u00b7 conversion 0.91\u00d7 \u00b7 R40 n/a \u00b7 Revenue +14.0% \u00b7 Leverage n/a \u00b7 SBC 1.8% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 35.9 vs its 15y median of 34.0, forward P/E 29.6.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     null,
@@ -8072,9 +11524,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 26.7,
     "sbc_pct": 1.8
    },
-   "peg_read": 1.54,
+   "peg_read": 1.62,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +1% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 28 vs growth 18%",
+   "value_tip": "Value \u2014 P/E +6% vs own history \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 30 vs growth 18%",
    "news": [
     {
      "title": "Mastercard (MA) Signs Up For Live AI Commerce Pilot Testing",
@@ -8095,22 +11547,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "MCK",
    "status": "touch",
-   "latest": 1058.97,
+   "latest": 1092.86,
    "month_of": "2026-12",
    "mid": 824.71,
    "upper": 1035.99,
-   "dist_to_upper_pct": 2.2,
+   "dist_to_upper_pct": 5.5,
    "months_touching": 3,
    "rsi": 70.0,
    "rsi_prev": 66.6,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.79,
-   "market_cap": 122265141248,
-   "pe": 27.6,
-   "forward_pe": 20.1,
-   "ps": 0.29,
-   "fcf_yield": 6.1,
+   "market_cap": 126177968128,
+   "pe": 28.5,
+   "forward_pe": 20.8,
+   "ps": 0.3,
+   "fcf_yield": 5.9,
    "revenue_growth": 7.6,
    "rule40": 9.3,
    "rule40_fcf": 9.4,
@@ -8127,8 +11579,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 1174.5,
    "beta": 0.26,
    "logo": "https://assets.parqet.com/logos/symbol/MCK",
-   "short_pct": 1.6,
-   "days_to_cover": 2.6,
+   "short_pct": 1.9,
+   "days_to_cover": 3.1,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -8177,54 +11629,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 25.1,
    "pe10y_years": 10,
-   "pe15y_vs": 10,
+   "pe15y_vs": 14,
    "fv_growth": 48.3,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 1152.54,
-   "fv_pct": -8.1,
+   "fv_pct": -5.2,
    "fv_eps": 46.1,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2026-03-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 388.88
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 14.55
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 8.096
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 6.454
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 6.454
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.102
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 5.099
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -8282,17 +11697,53 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 5.099,
       "yoy": 46.5
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 388.88
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 14.55
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 8.096
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 6.454
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 6.454
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 1.102
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 5.099
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 1121.5,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -6,
+   "vs_ttm_high": -3,
    "pe_ttm_high": 29.2,
-   "put_call": 0.75,
-   "put_call_expiry": "2027-01-15",
+   "put_call": 0.48,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    901.49,
     938.02,
     1003.96,
     999.9,
@@ -8303,7 +11754,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     1074.72,
     1073.8,
     1071.0,
-    1058.97
+    1058.97,
+    1092.86
    ],
    "earn_surprise": [
     8.6,
@@ -8333,8 +11785,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 27.6 vs its 14y median of 25.1, forward P/E 20.1.",
-   "pe_vs_own_pct": 10.0,
+   "overvalued_tip": "Overvalued \u2014 P/E 28.5 vs its 14y median of 25.1, forward P/E 20.8.",
+   "pe_vs_own_pct": 13.5,
    "pe_highlight": null,
    "score": 4,
    "score_raw": 3.0,
@@ -8342,7 +11794,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 1,
-   "score_tip": "MCK scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 3.7% (+0.1pp) \u00b7 Margin trend +0.1pp \u00b7 FCF margin 1.6% \u00b7 FCF YoY +32.5% \u00b7 conversion 1.46\u00d7 \u00b7 R40 9 \u00b7 Revenue +7.6% \u00b7 Net debt/EBITDA 0.6\u00d7 \u00b7 interest coverage 26.1\u00d7 \u00b7 buyback\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 12.7% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 27.6 vs its 14y median of 25.1, forward P/E 20.1.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "score_tip": "MCK scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 3.7% (+0.1pp) \u00b7 Margin trend +0.1pp \u00b7 FCF margin 1.6% \u00b7 FCF YoY +32.5% \u00b7 conversion 1.46\u00d7 \u00b7 R40 9 \u00b7 Revenue +7.6% \u00b7 Net debt/EBITDA 0.6\u00d7 \u00b7 interest coverage 26.1\u00d7 \u00b7 buyback\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 12.7% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 28.5 vs its 14y median of 25.1, forward P/E 20.8.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     "a",
@@ -8368,9 +11820,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 26.1,
     "sbc_pct": null
    },
-   "peg_read": 0.8,
+   "peg_read": 0.83,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E +10% vs own history \u00b7 FCF yield 6.1% \u00b7 Fwd P/E 20 vs growth 48%",
+   "value_tip": "Value \u2014 P/E +14% vs own history \u00b7 FCF yield 5.9% \u00b7 Fwd P/E 21 vs growth 48%",
    "news": [
     {
      "title": "A Former Pharmacist\u2019s $875 Million Startup Deal Went Toxic Fast. Was It a \u2018Buy-and-Kill\u2019?",
@@ -8384,22 +11836,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "MMM",
    "status": "touch",
-   "latest": 185.43,
+   "latest": 186.99,
    "month_of": "2026-12",
    "mid": 160.0,
    "upper": 185.31,
-   "dist_to_upper_pct": 0.1,
+   "dist_to_upper_pct": 0.9,
    "months_touching": 2,
    "rsi": 64.7,
    "rsi_prev": 59.7,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.05,
-   "market_cap": 95817162752,
-   "pe": 27.1,
-   "forward_pe": 18.7,
-   "ps": 3.8,
-   "fcf_yield": 6.7,
+   "market_cap": 96623263744,
+   "pe": 27.9,
+   "forward_pe": 18.9,
+   "ps": 3.83,
+   "fcf_yield": 6.6,
    "revenue_growth": 1.0,
    "rule40": 26.7,
    "rule40_fcf": 26.2,
@@ -8417,8 +11869,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 193.84,
    "beta": 1.02,
    "logo": "https://assets.parqet.com/logos/symbol/MMM",
-   "short_pct": 2.2,
-   "days_to_cover": 3.3,
+   "short_pct": 1.9,
+   "days_to_cover": 2.9,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
@@ -8459,64 +11911,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 20.6,
    "pe10y_years": 10,
-   "pe15y_vs": 33,
+   "pe15y_vs": 37,
    "fv_growth": 0.8,
    "fv_window": 10,
    "fair_pe": 10.1,
    "fair_value": 92.25,
-   "fv_pct": 101.0,
+   "fv_pct": 102.7,
    "fv_eps": 9.13,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 14.991
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 9.957
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.169
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 3.997
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 4.791
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 4.213
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.578
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.003
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 3.21
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -8587,17 +11992,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 3.21,
       "yoy": -20.0
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 14.991
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 9.957
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.169
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 3.997
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 4.791
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 4.213
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.578
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 1.003
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 3.21
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 196.9,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -6,
-   "pe_ttm_high": 28.8,
-   "put_call": 0.79,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -5,
+   "pe_ttm_high": 29.4,
+   "put_call": 1.39,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    161.21,
     159.29,
     164.06,
     172.73,
@@ -8608,7 +12059,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     191.23,
     192.04,
     186.55,
-    185.43
+    185.43,
+    186.99
    ],
    "earn_surprise": [
     3.2,
@@ -8639,7 +12091,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 32.8,
+   "pe_vs_own_pct": 36.8,
    "pe_highlight": "red",
    "score": 5,
    "score_raw": 3.5,
@@ -8673,28 +12125,313 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 5.5,
     "sbc_pct": 0.8
    },
-   "peg_read": 23.37,
+   "peg_read": 23.62,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +33% vs own history \u00b7 FCF yield 6.7% \u00b7 Fwd P/E 19 vs growth 1%",
+   "value_tip": "Value \u2014 P/E +37% vs own history \u00b7 FCF yield 6.6% \u00b7 Fwd P/E 19 vs growth 1%",
+   "news": []
+  },
+  {
+   "ticker": "MO",
+   "status": "near",
+   "latest": 77.42,
+   "month_of": "2026-12",
+   "mid": 65.82,
+   "upper": 78.33,
+   "dist_to_upper_pct": -1.2,
+   "months_touching": 0,
+   "rsi": 64.4,
+   "rsi_prev": 66.7,
+   "rsi_dir": "down",
+   "overbought": false,
+   "vol_ratio": 0.85,
+   "market_cap": 128783286272,
+   "pe": 16.0,
+   "forward_pe": 13.0,
+   "ps": 6.24,
+   "fcf_yield": 5.5,
+   "revenue_growth": 3.6,
+   "rule40": 65.9,
+   "rule40_fcf": 37.8,
+   "ebitda_margin": 62.3,
+   "r40_driver": "margin",
+   "cash": 2696999936,
+   "debt": 24060999680,
+   "net_cash": -21363999744,
+   "sector": "Consumer Defensive",
+   "name": "Altria Group, Inc.",
+   "analyst_rec": "hold",
+   "analyst_mean": 2.6,
+   "analyst_count": 7,
+   "analyst_target": 74.86,
+   "beta": 0.47,
+   "logo": "https://assets.parqet.com/logos/symbol/MO",
+   "short_pct": 2.4,
+   "days_to_cover": 5.0,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 0,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": null,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 9071000000,
+   "fcf_qoq": -0.4,
+   "fcf_yoy": -1.3,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "NEW",
+     "shares": 2576221,
+     "dollars": 173508480,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 173508480,
+   "pe15y": 13.4,
+   "pe15y_years": 14,
+   "pe10y": 13.7,
+   "pe10y_years": 10,
+   "pe15y_vs": 19,
+   "fv_growth": -2.3,
+   "fv_window": 10,
+   "fair_pe": 8.5,
+   "fair_value": 48.44,
+   "fv_pct": 59.8,
+   "fv_eps": 5.7,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 20.139,
+      "yoy": -1.5
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 5.597,
+      "yoy": -7.9
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 14.542,
+      "yoy": 1.2
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 2.507,
+      "yoy": -8.4
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 12.035,
+      "yoy": 3.5
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 2.646
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 9.389,
+      "yoy": -31.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 2.442,
+      "yoy": 2.0
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 6.947,
+      "yoy": -38.3
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 5.597
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 14.542
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.507
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 12.035
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 9.389
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 2.646
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.442
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 6.947
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 80.31,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 16.6,
+   "put_call": 0.07,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    71.68,
+    75.11,
+    74.31,
+    78.03,
+    76.12,
+    78.64,
+    74.87,
+    76.89,
+    79.28,
+    75.41,
+    76.39,
+    77.42
+   ],
+   "earn_surprise": [
+    0.9,
+    -1.2,
+    5.9
+   ],
+   "est_rev_pct": 0.3,
+   "est_rev_up": 8,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
+   "int_coverage": 9.0,
+   "shares_3y": -6.7,
+   "margin_trend": 1.3,
+   "month_change_pct": -2.05,
+   "trap_count": 0,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 19.4,
+   "pe_highlight": null,
+   "score": 4,
+   "score_raw": 3.0,
+   "score_h": 3.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 2,
+   "score_tip": "MO scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 72.2% (-0.2pp) \u00b7 Margin trend +1.3pp \u00b7 FCF margin 44.0% \u00b7 FCF YoY -1.3% \u00b7 conversion 1.12\u00d7 \u00b7 R40 38 \u00b7 Revenue +3.6% \u00b7 Net debt/EBITDA 1.8\u00d7 \u00b7 interest coverage 9.0\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    null,
+    "a",
+    "g",
+    "a",
+    "a",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Gross margin 72.2% (-0.2pp) \u00b7 Margin trend +1.3pp \u00b7 FCF margin 44.0% \u00b7 FCF YoY -1.3% \u00b7 conversion 1.12\u00d7 \u00b7 R40 38 \u00b7 Revenue +3.6% \u00b7 Net debt/EBITDA 1.8\u00d7 \u00b7 interest coverage 9.0\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": null,
+    "gm": 72.2,
+    "gm_trend": -0.2,
+    "margin_trend": 1.3,
+    "fcf_margin": 44.0,
+    "fcf_yoy": -1.3,
+    "fcf_conv": 1.12,
+    "r40": 37.8,
+    "rev_growth": 3.6,
+    "earn_surprise": null,
+    "nd_ebitda": 1.78,
+    "int_coverage": 9.0,
+    "sbc_pct": null
+   },
+   "peg_read": null,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +19% vs own history \u00b7 FCF yield 5.5% \u00b7 Fwd P/E 13 vs growth -2%",
+   "is_new": true,
    "news": []
   },
   {
    "ticker": "MRNA",
    "status": "touch",
-   "latest": 240.76,
+   "latest": 250.86,
    "month_of": "2026-12",
    "mid": 70.48,
    "upper": 209.91,
-   "dist_to_upper_pct": 14.7,
+   "dist_to_upper_pct": 19.5,
    "months_touching": 5,
    "rsi": 81.4,
    "rsi_prev": 79.6,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 0.88,
-   "market_cap": 97416536064,
-   "forward_pe": -57.5,
-   "ps": 38.58,
+   "market_cap": 101503213568,
+   "forward_pe": -59.9,
+   "ps": 40.2,
    "fcf_yield": -0.6,
    "revenue_growth": 29.2,
    "rule40": -41.4,
@@ -8709,11 +12446,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "hold",
    "analyst_mean": 3.0,
    "analyst_count": 19,
-   "analyst_target": 168.84,
+   "analyst_target": 169.89,
    "beta": 1.12,
    "logo": "https://assets.parqet.com/logos/symbol/MRNA",
-   "short_pct": 9.0,
-   "days_to_cover": 2.1,
+   "short_pct": 9.1,
+   "days_to_cover": 2.2,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -8754,14 +12491,13 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 2,
    "pe10y": 8.9,
    "pe10y_years": 2,
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 282.5,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -15,
-   "put_call": 1.02,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -11,
+   "put_call": 1.01,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    190.01,
     225.0,
     218.01,
     200.1,
@@ -8772,7 +12508,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     228.64,
     253.34,
     235.11,
-    240.76
+    240.76,
+    250.86
    ],
    "earn_surprise": [
     130.3,
@@ -8837,9 +12574,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": -275.8,
     "sbc_pct": 18.4
    },
-   "ps_vs_sector_pct": 996.0,
+   "ps_vs_sector_pct": 995.4,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/S 38.6 vs sector 3.5 (+996%) \u00b7 FCF yield -0.6%",
+   "value_tip": "Value \u2014 P/S 40.2 vs sector 3.7 (+995%) \u00b7 FCF yield -0.6%",
    "news": [
     {
      "title": "$1,000 in Moderna Stock on Jan. 1 Is Worth About $7,500 Today",
@@ -8853,22 +12590,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "MSCI",
    "status": "touch",
-   "latest": 635.79,
+   "latest": 654.05,
    "month_of": "2026-12",
    "mid": 577.72,
    "upper": 634.48,
-   "dist_to_upper_pct": 0.2,
+   "dist_to_upper_pct": 3.1,
    "months_touching": 3,
    "rsi": 57.3,
    "rsi_prev": 55.7,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.87,
-   "market_cap": 45458984960,
-   "pe": 33.4,
-   "forward_pe": 28.4,
-   "ps": 13.24,
-   "fcf_yield": 2.6,
+   "market_cap": 46764572672,
+   "pe": 34.3,
+   "forward_pe": 29.2,
+   "ps": 13.62,
+   "fcf_yield": 2.5,
    "revenue_growth": 12.4,
    "rule40": 71.2,
    "rule40_fcf": 47.0,
@@ -8886,7 +12623,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "beta": 1.17,
    "logo": "https://assets.parqet.com/logos/symbol/MSCI",
    "short_pct": 2.5,
-   "days_to_cover": 2.5,
+   "days_to_cover": 2.6,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -8935,69 +12672,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 39.2,
    "pe10y_years": 10,
-   "pe15y_vs": -9,
+   "pe15y_vs": -6,
    "fv_growth": 21.6,
    "fv_window": 10,
    "fair_pe": 21.6,
-   "fair_value": 425.26,
-   "fv_pct": 49.5,
-   "fv_eps": 19.69,
+   "fair_value": 425.09,
+   "fv_pct": 53.9,
+   "fv_eps": 19.68,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.55
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.584
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.178
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.5
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.192
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.714
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.494
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.22
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.292
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.202
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -9076,17 +12761,66 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.202,
       "yoy": 8.4
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.55
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.584
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.178
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.5
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.192
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.714
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.494
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.22
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.292
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.202
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 681.04,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -7,
-   "pe_ttm_high": 35.8,
-   "put_call": 1.38,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 35.7,
    "spark": [
-    534.26,
     563.34,
     567.29,
     613.68,
@@ -9097,14 +12831,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     637.41,
     660.72,
     640.46,
-    635.79
+    635.79,
+    654.05
    ],
    "earn_surprise": [
     1.7,
     -0.8,
     2.1
    ],
-   "est_rev_pct": -0.1,
+   "est_rev_pct": -0.2,
    "est_rev_up": 12,
    "est_rev_down": 6,
    "est_rev_state": "flat",
@@ -9128,7 +12863,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -8.7,
+   "pe_vs_own_pct": -6.3,
    "pe_highlight": "red",
    "score": 2,
    "score_raw": 1.5,
@@ -9162,9 +12897,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 8.1,
     "sbc_pct": 3.7
    },
-   "peg_read": 1.31,
+   "peg_read": 1.35,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -9% vs own history \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 28 vs growth 22%",
+   "value_tip": "Value \u2014 P/E -6% vs own history \u00b7 FCF yield 2.5% \u00b7 Fwd P/E 29 vs growth 22%",
    "news": [
     {
      "title": "MSCI denies softer stance on Indonesia's market status, review ongoing",
@@ -9178,22 +12913,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "MSI",
    "status": "touch",
-   "latest": 558.38,
+   "latest": 568.7,
    "month_of": "2026-12",
    "mid": 439.32,
    "upper": 522.59,
-   "dist_to_upper_pct": 6.8,
+   "dist_to_upper_pct": 8.8,
    "months_touching": 2,
    "rsi": 64.4,
    "rsi_prev": 59.1,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.16,
-   "market_cap": 92319162368,
-   "pe": 44.5,
-   "forward_pe": 28.6,
-   "ps": 7.33,
-   "fcf_yield": 2.1,
+   "market_cap": 94025408512,
+   "pe": 45.8,
+   "forward_pe": 29.1,
+   "ps": 7.46,
+   "fcf_yield": 2.0,
    "revenue_growth": 12.2,
    "rule40": 41.3,
    "rule40_fcf": 27.3,
@@ -9211,8 +12946,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 563.7,
    "beta": 0.82,
    "logo": "https://assets.parqet.com/logos/symbol/MSI",
-   "short_pct": 1.9,
-   "days_to_cover": 2.6,
+   "short_pct": 1.8,
+   "days_to_cover": 2.4,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
@@ -9253,69 +12988,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 31.4,
    "pe10y_years": 10,
-   "pe15y_vs": 59,
+   "pe15y_vs": 64,
    "fv_growth": 14.8,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 269.53,
-   "fv_pct": 107.2,
+   "fv_pct": 111.0,
    "fv_eps": 17.97,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 5.647
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 6.035
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.97
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.87
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.236
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.959
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.812
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.147
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.652
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 2.16
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -9394,17 +13077,66 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 2.16,
       "yoy": 36.5
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 5.647
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 6.035
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.97
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.87
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.236
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.959
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.812
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.147
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.652
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 2.16
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 574.52,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 45.8,
-   "put_call": 2.4,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 46.3,
    "spark": [
-    446.33,
     443.11,
     462.03,
     480.67,
@@ -9415,7 +13147,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     543.51,
     565.6,
     547.69,
-    558.38
+    558.38,
+    568.7
    ],
    "earn_surprise": [
     5.8,
@@ -9445,8 +13178,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 44.5 vs its 14y median of 27.9, forward P/E 28.6.",
-   "pe_vs_own_pct": 59.5,
+   "overvalued_tip": "Overvalued \u2014 P/E 45.8 vs its 14y median of 27.9, forward P/E 29.1.",
+   "pe_vs_own_pct": 64.2,
    "pe_highlight": "red",
    "score": 6,
    "score_raw": 4.0,
@@ -9454,7 +13187,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "MSI scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 19.0% \u00b7 Gross margin 52.2% (+0.7pp) \u00b7 Margin trend -3.4pp \u00b7 FCF margin 20.1% \u00b7 FCF YoY -19.5% \u00b7 conversion 1.22\u00d7 \u00b7 R40 27 \u00b7 Revenue +12.2% \u00b7 Net debt/EBITDA 2.6\u00d7 \u00b7 interest coverage 8.8\u00d7 \u00b7 SBC 3.1% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 44.5 vs its 14y median of 27.9, forward P/E 28.6.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
+   "score_tip": "MSI scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 19.0% \u00b7 Gross margin 52.2% (+0.7pp) \u00b7 Margin trend -3.4pp \u00b7 FCF margin 20.1% \u00b7 FCF YoY -19.5% \u00b7 conversion 1.22\u00d7 \u00b7 R40 27 \u00b7 Revenue +12.2% \u00b7 Net debt/EBITDA 2.6\u00d7 \u00b7 interest coverage 8.8\u00d7 \u00b7 SBC 3.1% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 45.8 vs its 14y median of 27.9, forward P/E 29.1.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     "r",
@@ -9480,9 +13213,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 8.8,
     "sbc_pct": 3.1
    },
-   "peg_read": 1.93,
+   "peg_read": 1.97,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +60% vs own history \u00b7 FCF yield 2.1% \u00b7 Fwd P/E 29 vs growth 15%",
+   "value_tip": "Value \u2014 P/E +64% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 29 vs growth 15%",
    "news": [
     {
      "title": "MSI Rides on Healthy Operating Margin Growth: Will it Sustain?",
@@ -9495,22 +13228,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   },
   {
    "ticker": "MTD",
-   "status": "near",
-   "latest": 1666.55,
+   "status": "touch",
+   "latest": 1692.52,
    "month_of": "2026-12",
    "mid": 1344.84,
    "upper": 1672.9,
-   "dist_to_upper_pct": -0.4,
-   "months_touching": 2,
+   "dist_to_upper_pct": 1.2,
+   "months_touching": 3,
    "rsi": 65.0,
    "rsi_prev": 64.1,
    "rsi_dir": "flat",
    "overbought": false,
    "vol_ratio": 0.94,
-   "market_cap": 33148354560,
-   "pe": 35.8,
-   "forward_pe": 31.3,
-   "ps": 7.9,
+   "market_cap": 33664907264,
+   "pe": 36.4,
+   "forward_pe": 31.8,
+   "ps": 8.02,
    "fcf_yield": 2.0,
    "revenue_growth": 6.3,
    "rule40": 36.1,
@@ -9529,8 +13262,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 1785.36,
    "beta": 1.15,
    "logo": "https://assets.parqet.com/logos/symbol/MTD",
-   "short_pct": 3.3,
-   "days_to_cover": 3.1,
+   "short_pct": 3.7,
+   "days_to_cover": 3.7,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
@@ -9571,69 +13304,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 34.5,
    "pe10y_years": 10,
-   "pe15y_vs": 19,
+   "pe15y_vs": 21,
    "fv_growth": 13.9,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 717.18,
-   "fv_pct": 132.4,
+   "fv_pct": 136.0,
    "fv_eps": 47.81,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.635
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.391
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.199
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.998
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.076
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.118
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.049
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.069
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.18
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.869
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -9712,17 +13393,66 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.869,
       "yoy": 0.7
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.635
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.391
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.199
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.998
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.076
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.118
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.049
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.069
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.18
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.869
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 1806.58,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -8,
-   "pe_ttm_high": 38.8,
-   "put_call": 0.17,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 38.9,
    "spark": [
-    1486.19,
     1549.99,
     1622.29,
     1670.29,
@@ -9733,7 +13463,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     1680.49,
     1711.17,
     1669.49,
-    1666.55
+    1666.55,
+    1692.52
    ],
    "earn_surprise": [
     3.9,
@@ -9763,8 +13494,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 35.8 vs its 15y median of 30.2, forward P/E 31.3.",
-   "pe_vs_own_pct": 18.5,
+   "overvalued_tip": "Overvalued \u2014 P/E 36.4 vs its 15y median of 30.2, forward P/E 31.8.",
+   "pe_vs_own_pct": 20.5,
    "pe_highlight": null,
    "score": 7,
    "score_raw": 5.0,
@@ -9772,7 +13503,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Solid",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "MTD scores 7/10 \u2014 Solid (company quality).\nHealth dots: ROIC 48.4% \u00b7 Gross margin 60.4% (+0.6pp) \u00b7 Margin trend +0.8pp \u00b7 FCF margin 20.7% \u00b7 FCF YoY +2.4% \u00b7 conversion 0.93\u00d7 \u00b7 R40 22 \u00b7 Revenue +6.3% \u00b7 Net debt/EBITDA 1.5\u00d7 \u00b7 interest coverage 16.3\u00d7 \u00b7 SBC 0.6% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 35.8 vs its 15y median of 30.2, forward P/E 31.3.\nScore scaled to /10 from the 7 quality points (raw 5/7). Value vs price is the separate Value pill.",
+   "score_tip": "MTD scores 7/10 \u2014 Solid (company quality).\nHealth dots: ROIC 48.4% \u00b7 Gross margin 60.4% (+0.6pp) \u00b7 Margin trend +0.8pp \u00b7 FCF margin 20.7% \u00b7 FCF YoY +2.4% \u00b7 conversion 0.93\u00d7 \u00b7 R40 22 \u00b7 Revenue +6.3% \u00b7 Net debt/EBITDA 1.5\u00d7 \u00b7 interest coverage 16.3\u00d7 \u00b7 SBC 0.6% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 36.4 vs its 15y median of 30.2, forward P/E 31.8.\nScore scaled to /10 from the 7 quality points (raw 5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     "g",
@@ -9798,29 +13529,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 16.3,
     "sbc_pct": 0.6
    },
-   "peg_read": 2.25,
+   "peg_read": 2.29,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +18% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 31 vs growth 14%",
+   "value_tip": "Value \u2014 P/E +20% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 32 vs growth 14%",
    "news": []
   },
   {
    "ticker": "NDAQ",
    "status": "touch",
-   "latest": 112.26,
+   "latest": 115.11,
    "month_of": "2026-12",
    "mid": 91.76,
    "upper": 108.01,
-   "dist_to_upper_pct": 3.9,
+   "dist_to_upper_pct": 6.6,
    "months_touching": 3,
    "rsi": 63.7,
    "rsi_prev": 62.3,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.87,
-   "market_cap": 62300119040,
-   "pe": 30.7,
-   "forward_pe": 23.7,
-   "ps": 10.78,
+   "market_cap": 63881760768,
+   "pe": 31.5,
+   "forward_pe": 24.3,
+   "ps": 11.05,
    "fcf_yield": 3.2,
    "revenue_growth": 12.6,
    "rule40": 72.9,
@@ -9839,8 +13570,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 122.25,
    "beta": 0.94,
    "logo": "https://assets.parqet.com/logos/symbol/NDAQ",
-   "short_pct": 2.2,
-   "days_to_cover": 2.4,
+   "short_pct": 2.4,
+   "days_to_cover": 2.6,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -9854,14 +13585,14 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_net_shares_6m": -95856,
    "insider_pct_buy_6m": 0.0,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 4064965,
-   "insider_net_dollars_3m": -4064965,
+   "insider_sell_dollars_3m": 3958090,
+   "insider_net_dollars_3m": -3958090,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 10,
+   "insider_sell_trans_3m": 9,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 38691,
+   "insider_sell_shares_3m": 37566,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 105.06,
+   "insider_avg_sell_price_3m": 105.36,
    "insider_dollars_partial": false,
    "fcf_ttm": 2258000000,
    "fcf_qoq": 15.7,
@@ -9881,64 +13612,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 28.9,
    "pe10y_years": 10,
-   "pe15y_vs": 29,
+   "pe15y_vs": 32,
    "fv_growth": 21.2,
    "fv_window": 10,
    "fair_pe": 21.2,
-   "fair_value": 87.86,
-   "fv_pct": 27.8,
+   "fair_value": 87.85,
+   "fv_pct": 31.0,
    "fv_eps": 4.14,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 4.773
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.489
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.424
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.632
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.433
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.145
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.288
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.358
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.787
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -10010,17 +13694,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.787,
       "yoy": 60.3
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 4.773
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.489
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.424
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.632
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.433
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.145
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.288
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.358
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.787
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 117.92,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -5,
-   "pe_ttm_high": 32.2,
-   "put_call": 1.49,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 32.3,
+   "put_call": 0.28,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    90.08,
     93.39,
     93.71,
     102.28,
@@ -10031,7 +13761,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     108.84,
     111.24,
     111.33,
-    112.26
+    112.26,
+    115.11
    ],
    "earn_surprise": [
     2.3,
@@ -10061,8 +13792,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 30.7 vs its 15y median of 23.8, forward P/E 23.7.",
-   "pe_vs_own_pct": 29.0,
+   "overvalued_tip": "Overvalued \u2014 P/E 31.5 vs its 15y median of 23.8, forward P/E 24.3.",
+   "pe_vs_own_pct": 32.4,
    "pe_highlight": "red",
    "score": 1,
    "score_raw": 1.0,
@@ -10070,7 +13801,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Weak",
    "score_na": true,
    "score_missing": 5,
-   "score_tip": "NDAQ scores 1/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +202.0% \u00b7 conversion 1.08\u00d7 \u00b7 R40 n/a \u00b7 Revenue +12.6% \u00b7 Leverage n/a \u00b7 SBC 1.9% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 16.2% over 3 years, so each share owns a smaller slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 30.7 vs its 15y median of 23.8, forward P/E 23.7.\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.",
+   "score_tip": "NDAQ scores 1/10 \u2014 Weak (company quality).\nInsufficient comparable data (5/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +202.0% \u00b7 conversion 1.08\u00d7 \u00b7 R40 n/a \u00b7 Revenue +12.6% \u00b7 Leverage n/a \u00b7 SBC 1.9% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 16.2% over 3 years, so each share owns a smaller slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 31.5 vs its 15y median of 23.8, forward P/E 24.3.\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     null,
@@ -10096,9 +13827,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 7.1,
     "sbc_pct": 1.9
    },
-   "peg_read": 1.12,
+   "peg_read": 1.15,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +29% vs own history \u00b7 FCF yield 3.2% \u00b7 Fwd P/E 24 vs growth 21%",
+   "value_tip": "Value \u2014 P/E +32% vs own history \u00b7 FCF yield 3.2% \u00b7 Fwd P/E 24 vs growth 21%",
    "news": [
     {
      "title": "A $4.3 Billion Fund Just Bought These 3 Stocks",
@@ -10119,21 +13850,21 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "OKTA",
    "status": "touch",
-   "latest": 223.88,
+   "latest": 230.47,
    "month_of": "2026-12",
    "mid": 118.67,
    "upper": 212.91,
-   "dist_to_upper_pct": 5.2,
+   "dist_to_upper_pct": 8.2,
    "months_touching": 8,
    "rsi": 78.2,
    "rsi_prev": 77.2,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 1.38,
-   "market_cap": 39171104768,
-   "pe": 121.7,
-   "forward_pe": 50.3,
-   "ps": 12.38,
+   "market_cap": 40324124672,
+   "pe": 125.3,
+   "forward_pe": 51.7,
+   "ps": 12.74,
    "fcf_yield": 2.6,
    "revenue_growth": 12.4,
    "rule40": 24.8,
@@ -10149,32 +13880,32 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.63,
    "analyst_count": 42,
-   "analyst_target": 227.45,
+   "analyst_target": 227.57,
    "beta": 0.7,
    "logo": "https://assets.parqet.com/logos/symbol/OKTA",
    "short_pct": 4.9,
-   "days_to_cover": 1.7,
+   "days_to_cover": 1.8,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 107239,
-   "insider_buy_trans_6m": 13,
-   "insider_sell_shares_6m": 229766,
-   "insider_sell_trans_6m": 8,
-   "insider_net_shares_6m": -122527,
-   "insider_pct_buy_6m": 10.0,
+   "insider_buy_shares_6m": 87400,
+   "insider_buy_trans_6m": 8,
+   "insider_sell_shares_6m": 246341,
+   "insider_sell_trans_6m": 9,
+   "insider_net_shares_6m": -158941,
+   "insider_pct_buy_6m": 8.2,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 12765769,
-   "insider_net_dollars_3m": -12765769,
+   "insider_sell_dollars_3m": 8436888,
+   "insider_net_dollars_3m": -8436888,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 2,
+   "insider_sell_trans_3m": 4,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 65446,
+   "insider_sell_shares_3m": 39639,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 195.06,
+   "insider_avg_sell_price_3m": 212.84,
    "insider_dollars_partial": false,
    "fcf_ttm": 959000000,
    "fcf_qoq": 7.0,
@@ -10203,128 +13934,14 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe10y": 817.4,
    "pe10y_years": 2,
    "pe15y_vs": -85,
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2026-01-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.661
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.258
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.639
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.466
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.153
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.153
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.102
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.02
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.235
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 2.919
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 0.661
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 2.258
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.639
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 1.466
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 0.153
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 0.102
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 0.255
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.02
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 0.235
-     }
-    ]
-   },
    "sma4h": "up",
    "ttm_high": 244.99,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -9,
+   "vs_ttm_high": -6,
    "pe_ttm_high": 133.2,
-   "put_call": 0.92,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "put_call": 1.35,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    211.49,
     232.13,
     187.26,
     213.05,
@@ -10335,7 +13952,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     207.46,
     228.41,
     195.5,
-    223.88
+    223.88,
+    230.47
    ],
    "earn_surprise": [
     11.2,
@@ -10400,30 +14018,317 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "sbc_pct": null
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 4.06,
+   "peg_read": 4.17,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 50 \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 50 vs growth 12%",
+   "value_tip": "Value \u2014 Fwd P/E 52 \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 52 vs growth 12%",
+   "news": []
+  },
+  {
+   "ticker": "OMC",
+   "status": "touch",
+   "latest": 91.25,
+   "month_of": "2026-12",
+   "mid": 77.62,
+   "upper": 88.46,
+   "dist_to_upper_pct": 3.2,
+   "months_touching": 2,
+   "rsi": 57.1,
+   "rsi_prev": 51.8,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.67,
+   "market_cap": 24897331200,
+   "pe": 92.2,
+   "forward_pe": 8.3,
+   "ps": 1.01,
+   "fcf_yield": 18.5,
+   "revenue_growth": 59.1,
+   "rule40": 75.9,
+   "rule40_fcf": 77.7,
+   "ebitda_margin": 16.8,
+   "r40_driver": "growth",
+   "debt_to_equity": 1.07,
+   "cash": 3796400128,
+   "debt": 11361000448,
+   "net_cash": -7564600320,
+   "sector": "Communication Services",
+   "name": "Omnicom Group Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.17,
+   "analyst_count": 11,
+   "analyst_target": 104.27,
+   "beta": 0.69,
+   "logo": "https://assets.parqet.com/logos/symbol/OMC",
+   "short_pct": 8.8,
+   "days_to_cover": 8.6,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 25135,
+   "insider_buy_trans_6m": 25,
+   "insider_sell_shares_6m": 2082,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 23053,
+   "insider_pct_buy_6m": 1.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 61280,
+   "insider_net_dollars_3m": -61280,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 697,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 87.92,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 2863300000,
+   "fcf_qoq": 19.8,
+   "fcf_yoy": 108.1,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 13.6,
+   "pe15y_years": 14,
+   "pe10y": 13.1,
+   "pe10y_years": 10,
+   "pe15y_vs": 578,
+   "fv_growth": 5.5,
+   "fv_window": 10,
+   "fair_pe": 15.0,
+   "fair_value": 151.59,
+   "fv_pct": -39.8,
+   "fv_eps": 10.11,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 17.272,
+      "yoy": 10.1
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 15.805,
+      "yoy": 23.8
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 1.467,
+      "yoy": -49.8
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 0.746,
+      "yoy": 82.8
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 0.276,
+      "yoy": 14.5
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 0.445,
+      "yoy": -80.4
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.167,
+      "yoy": 13.6
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 0.278,
+      "yoy": -86.9
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.242,
+      "yoy": -56.8
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 0.036,
+      "yoy": -97.7
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 15.805
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.467
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.746
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.276
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.445
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.278
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.167
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.242
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.036
+     }
+    ]
+   },
+   "sma4h": "flat",
+   "ttm_high": 96.6,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 97.6,
+   "spark": [
+    75.77,
+    79.81,
+    81.91,
+    80.5,
+    85.56,
+    87.16,
+    84.38,
+    91.37,
+    92.6,
+    89.11,
+    86.29,
+    91.25
+   ],
+   "earn_surprise": [
+    2.2,
+    -0.4,
+    3.1
+   ],
+   "est_rev_pct": -4.4,
+   "est_rev_up": 0,
+   "est_rev_down": 1,
+   "est_rev_state": "down",
+   "int_coverage": 2.1,
+   "shares_3y": 51.3,
+   "margin_trend": 3.4,
+   "month_change_pct": 11.37,
+   "trap_count": 0,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": true,
+   "buyback": false,
+   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 51.3% over 3 years, so each share owns a smaller slice of the company.",
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": 577.9,
+   "pe_highlight": "red",
+   "score": 5,
+   "score_raw": 3.5,
+   "score_h": 3.5,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "OMC scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 5.9% \u00b7 Gross margin 12.6% (+2.5pp) \u00b7 Margin trend +3.4pp \u00b7 FCF margin 11.6% \u00b7 FCF YoY +108.1% \u00b7 conversion 4.06\u00d7 \u00b7 R40 78 \u00b7 Revenue +59.1% \u00b7 Net debt/EBITDA 3.3\u00d7 \u00b7 interest coverage 2.1\u00d7 \u00b7 SBC 0.4% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 51.3% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    "g",
+    "a",
+    "g",
+    "g",
+    "r",
+    "r"
+   ],
+   "health_tip": "Health \u2014 ROIC 5.9% \u00b7 Gross margin 12.6% (+2.5pp) \u00b7 Margin trend +3.4pp \u00b7 FCF margin 11.6% \u00b7 FCF YoY +108.1% \u00b7 conversion 4.06\u00d7 \u00b7 R40 78 \u00b7 Revenue +59.1% \u00b7 Net debt/EBITDA 3.3\u00d7 \u00b7 interest coverage 2.1\u00d7 \u00b7 SBC 0.4% of revenue \u00b7 diluting",
+   "health_vals": {
+    "roic": 5.9,
+    "gm": 12.6,
+    "gm_trend": 2.5,
+    "margin_trend": 3.4,
+    "fcf_margin": 11.6,
+    "fcf_yoy": 108.1,
+    "fcf_conv": 4.06,
+    "r40": 77.7,
+    "rev_growth": 59.1,
+    "earn_surprise": null,
+    "nd_ebitda": 3.27,
+    "int_coverage": 2.1,
+    "sbc_pct": 0.4
+   },
+   "peg_read": 1.51,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +578% vs own history \u00b7 FCF yield 18.5% \u00b7 Fwd P/E 8 vs growth 6%",
    "is_new": true,
    "news": []
   },
   {
    "ticker": "P",
    "status": "touch",
-   "latest": 133.66,
+   "latest": 140.69,
    "month_of": "2026-12",
    "mid": 79.44,
    "upper": 125.2,
-   "dist_to_upper_pct": 6.8,
+   "dist_to_upper_pct": 12.4,
    "months_touching": 1,
    "rsi": 61.2,
    "rsi_prev": 72.1,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 1.02,
-   "market_cap": 44724666368,
-   "pe": 155.4,
-   "forward_pe": 31.2,
-   "ps": 9.4,
+   "market_cap": 47077007360,
+   "pe": 154.6,
+   "forward_pe": 32.8,
+   "ps": 9.9,
    "fcf_yield": 0.0,
    "revenue_growth": 51.4,
    "rule40": 61.7,
@@ -10439,11 +14344,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.58,
    "analyst_count": 18,
-   "analyst_target": 150.72,
+   "analyst_target": 152.0,
    "beta": 1.5,
    "logo": "https://assets.parqet.com/logos/symbol/P",
-   "short_pct": 3.7,
-   "days_to_cover": 2.3,
+   "short_pct": 4.0,
+   "days_to_cover": 2.8,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -10457,14 +14362,14 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_net_shares_6m": 0,
    "insider_pct_buy_6m": 0.0,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 127693853,
-   "insider_net_dollars_3m": -127693853,
+   "insider_sell_dollars_3m": 76213194,
+   "insider_net_dollars_3m": -76213194,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 14,
+   "insider_sell_trans_3m": 10,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 1025371,
+   "insider_sell_shares_3m": 582441,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 124.53,
+   "insider_avg_sell_price_3m": 130.85,
    "insider_dollars_partial": false,
    "fcf_ttm": 128169000,
    "fcf_qoq": -75.2,
@@ -10479,12 +14384,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "sma4h": "up",
    "ttm_high": 157.57,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -15,
-   "pe_ttm_high": 183.2,
-   "put_call": 0.65,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -11,
+   "pe_ttm_high": 173.1,
+   "put_call": 0.19,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    140.14,
     154.49,
     124.01,
     123.33,
@@ -10495,14 +14399,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     101.46,
     112.41,
     105.23,
-    133.66
+    133.66,
+    140.69
    ],
    "earn_surprise": [
     10.8,
     21.0,
     18.9
    ],
-   "est_rev_pct": 20.6,
+   "est_rev_pct": 6.3,
    "est_rev_up": 18,
    "est_rev_down": 0,
    "est_rev_state": "up",
@@ -10559,31 +14464,30 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 67.5,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 482.0,
-   "peg_read": 1.25,
+   "pe_vs_sector_pct": 406.9,
+   "peg_read": 1.31,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E 155 vs sector 27 (+482%) \u00b7 FCF yield 0.0% \u00b7 Fwd P/E 31 vs growth 51%",
-   "is_new": true,
+   "value_tip": "Value \u2014 P/E 155 vs sector 30 (+407%) \u00b7 FCF yield 0.0% \u00b7 Fwd P/E 33 vs growth 51%",
    "news": []
   },
   {
    "ticker": "PANW",
    "status": "touch",
-   "latest": 487.45,
+   "latest": 500.95,
    "month_of": "2026-12",
    "mid": 245.78,
    "upper": 423.59,
-   "dist_to_upper_pct": 15.1,
+   "dist_to_upper_pct": 18.3,
    "months_touching": 1,
    "rsi": 74.0,
    "rsi_prev": 70.9,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 1.09,
-   "market_cap": 400196468736,
-   "pe": 812.4,
-   "forward_pe": 98.9,
-   "ps": 32.14,
+   "market_cap": 411279949824,
+   "pe": 878.9,
+   "forward_pe": 101.6,
+   "ps": 33.03,
    "fcf_yield": 1.1,
    "revenue_growth": 39.2,
    "rule40": 52.3,
@@ -10599,10 +14503,10 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "buy",
    "analyst_mean": 1.65,
    "analyst_count": 54,
-   "analyst_target": 433.59,
+   "analyst_target": 436.18,
    "beta": 0.93,
    "logo": "https://assets.parqet.com/logos/symbol/PANW",
-   "short_pct": 2.9,
+   "short_pct": 2.8,
    "days_to_cover": 3.3,
    "high_debt": false,
    "undervalued": false,
@@ -10612,19 +14516,19 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_selling": false,
    "insider_buy_shares_6m": 686307,
    "insider_buy_trans_6m": 13,
-   "insider_sell_shares_6m": 262238,
-   "insider_sell_trans_6m": 19,
-   "insider_net_shares_6m": 424069,
-   "insider_pct_buy_6m": 14.2,
+   "insider_sell_shares_6m": 258393,
+   "insider_sell_trans_6m": 18,
+   "insider_net_shares_6m": 427914,
+   "insider_pct_buy_6m": 14.3,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 90646611,
-   "insider_net_dollars_3m": -90646611,
+   "insider_sell_dollars_3m": 80460621,
+   "insider_net_dollars_3m": -80460621,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 9,
+   "insider_sell_trans_3m": 8,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 228571,
+   "insider_sell_shares_3m": 202311,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 396.58,
+   "insider_avg_sell_price_3m": 397.71,
    "insider_dollars_partial": false,
    "fcf_ttm": 4268000000,
    "fcf_qoq": 3.8,
@@ -10644,7 +14548,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 4,
    "pe10y": 151.9,
    "pe10y_years": 4,
-   "pe15y_vs": 435,
+   "pe15y_vs": 479,
    "sankey": {
     "ccy": "USD",
     "fy_end": "2026-07-31",
@@ -10768,14 +14672,13 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     ]
    },
    "sma4h": "up",
-   "ttm_high": 503.5,
+   "ttm_high": 506.91,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 839.1,
-   "put_call": 0.94,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 889.4,
+   "put_call": 1.49,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    403.24,
     418.78,
     342.0,
     380.55,
@@ -10786,7 +14689,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     366.76,
     466.61,
     439.82,
-    487.45
+    487.45,
+    500.95
    ],
    "earn_surprise": [
     8.2,
@@ -10851,29 +14755,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "sbc_pct": 16.1
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 3.96,
+   "peg_read": 4.06,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 99 \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 99 vs growth 39%",
+   "value_tip": "Value \u2014 Fwd P/E 102 \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 102 vs growth 39%",
    "news": []
   },
   {
    "ticker": "PG",
    "status": "touch",
-   "latest": 174.28,
+   "latest": 176.49,
    "month_of": "2026-12",
    "mid": 153.25,
    "upper": 171.99,
-   "dist_to_upper_pct": 1.3,
+   "dist_to_upper_pct": 2.6,
    "months_touching": 2,
    "rsi": 59.7,
    "rsi_prev": 54.2,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.03,
-   "market_cap": 403943227392,
-   "pe": 25.9,
-   "forward_pe": 23.4,
-   "ps": 4.59,
+   "market_cap": 409065553920,
+   "pe": 26.6,
+   "forward_pe": 23.7,
+   "ps": 4.65,
    "fcf_yield": 3.1,
    "revenue_growth": 4.0,
    "rule40": 32.5,
@@ -10892,19 +14796,19 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 181.39,
    "beta": 0.33,
    "logo": "https://assets.parqet.com/logos/symbol/PG",
-   "short_pct": 1.2,
-   "days_to_cover": 2.9,
+   "short_pct": 1.4,
+   "days_to_cover": 3.3,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 321326,
-   "insider_buy_trans_6m": 44,
+   "insider_buy_shares_6m": 321936,
+   "insider_buy_trans_6m": 54,
    "insider_sell_shares_6m": 233622,
    "insider_sell_trans_6m": 27,
-   "insider_net_shares_6m": 87704,
+   "insider_net_shares_6m": 88314,
    "insider_pct_buy_6m": 11.8,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 30854089,
@@ -10925,59 +14829,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 24.5,
    "pe10y_years": 10,
-   "pe15y_vs": 7,
+   "pe15y_vs": 10,
    "fv_growth": 8.4,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 104.95,
-   "fv_pct": 66.1,
+   "fv_pct": 68.2,
    "fv_eps": 7.0,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2026-06-30",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 43.362
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 43.67
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 23.922
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 19.748
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 19.748
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.629
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 4.233
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 16.144
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -11041,17 +14903,58 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 16.144,
       "yoy": 0.5
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 43.362
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 43.67
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 23.922
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 19.748
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 19.748
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.629
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 4.233
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 16.144
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 178.24,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -2,
-   "pe_ttm_high": 26.5,
-   "put_call": 1.39,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 26.9,
+   "put_call": 1.06,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    143.96,
     150.24,
     158.3,
     161.02,
@@ -11062,7 +14965,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     172.86,
     175.88,
     173.06,
-    174.28
+    174.28,
+    176.49
    ],
    "earn_surprise": [
     5.7,
@@ -11092,8 +14996,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": false,
-   "overvalued_tip": "Overvalued \u2014 P/E 25.9 vs its 15y median of 24.1, forward P/E 23.4.",
-   "pe_vs_own_pct": 7.5,
+   "overvalued_tip": "Overvalued \u2014 P/E 26.6 vs its 15y median of 24.1, forward P/E 23.7.",
+   "pe_vs_own_pct": 10.4,
    "pe_highlight": "red",
    "score": 6,
    "score_raw": 4.5,
@@ -11101,7 +15005,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "PG scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 19.8% \u00b7 Gross margin 49.8% (-1.5pp) \u00b7 Margin trend -0.9pp \u00b7 FCF margin 17.4% \u00b7 FCF YoY +4.6% \u00b7 conversion 0.96\u00d7 \u00b7 R40 18 \u00b7 Revenue +4.0% \u00b7 Net debt/EBITDA 1.0\u00d7 \u00b7 interest coverage 24.2\u00d7 \u00b7 SBC 0.6% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 25.9 vs its 15y median of 24.1, forward P/E 23.4.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "PG scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 19.8% \u00b7 Gross margin 49.8% (-1.5pp) \u00b7 Margin trend -0.9pp \u00b7 FCF margin 17.4% \u00b7 FCF YoY +4.6% \u00b7 conversion 0.96\u00d7 \u00b7 R40 18 \u00b7 Revenue +4.0% \u00b7 Net debt/EBITDA 1.0\u00d7 \u00b7 interest coverage 24.2\u00d7 \u00b7 SBC 0.6% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 26.6 vs its 15y median of 24.1, forward P/E 23.7.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     "r",
@@ -11127,29 +15031,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 24.2,
     "sbc_pct": 0.6
    },
-   "peg_read": 2.79,
+   "peg_read": 2.82,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +8% vs own history \u00b7 FCF yield 3.1% \u00b7 Fwd P/E 23 vs growth 8%",
+   "value_tip": "Value \u2014 P/E +10% vs own history \u00b7 FCF yield 3.1% \u00b7 Fwd P/E 24 vs growth 8%",
    "news": []
   },
   {
    "ticker": "PLTR",
-   "status": "near",
-   "latest": 204.26,
+   "status": "touch",
+   "latest": 208.16,
    "month_of": "2026-12",
    "mid": 156.1,
    "upper": 206.32,
-   "dist_to_upper_pct": -1.0,
-   "months_touching": 0,
+   "dist_to_upper_pct": 0.9,
+   "months_touching": 1,
    "rsi": 59.4,
    "rsi_prev": 64.2,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 0.46,
-   "market_cap": 492163956736,
-   "pe": 137.1,
-   "forward_pe": 80.3,
-   "ps": 67.53,
+   "market_cap": 501561032704,
+   "pe": 139.7,
+   "forward_pe": 81.8,
+   "ps": 68.82,
    "fcf_yield": 0.5,
    "revenue_growth": 95.9,
    "rule40": 141.9,
@@ -11163,12 +15067,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "sector": "Technology",
    "name": "Palantir Technologies Inc.",
    "analyst_rec": "buy",
-   "analyst_mean": 1.73,
-   "analyst_count": 32,
-   "analyst_target": 224.06,
+   "analyst_mean": 1.74,
+   "analyst_count": 33,
+   "analyst_target": 224.84,
    "beta": 1.64,
    "logo": "https://assets.parqet.com/logos/symbol/PLTR",
-   "short_pct": 2.5,
+   "short_pct": 2.3,
    "days_to_cover": 2.3,
    "high_debt": false,
    "undervalued": false,
@@ -11176,21 +15080,21 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 3358651,
-   "insider_buy_trans_6m": 13,
-   "insider_sell_shares_6m": 2291239,
-   "insider_sell_trans_6m": 27,
+   "insider_buy_shares_6m": 3367651,
+   "insider_buy_trans_6m": 14,
+   "insider_sell_shares_6m": 2300239,
+   "insider_sell_trans_6m": 28,
    "insider_net_shares_6m": 1067412,
    "insider_pct_buy_6m": 4.0,
    "insider_buy_dollars_3m": 122253519,
-   "insider_sell_dollars_3m": 246126521,
-   "insider_net_dollars_3m": -123873002,
+   "insider_sell_dollars_3m": 247810601,
+   "insider_net_dollars_3m": -125557082,
    "insider_buy_trans_3m": 1,
-   "insider_sell_trans_3m": 18,
+   "insider_sell_trans_3m": 19,
    "insider_buy_shares_3m": 850100,
-   "insider_sell_shares_3m": 1523212,
+   "insider_sell_shares_3m": 1532212,
    "insider_avg_buy_price_3m": 143.81,
-   "insider_avg_sell_price_3m": 161.58,
+   "insider_avg_sell_price_3m": 161.73,
    "insider_dollars_partial": false,
    "fcf_ttm": 4053956000,
    "fcf_qoq": 20.7,
@@ -11218,57 +15122,10 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 3,
    "pe10y": 282.1,
    "pe10y_years": 3,
-   "pe15y_vs": -51,
+   "pe15y_vs": -50,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.789
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.686
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.558
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.715
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.413
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.413
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.244
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.023
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.634
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -11340,17 +15197,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.634,
       "yoy": 249.1
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.789
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.686
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.558
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.715
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.413
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.413
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.244
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.023
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.634
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 212.94,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -4,
+   "vs_ttm_high": -2,
    "pe_ttm_high": 142.9,
-   "put_call": 0.46,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "put_call": 1.0,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    188.75,
     209.05,
     186.03,
     196.75,
@@ -11361,7 +15264,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     172.17,
     177.92,
     179.83,
-    204.26
+    204.26,
+    208.16
    ],
    "earn_surprise": [
     8.4,
@@ -11425,30 +15329,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "sbc_pct": 13.5
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 3.21,
+   "peg_read": 3.27,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 80 \u00b7 FCF yield 0.5% \u00b7 Fwd P/E 80 vs growth 96%",
-   "is_new": true,
+   "value_tip": "Value \u2014 Fwd P/E 82 \u00b7 FCF yield 0.5% \u00b7 Fwd P/E 82 vs growth 96%",
    "news": []
   },
   {
    "ticker": "RBRK",
    "status": "touch",
-   "latest": 131.25,
+   "latest": 142.82,
    "month_of": "2026-12",
    "mid": 81.64,
    "upper": 124.18,
-   "dist_to_upper_pct": 5.7,
+   "dist_to_upper_pct": 15.0,
    "months_touching": 1,
    "rsi": 67.6,
    "rsi_prev": 71.8,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 0.82,
-   "market_cap": 27454056448,
-   "forward_pe": 151.1,
-   "ps": 16.6,
-   "fcf_yield": 1.9,
+   "market_cap": 29874198528,
+   "forward_pe": 164.4,
+   "ps": 18.07,
+   "fcf_yield": 1.8,
    "revenue_growth": 31.8,
    "rule40": 17.0,
    "rule40_fcf": 63.5,
@@ -11460,25 +15363,25 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "sector": "Technology",
    "name": "Rubrik, Inc.",
    "analyst_rec": "strong_buy",
-   "analyst_mean": 1.21,
-   "analyst_count": 28,
-   "analyst_target": 125.0,
+   "analyst_mean": 1.2,
+   "analyst_count": 29,
+   "analyst_target": 125.28,
    "beta": 1.17,
    "logo": "https://assets.parqet.com/logos/symbol/RBRK",
-   "short_pct": 7.3,
-   "days_to_cover": 3.5,
+   "short_pct": 6.9,
+   "days_to_cover": 3.2,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 7165367,
-   "insider_buy_trans_6m": 21,
-   "insider_sell_shares_6m": 350679,
-   "insider_sell_trans_6m": 22,
-   "insider_net_shares_6m": 6814688,
-   "insider_pct_buy_6m": 0.0,
+   "insider_buy_shares_6m": 4784014,
+   "insider_buy_trans_6m": 20,
+   "insider_sell_shares_6m": 346024,
+   "insider_sell_trans_6m": 20,
+   "insider_net_shares_6m": 4437990,
+   "insider_pct_buy_6m": 1533.4,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 17077069,
    "insider_net_dollars_3m": -17077069,
@@ -11499,13 +15402,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe10y": null,
    "pe10y_years": 0,
    "sma4h": "up",
-   "ttm_high": 139.92,
-   "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -6,
-   "put_call": 0.26,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "ttm_high": 143.28,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": 0,
+   "put_call": 1.36,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    118.58,
     125.14,
     112.41,
     128.74,
@@ -11516,7 +15418,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     112.89,
     122.65,
     104.25,
-    131.25
+    131.25,
+    142.82
    ],
    "earn_surprise": [
     228.2,
@@ -11581,30 +15484,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "sbc_pct": null
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 6.04,
+   "peg_read": 6.58,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 151 \u00b7 FCF yield 1.9% \u00b7 Fwd P/E 151 vs growth 32%",
-   "is_new": true,
+   "value_tip": "Value \u2014 Fwd P/E 164 \u00b7 FCF yield 1.8% \u00b7 Fwd P/E 164 vs growth 32%",
    "news": []
   },
   {
    "ticker": "REGN",
    "status": "touch",
-   "latest": 1029.9,
+   "latest": 1049.51,
    "month_of": "2026-12",
    "mid": 698.25,
    "upper": 959.57,
-   "dist_to_upper_pct": 7.3,
+   "dist_to_upper_pct": 9.4,
    "months_touching": 3,
    "rsi": 63.4,
    "rsi_prev": 61.5,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.98,
-   "market_cap": 106540949504,
-   "pe": 22.8,
-   "forward_pe": 14.1,
-   "ps": 6.31,
+   "market_cap": 108569559040,
+   "pe": 23.2,
+   "forward_pe": 14.4,
+   "ps": 6.43,
    "fcf_yield": 2.4,
    "revenue_growth": 36.3,
    "rule40": 69.7,
@@ -11619,12 +15521,12 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "name": "Regeneron Pharmaceuticals, Inc.",
    "analyst_rec": "buy",
    "analyst_mean": 1.79,
-   "analyst_count": 28,
-   "analyst_target": 1030.16,
+   "analyst_count": 27,
+   "analyst_target": 1043.98,
    "beta": 0.08,
    "logo": "https://assets.parqet.com/logos/symbol/REGN",
-   "short_pct": 2.8,
-   "days_to_cover": 3.2,
+   "short_pct": 2.6,
+   "days_to_cover": 3.0,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -11665,64 +15567,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 18.8,
    "pe10y_years": 10,
-   "pe15y_vs": 0,
+   "pe15y_vs": 2,
    "fv_growth": 19.8,
    "fv_window": 10,
    "fair_pe": 19.8,
-   "fair_value": 1363.71,
-   "fv_pct": -24.5,
-   "fv_eps": 68.87,
+   "fair_value": 1364.07,
+   "fv_pct": -23.1,
+   "fv_eps": 68.89,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.101
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 12.242
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 5.85
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 2.7
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 3.692
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 3.692
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 1.539
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.726
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 4.505
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -11794,17 +15649,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 4.505,
       "yoy": 2.1
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.101
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 12.242
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 5.85
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.7
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 3.692
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 3.692
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 1.539
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.726
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 4.505
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "up",
    "ttm_high": 1068.0,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
+   "vs_ttm_high": -2,
    "pe_ttm_high": 23.6,
-   "put_call": 2.26,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "put_call": 1.94,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    734.45,
     745.78,
     789.93,
     804.2,
@@ -11815,14 +15716,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     992.14,
     1018.84,
     1041.1,
-    1029.9
+    1029.9,
+    1049.51
    ],
    "earn_surprise": [
     23.5,
     40.0,
     6.4
    ],
-   "est_rev_pct": 28.0,
+   "est_rev_pct": 27.3,
    "est_rev_up": 27,
    "est_rev_down": 0,
    "est_rev_state": "up",
@@ -11846,7 +15748,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 0.0,
+   "pe_vs_own_pct": 1.8,
    "pe_highlight": "green",
    "score": 8,
    "score_raw": 5.5,
@@ -11880,29 +15782,29 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 120.4,
     "sbc_pct": 6.0
    },
-   "peg_read": 0.71,
+   "peg_read": 0.73,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +0% vs own history \u00b7 FCF yield 2.4% \u00b7 Fwd P/E 14 vs growth 20%",
+   "value_tip": "Value \u2014 P/E +2% vs own history \u00b7 FCF yield 2.4% \u00b7 Fwd P/E 14 vs growth 20%",
    "news": []
   },
   {
    "ticker": "RVTY",
    "status": "touch",
-   "latest": 158.05,
+   "latest": 158.55,
    "month_of": "2026-12",
    "mid": 107.15,
    "upper": 153.21,
-   "dist_to_upper_pct": 3.2,
+   "dist_to_upper_pct": 3.5,
    "months_touching": 5,
    "rsi": 67.2,
    "rsi_prev": 69.0,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 1.04,
-   "market_cap": 17644507136,
-   "pe": 70.2,
-   "forward_pe": 26.5,
-   "ps": 6.0,
+   "market_cap": 17700325376,
+   "pe": 70.5,
+   "forward_pe": 26.6,
+   "ps": 6.02,
    "fcf_yield": 3.6,
    "revenue_growth": 4.3,
    "rule40": 35.0,
@@ -11921,8 +15823,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 168.44,
    "beta": 1.08,
    "logo": "https://assets.parqet.com/logos/symbol/RVTY",
-   "short_pct": 7.8,
-   "days_to_cover": 3.6,
+   "short_pct": 7.5,
+   "days_to_cover": 3.7,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -11936,14 +15838,14 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_net_shares_6m": 93640,
    "insider_pct_buy_6m": 48.1,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 235728,
-   "insider_net_dollars_3m": -235728,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 1,
+   "insider_sell_trans_3m": 0,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 1631,
+   "insider_sell_shares_3m": 0,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 144.53,
+   "insider_avg_sell_price_3m": null,
    "insider_dollars_partial": false,
    "fcf_ttm": 590472000,
    "fcf_qoq": 5.8,
@@ -11954,64 +15856,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 29.4,
    "pe10y_years": 10,
-   "pe15y_vs": 125,
+   "pe15y_vs": 126,
    "fv_growth": 5.4,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 81.52,
-   "fv_pct": 93.9,
+   "fv_pct": 94.5,
    "fv_eps": 5.43,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.292
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.564
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.216
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.992
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.356
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.268
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.088
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.028
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.24
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -12083,17 +15938,61 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.24,
       "yoy": -15.2
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.292
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.564
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.216
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.992
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.356
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.268
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.088
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.028
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.24
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 171.74,
    "ttm_high_date": "2026-11-01",
    "vs_ttm_high": -8,
-   "pe_ttm_high": 76.3,
-   "put_call": 0.12,
-   "put_call_expiry": "2027-01-15",
+   "pe_ttm_high": 76.4,
    "spark": [
-    151.46,
     154.11,
     152.57,
     158.77,
@@ -12104,7 +16003,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     151.27,
     157.53,
     147.57,
-    158.05
+    158.05,
+    158.55
    ],
    "earn_surprise": [
     5.7,
@@ -12134,8 +16034,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 70.2 vs its 15y median of 31.2, forward P/E 26.5.",
-   "pe_vs_own_pct": 125.0,
+   "overvalued_tip": "Overvalued \u2014 P/E 70.5 vs its 15y median of 31.2, forward P/E 26.6.",
+   "pe_vs_own_pct": 126.0,
    "pe_highlight": "red",
    "score": 6,
    "score_raw": 4.5,
@@ -12143,7 +16043,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "RVTY scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 3.5% \u00b7 Gross margin 55.9% (+3.8pp) \u00b7 Margin trend +1.8pp \u00b7 FCF margin 20.1% \u00b7 FCF YoY +27.0% \u00b7 conversion 2.33\u00d7 \u00b7 R40 26 \u00b7 Revenue +4.3% \u00b7 Net debt/EBITDA 2.9\u00d7 \u00b7 interest coverage 3.9\u00d7 \u00b7 SBC 0.9% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 70.2 vs its 15y median of 31.2, forward P/E 26.5.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "RVTY scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 3.5% \u00b7 Gross margin 55.9% (+3.8pp) \u00b7 Margin trend +1.8pp \u00b7 FCF margin 20.1% \u00b7 FCF YoY +27.0% \u00b7 conversion 2.33\u00d7 \u00b7 R40 26 \u00b7 Revenue +4.3% \u00b7 Net debt/EBITDA 2.9\u00d7 \u00b7 interest coverage 3.9\u00d7 \u00b7 SBC 0.9% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 70.5 vs its 15y median of 31.2, forward P/E 26.6.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "r",
     "g",
@@ -12169,29 +16069,358 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 3.9,
     "sbc_pct": 0.9
    },
-   "peg_read": 4.91,
+   "peg_read": 4.93,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +125% vs own history \u00b7 FCF yield 3.6% \u00b7 Fwd P/E 26 vs growth 5%",
+   "value_tip": "Value \u2014 P/E +126% vs own history \u00b7 FCF yield 3.6% \u00b7 Fwd P/E 27 vs growth 5%",
+   "news": []
+  },
+  {
+   "ticker": "SHOP",
+   "status": "touch",
+   "latest": 179.99,
+   "month_of": "2026-12",
+   "mid": 132.75,
+   "upper": 174.6,
+   "dist_to_upper_pct": 3.1,
+   "months_touching": 1,
+   "rsi": 53.5,
+   "rsi_prev": 62.0,
+   "rsi_dir": "down",
+   "overbought": false,
+   "vol_ratio": 0.86,
+   "market_cap": 231561101312,
+   "pe": 110.4,
+   "forward_pe": 73.0,
+   "ps": 16.35,
+   "fcf_yield": 0.7,
+   "revenue_growth": 31.6,
+   "rule40": 49.9,
+   "rule40_fcf": 43.2,
+   "ebitda_margin": 18.3,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.01,
+   "cash": 4727000064,
+   "debt": 188000000,
+   "net_cash": 4539000064,
+   "sector": "Technology",
+   "name": "Shopify Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.71,
+   "analyst_count": 50,
+   "analyst_target": 177.72,
+   "beta": 2.68,
+   "logo": "https://assets.parqet.com/logos/symbol/SHOP",
+   "short_pct": 3.0,
+   "days_to_cover": 3.2,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 0,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": null,
+   "insider_dollars_partial": true,
+   "fcf_ttm": 2562000000,
+   "fcf_qoq": 8.9,
+   "fcf_yoy": 41.4,
+   "f13_moves": [
+    {
+     "mgr": "Coatue",
+     "action": "NEW",
+     "shares": 7796372,
+     "dollars": 1180292752,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Viking",
+     "action": "NEW",
+     "shares": 892355,
+     "dollars": 135093623,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "D1",
+     "action": "TRIM",
+     "shares": -615036,
+     "dollars": -93110300,
+     "pct": -74.0,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Cohen",
+     "action": "NEW",
+     "shares": 247000,
+     "dollars": 37393330,
+     "pct": null,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Soros",
+     "action": "NEW",
+     "shares": 222745,
+     "dollars": 33721365,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 1293390770,
+   "pe15y": 171.2,
+   "pe15y_years": 5,
+   "pe10y": 171.2,
+   "pe10y_years": 5,
+   "pe15y_vs": -36,
+   "fv_growth": -11.5,
+   "fv_window": 5,
+   "fair_pe": 8.5,
+   "fair_value": 16.18,
+   "fv_pct": 1012.3,
+   "fv_eps": 1.9,
+   "fv_eps_src": "est",
+   "sankey": {
+    "ccy": "USD",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 6.001
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 5.555
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.536
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.134
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.885
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.509
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.376
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.278
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.231
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 11.556,
+      "yoy": 30.1
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 6.001,
+      "yoy": 36.1
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 5.555,
+      "yoy": 24.2
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 1.536,
+      "yoy": 12.4
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 2.134,
+      "yoy": 18.4
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 1.885,
+      "yoy": 44.8
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.376
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 1.509,
+      "yoy": -32.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.278,
+      "yoy": 33.0
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 1.231,
+      "yoy": -39.0
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 184.5,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 113.2,
+   "put_call": 1.23,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    170.85,
+    169.52,
+    168.68,
+    157.49,
+    148.91,
+    147.09,
+    123.72,
+    141.78,
+    141.67,
+    161.28,
+    165.71,
+    179.99
+   ],
+   "earn_surprise": [
+    6.6,
+    5.0,
+    8.6
+   ],
+   "est_rev_pct": -0.4,
+   "est_rev_up": 3,
+   "est_rev_down": 5,
+   "est_rev_state": "flat",
+   "shares_3y": 3.0,
+   "margin_trend": 1.0,
+   "month_change_pct": -13.1,
+   "trap_count": 0,
+   "opp_count": 4,
+   "trap_flag": false,
+   "opp_flag": true,
+   "trap_tip": null,
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.",
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": -35.5,
+   "pe_highlight": null,
+   "score": 8,
+   "score_raw": 5.5,
+   "score_h": 5.5,
+   "score_tier": "Solid",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "SHOP scores 8/10 \u2014 Solid (company quality).\nHealth dots: ROIC 15.1% \u00b7 Gross margin 47.5% (-1.3pp) \u00b7 Margin trend +1.0pp \u00b7 FCF margin 18.1% \u00b7 FCF YoY +41.4% \u00b7 conversion 1.21\u00d7 \u00b7 R40 43 \u00b7 Revenue +31.6% \u00b7 Net cash \u00b7 SBC 3.6% of revenue\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.29B last quarter.\nScore scaled to /10 from the 7 quality points (raw 5.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    "r",
+    "g",
+    "g",
+    "g",
+    "g",
+    "a"
+   ],
+   "health_tip": "Health \u2014 ROIC 15.1% \u00b7 Gross margin 47.5% (-1.3pp) \u00b7 Margin trend +1.0pp \u00b7 FCF margin 18.1% \u00b7 FCF YoY +41.4% \u00b7 conversion 1.21\u00d7 \u00b7 R40 43 \u00b7 Revenue +31.6% \u00b7 Net cash \u00b7 SBC 3.6% of revenue",
+   "health_vals": {
+    "roic": 15.1,
+    "gm": 47.5,
+    "gm_trend": -1.3,
+    "margin_trend": 1.0,
+    "fcf_margin": 18.1,
+    "fcf_yoy": 41.4,
+    "fcf_conv": 1.21,
+    "r40": 43.2,
+    "rev_growth": 31.6,
+    "earn_surprise": null,
+    "nd_ebitda": -1.75,
+    "int_coverage": null,
+    "sbc_pct": 3.6
+   },
+   "peg_read": null,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E -36% vs own history \u00b7 FCF yield 0.7% \u00b7 Fwd P/E 73 vs growth -12%",
+   "is_new": true,
    "news": []
   },
   {
    "ticker": "SN",
    "status": "touch",
-   "latest": 253.02,
+   "latest": 245.93,
    "month_of": "2026-12",
    "mid": 130.87,
    "upper": 217.34,
-   "dist_to_upper_pct": 16.4,
+   "dist_to_upper_pct": 13.2,
    "months_touching": 7,
    "rsi": 79.5,
    "rsi_prev": 76.3,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 0.86,
-   "market_cap": 35653431296,
-   "pe": 41.7,
-   "forward_pe": 32.0,
-   "ps": 4.91,
+   "market_cap": 34654363648,
+   "pe": 41.3,
+   "forward_pe": 31.1,
+   "ps": 4.78,
    "fcf_yield": 0.9,
    "revenue_growth": 21.2,
    "rule40": 38.2,
@@ -12207,27 +16436,27 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "strong_buy",
    "analyst_mean": 1.13,
    "analyst_count": 14,
-   "analyst_target": 263.01,
+   "analyst_target": 261.23,
    "beta": 1.06,
    "logo": "https://assets.parqet.com/logos/symbol/SN",
-   "short_pct": 11.7,
-   "days_to_cover": 4.0,
+   "short_pct": 9.7,
+   "days_to_cover": 3.3,
    "high_debt": false,
    "undervalued": false,
-   "squeeze": true,
+   "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 373343,
-   "insider_buy_trans_6m": 12,
-   "insider_sell_shares_6m": 1866750,
-   "insider_sell_trans_6m": 12,
-   "insider_net_shares_6m": -1493407,
+   "insider_buy_shares_6m": 360107,
+   "insider_buy_trans_6m": 5,
+   "insider_sell_shares_6m": 1666750,
+   "insider_sell_trans_6m": 10,
+   "insider_net_shares_6m": -1306643,
    "insider_pct_buy_6m": 0.7,
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": null,
    "insider_buy_shares_3m": null,
-   "insider_net_dollars_3m": -377861839,
+   "insider_net_dollars_3m": -321342713,
    "fcf_ttm": 493548000,
    "fcf_qoq": -37.3,
    "fcf_yoy": -369.5,
@@ -12237,23 +16466,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 3,
    "pe10y": 31.3,
    "pe10y_years": 3,
-   "pe15y_vs": 33,
+   "pe15y_vs": 32,
    "fv_growth": 23.2,
    "fv_window": 5,
    "fair_pe": 23.2,
    "fair_value": 157.3,
-   "fv_pct": 60.9,
+   "fv_pct": 56.3,
    "fv_eps": 6.78,
    "fv_eps_src": "est",
    "sma4h": "flat",
    "ttm_high": 269.33,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -6,
-   "pe_ttm_high": 44.4,
-   "put_call": 0.77,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -9,
+   "pe_ttm_high": 45.2,
+   "put_call": 3.67,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    182.57,
     184.98,
     186.51,
     196.38,
@@ -12264,7 +16492,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     236.98,
     262.71,
     241.23,
-    253.02
+    253.02,
+    245.93
    ],
    "earn_surprise": [
     23.3,
@@ -12328,31 +16557,469 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 19.5,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 110.6,
-   "peg_read": 1.38,
+   "pe_vs_sector_pct": 108.6,
+   "peg_read": 1.34,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E 42 vs sector 20 (+111%) \u00b7 FCF yield 0.9% \u00b7 Fwd P/E 32 vs growth 23%",
+   "value_tip": "Value \u2014 P/E 41 vs sector 20 (+109%) \u00b7 FCF yield 0.9% \u00b7 Fwd P/E 31 vs growth 23%",
+   "news": []
+  },
+  {
+   "ticker": "SOLV",
+   "status": "near",
+   "latest": 90.23,
+   "month_of": "2026-12",
+   "mid": 76.7,
+   "upper": 91.7,
+   "dist_to_upper_pct": -1.6,
+   "months_touching": 0,
+   "rsi": 51.8,
+   "rsi_prev": 48.5,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.92,
+   "market_cap": 15335211008,
+   "pe": 101.4,
+   "forward_pe": 11.9,
+   "ps": 1.88,
+   "fcf_yield": 1.2,
+   "revenue_growth": -7.0,
+   "rule40": 5.3,
+   "rule40_fcf": -4.8,
+   "ebitda_margin": 12.3,
+   "r40_driver": "margin",
+   "debt_to_equity": 1.1,
+   "cash": 451000000,
+   "debt": 5294000128,
+   "net_cash": -4843000128,
+   "sector": "Healthcare",
+   "name": "Solventum Corporation",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.0,
+   "analyst_count": 14,
+   "analyst_target": 98.86,
+   "beta": 0.66,
+   "logo": "https://assets.parqet.com/logos/symbol/SOLV",
+   "short_pct": 4.7,
+   "days_to_cover": 6.2,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 0,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": null,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 0,
+   "fcf_qoq": 100.0,
+   "fcf_yoy": 561.9,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 16.4,
+   "pe15y_years": 2,
+   "pe10y": 16.4,
+   "pe10y_years": 2,
+   "pe15y_vs": 518,
+   "sma4h": "up",
+   "ttm_high": 94.16,
+   "ttm_high_date": "2026-09-01",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 105.8,
+   "spark": [
+    87.29,
+    85.81,
+    85.41,
+    81.33,
+    90.38,
+    89.08,
+    84.5,
+    87.3,
+    86.69,
+    83.65,
+    88.56,
+    90.23
+   ],
+   "earn_surprise": [
+    7.9,
+    33.8,
+    9.3
+   ],
+   "est_rev_pct": 1.6,
+   "est_rev_up": 12,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
+   "int_coverage": 5.9,
+   "margin_trend": null,
+   "month_change_pct": 5.8,
+   "trap_count": 1,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": "red",
+   "score": 1,
+   "score_raw": 0.5,
+   "score_h": 0.5,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "SOLV scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 4.0% \u00b7 Margins n/a \u00b7 FCF YoY +561.9% \u00b7 conversion 0.00\u00d7 \u00b7 R40 -5 \u00b7 Revenue -7.0% \u00b7 Net debt \u00b7 interest coverage 5.9\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    null,
+    null,
+    "r",
+    "r",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 4.0% \u00b7 Margins n/a \u00b7 FCF YoY +561.9% \u00b7 conversion 0.00\u00d7 \u00b7 R40 -5 \u00b7 Revenue -7.0% \u00b7 Net debt \u00b7 interest coverage 5.9\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 4.0,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 561.9,
+    "fcf_conv": 0.0,
+    "r40": -4.8,
+    "rev_growth": -7.0,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 5.9,
+    "sbc_pct": null
+   },
+   "pe_vs_sector_pct": 218.9,
+   "peg_read": null,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E 101 vs sector 32 (+219%) \u00b7 FCF yield 1.2% \u00b7 Fwd P/E 12 vs growth -7%",
+   "is_new": true,
+   "news": []
+  },
+  {
+   "ticker": "TKO",
+   "status": "touch",
+   "latest": 227.05,
+   "month_of": "2026-12",
+   "mid": 189.83,
+   "upper": 222.36,
+   "dist_to_upper_pct": 2.1,
+   "months_touching": 1,
+   "rsi": 59.6,
+   "rsi_prev": 54.4,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 1.01,
+   "market_cap": 42821369856,
+   "pe": 60.7,
+   "forward_pe": 51.9,
+   "ps": 7.73,
+   "fcf_yield": 1.9,
+   "revenue_growth": 21.5,
+   "rule40": 54.0,
+   "rule40_fcf": 36.5,
+   "ebitda_margin": 32.5,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.6,
+   "cash": 630937024,
+   "debt": 4947450880,
+   "net_cash": -4316513856,
+   "sector": "Communication Services",
+   "name": "TKO Group Holdings, Inc.",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.5,
+   "analyst_count": 18,
+   "analyst_target": 233.67,
+   "beta": 0.62,
+   "logo": "https://assets.parqet.com/logos/symbol/TKO",
+   "short_pct": 11.2,
+   "days_to_cover": 6.5,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": true,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 211043,
+   "insider_buy_trans_6m": 6,
+   "insider_sell_shares_6m": 139586,
+   "insider_sell_trans_6m": 10,
+   "insider_net_shares_6m": 71457,
+   "insider_pct_buy_6m": 1.6,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 3957068,
+   "insider_net_dollars_3m": -3957068,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 2,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 19182,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 206.29,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 1723531000,
+   "fcf_qoq": 3.1,
+   "fcf_yoy": 12.8,
+   "f13_moves": [
+    {
+     "mgr": "Cohen",
+     "action": "NEW",
+     "shares": 241040,
+     "dollars": 42321804,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 42321804,
+   "pe15y": 3599.0,
+   "pe15y_years": 2,
+   "pe10y": 3599.0,
+   "pe10y_years": 2,
+   "pe15y_vs": -98,
+   "sankey": {
+    "ccy": "USD",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.903
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.832
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.512
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.485
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.835
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.607
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.228
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.074
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.533
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 4.735
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 1.903
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 2.832
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 1.512
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 0.485
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 0.835
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.228
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 0.607
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.074
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 0.533
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 227.64,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": 0,
+   "pe_ttm_high": 60.9,
+   "spark": [
+    177.36,
+    174.86,
+    172.44,
+    180.02,
+    190.3,
+    194.71,
+    177.34,
+    192.99,
+    207.61,
+    213.77,
+    212.88,
+    227.05
+   ],
+   "earn_surprise": [
+    20.7,
+    23.3,
+    -1.6
+   ],
+   "est_rev_pct": 9.4,
+   "est_rev_up": 5,
+   "est_rev_down": 2,
+   "est_rev_state": "up",
+   "int_coverage": 4.0,
+   "shares_3y": 133.3,
+   "margin_trend": 8.4,
+   "month_change_pct": 9.39,
+   "trap_count": 0,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": true,
+   "buyback": false,
+   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 133.3% over 3 years, so each share owns a smaller slice of the company.",
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": "red",
+   "score": 6,
+   "score_raw": 4.5,
+   "score_h": 4.5,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "TKO scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 8.4% \u00b7 Gross margin 60.3% (+3.3pp) \u00b7 Margin trend +8.4pp \u00b7 FCF margin 31.1% \u00b7 FCF YoY +12.8% \u00b7 conversion 6.00\u00d7 \u00b7 R40 36 \u00b7 Revenue +21.5% \u00b7 Net debt/EBITDA 2.5\u00d7 \u00b7 interest coverage 4.0\u00d7 \u00b7 SBC 2.8% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 133.3% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "a",
+    "g",
+    "g",
+    "a",
+    "g",
+    "a",
+    "r"
+   ],
+   "health_tip": "Health \u2014 ROIC 8.4% \u00b7 Gross margin 60.3% (+3.3pp) \u00b7 Margin trend +8.4pp \u00b7 FCF margin 31.1% \u00b7 FCF YoY +12.8% \u00b7 conversion 6.00\u00d7 \u00b7 R40 36 \u00b7 Revenue +21.5% \u00b7 Net debt/EBITDA 2.5\u00d7 \u00b7 interest coverage 4.0\u00d7 \u00b7 SBC 2.8% of revenue \u00b7 diluting",
+   "health_vals": {
+    "roic": 8.4,
+    "gm": 60.3,
+    "gm_trend": 3.3,
+    "margin_trend": 8.4,
+    "fcf_margin": 31.1,
+    "fcf_yoy": 12.8,
+    "fcf_conv": 6.0,
+    "r40": 36.5,
+    "rev_growth": 21.5,
+    "earn_surprise": null,
+    "nd_ebitda": 2.5,
+    "int_coverage": 4.0,
+    "sbc_pct": 2.8
+   },
+   "fwd_pe_guardrail": true,
+   "peg_read": 2.41,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 Fwd P/E 52 \u00b7 FCF yield 1.9% \u00b7 Fwd P/E 52 vs growth 22%",
    "is_new": true,
    "news": []
   },
   {
    "ticker": "TMO",
-   "status": "near",
-   "latest": 712.39,
+   "status": "touch",
+   "latest": 728.27,
    "month_of": "2026-12",
    "mid": 536.79,
    "upper": 713.29,
-   "dist_to_upper_pct": -0.1,
-   "months_touching": 0,
+   "dist_to_upper_pct": 2.1,
+   "months_touching": 1,
    "rsi": 64.5,
    "rsi_prev": 65.8,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 0.79,
-   "market_cap": 263951810560,
-   "pe": 37.6,
-   "forward_pe": 25.6,
-   "ps": 5.57,
+   "market_cap": 269835599872,
+   "pe": 38.4,
+   "forward_pe": 26.2,
+   "ps": 5.7,
    "fcf_yield": 2.4,
    "revenue_growth": 9.1,
    "rule40": 34.7,
@@ -12366,13 +17033,13 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "sector": "Healthcare",
    "name": "Thermo Fisher Scientific Inc.",
    "analyst_rec": "strong_buy",
-   "analyst_mean": 1.48,
-   "analyst_count": 27,
-   "analyst_target": 763.82,
+   "analyst_mean": 1.47,
+   "analyst_count": 28,
+   "analyst_target": 766.01,
    "beta": 0.84,
    "logo": "https://assets.parqet.com/logos/symbol/TMO",
-   "short_pct": 1.2,
-   "days_to_cover": 2.2,
+   "short_pct": 1.4,
+   "days_to_cover": 2.6,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -12445,146 +17112,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 32.1,
    "pe10y_years": 10,
-   "pe15y_vs": 21,
+   "pe15y_vs": 23,
    "fv_growth": 16.2,
    "fv_window": 10,
    "fair_pe": 16.2,
    "fair_value": 409.47,
-   "fv_pct": 74.0,
+   "fv_pct": 77.9,
    "fv_eps": 25.28,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 26.318
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 18.239
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.397
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 8.732
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 8.11
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 7.308
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.802
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.547
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 6.761
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 44.557,
-      "yoy": 3.9
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 26.318,
-      "yoy": 4.5
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 18.239,
-      "yoy": 3.0
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 1.397,
-      "yoy": 0.5
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 8.732,
-      "yoy": 1.6
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 8.11,
-      "yoy": 5.1
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 0.802,
-      "yoy": 17.9
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 7.308,
-      "yoy": 3.9
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.547,
-      "yoy": -16.7
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 6.761,
-      "yoy": 6.0
-     }
-    ]
-   },
    "sma4h": "up",
-   "ttm_high": 727.56,
-   "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -2,
+   "ttm_high": 728.27,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": 0,
    "pe_ttm_high": 38.4,
-   "put_call": 1.42,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "put_call": 0.52,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    654.34,
     657.56,
     689.52,
     673.35,
@@ -12595,7 +17138,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     682.56,
     705.43,
     670.87,
-    712.39
+    712.39,
+    728.27
    ],
    "earn_surprise": [
     4.3,
@@ -12624,8 +17168,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 37.6 vs its 15y median of 31.2, forward P/E 25.6.",
-   "pe_vs_own_pct": 20.5,
+   "overvalued_tip": "Overvalued \u2014 P/E 38.4 vs its 15y median of 31.2, forward P/E 26.2.",
+   "pe_vs_own_pct": 23.1,
    "pe_highlight": null,
    "score": 3,
    "score_raw": 2.0,
@@ -12633,7 +17177,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Weak",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "TMO scores 3/10 \u2014 Weak (company quality).\nHealth dots: ROIC 8.9% \u00b7 Margins n/a \u00b7 FCF YoY +15.1% \u00b7 conversion 1.07\u00d7 \u00b7 R40 23 \u00b7 Revenue +9.1% \u00b7 Net debt \u00b7 interest coverage 6.2\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 37.6 vs its 15y median of 31.2, forward P/E 25.6.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
+   "score_tip": "TMO scores 3/10 \u2014 Weak (company quality).\nHealth dots: ROIC 8.9% \u00b7 Margins n/a \u00b7 FCF YoY +15.1% \u00b7 conversion 1.07\u00d7 \u00b7 R40 23 \u00b7 Revenue +9.1% \u00b7 Net debt \u00b7 interest coverage 6.2\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 38.4 vs its 15y median of 31.2, forward P/E 26.2.\nScore scaled to /10 from the 7 quality points (raw 2/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
     null,
@@ -12659,31 +17203,30 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 6.2,
     "sbc_pct": null
    },
-   "peg_read": 1.58,
+   "peg_read": 1.62,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +20% vs own history \u00b7 FCF yield 2.4% \u00b7 Fwd P/E 26 vs growth 16%",
-   "is_new": true,
+   "value_tip": "Value \u2014 P/E +23% vs own history \u00b7 FCF yield 2.4% \u00b7 Fwd P/E 26 vs growth 16%",
    "news": []
   },
   {
    "ticker": "V",
    "status": "touch",
-   "latest": 428.21,
+   "latest": 447.41,
    "month_of": "2026-12",
    "mid": 351.05,
    "upper": 411.07,
-   "dist_to_upper_pct": 4.2,
+   "dist_to_upper_pct": 8.8,
    "months_touching": 3,
    "rsi": 70.3,
    "rsi_prev": 68.2,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 1.03,
-   "market_cap": 798311514112,
-   "pe": 34.4,
-   "forward_pe": 25.0,
-   "ps": 17.39,
-   "fcf_yield": 2.6,
+   "market_cap": 834106097664,
+   "pe": 35.9,
+   "forward_pe": 26.1,
+   "ps": 18.17,
+   "fcf_yield": 2.5,
    "revenue_growth": 13.2,
    "rule40": 82.6,
    "rule40_fcf": 58.9,
@@ -12698,11 +17241,11 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_rec": "strong_buy",
    "analyst_mean": 1.48,
    "analyst_count": 38,
-   "analyst_target": 460.55,
+   "analyst_target": 462.66,
    "beta": 0.77,
    "logo": "https://assets.parqet.com/logos/symbol/V",
    "short_pct": 1.3,
-   "days_to_cover": 3.3,
+   "days_to_cover": 3.5,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -12772,55 +17315,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ],
    "f13_net_dollars": 484334647,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2026-09-30",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 9.0
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 36.903
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 5.626
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.403
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 29.874
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 28.093
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 1.781
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 4.589
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 23.504
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -12892,17 +17388,63 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 23.504,
       "yoy": 17.2
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 9.0
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 36.903
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 5.626
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.403
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 29.874
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 28.093
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 1.781
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 4.589
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 23.504
+     }
     ]
    },
-   "sma4h": "down",
-   "ttm_high": 442.23,
-   "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 35.5,
-   "put_call": 1.42,
-   "put_call_expiry": "2027-01-15..2027-01-29",
+   "sma4h": "up",
+   "ttm_high": 447.54,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": 0,
+   "pe_ttm_high": 35.9,
+   "put_call": 0.95,
+   "put_call_expiry": "2027-01-22..2027-02-19",
    "spark": [
-    359.99,
     384.74,
     401.87,
     407.17,
@@ -12913,14 +17455,15 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     429.56,
     430.97,
     429.4,
-    428.21
+    428.21,
+    447.41
    ],
    "earn_surprise": [
     1.1,
     2.8,
     6.8
    ],
-   "est_rev_pct": 0.2,
+   "est_rev_pct": 0.3,
    "est_rev_up": 3,
    "est_rev_down": 1,
    "est_rev_state": "flat",
@@ -12978,30 +17521,30 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 38.1,
     "sbc_pct": 2.0
    },
-   "pe_vs_sector_pct": 175.2,
-   "peg_read": 1.89,
+   "pe_vs_sector_pct": 174.0,
+   "peg_read": 1.98,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 34 vs sector 12 (+175%) \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 25 vs growth 13%",
+   "value_tip": "Value \u2014 P/E 36 vs sector 13 (+174%) \u00b7 FCF yield 2.5% \u00b7 Fwd P/E 26 vs growth 13%",
    "news": []
   },
   {
    "ticker": "VLTO",
-   "status": "near",
-   "latest": 115.45,
+   "status": "touch",
+   "latest": 117.65,
    "month_of": "2026-12",
    "mid": 98.82,
    "upper": 115.87,
-   "dist_to_upper_pct": -0.4,
-   "months_touching": 1,
+   "dist_to_upper_pct": 1.5,
+   "months_touching": 2,
    "rsi": 69.0,
    "rsi_prev": 65.3,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.25,
-   "market_cap": 28070723584,
-   "pe": 28.7,
-   "forward_pe": 23.8,
-   "ps": 4.84,
+   "market_cap": 28605636608,
+   "pe": 29.3,
+   "forward_pe": 24.2,
+   "ps": 4.93,
    "fcf_yield": 2.7,
    "revenue_growth": 7.5,
    "rule40": 30.7,
@@ -13020,8 +17563,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 126.53,
    "beta": 0.57,
    "logo": "https://assets.parqet.com/logos/symbol/VLTO",
-   "short_pct": 1.9,
-   "days_to_cover": 2.0,
+   "short_pct": 2.2,
+   "days_to_cover": 2.3,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -13053,64 +17596,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 3,
    "pe10y": 26.5,
    "pe10y_years": 3,
-   "pe15y_vs": 8,
+   "pe15y_vs": 11,
    "fv_growth": 1.2,
    "fv_window": 5,
    "fair_pe": 10.9,
    "fair_value": 49.14,
-   "fv_pct": 134.9,
+   "fv_pct": 139.4,
    "fv_eps": 4.51,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.204
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.299
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.266
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.756
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.277
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.173
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.104
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.233
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.94
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -13182,17 +17678,61 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.94,
       "yoy": 12.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.204
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.299
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.266
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.756
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.277
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.173
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.104
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.233
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.94
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 122.0,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -5,
-   "pe_ttm_high": 30.3,
-   "put_call": 0.28,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 30.4,
    "spark": [
-    94.68,
     96.93,
     101.04,
     104.33,
@@ -13203,7 +17743,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     120.06,
     120.33,
     115.61,
-    115.45
+    115.45,
+    117.65
    ],
    "earn_surprise": [
     8.3,
@@ -13268,10 +17809,10 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 13.2,
     "sbc_pct": 1.3
    },
-   "pe_vs_sector_pct": 13.0,
-   "peg_read": 19.83,
+   "pe_vs_sector_pct": 10.6,
+   "peg_read": 20.17,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 29 vs sector 25 (+13%) \u00b7 FCF yield 2.7% \u00b7 Fwd P/E 24 vs growth 1%",
+   "value_tip": "Value \u2014 P/E 29 vs sector 26 (+11%) \u00b7 FCF yield 2.7% \u00b7 Fwd P/E 24 vs growth 1%",
    "news": [
     {
      "title": "Veralto's Q3 Margin Expands 170 Bps: Can VLTO Maintain Gains?",
@@ -13285,22 +17826,22 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   {
    "ticker": "VRSN",
    "status": "touch",
-   "latest": 330.67,
+   "latest": 342.37,
    "month_of": "2026-12",
    "mid": 270.84,
    "upper": 319.28,
-   "dist_to_upper_pct": 3.6,
+   "dist_to_upper_pct": 7.2,
    "months_touching": 2,
    "rsi": 65.4,
    "rsi_prev": 62.7,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.23,
-   "market_cap": 29661100032,
-   "pe": 35.1,
-   "forward_pe": 30.2,
-   "ps": 17.13,
-   "fcf_yield": 2.7,
+   "market_cap": 30710589440,
+   "pe": 36.3,
+   "forward_pe": 31.2,
+   "ps": 17.73,
+   "fcf_yield": 2.6,
    "revenue_growth": 5.7,
    "rule40": 75.3,
    "rule40_fcf": 51.9,
@@ -13317,8 +17858,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 347.4,
    "beta": 0.65,
    "logo": "https://assets.parqet.com/logos/symbol/VRSN",
-   "short_pct": 3.0,
-   "days_to_cover": 2.7,
+   "short_pct": 2.2,
+   "days_to_cover": 2.0,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -13332,14 +17873,14 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "insider_net_shares_6m": -88119,
    "insider_pct_buy_6m": 0.0,
    "insider_buy_dollars_3m": 5687,
-   "insider_sell_dollars_3m": 14859441,
-   "insider_net_dollars_3m": -14853754,
+   "insider_sell_dollars_3m": 14960955,
+   "insider_net_dollars_3m": -14955268,
    "insider_buy_trans_3m": 1,
    "insider_sell_trans_3m": 18,
    "insider_buy_shares_3m": 18,
    "insider_sell_shares_3m": 48156,
    "insider_avg_buy_price_3m": 315.94,
-   "insider_avg_sell_price_3m": 308.57,
+   "insider_avg_sell_price_3m": 310.68,
    "insider_dollars_partial": false,
    "fcf_ttm": 1023800000,
    "fcf_qoq": -4.0,
@@ -13367,64 +17908,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 14,
    "pe10y": 31.1,
    "pe10y_years": 10,
-   "pe15y_vs": 14,
+   "pe15y_vs": 18,
    "fv_growth": 11.8,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 142.8,
-   "fv_pct": 131.6,
+   "fv_pct": 139.8,
    "fv_eps": 9.52,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.197
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.46
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.104
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.236
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.12
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.068
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.052
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.243
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.825
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -13496,17 +17990,61 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.825,
       "yoy": 5.0
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.197
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.46
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.104
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.236
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.12
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.068
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.052
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.243
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.825
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 343.88,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
+   "vs_ttm_high": 0,
    "pe_ttm_high": 36.5,
-   "put_call": 1.02,
-   "put_call_expiry": "2027-01-15",
    "spark": [
-    287.56,
     302.94,
     301.55,
     299.53,
@@ -13517,7 +18055,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     320.2,
     337.42,
     324.75,
-    330.67
+    330.67,
+    342.37
    ],
    "earn_surprise": [
     -2.7,
@@ -13546,16 +18085,16 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 35.1 vs its 14y median of 30.8, forward P/E 30.2.",
-   "pe_vs_own_pct": 14.0,
-   "pe_highlight": "red",
+   "overvalued_tip": "Overvalued \u2014 P/E 36.3 vs its 14y median of 30.8, forward P/E 31.2.",
+   "pe_vs_own_pct": 17.9,
+   "pe_highlight": null,
    "score": 6,
    "score_raw": 4.0,
    "score_h": 4.0,
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 1,
-   "score_tip": "VRSN scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 88.6% (+0.4pp) \u00b7 Margin trend -1.6pp \u00b7 FCF margin 59.1% \u00b7 FCF YoY -14.0% \u00b7 conversion 1.20\u00d7 \u00b7 R40 52 \u00b7 Revenue +5.7% \u00b7 Net debt/EBITDA 1.1\u00d7 \u00b7 SBC 4.4% of revenue \u00b7 buyback\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 13.1% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 35.1 vs its 14y median of 30.8, forward P/E 30.2.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
+   "score_tip": "VRSN scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC n/a \u00b7 Gross margin 88.6% (+0.4pp) \u00b7 Margin trend -1.6pp \u00b7 FCF margin 59.1% \u00b7 FCF YoY -14.0% \u00b7 conversion 1.20\u00d7 \u00b7 R40 52 \u00b7 Revenue +5.7% \u00b7 Net debt/EBITDA 1.1\u00d7 \u00b7 SBC 4.4% of revenue \u00b7 buyback\n\u2702\ufe0f Buying back shares \u2014 shares outstanding down 13.1% over 3 years, so each share owns a bigger slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 36.3 vs its 14y median of 30.8, forward P/E 31.2.\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
    "health_dots": [
     null,
     "r",
@@ -13581,9 +18120,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": 4.4
    },
-   "peg_read": 2.56,
+   "peg_read": 2.64,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +14% vs own history \u00b7 FCF yield 2.7% \u00b7 Fwd P/E 30 vs growth 12%",
+   "value_tip": "Value \u2014 P/E +18% vs own history \u00b7 FCF yield 2.6% \u00b7 Fwd P/E 31 vs growth 12%",
    "news": [
     {
      "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
@@ -13595,23 +18134,313 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "VZ",
+   "status": "near",
+   "latest": 51.29,
+   "month_of": "2026-12",
+   "mid": 45.08,
+   "upper": 51.31,
+   "dist_to_upper_pct": -0.0,
+   "months_touching": 0,
+   "rsi": 54.1,
+   "rsi_prev": 50.3,
+   "rsi_dir": "up",
+   "overbought": false,
+   "vol_ratio": 0.83,
+   "market_cap": 212576452608,
+   "pe": 13.0,
+   "forward_pe": 9.7,
+   "ps": 1.53,
+   "fcf_yield": 7.5,
+   "revenue_growth": 1.5,
+   "rule40": 38.9,
+   "rule40_fcf": 13.0,
+   "ebitda_margin": 37.4,
+   "r40_driver": "margin",
+   "debt_to_equity": 1.82,
+   "cash": 4535000064,
+   "debt": 195294003200,
+   "net_cash": -190759003136,
+   "sector": "Communication Services",
+   "name": "Verizon Communications Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.35,
+   "analyst_count": 22,
+   "analyst_target": 50.32,
+   "beta": 0.24,
+   "logo": "https://assets.parqet.com/logos/symbol/VZ",
+   "short_pct": 2.1,
+   "days_to_cover": 3.5,
+   "high_debt": true,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 0,
+   "insider_buy_trans_6m": 0,
+   "insider_sell_shares_6m": 0,
+   "insider_sell_trans_6m": 0,
+   "insider_net_shares_6m": 0,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 446952,
+   "insider_net_dollars_3m": -446952,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 9,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 9900,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 45.15,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 17882000000,
+   "fcf_qoq": -11.3,
+   "fcf_yoy": -33.3,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 13.2,
+   "pe15y_years": 15,
+   "pe10y": 11.6,
+   "pe10y_years": 10,
+   "pe15y_vs": -2,
+   "fv_growth": -1.8,
+   "fv_window": 10,
+   "fair_pe": 8.5,
+   "fair_value": 43.01,
+   "fv_pct": 19.3,
+   "fv_eps": 5.06,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2025-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 138.191,
+      "yoy": 2.5
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 56.765,
+      "yoy": 4.9
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 81.426,
+      "yoy": 0.9
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 33.818,
+      "yoy": -0.9
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 18.349,
+      "yoy": 2.6
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 29.259,
+      "yoy": 2.0
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 6.587,
+      "yoy": 15.4
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 22.672,
+      "yoy": -1.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 5.064,
+      "yoy": 0.7
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 17.608,
+      "yoy": -1.9
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 56.765
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 81.426
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 33.818
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 18.349
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 29.259
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 22.672
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 6.587
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 5.064
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 17.608
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 51.68,
+   "ttm_high_date": "2026-03-01",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 13.1,
+   "put_call": 0.83,
+   "put_call_expiry": "2027-01-22..2027-02-19",
+   "spark": [
+    41.65,
+    44.79,
+    44.66,
+    44.73,
+    45.69,
+    46.36,
+    46.48,
+    47.54,
+    48.45,
+    47.93,
+    50.11,
+    51.29
+   ],
+   "earn_surprise": [
+    2.8,
+    2.7,
+    5.8
+   ],
+   "est_rev_pct": 0.7,
+   "est_rev_up": 1,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
+   "int_coverage": 4.4,
+   "shares_3y": 0.6,
+   "margin_trend": 2.5,
+   "month_change_pct": 5.63,
+   "trap_count": 0,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": -1.5,
+   "pe_highlight": null,
+   "score": 2,
+   "score_raw": 1.5,
+   "score_h": 1.5,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 1,
+   "score_tip": "VZ scores 2/10 \u2014 Weak (company quality).\nHealth dots: ROIC 7.5% \u00b7 Gross margin 59.6% (+1.3pp) \u00b7 Margin trend +2.5pp \u00b7 FCF margin 12.8% \u00b7 FCF YoY -33.3% \u00b7 conversion 1.09\u00d7 \u00b7 R40 13 \u00b7 Revenue +1.5% \u00b7 Net debt/EBITDA 3.9\u00d7 \u00b7 interest coverage 4.4\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    "g",
+    "r",
+    "r",
+    "a",
+    "r",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 7.5% \u00b7 Gross margin 59.6% (+1.3pp) \u00b7 Margin trend +2.5pp \u00b7 FCF margin 12.8% \u00b7 FCF YoY -33.3% \u00b7 conversion 1.09\u00d7 \u00b7 R40 13 \u00b7 Revenue +1.5% \u00b7 Net debt/EBITDA 3.9\u00d7 \u00b7 interest coverage 4.4\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 7.5,
+    "gm": 59.6,
+    "gm_trend": 1.3,
+    "margin_trend": 2.5,
+    "fcf_margin": 12.8,
+    "fcf_yoy": -33.3,
+    "fcf_conv": 1.09,
+    "r40": 13.0,
+    "rev_growth": 1.5,
+    "earn_surprise": null,
+    "nd_ebitda": 3.89,
+    "int_coverage": 4.4,
+    "sbc_pct": null
+   },
+   "peg_read": null,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E -2% vs own history \u00b7 FCF yield 7.5% \u00b7 Fwd P/E 10 vs growth -2%",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "WAT",
    "status": "touch",
-   "latest": 483.29,
+   "latest": 486.12,
    "month_of": "2026-12",
    "mid": 364.5,
    "upper": 472.97,
-   "dist_to_upper_pct": 2.2,
+   "dist_to_upper_pct": 2.8,
    "months_touching": 1,
    "rsi": 65.6,
    "rsi_prev": 64.8,
    "rsi_dir": "flat",
    "overbought": false,
    "vol_ratio": 1.15,
-   "market_cap": 47500464128,
-   "pe": 203.1,
-   "forward_pe": 29.3,
-   "ps": 8.47,
+   "market_cap": 47778611200,
+   "pe": 203.4,
+   "forward_pe": 29.5,
+   "ps": 8.52,
    "fcf_yield": -0.4,
    "revenue_growth": 120.9,
    "rule40": 152.2,
@@ -13680,69 +18509,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 30.0,
    "pe10y_years": 10,
-   "pe15y_vs": 655,
+   "pe15y_vs": 656,
    "fv_growth": 22.8,
    "fv_window": 10,
    "fair_pe": 22.8,
    "fair_value": 334.25,
-   "fv_pct": 44.6,
+   "fv_pct": 45.4,
    "fv_eps": 14.66,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.289
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.876
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.196
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.83
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.047
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.803
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.755
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.048
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.112
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.643
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -13821,17 +18598,66 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 0.643,
       "yoy": 0.8
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.289
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.876
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.196
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.83
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.047
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.803
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.755
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.048
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.112
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.643
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 492.17,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -2,
-   "pe_ttm_high": 206.8,
-   "put_call": 1.67,
-   "put_call_expiry": "2027-01-15",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 205.9,
    "spark": [
-    425.21,
     433.77,
     436.95,
     453.67,
@@ -13842,7 +18668,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     460.88,
     486.44,
     460.78,
-    483.29
+    483.29,
+    486.12
    ],
    "earn_surprise": [
     2.6,
@@ -13872,8 +18699,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 203.1 vs its 15y median of 26.9, forward P/E 29.3.",
-   "pe_vs_own_pct": 655.0,
+   "overvalued_tip": "Overvalued \u2014 P/E 203.4 vs its 15y median of 26.9, forward P/E 29.5.",
+   "pe_vs_own_pct": 656.1,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 3.0,
@@ -13881,7 +18708,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "WAT scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 1.5% \u00b7 Gross margin 49.5% (-8.7pp) \u00b7 Margin trend -6.6pp \u00b7 FCF margin 5.2% \u00b7 FCF YoY -66.7% \u00b7 conversion 2.96\u00d7 \u00b7 R40 118 \u00b7 Revenue +120.9% \u00b7 Net debt/EBITDA 4.3\u00d7 \u00b7 interest coverage 11.9\u00d7 \u00b7 SBC 1.5% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 203.1 vs its 15y median of 26.9, forward P/E 29.3.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "score_tip": "WAT scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 1.5% \u00b7 Gross margin 49.5% (-8.7pp) \u00b7 Margin trend -6.6pp \u00b7 FCF margin 5.2% \u00b7 FCF YoY -66.7% \u00b7 conversion 2.96\u00d7 \u00b7 R40 118 \u00b7 Revenue +120.9% \u00b7 Net debt/EBITDA 4.3\u00d7 \u00b7 interest coverage 11.9\u00d7 \u00b7 SBC 1.5% of revenue\n\ud83d\udd3a Overvalued \u2014 P/E 203.4 vs its 15y median of 26.9, forward P/E 29.5.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "r",
     "r",
@@ -13909,7 +18736,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    },
    "peg_read": 1.29,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +655% vs own history \u00b7 FCF yield -0.4% \u00b7 Fwd P/E 29 vs growth 23%",
+   "value_tip": "Value \u2014 P/E +656% vs own history \u00b7 FCF yield -0.4% \u00b7 Fwd P/E 30 vs growth 23%",
    "news": [
     {
      "title": "Waters Corporation (WAT): Position Exited Above Fair Value",
@@ -13921,24 +18748,314 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    ]
   },
   {
+   "ticker": "WELL",
+   "status": "touch",
+   "latest": 266.81,
+   "month_of": "2026-12",
+   "mid": 198.53,
+   "upper": 259.56,
+   "dist_to_upper_pct": 2.8,
+   "months_touching": 1,
+   "rsi": 74.1,
+   "rsi_prev": 71.7,
+   "rsi_dir": "up",
+   "overbought": true,
+   "vol_ratio": 0.95,
+   "market_cap": 195734437888,
+   "pe": 113.1,
+   "forward_pe": 89.7,
+   "ps": 14.19,
+   "fcf_yield": 4.4,
+   "revenue_growth": 38.4,
+   "rule40": 65.2,
+   "rule40_fcf": 101.3,
+   "ebitda_margin": 26.8,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.42,
+   "cash": 2274909952,
+   "debt": 21189011456,
+   "net_cash": -18914101504,
+   "sector": "Real Estate",
+   "name": "Welltower Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.59,
+   "analyst_count": 22,
+   "analyst_target": 270.18,
+   "beta": 0.77,
+   "logo": "https://assets.parqet.com/logos/symbol/WELL",
+   "short_pct": 2.4,
+   "days_to_cover": 5.3,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 14018,
+   "insider_buy_trans_6m": 6,
+   "insider_sell_shares_6m": 1600,
+   "insider_sell_trans_6m": 1,
+   "insider_net_shares_6m": 12418,
+   "insider_pct_buy_6m": 2.6,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 406288,
+   "insider_net_dollars_3m": -406288,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 1600,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 253.93,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 3150946000,
+   "fcf_qoq": 7.8,
+   "fcf_yoy": 30.1,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 60.6,
+   "pe15y_years": 15,
+   "pe10y": 65.5,
+   "pe10y_years": 10,
+   "pe15y_vs": 87,
+   "fv_growth": -10.6,
+   "fv_window": 10,
+   "fair_pe": 8.5,
+   "fair_value": 23.29,
+   "fv_pct": 1045.6,
+   "fv_eps": 2.74,
+   "fv_eps_src": "est",
+   "sankey": {
+    "fy_end": "2023-12-31",
+    "ccy": "USD",
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 6.478,
+      "yoy": 12.2
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 3.948,
+      "yoy": 10.9
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 2.53,
+      "yoy": 14.1
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 0.179,
+      "yoy": 19.3
+     },
+     {
+      "id": "othop",
+      "label": "Other operating costs",
+      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
+      "value": 1.411,
+      "yoy": 6.8
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 0.94,
+      "yoy": 26.0
+     },
+     {
+      "id": "othexp",
+      "label": "Interest & other expense",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
+      "value": 0.59,
+      "yoy": 3.0
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 0.35,
+      "yoy": 102.3
+     },
+     {
+      "id": "tax",
+      "label": "Tax",
+      "label_zh": "\u6240\u5f97\u7a0e",
+      "value": 0.006,
+      "yoy": -14.3
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 0.344,
+      "yoy": 107.2
+     }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 3.948
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.53
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.179
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 1.411
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.94
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.35
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.59
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.006
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.344
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 266.83,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": 0,
+   "pe_ttm_high": 113.1,
+   "put_call": 2.17,
+   "put_call_expiry": "2027-02-19",
+   "spark": [
+    224.7,
+    234.04,
+    236.5,
+    233.79,
+    244.17,
+    244.46,
+    240.34,
+    249.69,
+    254.11,
+    251.32,
+    253.47,
+    266.81
+   ],
+   "earn_surprise": [
+    -6.1,
+    -16.9,
+    9.4
+   ],
+   "est_rev_pct": -4.9,
+   "est_rev_up": 0,
+   "est_rev_down": 1,
+   "est_rev_state": "down",
+   "int_coverage": 0.3,
+   "shares_3y": 46.1,
+   "margin_trend": -3.9,
+   "month_change_pct": 4.58,
+   "trap_count": 2,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": true,
+   "buyback": false,
+   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 46.1% over 3 years, so each share owns a smaller slice of the company.",
+   "overvalued": true,
+   "screaming_sell": true,
+   "near_screaming_sell": false,
+   "overvalued_tip": "Overvalued \u2014 P/E 113.1 vs its 15y median of 60.6, forward P/E 89.7.",
+   "pe_vs_own_pct": 86.6,
+   "pe_highlight": "red",
+   "score": 4,
+   "score_raw": 3.0,
+   "score_h": 3.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "WELL scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 0.9% \u00b7 Gross margin 38.8% (-0.6pp) \u00b7 Margin trend -3.9pp \u00b7 FCF margin 24.7% \u00b7 FCF YoY +30.1% \u00b7 conversion 2.10\u00d7 \u00b7 R40 101 \u00b7 Revenue +38.4% \u00b7 Net debt/EBITDA 6.4\u00d7 \u00b7 interest coverage 0.3\u00d7 \u00b7 SBC 12.3% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 46.1% over 3 years, so each share owns a smaller slice of the company.\n\ud83d\udd3a Overvalued \u2014 P/E 113.1 vs its 15y median of 60.6, forward P/E 89.7.\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "r",
+    "r",
+    "g",
+    "g",
+    "g",
+    "r",
+    "r"
+   ],
+   "health_tip": "Health \u2014 ROIC 0.9% \u00b7 Gross margin 38.8% (-0.6pp) \u00b7 Margin trend -3.9pp \u00b7 FCF margin 24.7% \u00b7 FCF YoY +30.1% \u00b7 conversion 2.10\u00d7 \u00b7 R40 101 \u00b7 Revenue +38.4% \u00b7 Net debt/EBITDA 6.4\u00d7 \u00b7 interest coverage 0.3\u00d7 \u00b7 SBC 12.3% of revenue \u00b7 diluting",
+   "health_vals": {
+    "roic": 0.9,
+    "gm": 38.8,
+    "gm_trend": -0.6,
+    "margin_trend": -3.9,
+    "fcf_margin": 24.7,
+    "fcf_yoy": 30.1,
+    "fcf_conv": 2.1,
+    "r40": 101.3,
+    "rev_growth": 38.4,
+    "earn_surprise": null,
+    "nd_ebitda": 6.44,
+    "int_coverage": 0.3,
+    "sbc_pct": 12.3
+   },
+   "peg_read": null,
+   "value_verdict": "expensive",
+   "value_tip": "Value \u2014 P/E +87% vs own history \u00b7 FCF yield 4.4% \u00b7 Fwd P/E 90 vs growth -11%",
+   "is_new": true,
+   "news": []
+  },
+  {
    "ticker": "YUM",
-   "status": "near",
-   "latest": 165.65,
+   "status": "touch",
+   "latest": 167.88,
    "month_of": "2026-12",
    "mid": 151.9,
    "upper": 167.81,
-   "dist_to_upper_pct": -1.3,
-   "months_touching": 0,
+   "dist_to_upper_pct": 0.0,
+   "months_touching": 1,
    "rsi": 56.8,
    "rsi_prev": 53.2,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.03,
-   "market_cap": 44437045248,
-   "pe": 13.3,
-   "forward_pe": 24.7,
-   "ps": 5.05,
-   "fcf_yield": 3.0,
+   "market_cap": 45035266048,
+   "pe": 13.5,
+   "forward_pe": 25.0,
+   "ps": 5.12,
+   "fcf_yield": 2.9,
    "revenue_growth": 3.8,
    "rule40": 38.6,
    "rule40_fcf": 18.9,
@@ -13955,8 +19072,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "analyst_target": 176.35,
    "beta": 0.5,
    "logo": "https://assets.parqet.com/logos/symbol/YUM",
-   "short_pct": 6.4,
-   "days_to_cover": 6.7,
+   "short_pct": 5.4,
+   "days_to_cover": 5.8,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -13988,59 +19105,17 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "pe15y_years": 15,
    "pe10y": 25.0,
    "pe10y_years": 10,
-   "pe15y_vs": -43,
+   "pe15y_vs": -42,
    "fv_growth": 4.2,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 95.86,
-   "fv_pct": 72.8,
+   "fv_pct": 75.1,
    "fv_eps": 6.39,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 4.422
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.792
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.262
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.53
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.077
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.453
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.518
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.559
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -14105,17 +19180,58 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
       "value": 1.559,
       "yoy": 4.9
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 4.422
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 3.792
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 1.262
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 2.53
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 2.077
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.453
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.518
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.559
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "down",
    "ttm_high": 171.65,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
+   "vs_ttm_high": -2,
    "pe_ttm_high": 13.8,
-   "put_call": 1.04,
-   "put_call_expiry": "2027-01-15",
+   "put_call": 0.02,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    135.51,
     144.17,
     149.83,
     149.03,
@@ -14126,7 +19242,8 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     166.97,
     168.6,
     169.13,
-    165.65
+    165.65,
+    167.88
    ],
    "earn_surprise": [
     6.0,
@@ -14157,7 +19274,7 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -43.2,
+   "pe_vs_own_pct": -42.3,
    "pe_highlight": "green",
    "score": 4,
    "score_raw": 2.5,
@@ -14191,9 +19308,9 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
     "int_coverage": 5.1,
     "sbc_pct": 0.8
    },
-   "peg_read": 5.88,
+   "peg_read": 5.95,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -43% vs own history \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 25 vs growth 4%",
+   "value_tip": "Value \u2014 P/E -42% vs own history \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 25 vs growth 4%",
    "news": []
   }
  ],
@@ -14201,30 +19318,30 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
  "indices": [
   {
    "name": "S&P 500",
-   "value": 7301.33,
-   "change_pct": 1.46,
-   "week_change_pct": 3.33
+   "value": 7430.93,
+   "change_pct": 0.71,
+   "week_change_pct": 1.78
   },
   {
    "name": "Nasdaq",
-   "value": 24888.18,
-   "change_pct": 1.92,
-   "week_change_pct": 5.51
+   "value": 25187.15,
+   "change_pct": 0.63,
+   "week_change_pct": 1.2
   },
   {
    "name": "Dow",
-   "value": 49574.63,
-   "change_pct": 1.23,
-   "week_change_pct": 1.19
+   "value": 50539.15,
+   "change_pct": 0.86,
+   "week_change_pct": 1.95
   }
  ],
  "regime": {
   "state": "down",
   "label": "Downtrend",
   "basis": "S&P 500 vs 20-week middle band",
-  "price_vs_mid_pct": -3.2,
-  "mid_slope_pct": -0.46,
-  "as_of": "2026-12-14"
+  "price_vs_mid_pct": -1.3,
+  "mid_slope_pct": -0.57,
+  "as_of": "2026-12-21"
  },
  "margin_debt": {
   "month": "Nov-26",
@@ -14234,22 +19351,34 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   "prev_month": "Oct-26",
   "prev_debit_bn": 1448.4
  },
- "indices_date": "2026-12-18",
+ "indices_date": "2026-12-24",
  "screaming_sells": [
   "CRL",
-  "DGX"
+  "DGX",
+  "EXPD",
+  "KO",
+  "WELL"
  ],
  "overvalued": [
   "A",
   "ANET",
+  "CBOE",
   "CHD",
+  "CME",
+  "COST",
   "CRL",
   "CSCO",
   "DGX",
+  "DHR",
   "ECL",
   "EW",
+  "EXPD",
+  "EXR",
   "FFIV",
   "FTNT",
+  "GWW",
+  "HUM",
+  "KO",
   "MA",
   "MCK",
   "MSI",
@@ -14259,20 +19388,41 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   "RVTY",
   "TMO",
   "VRSN",
-  "WAT"
+  "WAT",
+  "WELL"
  ],
  "overbought": [
   [
+   "ABBV",
+   74.0
+  ],
+  [
    "AMGN",
    71.8
+  ],
+  [
+   "CAH",
+   74.8
   ],
   [
    "CRL",
    70.1
   ],
   [
+   "CRWD",
+   71.1
+  ],
+  [
    "DGX",
    72.7
+  ],
+  [
+   "EXPD",
+   74.3
+  ],
+  [
+   "KO",
+   73.4
   ],
   [
    "MRNA",
@@ -14293,6 +19443,10 @@ window.__BOLLINGER_MONTHLY_TOPS__ = {
   [
    "V",
    70.3
+  ],
+  [
+   "WELL",
+   74.1
   ]
  ]
 };
