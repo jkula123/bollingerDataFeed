@@ -1,6 +1,6 @@
 window.__BOLLINGER_TA_CARDS__ = {
  "region": "us",
- "generated_date": "2026-12-26",
+ "generated_date": "2026-12-28",
  "as_of": "2026-12-24",
  "market_regime": {
   "SPY": "Mixed",
@@ -346,7 +346,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": null,
    "insider_avg_buy_price_3m": 172.25,
    "insider_buy_dollars_3m": 1378,
-   "insider_net_dollars_3m": -1449170,
+   "insider_net_dollars_3m": -1932982,
    "insider_buy_shares_3m": 8,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -361,7 +361,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 58 firm, daily MACD turning up, pressing shelf resistance",
-   "fundamentals_note": "mixed \u2014 13F net buying $294M; price 71% above fair value",
+   "fundamentals_note": "mixed \u2014 13F net buying $294M; price 82% above fair value",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -608,8 +608,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 150.0,
-     "oi": 341,
-     "oi_share": 0.043,
+     "oi": 342,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 19,
      "near": false,
@@ -626,15 +626,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 190.0,
-     "oi": 1127,
-     "oi_share": 0.141,
+     "oi": 1819,
+     "oi_share": 0.204,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 6,
+     "opp_oi": 16,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -647,17 +647,17 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7989,
+    "total_oi": 8921,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 5.29,
+     "pct": 5.26,
      "expiry": "2027-01-15",
      "strike": 185.0,
-     "straddle": 9.8
+     "straddle": 9.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -679,7 +679,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "daily double bottom at support, neckline $181.27",
      "Score 8/10 Solid",
      "Value Fair",
-     "71% above fair value",
+     "82% above fair value",
      "support $177.99",
      "resistance $188.99",
      "daily RSI 58",
@@ -1012,7 +1012,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: daily double bottom at support, support $177.99, resistance $188.99",
      "Trend: daily RSI 58, monthly trend up, weekly middle band turning up",
-     "Value: Score 8/10 Solid, Value Fair, 71% above fair value"
+     "Value: Score 8/10 Solid, Value Fair, 82% above fair value"
     ],
     "risk_line": "Risk: money flow distribution; daily CMF distribution -0.15",
     "changed_line": "",
@@ -1578,14 +1578,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 260.0,
      "oi": 4180,
-     "oi_share": 0.043,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.983,
-     "opp_oi": 2555,
+     "top_expiry_share": 0.982,
+     "opp_oi": 2393,
      "level_touches": 2,
      "level_broke": true,
      "level_broke_days": 1,
@@ -1595,15 +1595,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 300.0,
-     "oi": 11016,
-     "oi_share": 0.113,
+     "oi": 11778,
+     "oi_share": 0.108,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.965,
-     "opp_oi": 325,
+     "top_expiry_share": 0.913,
+     "opp_oi": 326,
      "level_touches": 5,
      "level_broke": true,
      "level_broke_days": 1,
@@ -1619,17 +1619,17 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 97149,
+    "total_oi": 108721,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 2.27,
+     "pct": 2.01,
      "expiry": "2026-12-31",
-     "strike": 295.0,
-     "straddle": 6.65
+     "strike": 292.5,
+     "straddle": 5.89
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -2360,7 +2360,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": null,
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -119967767,
+   "insider_net_dollars_3m": -117832595,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -2375,7 +2375,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 54 mid-range",
-   "fundamentals_note": "conflict \u2014 insiders net sold $120M (3mo); P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 insiders net sold $118M (3mo); P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -2576,8 +2576,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 120.0,
-     "oi": 7374,
-     "oi_share": 0.074,
+     "oi": 7379,
+     "oi_share": 0.072,
      "oi_extreme": true,
      "dist_pct": 35,
      "near": false,
@@ -2594,15 +2594,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 210.0,
-     "oi": 6968,
-     "oi_share": 0.07,
+     "oi": 6946,
+     "oi_share": 0.068,
      "oi_extreme": true,
      "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.96,
-     "opp_oi": 126,
+     "top_expiry_share": 0.958,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -2610,7 +2610,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 182.5,
+    "max_pain": 180.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -2618,7 +2618,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 100224,
+    "total_oi": 102707,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -2654,15 +2654,15 @@ window.__BOLLINGER_TA_CARDS__ = {
      "weekly middle band turning up (+0.90%/wk)",
      "timeframes bullish 3/3",
      "weekly CMF accumulation +0.06",
-     "daily CMF accumulation +0.10",
-     "sector RS +10% leader"
+     "in pullback scan",
+     "daily CMF accumulation +0.10"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
      "insiders net selling",
      "3rd test of key resistance $193.45 in 6m, rejections still strong 23%\u219214% \u2014 no fatigue yet, rejection risk",
      "not at decent S/R area: +11.5% vs support $165.56 (key strong score 12.0)",
-     "insiders net sold $120M",
+     "insiders net sold $118M",
      "P/E expensive vs own history",
      "weekly MACD negative"
     ],
@@ -2936,6 +2936,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "score",
      "sector_rs_pct",
      "short_pct",
+     "specials",
      "sr_fatigue",
      "structure_d",
      "support",
@@ -2943,7 +2944,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "vix_level",
      "vol_ratio"
     ],
-    "counter_evidence": "insiders net sold $120M",
+    "counter_evidence": "insiders net sold $118M",
     "sell_trend_gate": {
      "strong_uptrend": false,
      "weekly_slope_positive": true,
@@ -3616,15 +3617,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 165.0,
-     "oi": 6816,
-     "oi_share": 0.066,
+     "oi": 6820,
+     "oi_share": 0.065,
      "oi_extreme": true,
      "dist_pct": 27,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 155,
+     "opp_oi": 151,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -3634,8 +3635,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 270.0,
-     "oi": 11227,
-     "oi_share": 0.109,
+     "oi": 11175,
+     "oi_share": 0.106,
      "oi_extreme": true,
      "dist_pct": 20,
      "near": false,
@@ -3658,14 +3659,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 103214,
+    "total_oi": 105255,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.57,
+     "pct": 3.54,
      "expiry": "2026-12-31",
      "strike": 225.0,
-     "straddle": 8.05
+     "straddle": 8.0
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -5927,7 +5928,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 45.0,
      "oi": 2404,
-     "oi_share": 0.072,
+     "oi_share": 0.07,
      "oi_extreme": true,
      "dist_pct": 27,
      "near": false,
@@ -5944,15 +5945,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 62.5,
-     "oi": 3128,
-     "oi_share": 0.093,
+     "oi": 4152,
+     "oi_share": 0.121,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 566,
+     "opp_oi": 586,
      "level_touches": 56,
      "level_broke": true,
      "level_broke_days": 54,
@@ -5960,19 +5961,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 65.0,
+    "max_pain": 62.5,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 33600,
+    "total_oi": 34379,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.89,
+     "pct": 4.81,
      "expiry": "2027-01-15",
      "strike": 62.5,
-     "straddle": 3.02
+     "straddle": 2.98
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -6973,7 +6974,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 120.0,
      "oi": 2066,
-     "oi_share": 0.128,
+     "oi_share": 0.124,
      "oi_extreme": true,
      "dist_pct": 45,
      "near": false,
@@ -6990,15 +6991,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 250.0,
-     "oi": 1042,
-     "oi_share": 0.064,
+     "oi": 1053,
+     "oi_share": 0.063,
      "oi_extreme": true,
      "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.981,
-     "opp_oi": 239,
+     "opp_oi": 93,
      "level_touches": 25,
      "level_broke": true,
      "level_broke_days": 18,
@@ -7006,7 +7007,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 232.5,
+    "max_pain": 220.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -7014,14 +7015,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 16196,
+    "total_oi": 16692,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.35,
+     "pct": 3.33,
      "expiry": "2026-12-31",
      "strike": 220.0,
-     "straddle": 7.33
+     "straddle": 7.28
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -8008,15 +8009,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 105.0,
-     "oi": 138,
-     "oi_share": 0.235,
+     "oi": 137,
+     "oi_share": 0.202,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 57,
+     "opp_oi": 62,
      "level_touches": 22,
      "level_broke": true,
      "level_broke_days": 18,
@@ -8026,8 +8027,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 110.0,
-     "oi": 306,
-     "oi_share": 0.52,
+     "oi": 311,
+     "oi_share": 0.459,
      "oi_extreme": true,
      "dist_pct": 0,
      "near": true,
@@ -8047,7 +8048,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 588,
+    "total_oi": 678,
     "thin": true,
     "confluence": [
      "call wall \u2248 sell zone"
@@ -8733,8 +8734,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 297.2200012207031,
      "swing_low": 190.75,
      "near": false,
-     "confluent": true,
-     "confluent_with": "put wall"
+     "confluent": false,
+     "confluent_with": null
     },
     "daily": {
      "level": 249.2817,
@@ -9053,34 +9054,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 230.0,
-     "oi": 332,
-     "oi_share": 0.081,
+     "strike": 250.0,
+     "oi": 466,
+     "oi_share": 0.1,
      "oi_extreme": true,
-     "dist_pct": 20,
+     "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 67,
-     "level_touches": 10,
+     "opp_oi": 203,
+     "level_touches": 16,
      "level_broke": true,
-     "level_broke_days": 7,
+     "level_broke_days": 14,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 310.0,
-     "oi": 486,
-     "oi_share": 0.118,
+     "strike": 300.0,
+     "oi": 662,
+     "oi_share": 0.141,
      "oi_extreme": true,
-     "dist_pct": 8,
+     "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
+     "opp_oi": 5,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -9093,14 +9094,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4118,
+    "total_oi": 4683,
     "thin": true,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 resistance"
+    ],
     "implied_move": {
-     "pct": 5.08,
+     "pct": 5.06,
      "expiry": "2027-01-15",
      "strike": 290.0,
-     "straddle": 14.55
+     "straddle": 14.5
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -10015,14 +10018,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 160.0,
-     "oi": 2783,
-     "oi_share": 0.036,
+     "oi": 3278,
+     "oi_share": 0.037,
      "oi_extreme": false,
      "dist_pct": 23,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.963,
+     "top_expiry_share": 0.834,
      "opp_oi": 336,
      "level_touches": 0,
      "level_broke": false,
@@ -10033,15 +10036,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 250.0,
-     "oi": 2100,
-     "oi_share": 0.027,
+     "oi": 2526,
+     "oi_share": 0.028,
      "oi_extreme": false,
      "dist_pct": 21,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.884,
-     "opp_oi": 1917,
+     "top_expiry_share": 0.768,
+     "opp_oi": 1958,
      "level_touches": 27,
      "level_broke": true,
      "level_broke_days": 26,
@@ -10049,7 +10052,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 212.5,
+    "max_pain": 200.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -10057,14 +10060,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 78120,
+    "total_oi": 89151,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 7.0,
+     "pct": 7.2,
      "expiry": "2026-12-31",
      "strike": 207.5,
-     "straddle": 14.5
+     "straddle": 14.9
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -11036,15 +11039,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 70.0,
-     "oi": 4453,
-     "oi_share": 0.067,
+     "oi": 4471,
+     "oi_share": 0.068,
      "oi_extreme": true,
      "dist_pct": 15,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.996,
-     "opp_oi": 1986,
+     "opp_oi": 1832,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -11054,15 +11057,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 110.0,
-     "oi": 4576,
+     "oi": 4579,
      "oi_share": 0.069,
      "oi_extreme": true,
      "dist_pct": 33,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
-     "opp_oi": 3158,
+     "top_expiry_share": 0.995,
+     "opp_oi": 2495,
      "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
@@ -11078,14 +11081,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 66640,
+    "total_oi": 66162,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.8,
+     "pct": 3.75,
      "expiry": "2026-12-31",
      "strike": 83.0,
-     "straddle": 3.14
+     "straddle": 3.1
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -11973,14 +11976,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 130.0,
-     "oi": 505,
+     "oi": 511,
      "oi_share": 0.034,
      "oi_extreme": false,
      "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.99,
+     "top_expiry_share": 0.986,
      "opp_oi": 98,
      "level_touches": 0,
      "level_broke": false,
@@ -11992,14 +11995,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 175.0,
      "oi": 2540,
-     "oi_share": 0.173,
+     "oi_share": 0.17,
      "oi_extreme": true,
      "dist_pct": 19,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 17,
+     "opp_oi": 1,
      "level_touches": 3,
      "level_broke": false,
      "level_broke_days": 0,
@@ -12007,7 +12010,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 152.5,
+    "max_pain": 142.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -12015,9 +12018,15 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 14662,
+    "total_oi": 14939,
     "thin": false,
     "confluence": [],
+    "implied_move": {
+     "pct": 3.01,
+     "expiry": "2026-12-31",
+     "strike": 147.0,
+     "straddle": 4.42
+    },
     "wall_breaks": [],
     "wall_expiries": []
    },
@@ -12370,6 +12379,987 @@ window.__BOLLINGER_TA_CARDS__ = {
       "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
      ],
      "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
+    }
+   ],
+   "squeeze": null,
+   "squeeze_coil": null,
+   "changes": []
+  },
+  "ALL": {
+   "ticker": "ALL",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 264.2699890136719,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Bullish",
+    "4h": "Bullish"
+   },
+   "rsi_w": 57.61469163989865,
+   "rsi_d": 56.2114520645615,
+   "rsi_4h": 60.13285507947624,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": -1,
+    "daily": 1,
+    "4h": 1
+   },
+   "support": 252.83,
+   "resistance": 279.165,
+   "support_tactical": 243.8000030517578,
+   "resistance_tactical": 276.8999938964844,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 250.3017,
+     "hi": 255.3583,
+     "center": 252.83,
+     "kind": "shelf",
+     "score": 8.3,
+     "evidence": "t1 (H0/L1) w7 last 2026-08-17",
+     "dist_pct": -4.3,
+     "touches": 1,
+     "weeks_in": 7,
+     "tests": 3,
+     "last_touch": "2026-08-17",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-08-17",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       2.3,
+       9.5
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 3
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "resistance": {
+     "lo": 276.3733,
+     "hi": 281.9566,
+     "center": 279.165,
+     "kind": "shelf",
+     "score": 8.0,
+     "evidence": "t2 (H2/L0) w0 last 2026-11-02",
+     "dist_pct": 5.6,
+     "touches": 2,
+     "weeks_in": 0,
+     "tests": 3,
+     "last_touch": "2026-11-02",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-07-27",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       9.4,
+       12.7
+      ],
+      "gaps_bars": [
+       14
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "next_support": {
+     "lo": 217.3149,
+     "hi": 221.7051,
+     "center": 219.51,
+     "kind": "shelf",
+     "score": 6.3,
+     "evidence": "t1 (H0/L1) w4 last 2026-10-05",
+     "dist_pct": -16.9,
+     "touches": 1,
+     "weeks_in": 4,
+     "tests": 2,
+     "last_touch": "2026-10-05",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-10-05",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       18.7,
+       28.1
+      ],
+      "gaps_bars": [
+       14
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-05",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": true,
+     "major_reason": "violent prior bounce +28% in 4w",
+     "major_kind": "bounce",
+     "violent_bounce_pct": 28.1,
+     "violent_bounce_episodes": [
+      28.1
+     ],
+     "heavy_consolidation": false
+    },
+    "next_resistance": null,
+    "broken_support": null,
+    "broken_resistance": null,
+    "ath": 281.1099853515625,
+    "ath_week": "2026-11-02",
+    "ath_dist_pct": -6.0,
+    "atl": 11.3125,
+    "atl_week": "1994-04-18",
+    "atl_dist_pct": 2236.1,
+    "first_bar": "1993-05-31"
+   },
+   "level_strength": {
+    "support": {
+     "label": "medium",
+     "score": 8.3,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 1,
+     "weeks_in": 7,
+     "tests": 3,
+     "last_touch": "2026-08-17",
+     "dist_pct": -4.3,
+     "evidence": "t1 (H0/L1) w7 last 2026-08-17",
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       2.3,
+       9.5
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 3
+     }
+    },
+    "resistance": {
+     "label": "medium",
+     "score": 8.0,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 0,
+     "tests": 3,
+     "last_touch": "2026-11-02",
+     "dist_pct": 5.6,
+     "evidence": "t2 (H2/L0) w0 last 2026-11-02",
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       9.4,
+       12.7
+      ],
+      "gaps_bars": [
+       14
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": -5.9,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 2,
+   "align_down": 1,
+   "align_detail": {
+    "momentum_turn": {
+     "up": [
+      "D"
+     ]
+    },
+    "tf_align": {
+     "up": [
+      "W",
+      "D",
+      "4H"
+     ]
+    },
+    "divergence": {
+     "down": [
+      "W"
+     ]
+    }
+   },
+   "align_breadth_up": 1,
+   "align_breadth_down": 0,
+   "monthly_trend": "up",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": true,
+   "fib": {
+    "weekly": {
+     "level": 225.5024,
+     "kind": "support",
+     "swing_high": 281.1099853515625,
+     "swing_low": 191.1300048828125,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 243.0412,
+     "kind": "support",
+     "swing_high": 281.1099853515625,
+     "swing_low": 219.50999450683594,
+     "near": false,
+     "confluent": true,
+     "confluent_with": "FVG"
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": true,
+   "cmf_daily": -0.26190917269094216,
+   "cmf_weekly": -0.08010657676546591,
+   "cmf_state": "dist",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "dist",
+   "cmf_streak_days": 29,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": 0.5107,
+   "momentum_icons": 4,
+   "momentum_streak_state": "up",
+   "momentum_streak_days": 2,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -52820610,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": 13.8,
+   "sector_rs_rising": true,
+   "sector_benchmark": "XLF",
+   "rs_3m_pct": 20.1,
+   "rs_dir": "rising",
+   "rs_state": "leader",
+   "rs_3m": 20.1,
+   "rs_3m_trend": "rising",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 56 firm, daily MACD turning up, 4H MACD positive and rising",
+   "fundamentals_note": "confirm \u2014 \ud83d\udc8e undervalued; price 64% below fair value; P/E cheap vs own history/sector; insiders net sold $53M (3mo)",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": false,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 276.37,
+    "high": 281.96,
+    "extension": false
+   },
+   "sell_trigger": 262.4,
+   "kdj": {
+    "weekly": {
+     "k": 54.6,
+     "d": 60.2,
+     "j": 43.4
+    },
+    "daily": {
+     "k": 73.8,
+     "d": 52.4,
+     "j": 116.6
+    },
+    "4h": {
+     "k": 88.8,
+     "d": 81.9,
+     "j": 102.8
+    }
+   },
+   "structure": {
+    "weekly": "HH/HL",
+    "daily": "mixed",
+    "4h": "mixed"
+   },
+   "fvg": {
+    "weekly": {
+     "below": {
+      "low": 231.74,
+      "high": 244.31,
+      "partial": true,
+      "filled_pct": 4,
+      "bars_ago": 9
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 246.83,
+      "high": 253.23,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 4
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "bos",
+     "level": 216.75,
+     "bars_ago": 32,
+     "close": 217.37,
+     "volume_confirmed": false,
+     "dist_pct": 0.29,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "down",
+     "kind": "bos",
+     "level": 251.04,
+     "bars_ago": 8,
+     "close": 249.8,
+     "volume_confirmed": false,
+     "dist_pct": 0.49,
+     "fresh": false
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": "up",
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "trigger_proximity_pct": 0.7,
+    "trigger_danger": true,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": true,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 215.89,
+      "fresh_break": true,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 275.43,
+      "fresh_break": false,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": "bearish",
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "bos",
+      "level": 216.75,
+      "bars_ago": 32,
+      "close": 217.37,
+      "volume_confirmed": false,
+      "dist_pct": 0.29,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "down",
+      "kind": "bos",
+      "level": 251.04,
+      "bars_ago": 8,
+      "close": 249.8,
+      "volume_confirmed": false,
+      "dist_pct": 0.49,
+      "fresh": false
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": {
+       "low": 231.74,
+       "high": 244.31,
+       "partial": true,
+       "filled_pct": 4,
+       "bars_ago": 9
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 246.83,
+       "high": 253.23,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 4
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "rs20": -5.9,
+    "earnings": null,
+    "trigger_danger_raw": true
+   },
+   "options": {
+    "put_wall": {
+     "strike": 250.0,
+     "oi": 1185,
+     "oi_share": 0.09,
+     "oi_extreme": true,
+     "dist_pct": 5,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 417,
+     "level_touches": 25,
+     "level_broke": true,
+     "level_broke_days": 21,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 270.0,
+     "oi": 1134,
+     "oi_share": 0.086,
+     "oi_extreme": true,
+     "dist_pct": 2,
+     "near": true,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 235,
+     "level_touches": 11,
+     "level_broke": true,
+     "level_broke_days": 5,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 250.0,
+    "max_pain_expiry": "2027-01-15",
+    "expiries": [
+     "2027-01-15"
+    ],
+    "total_oi": 13113,
+    "thin": false,
+    "confluence": [],
+    "implied_move": {
+     "pct": 4.81,
+     "expiry": "2027-01-15",
+     "strike": 260.0,
+     "straddle": 12.7
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.3478993264647581,
+   "atr_pct": 2.165602989082624,
+   "atr_pct_rank": 17.928286852589643,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": null,
+   "reco": {
+    "ticker": "ALL",
+    "price": 264.2699890136719,
+    "verdict": "hold",
+    "label": "HOLD",
+    "conviction": "low",
+    "why": [
+     "weekly EMA10 reclaim (+2.0% vs EMA10, weekly middle slope +0.4%/5w)",
+     "daily double bottom at support, neckline $275.43",
+     "Score n/a",
+     "Value Cheap",
+     "64% below fair value",
+     "\ud83d\udc8e undervalued",
+     "support $252.83",
+     "resistance $279.17",
+     "daily RSI 56",
+     "monthly trend up",
+     "weekly middle band turning up (+0.07%/wk)",
+     "decent S/R area: +4.5% above support $252.83 (key strong score 8.3)",
+     "timeframes bullish 3/3",
+     "P/E cheap vs own history",
+     "unfilled bullish FVG below",
+     "sector RS +14% leader"
+    ],
+    "plan": "hold if owned; no buy/sell setup at this price",
+    "risks": [
+     "weekly MACD hist -0.43 (crossed down 2w ago (2026-12-07)), weekly KDJ K 55 < D 60 (J 43) (crossed down 2w ago (2026-12-07)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+     "money flow distribution",
+     "insiders net selling",
+     "weekly CMF distribution -0.08",
+     "insiders net sold $53M",
+     "daily CMF distribution -0.26"
+    ],
+    "zone_low": null,
+    "zone_high": null,
+    "invalidation": null,
+    "target": null,
+    "targets": [],
+    "rr": null,
+    "watch_price": null,
+    "setup": "none",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": true,
+     "support": 252.83,
+     "dist_pct": 4.5,
+     "strength_label": "medium",
+     "score": 8.3,
+     "key_strong": true,
+     "add_exception": true
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 5.72,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "daily",
+     "neckline": 275.43,
+     "fresh_break": false
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": 2.04,
+     "ema10_dist_prev_pct": -0.6,
+     "mid_slope5_pct": 0.37,
+     "mid_slope5_prev_pct": 1.48,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": true,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.07,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": -0.81,
+    "boll_slopes": {
+     "daily_lower_pct_wk": -0.25,
+     "daily_mid_pct_wk": -0.81,
+     "weekly_lower_pct_wk": -0.03,
+     "weekly_mid_pct_wk": 0.07
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": -0.25,
+     "weekly_pct_wk": -0.03
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": -0.81,
+     "weekly_pct_wk": 0.07
+    },
+    "major_support": true,
+    "major_reason": "long weekly consolidation",
+    "boll_guard": {
+     "daily_bands_down": true,
+     "daily_lower_slope_pct_wk": -0.25,
+     "daily_mid_slope_pct_wk": -0.81,
+     "weekly_mid_slope_pct_wk": 0.07,
+     "at_major_support": true,
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "major_below": 219.51,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-6% below 60d high, weekly middle down 0w, -6% below ATH)",
+     "drawdown_60d_pct": -5.99,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": false
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": true,
+     "slope_pct_wk": -0.25,
+     "slope_prev_pct_wk": -0.92,
+     "slope_prev2_pct_wk": -2.27,
+     "slope_prev3_pct_wk": -3.53,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": 0.37348145170863556,
+     "daily_kdj_k": 73.8,
+     "daily_kdj_d": 52.4
+    },
+    "weekly_macd_kdj": {
+     "hist": -0.43121092690744867,
+     "hist_prev": -0.5780653403283287,
+     "k": 54.6,
+     "d": 60.2,
+     "j": 43.4,
+     "k_prev": 54.4,
+     "macd_cross_down_bars_ago": 2.0,
+     "macd_cross_down_date": "2026-12-07",
+     "kdj_cross_down_bars_ago": 2.0,
+     "kdj_cross_down_date": "2026-12-07",
+     "fresh_crosses": true,
+     "expanding": false,
+     "down": true,
+     "blocked": true,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": false,
+     "hist_prev2": -0.06272669556206267,
+     "weekly_path": false,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": 0.37348145170863556,
+     "daily_hist_prev": -0.18210295304339152,
+     "daily_hist_prev2": -0.6928054512381503,
+     "daily_hist_prev3": -1.2833037243205978,
+     "daily_kdj_k": 73.8,
+     "daily_kdj_d": 52.4,
+     "daily_kdj_k_prev": 61.2,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": 0.37348145170863556,
+     "hist_prev": -0.18210295304339152,
+     "hist_prev2": -0.6928054512381503,
+     "hist_prev3": -1.2833037243205978,
+     "hist_shrinking_3plus": false,
+     "k": 73.8,
+     "d": 52.4,
+     "j": 116.6,
+     "k_prev": 61.2,
+     "down": false,
+     "weekly_kdj_down": false,
+     "context": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 279.165,
+     "checkpoint_kind": "resistance",
+     "dist_below_pct": 5.34,
+     "daily_boll_mid": 259.98250045776365,
+     "bounce_20d_low_pct": 8.4,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.6431895163624116,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       2.3,
+       9.5
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-09",
+      "excluded_wrong_side_bars": 3,
+      "key_strong": true,
+      "key_reason": "heavy consolidation + 3+ bounces",
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       9.4,
+       12.7
+      ],
+      "gaps_bars": [
+       14
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0,
+      "key_strong": true,
+      "key_reason": "3+ bounces",
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "above_ema20_sma50",
+     "momentum_flip_up",
+     "double_bottom_sr",
+     "weekly_ema10_reclaim",
+     "weekly_mid_slope_up",
+     "major_support_consolidation",
+     "weekly_macd_kdj_down",
+     "sr_area"
+    ],
+    "confirmation_families": [
+     "momentum",
+     "reclaim"
+    ],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "f13_net",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "momentum_icons",
+     "momentum_streak",
+     "monthly_trend",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "weekly CMF distribution -0.08",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "headline": "ALL HOLD low \u00b7 $264.27",
+    "plan_row": "",
+    "why_bullets": [
+     "Price: daily double bottom at support, support $252.83, resistance $279.17",
+     "Trend: weekly EMA10 reclaim, daily RSI 56, monthly trend up",
+     "Value: Score n/a, Value Cheap, 64% below fair value"
+    ],
+    "risk_line": "Risk: weekly MACD hist -0.43, weekly KDJ K 55 < D 60; money flow distribution",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": {
+    "ticker": "ALL",
+    "kind": "divergence",
+    "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm",
+    "grouped_lines": [
+     "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+    ],
+    "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+   },
+   "warnings": [
+    {
+     "ticker": "ALL",
+     "kind": "divergence",
+     "why": "Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm",
+     "grouped_lines": [
+      "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
+     ],
+     "grouped_why": "Momentum divergence \u00b7 Bearish RSI divergence (W) \u2014 price made a higher high but RSI didn't confirm"
     }
    ],
    "squeeze": null,
@@ -13003,8 +13993,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 145.0,
-     "oi": 5173,
-     "oi_share": 0.152,
+     "oi": 5180,
+     "oi_share": 0.139,
      "oi_extreme": true,
      "dist_pct": 16,
      "near": false,
@@ -13021,8 +14011,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 185.0,
-     "oi": 5043,
-     "oi_share": 0.149,
+     "oi": 5057,
+     "oi_share": 0.136,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -13037,21 +14027,21 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 165.0,
+    "max_pain": 160.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 33956,
+    "total_oi": 37141,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 8.6,
+     "pct": 8.66,
      "expiry": "2027-01-15",
      "strike": 170.0,
-     "straddle": 14.8
+     "straddle": 14.9
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -15497,15 +16487,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 420.0,
-     "oi": 2997,
-     "oi_share": 0.057,
+     "oi": 3303,
+     "oi_share": 0.058,
      "oi_extreme": true,
      "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.998,
-     "opp_oi": 379,
+     "top_expiry_share": 0.997,
+     "opp_oi": 374,
      "level_touches": 13,
      "level_broke": true,
      "level_broke_days": 11,
@@ -15515,14 +16505,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 490.0,
-     "oi": 1682,
-     "oi_share": 0.032,
+     "oi": 1720,
+     "oi_share": 0.03,
      "oi_extreme": false,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.976,
+     "top_expiry_share": 0.96,
      "opp_oi": 136,
      "level_touches": 0,
      "level_broke": false,
@@ -15539,16 +16529,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 52380,
+    "total_oi": 56892,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 2.36,
+     "pct": 2.42,
      "expiry": "2026-12-31",
      "strike": 477.5,
-     "straddle": 11.25
+     "straddle": 11.55
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -16532,15 +17522,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 170.0,
-     "oi": 1241,
-     "oi_share": 0.056,
+     "oi": 1238,
+     "oi_share": 0.055,
      "oi_extreme": true,
      "dist_pct": 17,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 253,
+     "opp_oi": 249,
      "level_touches": 10,
      "level_broke": true,
      "level_broke_days": 10,
@@ -16550,15 +17540,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 210.0,
-     "oi": 4015,
-     "oi_share": 0.183,
+     "oi": 4338,
+     "oi_share": 0.191,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
+     "opp_oi": 25,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -16571,7 +17561,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 21970,
+    "total_oi": 22677,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
@@ -18941,34 +19931,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 140.0,
-     "oi": 3970,
-     "oi_share": 0.029,
+     "strike": 210.0,
+     "oi": 4158,
+     "oi_share": 0.028,
      "oi_extreme": false,
-     "dist_pct": 40,
+     "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.922,
-     "opp_oi": 1334,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "top_expiry_share": 0.564,
+     "opp_oi": 3180,
+     "level_touches": 57,
+     "level_broke": true,
+     "level_broke_days": 53,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 240.0,
-     "oi": 4987,
-     "oi_share": 0.036,
+     "oi": 6074,
+     "oi_share": 0.04,
      "oi_extreme": false,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.907,
-     "opp_oi": 732,
+     "top_expiry_share": 0.893,
+     "opp_oi": 847,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -18976,7 +19966,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 200.0,
+    "max_pain": 212.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -18984,14 +19974,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 137153,
+    "total_oi": 150618,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.48,
+     "pct": 4.05,
      "expiry": "2026-12-31",
-     "strike": 230.0,
-     "straddle": 10.5
+     "strike": 235.0,
+     "straddle": 9.5
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -19999,8 +20989,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 55.0,
-     "oi": 175,
-     "oi_share": 0.104,
+     "oi": 174,
+     "oi_share": 0.05,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -20016,20 +21006,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 70.0,
-     "oi": 567,
-     "oi_share": 0.336,
+     "strike": 65.0,
+     "oi": 577,
+     "oi_share": 0.167,
      "oi_extreme": true,
-     "dist_pct": 14,
+     "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 7,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 125,
+     "level_touches": 24,
+     "level_broke": true,
+     "level_broke_days": 15,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -20038,14 +21028,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1685,
+    "total_oi": 3465,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 6.29,
+     "pct": 11.76,
      "expiry": "2027-01-15",
-     "strike": 65.0,
-     "straddle": 3.88
+     "strike": 55.0,
+     "straddle": 7.25
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -21031,15 +22021,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 40.0,
-     "oi": 5114,
+     "oi": 5371,
      "oi_share": 0.054,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.96,
-     "opp_oi": 3891,
+     "top_expiry_share": 0.961,
+     "opp_oi": 3886,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 5,
@@ -21048,24 +22038,24 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 50.0,
-     "oi": 2541,
-     "oi_share": 0.027,
+     "strike": 45.0,
+     "oi": 2855,
+     "oi_share": 0.029,
      "oi_extreme": false,
-     "dist_pct": 19,
+     "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.979,
-     "opp_oi": 67,
-     "level_touches": 10,
+     "top_expiry_share": 0.82,
+     "opp_oi": 1390,
+     "level_touches": 44,
      "level_broke": true,
-     "level_broke_days": 6,
+     "level_broke_days": 34,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 40.0,
+    "max_pain": 40.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -21073,14 +22063,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 95545,
+    "total_oi": 98766,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.25,
+     "pct": 3.38,
      "expiry": "2026-12-31",
      "strike": 42.0,
-     "straddle": 1.36
+     "straddle": 1.42
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -22110,7 +23100,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 330.0,
-     "oi": 2868,
+     "oi": 2861,
      "oi_share": 0.273,
      "oi_extreme": true,
      "dist_pct": 11,
@@ -22131,7 +23121,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 10498,
+    "total_oi": 10483,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -23151,15 +24141,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 300.0,
-     "oi": 2682,
-     "oi_share": 0.026,
+     "oi": 2665,
+     "oi_share": 0.023,
      "oi_extreme": false,
      "dist_pct": 41,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.874,
-     "opp_oi": 939,
+     "opp_oi": 789,
      "level_touches": 26,
      "level_broke": true,
      "level_broke_days": 26,
@@ -23168,16 +24158,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 600.0,
-     "oi": 3419,
-     "oi_share": 0.033,
+     "strike": 560.0,
+     "oi": 4086,
+     "oi_share": 0.035,
      "oi_extreme": false,
-     "dist_pct": 19,
+     "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.998,
-     "opp_oi": 14,
+     "top_expiry_share": 0.974,
+     "opp_oi": 45,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -23185,7 +24175,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 425.0,
+    "max_pain": 455.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -23193,14 +24183,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 103308,
+    "total_oi": 115944,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.38,
+     "pct": 4.21,
      "expiry": "2026-12-31",
-     "strike": 510.0,
-     "straddle": 22.15
+     "strike": 505.0,
+     "straddle": 21.3
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -24142,7 +25132,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 10,
+     "opp_oi": 30,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -24153,7 +25143,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 80.0,
      "oi": 3766,
-     "oi_share": 0.167,
+     "oi_share": 0.164,
      "oi_extreme": true,
      "dist_pct": 113,
      "near": false,
@@ -24168,19 +25158,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 40.0,
+    "max_pain": 37.5,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 22605,
+    "total_oi": 22968,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 7.38,
+     "pct": 7.05,
      "expiry": "2027-01-15",
      "strike": 37.5,
-     "straddle": 2.77
+     "straddle": 2.65
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -24845,12 +25835,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 57.279998779296875,
      "swing_low": 37.400001525878906,
      "near": false,
-     "confluent": true,
-     "confluent_with": "call wall"
+     "confluent": false,
+     "confluent_with": null
     }
    },
    "fib_near": false,
-   "fib_confluent": true,
+   "fib_confluent": false,
    "cmf_daily": -0.18674208098701314,
    "cmf_weekly": -0.19325540682632317,
    "cmf_state": "dist",
@@ -25121,7 +26111,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 40.0,
-     "oi": 3880,
+     "oi": 3936,
      "oi_share": 0.128,
      "oi_extreme": true,
      "dist_pct": 0,
@@ -25129,7 +26119,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 676,
+     "opp_oi": 782,
      "level_touches": 20,
      "level_broke": true,
      "level_broke_days": 16,
@@ -25138,36 +26128,36 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 50.0,
-     "oi": 1592,
-     "oi_share": 0.052,
+     "strike": 42.5,
+     "oi": 1675,
+     "oi_share": 0.054,
      "oi_extreme": true,
-     "dist_pct": 25,
+     "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 612,
-     "level_touches": 1,
-     "level_broke": false,
-     "level_broke_days": 0,
+     "opp_oi": 2169,
+     "level_touches": 42,
+     "level_broke": true,
+     "level_broke_days": 31,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 50.0,
+    "max_pain": 47.5,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 30357,
+    "total_oi": 30740,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.79,
+     "pct": 6.85,
      "expiry": "2027-01-15",
      "strike": 40.0,
-     "straddle": 2.73
+     "straddle": 2.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -27384,8 +28374,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 175.0,
-     "oi": 317,
-     "oi_share": 0.174,
+     "oi": 315,
+     "oi_share": 0.172,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
@@ -27405,14 +28395,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1826,
+    "total_oi": 1827,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 2.99,
+     "pct": 4.75,
      "expiry": "2027-01-15",
-     "strike": 170.0,
-     "straddle": 5.0
+     "strike": 160.0,
+     "straddle": 7.93
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -29890,8 +30880,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 135.0,
-     "oi": 400,
-     "oi_share": 0.207,
+     "oi": 401,
+     "oi_share": 0.2,
      "oi_extreme": true,
      "dist_pct": 12,
      "near": false,
@@ -29908,8 +30898,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 165.0,
-     "oi": 241,
-     "oi_share": 0.125,
+     "oi": 276,
+     "oi_share": 0.138,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -29929,14 +30919,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1934,
+    "total_oi": 2006,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 3.85,
+     "pct": 3.87,
      "expiry": "2027-01-15",
      "strike": 155.0,
-     "straddle": 5.93
+     "straddle": 5.95
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -30936,8 +31926,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 220.0,
-     "oi": 1831,
-     "oi_share": 0.058,
+     "oi": 1830,
+     "oi_share": 0.055,
      "oi_extreme": true,
      "dist_pct": 50,
      "near": false,
@@ -30954,15 +31944,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 470.0,
-     "oi": 10284,
-     "oi_share": 0.324,
+     "oi": 9496,
+     "oi_share": 0.287,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.999,
-     "opp_oi": 79,
+     "top_expiry_share": 0.977,
+     "opp_oi": 82,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -30970,7 +31960,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 365.0,
+    "max_pain": 440.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -30978,14 +31968,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 31747,
+    "total_oi": 33082,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.5,
+     "pct": 4.71,
      "expiry": "2026-12-31",
-     "strike": 455.0,
-     "straddle": 24.25
+     "strike": 442.5,
+     "straddle": 20.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -33210,15 +34200,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 150.0,
-     "oi": 16688,
-     "oi_share": 0.059,
+     "oi": 19446,
+     "oi_share": 0.067,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.892,
-     "opp_oi": 3060,
+     "top_expiry_share": 0.901,
+     "opp_oi": 3025,
      "level_touches": 3,
      "level_broke": false,
      "level_broke_days": 0,
@@ -33228,15 +34218,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 200.0,
-     "oi": 20626,
-     "oi_share": 0.073,
+     "oi": 20650,
+     "oi_share": 0.071,
      "oi_extreme": true,
      "dist_pct": 23,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.971,
-     "opp_oi": 2624,
+     "top_expiry_share": 0.969,
+     "opp_oi": 2626,
      "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
@@ -33252,7 +34242,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 280732,
+    "total_oi": 291919,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -34211,15 +35201,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 45.0,
-     "oi": 61011,
-     "oi_share": 0.084,
+     "oi": 57768,
+     "oi_share": 0.077,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.851,
-     "opp_oi": 16848,
+     "top_expiry_share": 0.893,
+     "opp_oi": 15273,
      "level_touches": 3,
      "level_broke": true,
      "level_broke_days": 3,
@@ -34229,15 +35219,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 50.0,
-     "oi": 48076,
-     "oi_share": 0.066,
+     "oi": 46376,
+     "oi_share": 0.062,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.846,
-     "opp_oi": 42873,
+     "top_expiry_share": 0.88,
+     "opp_oi": 42830,
      "level_touches": 38,
      "level_broke": true,
      "level_broke_days": 33,
@@ -34253,13 +35243,13 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 723627,
+    "total_oi": 750861,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 1.85,
+     "pct": 1.84,
      "expiry": "2026-12-31",
      "strike": 47.5,
      "straddle": 0.88
@@ -34939,7 +35929,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": 19,
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -702254,
+   "insider_net_dollars_3m": -688293,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -35202,28 +36192,28 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 210.0,
-     "oi": 784,
-     "oi_share": 0.13,
+     "strike": 190.0,
+     "oi": 793,
+     "oi_share": 0.105,
      "oi_extreme": true,
-     "dist_pct": 1,
-     "near": true,
+     "dist_pct": 11,
+     "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 705,
-     "level_touches": 42,
+     "opp_oi": 158,
+     "level_touches": 16,
      "level_broke": true,
-     "level_broke_days": 38,
+     "level_broke_days": 14,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 282,
-     "oi_share": 0.047,
-     "oi_extreme": false,
+     "oi": 555,
+     "oi_share": 0.073,
+     "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
@@ -35237,19 +36227,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 185.0,
+    "max_pain": 190.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6052,
+    "total_oi": 7564,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.27,
+     "pct": 4.39,
      "expiry": "2027-01-15",
      "strike": 210.0,
-     "straddle": 9.07
+     "straddle": 9.32
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -37578,15 +38568,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 82.5,
-     "oi": 491,
-     "oi_share": 0.014,
+     "oi": 523,
+     "oi_share": 0.015,
      "oi_extreme": false,
      "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 25,
+     "opp_oi": 27,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -37612,12 +38602,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 95.0,
+    "max_pain": 92.5,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 34504,
+    "total_oi": 34390,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
@@ -37653,10 +38643,10 @@ window.__BOLLINGER_TA_CARDS__ = {
      "daily RSI 42",
      "monthly trend mixed",
      "decent S/R area: +5.7% above support $83.06 (key strong score 13.0)",
-     "in cluster buying scan",
      "daily MACD positive",
      "Bollinger squeeze coil",
-     "put wall 82 below"
+     "put wall 82 below",
+     "momentum up 6d"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
@@ -37942,7 +38932,6 @@ window.__BOLLINGER_TA_CARDS__ = {
      "score",
      "sector_rs_pct",
      "short_pct",
-     "specials",
      "sr_fatigue",
      "structure_d",
      "support",
@@ -38552,7 +39541,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 205.0,
      "oi": 1939,
-     "oi_share": 0.081,
+     "oi_share": 0.078,
      "oi_extreme": true,
      "dist_pct": 33,
      "near": false,
@@ -38569,14 +39558,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 330.0,
-     "oi": 790,
-     "oi_share": 0.033,
+     "oi": 795,
+     "oi_share": 0.032,
      "oi_extreme": false,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.991,
+     "top_expiry_share": 0.989,
      "opp_oi": 6,
      "level_touches": 0,
      "level_broke": false,
@@ -38585,7 +39574,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 275.0,
+    "max_pain": 292.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -38593,14 +39582,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 23814,
+    "total_oi": 24826,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.98,
+     "pct": 2.46,
      "expiry": "2026-12-31",
-     "strike": 310.0,
-     "straddle": 9.07
+     "strike": 302.5,
+     "straddle": 7.47
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -39576,8 +40565,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 40.0,
-     "oi": 2001,
-     "oi_share": 0.07,
+     "oi": 2003,
+     "oi_share": 0.069,
      "oi_extreme": true,
      "dist_pct": 18,
      "near": false,
@@ -39594,8 +40583,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 55.0,
-     "oi": 8476,
-     "oi_share": 0.296,
+     "oi": 8490,
+     "oi_share": 0.293,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
@@ -39615,14 +40604,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 28671,
+    "total_oi": 28934,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.2,
+     "pct": 6.15,
      "expiry": "2027-01-15",
      "strike": 50.0,
-     "straddle": 3.02
+     "straddle": 3.0
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -42423,15 +43412,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 55.0,
-     "oi": 26363,
+     "oi": 27130,
      "oi_share": 0.085,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.854,
-     "opp_oi": 13617,
+     "top_expiry_share": 0.839,
+     "opp_oi": 15841,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 5,
@@ -42441,8 +43430,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 65.0,
-     "oi": 25094,
-     "oi_share": 0.081,
+     "oi": 25061,
+     "oi_share": 0.079,
      "oi_extreme": true,
      "dist_pct": 15,
      "near": false,
@@ -42457,7 +43446,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 59.0,
+    "max_pain": 57.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -42465,16 +43454,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 308902,
+    "total_oi": 318226,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 2.98,
+     "pct": 2.99,
      "expiry": "2026-12-31",
      "strike": 57.0,
-     "straddle": 1.68
+     "straddle": 1.69
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -43161,7 +44150,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": null,
    "insider_avg_buy_price_3m": 594.32,
    "insider_buy_dollars_3m": 250207,
-   "insider_net_dollars_3m": -19722569,
+   "insider_net_dollars_3m": 250207,
    "insider_buy_shares_3m": 421,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -43391,15 +44380,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 480.0,
-     "oi": 4888,
-     "oi_share": 0.027,
+     "oi": 4918,
+     "oi_share": 0.026,
      "oi_extreme": false,
      "dist_pct": 18,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.999,
-     "opp_oi": 1232,
+     "top_expiry_share": 0.998,
+     "opp_oi": 1227,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -43409,15 +44398,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 600.0,
-     "oi": 5201,
-     "oi_share": 0.029,
+     "oi": 5743,
+     "oi_share": 0.031,
      "oi_extreme": false,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.934,
-     "opp_oi": 19,
+     "top_expiry_share": 0.872,
+     "opp_oi": 63,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -43425,7 +44414,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 565.0,
+    "max_pain": 575.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -43433,17 +44422,17 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 179641,
+    "total_oi": 187662,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 1.25,
+     "pct": 1.24,
      "expiry": "2026-12-31",
-     "strike": 590.0,
-     "straddle": 7.38
+     "strike": 587.5,
+     "straddle": 7.3
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -44351,15 +45340,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 70.0,
-     "oi": 26,
-     "oi_share": 0.115,
-     "oi_extreme": true,
+     "oi": 36,
+     "oi_share": 0.018,
+     "oi_extreme": false,
      "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 48,
+     "opp_oi": 50,
      "level_touches": 25,
      "level_broke": true,
      "level_broke_days": 21,
@@ -44368,20 +45357,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 80.0,
-     "oi": 43,
-     "oi_share": 0.19,
+     "strike": 75.0,
+     "oi": 1748,
+     "oi_share": 0.88,
      "oi_extreme": true,
-     "dist_pct": 8,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 6,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 57,
+     "level_touches": 13,
+     "level_broke": true,
+     "level_broke_days": 9,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -44390,9 +45379,11 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 226,
+    "total_oi": 1987,
     "thin": true,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 sell zone"
+    ],
     "implied_move": {
      "pct": 11.66,
      "expiry": "2027-01-15",
@@ -45286,15 +46277,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 97.5,
-     "oi": 33819,
-     "oi_share": 0.093,
+     "oi": 33483,
+     "oi_share": 0.089,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 2364,
+     "opp_oi": 2359,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -45304,15 +46295,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 120.0,
-     "oi": 15441,
-     "oi_share": 0.042,
+     "oi": 15481,
+     "oi_share": 0.041,
      "oi_extreme": false,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.944,
-     "opp_oi": 8342,
+     "top_expiry_share": 0.942,
+     "opp_oi": 8278,
      "level_touches": 41,
      "level_broke": true,
      "level_broke_days": 35,
@@ -45328,16 +46319,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 364735,
+    "total_oi": 377618,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 2.2,
+     "pct": 2.23,
      "expiry": "2026-12-31",
      "strike": 112.0,
-     "straddle": 2.47
+     "straddle": 2.5
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -46279,7 +47270,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 210.0,
      "oi": 2400,
-     "oi_share": 0.143,
+     "oi_share": 0.131,
      "oi_extreme": true,
      "dist_pct": 25,
      "near": false,
@@ -46296,15 +47287,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 280.0,
-     "oi": 636,
-     "oi_share": 0.038,
+     "oi": 739,
+     "oi_share": 0.04,
      "oi_extreme": false,
      "dist_pct": 0,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.953,
-     "opp_oi": 119,
+     "top_expiry_share": 0.935,
+     "opp_oi": 120,
      "level_touches": 11,
      "level_broke": true,
      "level_broke_days": 5,
@@ -46312,7 +47303,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 270.0,
+    "max_pain": 272.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -46320,14 +47311,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 16773,
+    "total_oi": 18260,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.0,
+     "pct": 2.19,
      "expiry": "2026-12-31",
      "strike": 280.0,
-     "straddle": 5.58
+     "straddle": 6.1
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -46679,992 +47670,6 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "warning": null,
    "warnings": [],
-   "squeeze": null,
-   "squeeze_coil": null,
-   "changes": []
-  },
-  "CARR": {
-   "ticker": "CARR",
-   "index": null,
-   "tf_short": "4H",
-   "as_of": "2026-12-24",
-   "price": 50.97999954223633,
-   "call": "Down",
-   "biases": {
-    "weekly": "Bearish",
-    "daily": "Bearish",
-    "4h": "Neutral"
-   },
-   "rsi_w": 40.99934738806591,
-   "rsi_d": 45.88158900933964,
-   "rsi_4h": 53.641708627926285,
-   "prediction": null,
-   "macd_sign": {
-    "weekly": -1,
-    "daily": -1,
-    "4h": 1
-   },
-   "support": 50.0933,
-   "resistance": 53.024,
-   "support_tactical": 47.26499938964844,
-   "resistance_tactical": 57.165000915527344,
-   "sr": {
-    "mode": "nearest-strong",
-    "support": {
-     "lo": 49.5924,
-     "hi": 50.5943,
-     "center": 50.0933,
-     "kind": "shelf",
-     "score": 9.7,
-     "evidence": "t3 (H0/L3) w2 last 2026-11-16",
-     "dist_pct": -1.7,
-     "touches": 3,
-     "weeks_in": 2,
-     "tests": 2,
-     "last_touch": "2026-11-16",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2025-11-17",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       9.9
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": true,
-     "major_reason": "violent prior bounce +30% in 4w",
-     "major_kind": "bounce",
-     "violent_bounce_pct": 30.2,
-     "violent_bounce_episodes": [
-      10.1,
-      30.2
-     ],
-     "heavy_consolidation": false
-    },
-    "resistance": {
-     "lo": 52.4938,
-     "hi": 53.5542,
-     "center": 53.024,
-     "kind": "shelf",
-     "score": 14.0,
-     "evidence": "t5 (H0/L5) w3 last 2026-09-14",
-     "dist_pct": 4.0,
-     "touches": 5,
-     "weeks_in": 3,
-     "tests": 2,
-     "last_touch": "2026-09-14",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2024-02-19",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 3
-     },
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "next_support": null,
-    "next_resistance": {
-     "lo": 54.3461,
-     "hi": 55.444,
-     "center": 54.895,
-     "kind": "shelf",
-     "score": 10.3,
-     "evidence": "t3 (H1/L2) w4 last 2025-12-01",
-     "dist_pct": 7.7,
-     "touches": 3,
-     "weeks_in": 4,
-     "tests": 3,
-     "last_touch": "2025-12-01",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2025-04-07",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       13.9
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-23",
-      "excluded_wrong_side_bars": 3
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "broken_support": {
-     "lo": 52.4938,
-     "hi": 53.5542,
-     "center": 53.024,
-     "kind": "broken support",
-     "score": 12.0,
-     "evidence": "t5 (H0/L5) w3 last 2026-09-14",
-     "dist_pct": 4.0,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "monthly": false,
-     "age_years": null,
-     "formed": null,
-     "fatigue": null,
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": [],
-     "heavy_consolidation": false
-    },
-    "broken_resistance": null,
-    "ath": 83.31999969482422,
-    "ath_week": "2024-10-14",
-    "ath_dist_pct": -38.8,
-    "atl": 11.5,
-    "atl_week": "2020-03-23",
-    "atl_dist_pct": 343.3,
-    "first_bar": "2020-03-16"
-   },
-   "level_strength": {
-    "support": {
-     "label": "medium",
-     "score": 9.7,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 3,
-     "weeks_in": 2,
-     "tests": 2,
-     "last_touch": "2026-11-16",
-     "dist_pct": -1.7,
-     "evidence": "t3 (H0/L3) w2 last 2026-11-16",
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": true,
-     "major_reason": "violent prior bounce +30% in 4w",
-     "major_kind": "bounce",
-     "violent_bounce_pct": 30.2,
-     "violent_bounce_episodes": [
-      10.1,
-      30.2
-     ],
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       9.9
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 0
-     }
-    },
-    "resistance": {
-     "label": "strong",
-     "score": 14.0,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 5,
-     "weeks_in": 3,
-     "tests": 2,
-     "last_touch": "2026-09-14",
-     "dist_pct": 4.0,
-     "evidence": "t5 (H0/L5) w3 last 2026-09-14",
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 3
-     }
-    }
-   },
-   "sr_near": {
-    "support": false,
-    "resistance": false
-   },
-   "rs20": -8.7,
-   "earnings_next": null,
-   "earnings_in_days": null,
-   "earn_suffix": null,
-   "regime_conflict": false,
-   "align_up": 3,
-   "align_down": 1,
-   "align_detail": {
-    "momentum_turn": {
-     "up": [
-      "W"
-     ],
-     "down": [
-      "W"
-     ]
-    },
-    "rsi_state": {
-     "up": [
-      "4H"
-     ]
-    },
-    "divergence": {
-     "up": [
-      "D"
-     ]
-    }
-   },
-   "align_breadth_up": 0,
-   "align_breadth_down": 0,
-   "monthly_trend": "mixed",
-   "bearish_fade": false,
-   "monthly_conviction": "high",
-   "monthly_macd_up": false,
-   "fib": {
-    "weekly": {
-     "level": 65.4929,
-     "kind": "resistance",
-     "swing_high": 76.76000213623047,
-     "swing_low": 47.26499938964844,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    },
-    "daily": {
-     "level": 64.2075,
-     "kind": "resistance",
-     "swing_high": 74.68000030517578,
-     "swing_low": 47.26499938964844,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    }
-   },
-   "fib_near": false,
-   "fib_confluent": false,
-   "cmf_daily": -0.1289008023546704,
-   "cmf_weekly": -0.1388533712008647,
-   "cmf_state": "dist",
-   "cmf_accumulating": false,
-   "cmf_distributing": false,
-   "cmf_streak_state": "dist",
-   "cmf_streak_days": 28,
-   "cmf_streak_prev_state": null,
-   "cmf_streak_prev_days": null,
-   "cmf_streak_quiet": false,
-   "momentum_norm": 0.4216,
-   "momentum_icons": 3,
-   "momentum_streak_state": "down",
-   "momentum_streak_days": 11,
-   "momentum_streak_prev_state": null,
-   "momentum_streak_prev_days": null,
-   "insider_avg_buy_price_3m": null,
-   "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": 0,
-   "insider_buy_shares_3m": 0,
-   "insider_dollars_partial": false,
-   "insider_form4": null,
-   "insider_marker": null,
-   "sector_rs_pct": -9.1,
-   "sector_rs_rising": false,
-   "sector_benchmark": "XLI",
-   "rs_3m_pct": -5.5,
-   "rs_dir": "falling",
-   "rs_state": "neutral",
-   "rs_3m": -5.5,
-   "rs_3m_trend": "falling",
-   "rs_bench": "SPY",
-   "rationale": "weekly downtrend, daily RSI 46 mid-range, 4H MACD positive and rising, sitting on shelf support",
-   "fundamentals_note": "confirm \u2014 price 98% above fair value",
-   "turnaround": null,
-   "area": {
-    "buy": false,
-    "sell": true,
-    "buy_reasons": [],
-    "sell_reasons": [
-     "KDJ stretched (J 102 D)"
-    ]
-   },
-   "sell_zone": {
-    "low": 52.49,
-    "high": 53.55,
-    "extension": false
-   },
-   "sell_trigger": 50.3,
-   "kdj": {
-    "weekly": {
-     "k": 29.5,
-     "d": 29.1,
-     "j": 30.4
-    },
-    "daily": {
-     "k": 61.1,
-     "d": 40.5,
-     "j": 102.1
-    },
-    "4h": {
-     "k": 89.6,
-     "d": 78.5,
-     "j": 111.9
-    }
-   },
-   "structure": {
-    "weekly": "LH/LL",
-    "daily": "LH/LL",
-    "4h": "mixed"
-   },
-   "fvg": {
-    "weekly": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "daily": {
-     "below": null,
-     "above": {
-      "low": 51.36,
-      "high": 53.36,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 9
-     },
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "4h": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    }
-   },
-   "bos": {
-    "weekly": {
-     "dir": "down",
-     "kind": "break",
-     "level": 50.3,
-     "bars_ago": 5,
-     "close": 49.96,
-     "volume_confirmed": true,
-     "dist_pct": 0.68,
-     "fresh": true
-    },
-    "daily": {
-     "dir": "down",
-     "kind": "bos",
-     "level": 49.74,
-     "bars_ago": 7,
-     "close": 49.28,
-     "volume_confirmed": false,
-     "dist_pct": 0.92,
-     "fresh": false
-    }
-   },
-   "hl": {
-    "rsi_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "j_extreme": {
-     "weekly": null,
-     "daily": "ob",
-     "4h": null
-    },
-    "aligned": null,
-    "vol_tier": 0,
-    "band_break": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "trigger_proximity_pct": 1.4,
-    "trigger_danger": true,
-    "in_sell_zone": false,
-    "atr_extreme": false,
-    "macd_flip": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "fund_conflict": false,
-    "structure_flip": {
-     "weekly": true,
-     "daily": false,
-     "4h": false
-    },
-    "candle_pattern": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "compression": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "chart_pattern": {
-     "weekly": {
-      "kind": "double_bottom",
-      "neckline": 76.76,
-      "fresh_break": false,
-      "scored": false
-     },
-     "daily": {
-      "kind": "double_bottom",
-      "neckline": 56.71,
-      "fresh_break": false,
-      "scored": false
-     },
-     "4h": null
-    },
-    "gap": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "divergence": {
-     "weekly": null,
-     "daily": "bullish",
-     "4h": null
-    },
-    "bos": {
-     "weekly": {
-      "dir": "down",
-      "kind": "break",
-      "level": 50.3,
-      "bars_ago": 5,
-      "close": 49.96,
-      "volume_confirmed": true,
-      "dist_pct": 0.68,
-      "fresh": true
-     },
-     "daily": {
-      "dir": "down",
-      "kind": "bos",
-      "level": 49.74,
-      "bars_ago": 7,
-      "close": 49.28,
-      "volume_confirmed": false,
-      "dist_pct": 0.92,
-      "fresh": false
-     },
-     "4h": null
-    },
-    "fvg": {
-     "weekly": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "daily": {
-      "below": null,
-      "above": {
-       "low": 51.36,
-       "high": 53.36,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 9
-      },
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "4h": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     }
-    },
-    "fvg_near": {
-     "weekly": false,
-     "daily": true,
-     "4h": false
-    },
-    "rs20": -8.7,
-    "earnings": null,
-    "trigger_danger_raw": true
-   },
-   "options": {
-    "put_wall": {
-     "strike": 45.0,
-     "oi": 10881,
-     "oi_share": 0.259,
-     "oi_extreme": true,
-     "dist_pct": 12,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.988,
-     "opp_oi": 142,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "call_wall": {
-     "strike": 60.0,
-     "oi": 5581,
-     "oi_share": 0.133,
-     "oi_extreme": true,
-     "dist_pct": 18,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.996,
-     "opp_oi": 45,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "max_pain": 50.0,
-    "max_pain_expiry": "2026-12-31",
-    "expiries": [
-     "2026-12-31",
-     "2027-01-08",
-     "2027-01-15",
-     "2027-01-22"
-    ],
-    "total_oi": 42064,
-    "thin": false,
-    "confluence": [],
-    "implied_move": {
-     "pct": 3.04,
-     "expiry": "2026-12-31",
-     "strike": 51.0,
-     "straddle": 1.55
-    },
-    "wall_breaks": [],
-    "wall_expiries": []
-   },
-   "vol_ratio": 0.2808950926252662,
-   "atr_pct": 3.0433785622729603,
-   "atr_pct_rank": 32.669322709163346,
-   "trader_flag": null,
-   "trader_note": null,
-   "trader_lt": false,
-   "trader_shadow": {
-    "target": 47.26499938964844,
-    "rr": 1.45,
-    "would_flag": true
-   },
-   "reco": {
-    "ticker": "CARR",
-    "price": 50.97999954223633,
-    "verdict": "hold",
-    "label": "HOLD",
-    "conviction": "low",
-    "why": [
-     "at major support $50.09 (violent prior bounce +30% in 4w) \u2014 daily Bollinger lower -1.9%/wk + middle -1.0%/wk sloping down, major support exception",
-     "bullish daily RSI divergence at support",
-     "daily double bottom at support, neckline $56.71",
-     "Score 3/10 Weak",
-     "Value Fair",
-     "98% above fair value",
-     "support $50.09",
-     "resistance $53.02",
-     "daily RSI 46",
-     "in sell area",
-     "monthly trend mixed",
-     "decent S/R area: +1.8% above support $50.09 (medium shelf score 9.7)",
-     "bullish RSI divergence",
-     "alignment \u25b23 \u25bc1",
-     "FCF YoY +201%",
-     "put wall 45 below"
-    ],
-    "plan": "hold if owned; no buy/sell setup at this price",
-    "risks": [
-     "no weekly stabilization: price -3.3% vs weekly EMA10, weekly middle band falling steep (-1.22%/wk)",
-     "trend still Down",
-     "money flow distribution",
-     "weekly middle band falling steep (-1.22%/wk) \u2014 buy conviction -1.0",
-     "timeframes bearish 2/3",
-     "fresh weekly break of structure down",
-     "weekly CMF distribution -0.14"
-    ],
-    "zone_low": null,
-    "zone_high": null,
-    "invalidation": null,
-    "target": null,
-    "targets": [],
-    "rr": null,
-    "watch_price": null,
-    "setup": "none",
-    "trend": "Down",
-    "index": false,
-    "name_cn": null,
-    "sr_area": {
-     "decent": true,
-     "support": 50.0933,
-     "dist_pct": 1.8,
-     "strength_label": "medium",
-     "score": 9.7,
-     "key_strong": false,
-     "add_exception": false
-    },
-    "invalidation_atr_widened": false,
-    "invalidation_atr_capped": false,
-    "atr_daily": 1.55,
-    "double_pattern": {
-     "kind": "double_bottom",
-     "tf": "daily",
-     "neckline": 56.71,
-     "fresh_break": false
-    },
-    "weekly_guard": {
-     "ema10_dist_pct": -3.34,
-     "ema10_dist_prev_pct": -7.42,
-     "mid_slope5_pct": -6.11,
-     "mid_slope5_prev_pct": -7.06,
-     "slope_flattening": false,
-     "slope_positive": false,
-     "slope_stabilized": false,
-     "no_stabilization": true,
-     "ema10_reclaim": false,
-     "slope_bucket": "steep_down",
-     "slope_pts": -1.0,
-     "slope_pct_wk": -1.22,
-     "angle_bucket": "steep"
-    },
-    "daily_mid_slope_pct_wk": -0.96,
-    "boll_slopes": {
-     "daily_lower_pct_wk": -1.89,
-     "daily_mid_pct_wk": -0.96,
-     "weekly_lower_pct_wk": 0.18,
-     "weekly_mid_pct_wk": -1.22
-    },
-    "boll_lower_slope": {
-     "daily_pct_wk": -1.89,
-     "weekly_pct_wk": 0.18
-    },
-    "boll_mid_slope": {
-     "daily_pct_wk": -0.96,
-     "weekly_pct_wk": -1.22
-    },
-    "major_support": true,
-    "major_reason": "violent prior bounce +30% in 4w",
-    "boll_guard": {
-     "daily_bands_down": true,
-     "daily_lower_slope_pct_wk": -1.89,
-     "daily_mid_slope_pct_wk": -0.96,
-     "weekly_mid_slope_pct_wk": -1.22,
-     "at_major_support": true,
-     "major_support": true,
-     "major_reason": "violent prior bounce +30% in 4w",
-     "major_kind": "bounce",
-     "major_below": 50.0933,
-     "capitulation_small_starter": false,
-     "prior_downtrend": true,
-     "prior_downtrend_txt": "weekly middle angle down 15 weeks",
-     "drawdown_60d_pct": -12.1,
-     "weekly_mid_down_weeks": 15.0,
-     "blocked": false
-    },
-    "size_cap_pct": null,
-    "lower_band_curl": {
-     "present": false,
-     "at_major_support": true,
-     "slope_pct_wk": -1.89,
-     "slope_prev_pct_wk": -2.51,
-     "slope_prev2_pct_wk": -2.95,
-     "slope_prev3_pct_wk": -3.3,
-     "slope_leg": false,
-     "macd_leg": true,
-     "kdj_leg": true,
-     "daily_macd_hist": -0.03934221450221309,
-     "daily_kdj_k": 61.1,
-     "daily_kdj_d": 40.5
-    },
-    "weekly_macd_kdj": {
-     "hist": -0.34604922241957503,
-     "hist_prev": -0.43746864366304994,
-     "k": 29.5,
-     "d": 29.1,
-     "j": 30.4,
-     "k_prev": 27.0,
-     "macd_cross_down_bars_ago": 21.0,
-     "macd_cross_down_date": "2026-07-27",
-     "kdj_cross_down_bars_ago": 1.0,
-     "kdj_cross_down_date": "2026-12-14",
-     "fresh_crosses": false,
-     "expanding": false,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "failed_high_guard": {
-     "major_price": 74.68,
-     "major_date": "2026-06-29",
-     "lower_price": 60.36,
-     "lower_date": "2026-09-07",
-     "lower_pct_below": 19.2,
-     "weeks_between": 10,
-     "hist_shrinking": false,
-     "hist_prev2": -0.32745636147791446,
-     "weekly_path": false,
-     "daily_path": false,
-     "daily_hist_shrinking": false,
-     "daily_hist": -0.03934221450221309,
-     "daily_hist_prev": -0.16562981298702484,
-     "daily_hist_prev2": -0.29587594078418333,
-     "daily_hist_prev3": -0.3946553557833187,
-     "daily_kdj_k": 61.1,
-     "daily_kdj_d": 40.5,
-     "daily_kdj_k_prev": 45.5,
-     "down": false,
-     "blocked": false,
-     "curl_override": false,
-     "capitulation_exception": false
-    },
-    "daily_macd_kdj": {
-     "hist": -0.03934221450221309,
-     "hist_prev": -0.16562981298702484,
-     "hist_prev2": -0.29587594078418333,
-     "hist_prev3": -0.3946553557833187,
-     "hist_shrinking_3plus": false,
-     "k": 61.1,
-     "d": 40.5,
-     "j": 102.1,
-     "k_prev": 45.5,
-     "down": false,
-     "weekly_kdj_down": false,
-     "context": true,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "resistance_checkpoint": {
-     "checkpoint": 52.02499980926514,
-     "checkpoint_kind": "daily Bollinger middle band",
-     "dist_below_pct": 2.01,
-     "daily_boll_mid": 52.02499980926514,
-     "bounce_20d_low_pct": 7.86,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "lower_band_sticking": {
-     "pct_b_d": 0.39355888606540906,
-     "sticking": false,
-     "eth_bands_down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "divergence_daily": "bullish",
-    "price_action": {
-     "hammer": null,
-     "shooting_star": null,
-     "gap_held_up": null,
-     "gap_held_down": null
-    },
-    "regime_down": false,
-    "cooldown": null,
-    "sr_fatigue": {
-     "support": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       9.9
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 0,
-      "key_strong": false,
-      "key_reason": null,
-      "active": false
-     },
-     "resistance": {
-      "side": "resistance",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 3,
-      "key_strong": false,
-      "key_reason": null,
-      "active": false
-     }
-    },
-    "confirmation_types": [
-     "double_bottom_sr",
-     "weekly_no_stabilization",
-     "weekly_mid_slope_steep_down",
-     "major_support_bounce",
-     "div_bull_daily",
-     "sr_area"
-    ],
-    "confirmation_families": [
-     "divergence"
-    ],
-    "data_used": [
-     "align_up",
-     "analyst_target",
-     "atr_pct",
-     "beta",
-     "biases",
-     "bos",
-     "bw_pct_rank",
-     "chart",
-     "cmf_daily",
-     "cmf_streak",
-     "cmf_weekly",
-     "days_to_cover",
-     "divergence",
-     "earn_surprise",
-     "est_rev_pct",
-     "f13_net",
-     "fcf_yield",
-     "fcf_yoy",
-     "forward_pe",
-     "fv_pct",
-     "fvg_above",
-     "health_dots",
-     "insider_net",
-     "int_coverage",
-     "macd_d",
-     "macd_w",
-     "momentum_icons",
-     "momentum_streak",
-     "monthly_trend",
-     "options",
-     "pct_b_d",
-     "pct_b_w",
-     "regime_conflict",
-     "resistance",
-     "revenue_growth",
-     "roic",
-     "rs20",
-     "rs_3m_pct",
-     "rsi_d",
-     "rsi_w",
-     "score",
-     "sector_rs_pct",
-     "short_pct",
-     "sr_fatigue",
-     "structure_d",
-     "support",
-     "value_verdict",
-     "vix_level",
-     "vol_ratio"
-    ],
-    "counter_evidence": "no weekly stabilization: price -3.3% vs weekly EMA10, weekly middle band falling steep (-1.22%/wk)",
-    "sell_trend_gate": {
-     "strong_uptrend": false,
-     "weekly_slope_positive": false,
-     "above_weekly_ema10": false,
-     "weekly_higher_highs": false,
-     "monthly_up": false,
-     "rejection": false,
-     "blowoff_legs": false,
-     "trim_cooldown": null,
-     "gated": false
-    },
-    "headline": "CARR HOLD low \u00b7 $50.98",
-    "plan_row": "",
-    "why_bullets": [
-     "Price: at major support $50.09, daily double bottom at support, resistance $53.02",
-     "Trend: bullish daily RSI divergence at support, daily RSI 46, monthly trend mixed",
-     "Value: Score 3/10 Weak, Value Fair, 98% above fair value"
-    ],
-    "risk_line": "Risk: no weekly stabilization; trend still Down",
-    "changed_line": "",
-    "form4_line": ""
-   },
-   "warning": {
-    "ticker": "CARR",
-    "kind": "downside",
-    "risk_score": 3,
-    "fund_boost": 0,
-    "vote": -5,
-    "why": "weekly bearish; daily EMA50 rolling over",
-    "confirm_level": 50.3,
-    "grouped_lines": [
-     "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    ],
-    "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-   },
-   "warnings": [
-    {
-     "ticker": "CARR",
-     "kind": "downside",
-     "risk_score": 3,
-     "fund_boost": 0,
-     "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 50.3,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    }
-   ],
    "squeeze": null,
    "squeeze_coil": null,
    "changes": []
@@ -48262,34 +48267,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 590.0,
-     "oi": 403,
-     "oi_share": 0.158,
+     "strike": 600.0,
+     "oi": 407,
+     "oi_share": 0.135,
      "oi_extreme": true,
-     "dist_pct": 25,
+     "dist_pct": 23,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 1,
-     "level_broke": false,
-     "level_broke_days": 0,
+     "opp_oi": 1,
+     "level_touches": 4,
+     "level_broke": true,
+     "level_broke_days": 2,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 820.0,
-     "oi": 439,
-     "oi_share": 0.172,
+     "strike": 810.0,
+     "oi": 522,
+     "oi_share": 0.173,
      "oi_extreme": true,
-     "dist_pct": 5,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
+     "opp_oi": 3,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -48297,19 +48302,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 720.0,
+    "max_pain": 730.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2547,
+    "total_oi": 3018,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 5.41,
+     "pct": 5.37,
      "expiry": "2027-01-15",
      "strike": 780.0,
-     "straddle": 42.4
+     "straddle": 42.05
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -48345,7 +48350,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "risks": [
      "weekly middle band falling steep (-0.69%/wk) \u2014 buy conviction -1.0",
      "P/E expensive vs own history",
-     "call wall 820 overhead",
+     "call wall 810 overhead",
      "FCF YoY -28%"
     ],
     "zone_low": null,
@@ -50414,7 +50419,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 290.0,
-     "oi": 827,
+     "oi": 833,
      "oi_share": 0.043,
      "oi_extreme": false,
      "dist_pct": 22,
@@ -50422,7 +50427,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.992,
-     "opp_oi": 127,
+     "opp_oi": 126,
      "level_touches": 10,
      "level_broke": true,
      "level_broke_days": 9,
@@ -50432,8 +50437,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 400.0,
-     "oi": 1395,
-     "oi_share": 0.072,
+     "oi": 1394,
+     "oi_share": 0.071,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -50448,7 +50453,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 355.0,
+    "max_pain": 360.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -50456,14 +50461,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 19251,
+    "total_oi": 19593,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.87,
+     "pct": 2.85,
      "expiry": "2026-12-31",
-     "strike": 370.0,
-     "straddle": 10.7
+     "strike": 372.5,
+     "straddle": 10.65
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -51376,8 +51381,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 125.0,
-     "oi": 836,
-     "oi_share": 0.915,
+     "oi": 834,
+     "oi_share": 0.903,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -51397,7 +51402,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 914,
+    "total_oi": 924,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -52301,15 +52306,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 82.5,
-     "oi": 1257,
-     "oi_share": 0.056,
+     "oi": 1515,
+     "oi_share": 0.064,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 494,
+     "opp_oi": 488,
      "level_touches": 27,
      "level_broke": true,
      "level_broke_days": 23,
@@ -52319,15 +52324,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 95.0,
-     "oi": 748,
-     "oi_share": 0.033,
+     "oi": 943,
+     "oi_share": 0.04,
      "oi_extreme": false,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 56,
+     "opp_oi": 59,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -52340,14 +52345,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 22500,
+    "total_oi": 23686,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.63,
+     "pct": 4.82,
      "expiry": "2027-01-15",
      "strike": 92.5,
-     "straddle": 4.25
+     "straddle": 4.42
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -53322,15 +53327,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 25.0,
-     "oi": 26315,
-     "oi_share": 0.089,
+     "oi": 33976,
+     "oi_share": 0.11,
      "oi_extreme": true,
      "dist_pct": 18,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.989,
-     "opp_oi": 3164,
+     "top_expiry_share": 0.991,
+     "opp_oi": 3096,
      "level_touches": 5,
      "level_broke": true,
      "level_broke_days": 3,
@@ -53340,8 +53345,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 40.0,
-     "oi": 20530,
-     "oi_share": 0.069,
+     "oi": 20528,
+     "oi_share": 0.067,
      "oi_extreme": true,
      "dist_pct": 31,
      "near": false,
@@ -53356,7 +53361,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 28.5,
+    "max_pain": 30.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -53364,14 +53369,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 296548,
+    "total_oi": 308167,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.8,
+     "pct": 2.77,
      "expiry": "2026-12-31",
      "strike": 30.5,
-     "straddle": 0.86
+     "straddle": 0.85
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -54323,14 +54328,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 170.0,
      "oi": 167,
-     "oi_share": 0.089,
+     "oi_share": 0.085,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 51,
+     "opp_oi": 49,
      "level_touches": 47,
      "level_broke": true,
      "level_broke_days": 41,
@@ -54340,8 +54345,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 195.0,
-     "oi": 755,
-     "oi_share": 0.4,
+     "oi": 754,
+     "oi_share": 0.382,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
@@ -54361,14 +54366,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1887,
+    "total_oi": 1976,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 7.13,
+     "pct": 7.15,
      "expiry": "2027-01-15",
      "strike": 190.0,
-     "straddle": 13.4
+     "straddle": 13.45
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -56415,8 +56420,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 105.0,
-     "oi": 6456,
-     "oi_share": 0.183,
+     "oi": 6497,
+     "oi_share": 0.179,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
@@ -56433,15 +56438,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 130.0,
-     "oi": 3869,
-     "oi_share": 0.11,
+     "oi": 3944,
+     "oi_share": 0.109,
      "oi_extreme": true,
      "dist_pct": 17,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
-     "opp_oi": 1,
+     "top_expiry_share": 0.995,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -56449,7 +56454,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 114.0,
+    "max_pain": 111.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -56457,7 +56462,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 35191,
+    "total_oi": 36328,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -57373,9 +57378,9 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 50.0,
-     "oi": 801,
-     "oi_share": 0.054,
-     "oi_extreme": true,
+     "oi": 802,
+     "oi_share": 0.049,
+     "oi_extreme": false,
      "dist_pct": 11,
      "near": false,
      "very_near": false,
@@ -57390,38 +57395,36 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 67.5,
-     "oi": 1347,
-     "oi_share": 0.09,
+     "strike": 57.5,
+     "oi": 1961,
+     "oi_share": 0.119,
      "oi_extreme": true,
-     "dist_pct": 21,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 1,
-     "level_broke": false,
-     "level_broke_days": 0,
+     "opp_oi": 281,
+     "level_touches": 54,
+     "level_broke": true,
+     "level_broke_days": 53,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 55.0,
+    "max_pain": 52.5,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 14911,
+    "total_oi": 16443,
     "thin": false,
-    "confluence": [
-     "call wall \u2248 sell zone"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 5.59,
+     "pct": 5.68,
      "expiry": "2027-01-15",
      "strike": 55.0,
-     "straddle": 3.12
+     "straddle": 3.17
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -58103,7 +58106,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 51 mid-range, 4H MACD positive and rising, sitting on shelf support",
-   "fundamentals_note": "conflict \u2014 price 120% above fair value; P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 price 121% above fair value; P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -58335,8 +58338,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 95.0,
      "oi": 74,
-     "oi_share": 0.064,
-     "oi_extreme": true,
+     "oi_share": 0.035,
+     "oi_extreme": false,
      "dist_pct": 14,
      "near": false,
      "very_near": false,
@@ -58352,8 +58355,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 115.0,
-     "oi": 434,
-     "oi_share": 0.373,
+     "oi": 545,
+     "oi_share": 0.254,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
@@ -58373,7 +58376,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1164,
+    "total_oi": 2143,
     "thin": true,
     "confluence": [
      "call wall \u2248 resistance"
@@ -58405,7 +58408,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "daily double bottom at support, neckline $115.50",
      "Score 7/10 Solid",
      "Value Fair",
-     "120% above fair value",
+     "121% above fair value",
      "support $109.55",
      "resistance $114.83",
      "daily RSI 51",
@@ -58723,7 +58726,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: at major support $109.55, daily double bottom at support, resistance $114.83",
      "Trend: daily RSI 51, monthly trend up, weekly middle band turning up",
-     "Value: Score 7/10 Solid, Value Fair, 120% above fair value"
+     "Value: Score 7/10 Solid, Value Fair, 121% above fair value"
     ],
     "risk_line": "Risk: P/E expensive vs own history; daily MACD negative",
     "changed_line": "",
@@ -59383,8 +59386,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 120.0,
-     "oi": 4308,
-     "oi_share": 0.062,
+     "oi": 4311,
+     "oi_share": 0.059,
      "oi_extreme": true,
      "dist_pct": 35,
      "near": false,
@@ -59402,7 +59405,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 300.0,
      "oi": 3923,
-     "oi_share": 0.056,
+     "oi_share": 0.053,
      "oi_extreme": true,
      "dist_pct": 63,
      "near": false,
@@ -59417,7 +59420,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 160.0,
+    "max_pain": 185.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -59425,14 +59428,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 69477,
+    "total_oi": 73583,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.36,
+     "pct": 4.34,
      "expiry": "2026-12-31",
      "strike": 185.0,
-     "straddle": 8.05
+     "straddle": 8.0
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -59772,7 +59775,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "squeeze": {
     "ticker": "CHTR",
     "conditions": [
-     "high short interest (40.8% of float, 4.6d to cover)"
+     "high short interest (31.8% of float, 3.8d to cover)"
     ],
     "fund_rank": 0,
     "fund_note": "price 25% below fair value",
@@ -60047,8 +60050,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 128.89999389648438,
      "swing_low": 79.12000274658203,
      "near": false,
-     "confluent": false,
-     "confluent_with": null
+     "confluent": true,
+     "confluent_with": "call wall"
     },
     "daily": {
      "level": 93.0821,
@@ -60061,7 +60064,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     }
    },
    "fib_near": false,
-   "fib_confluent": false,
+   "fib_confluent": true,
    "cmf_daily": -0.2252175971228264,
    "cmf_weekly": -0.09462281765701747,
    "cmf_state": "dist",
@@ -60355,7 +60358,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 80.0,
      "oi": 2282,
-     "oi_share": 0.069,
+     "oi_share": 0.065,
      "oi_extreme": true,
      "dist_pct": 24,
      "near": false,
@@ -60371,20 +60374,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 125.0,
-     "oi": 2238,
-     "oi_share": 0.068,
+     "strike": 110.0,
+     "oi": 2939,
+     "oi_share": 0.084,
      "oi_extreme": true,
-     "dist_pct": 18,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 1226,
+     "level_touches": 20,
+     "level_broke": true,
+     "level_broke_days": 14,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -60393,14 +60396,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 33117,
+    "total_oi": 34868,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.43,
+     "pct": 5.48,
      "expiry": "2027-01-15",
      "strike": 105.0,
-     "straddle": 5.75
+     "straddle": 5.8
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -60429,9 +60432,9 @@ window.__BOLLINGER_TA_CARDS__ = {
      "monthly trend down",
      "weekly middle band turning up (+0.67%/wk)",
      "timeframes bullish 2/3",
+     "in pullback scan",
      "weekly MACD positive",
-     "unfilled bullish FVG below",
-     "sector RS +18% leader"
+     "unfilled bullish FVG below"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
@@ -60720,6 +60723,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "score",
      "sector_rs_pct",
      "short_pct",
+     "specials",
      "sr_fatigue",
      "structure_d",
      "support",
@@ -61297,15 +61301,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 20.0,
-     "oi": 15505,
-     "oi_share": 0.044,
+     "oi": 15502,
+     "oi_share": 0.043,
      "oi_extreme": false,
      "dist_pct": 27,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1169,
+     "opp_oi": 1168,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -61315,15 +61319,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 30.0,
-     "oi": 89123,
-     "oi_share": 0.255,
+     "oi": 89052,
+     "oi_share": 0.249,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.998,
-     "opp_oi": 623,
+     "opp_oi": 625,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -61339,7 +61343,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 350099,
+    "total_oi": 356964,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -61692,6 +61696,971 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warning": null,
    "warnings": [],
    "squeeze": null,
+   "squeeze_coil": null,
+   "changes": []
+  },
+  "CME": {
+   "ticker": "CME",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 321.9599914550781,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Bullish",
+    "4h": "Bullish"
+   },
+   "rsi_w": 63.64152742095124,
+   "rsi_d": 60.904170885822126,
+   "rsi_4h": 63.413216382378074,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": 1,
+    "daily": -1,
+    "4h": 1
+   },
+   "support": 310.345,
+   "resistance": 329.16,
+   "support_tactical": 304.2699890136719,
+   "resistance_tactical": 324.489990234375,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 307.2416,
+     "hi": 313.4485,
+     "center": 310.345,
+     "kind": "shelf",
+     "score": 6.0,
+     "evidence": "t2 (H2/L0) w6 last 2026-05-18",
+     "dist_pct": -3.6,
+     "touches": 2,
+     "weeks_in": 6,
+     "tests": 0,
+     "last_touch": "2026-05-18",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-04-06",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       null
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "resistance": {
+     "lo": 329.16,
+     "hi": 329.16,
+     "center": 329.16,
+     "kind": "ATH",
+     "score": 10.0,
+     "evidence": "ATH week of 2026-03-02",
+     "dist_pct": 2.2,
+     "touches": null,
+     "weeks_in": null,
+     "tests": 0,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-03-02",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       7.6
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "next_support": {
+     "lo": 284.7504,
+     "hi": 290.5029,
+     "center": 287.6267,
+     "kind": "shelf",
+     "score": 18.3,
+     "evidence": "t6 (H6/L0) w7 last 2026-08-31",
+     "dist_pct": -10.7,
+     "touches": 6,
+     "weeks_in": 7,
+     "tests": 4,
+     "last_touch": "2026-08-31",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2025-05-05",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       11.7
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-26",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "next_resistance": null,
+    "broken_support": null,
+    "broken_resistance": null,
+    "ath": 329.1600036621094,
+    "ath_week": "2026-03-02",
+    "ath_dist_pct": -2.2,
+    "atl": 7.78000020980835,
+    "atl_week": "2002-12-02",
+    "atl_dist_pct": 4038.3,
+    "first_bar": "2002-12-02"
+   },
+   "level_strength": {
+    "support": {
+     "label": "weak",
+     "score": 6.0,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 6,
+     "tests": 0,
+     "last_touch": "2026-05-18",
+     "dist_pct": -3.6,
+     "evidence": "t2 (H2/L0) w6 last 2026-05-18",
+     "key_strong": true,
+     "key_reason": "heavy consolidation",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       null
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2
+     }
+    },
+    "resistance": {
+     "label": "strong",
+     "score": 10.0,
+     "kind": "ATH",
+     "monthly": false,
+     "touches": null,
+     "weeks_in": null,
+     "tests": 0,
+     "last_touch": null,
+     "dist_pct": 2.2,
+     "evidence": "ATH week of 2026-03-02",
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       7.6
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": -0.0,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 2,
+   "align_down": 1,
+   "align_detail": {
+    "momentum_turn": {
+     "up": [
+      "W"
+     ],
+     "down": [
+      "W"
+     ]
+    },
+    "tf_align": {
+     "up": [
+      "W",
+      "D",
+      "4H"
+     ]
+    }
+   },
+   "align_breadth_up": 1,
+   "align_breadth_down": 0,
+   "monthly_trend": "up",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": true,
+   "fib": {
+    "weekly": {
+     "level": 286.8153,
+     "kind": "resistance",
+     "swing_high": 329.1600036621094,
+     "swing_low": 218.30999755859375,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 258.8708,
+     "kind": "support",
+     "swing_high": 324.489990234375,
+     "swing_low": 218.30999755859375,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": false,
+   "cmf_daily": 0.1006776933076428,
+   "cmf_weekly": 0.2855803974983838,
+   "cmf_state": "acc",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "acc",
+   "cmf_streak_days": 5,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": 0.648,
+   "momentum_icons": 4,
+   "momentum_streak_state": "up",
+   "momentum_streak_days": 2,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -19101340,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": 19.4,
+   "sector_rs_rising": true,
+   "sector_benchmark": "XLF",
+   "rs_3m_pct": 25.8,
+   "rs_dir": "rising",
+   "rs_state": "leader",
+   "rs_3m": 25.8,
+   "rs_3m_trend": "rising",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 61 firm, 4H MACD positive and rising",
+   "fundamentals_note": "conflict \u2014 13F net selling $120M; price 73% above fair value; P/E expensive vs own history/sector",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": false,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 329.16,
+    "high": 329.16,
+    "extension": false
+   },
+   "sell_trigger": 304.27,
+   "kdj": {
+    "weekly": {
+     "k": 82.8,
+     "d": 82.5,
+     "j": 83.4
+    },
+    "daily": {
+     "k": 72.7,
+     "d": 53.8,
+     "j": 110.4
+    },
+    "4h": {
+     "k": 89.7,
+     "d": 80.5,
+     "j": 108.1
+    }
+   },
+   "structure": {
+    "weekly": "mixed",
+    "daily": "HH/HL",
+    "4h": "HH/HL"
+   },
+   "fvg": {
+    "weekly": {
+     "below": {
+      "low": 281.52,
+      "high": 290.19,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 9
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 295.45,
+      "high": 301.66,
+      "partial": true,
+      "filled_pct": 22,
+      "bars_ago": 38
+     },
+     "above": null,
+     "below_virgin": {
+      "low": 280.56,
+      "high": 285.95,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 49
+     },
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "break",
+     "level": 308.01,
+     "bars_ago": 6,
+     "close": 317.97,
+     "volume_confirmed": false,
+     "dist_pct": 3.23,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "up",
+     "kind": "bos",
+     "level": 321.39,
+     "bars_ago": 16,
+     "close": 323.63,
+     "volume_confirmed": false,
+     "dist_pct": 0.7,
+     "fresh": false
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": "up",
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "trigger_proximity_pct": 5.8,
+    "trigger_danger": false,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": true
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 287.74,
+      "fresh_break": true,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 324.49,
+      "fresh_break": false,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "break",
+      "level": 308.01,
+      "bars_ago": 6,
+      "close": 317.97,
+      "volume_confirmed": false,
+      "dist_pct": 3.23,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "up",
+      "kind": "bos",
+      "level": 321.39,
+      "bars_ago": 16,
+      "close": 323.63,
+      "volume_confirmed": false,
+      "dist_pct": 0.7,
+      "fresh": false
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": {
+       "low": 281.52,
+       "high": 290.19,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 9
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 295.45,
+       "high": 301.66,
+       "partial": true,
+       "filled_pct": 22,
+       "bars_ago": 38
+      },
+      "above": null,
+      "below_virgin": {
+       "low": 280.56,
+       "high": 285.95,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 49
+      },
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "rs20": -0.0,
+    "earnings": null,
+    "trigger_danger_raw": false
+   },
+   "options": {
+    "put_wall": {
+     "strike": 300.0,
+     "oi": 975,
+     "oi_share": 0.053,
+     "oi_extreme": true,
+     "dist_pct": 7,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.982,
+     "opp_oi": 564,
+     "level_touches": 23,
+     "level_broke": true,
+     "level_broke_days": 22,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 330.0,
+     "oi": 1238,
+     "oi_share": 0.067,
+     "oi_extreme": true,
+     "dist_pct": 2,
+     "near": true,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.948,
+     "opp_oi": 24,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 315.0,
+    "max_pain_expiry": "2026-12-31",
+    "expiries": [
+     "2026-12-31",
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-22"
+    ],
+    "total_oi": 18382,
+    "thin": false,
+    "confluence": [
+     "call wall \u2248 resistance",
+     "call wall \u2248 sell zone"
+    ],
+    "implied_move": {
+     "pct": 1.75,
+     "expiry": "2026-12-31",
+     "strike": 322.5,
+     "straddle": 5.62
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.21237051963859133,
+   "atr_pct": 1.6170951231199608,
+   "atr_pct_rank": 0.398406374501992,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": null,
+   "reco": {
+    "ticker": "CME",
+    "price": 321.9599914550781,
+    "verdict": "hold",
+    "label": "HOLD",
+    "conviction": "low",
+    "why": [
+     "lower-band curl at major support $310.35 (long weekly consolidation): daily lower band slope +1.6%/wk pointing up (was +0.7% -> +1.2%/wk), daily MACD hist -0.20 turning up, daily KDJ K 73 turning up (D 54)",
+     "daily double bottom at support, neckline $324.49",
+     "Score n/a",
+     "Value Fair",
+     "73% above fair value",
+     "support $310.35",
+     "resistance $329.16",
+     "daily RSI 61",
+     "monthly trend up",
+     "weekly middle band turning up (+1.11%/wk)",
+     "decent S/R area: +3.7% above support $310.35 (key strong score 6.0)",
+     "timeframes bullish 3/3",
+     "weekly CMF accumulation +0.29",
+     "daily CMF accumulation +0.10",
+     "weekly MACD positive"
+    ],
+    "plan": "hold if owned; no buy/sell setup at this price",
+    "risks": [
+     "P/E expensive vs own history",
+     "daily MACD negative",
+     "call wall 330 overhead"
+    ],
+    "zone_low": null,
+    "zone_high": null,
+    "invalidation": null,
+    "target": null,
+    "targets": [],
+    "rr": null,
+    "watch_price": null,
+    "setup": "none",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": true,
+     "support": 310.345,
+     "dist_pct": 3.7,
+     "strength_label": "weak",
+     "score": 6.0,
+     "key_strong": true,
+     "add_exception": true
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 5.21,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "daily",
+     "neckline": 324.49,
+     "fresh_break": false
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": 4.09,
+     "ema10_dist_prev_pct": 1.89,
+     "mid_slope5_pct": 5.55,
+     "mid_slope5_prev_pct": 6.92,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": false,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 1.11,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": 0.73,
+    "boll_slopes": {
+     "daily_lower_pct_wk": 1.57,
+     "daily_mid_pct_wk": 0.73,
+     "weekly_lower_pct_wk": 1.57,
+     "weekly_mid_pct_wk": 1.11
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": 1.57,
+     "weekly_pct_wk": 1.57
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": 0.73,
+     "weekly_pct_wk": 1.11
+    },
+    "major_support": true,
+    "major_reason": "long weekly consolidation",
+    "boll_guard": {
+     "daily_bands_down": false,
+     "daily_lower_slope_pct_wk": 1.57,
+     "daily_mid_slope_pct_wk": 0.73,
+     "weekly_mid_slope_pct_wk": 1.11,
+     "at_major_support": true,
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "major_below": 287.6267,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-1% below 60d high, weekly middle down 0w, -2% below ATH)",
+     "drawdown_60d_pct": -0.78,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": false
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": true,
+     "at_major_support": true,
+     "slope_pct_wk": 1.57,
+     "slope_prev_pct_wk": 1.24,
+     "slope_prev2_pct_wk": 0.73,
+     "slope_prev3_pct_wk": 0.07,
+     "slope_leg": true,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": -0.19544155642540195,
+     "daily_kdj_k": 72.7,
+     "daily_kdj_d": 53.8
+    },
+    "weekly_macd_kdj": {
+     "hist": 2.9529293851569136,
+     "hist_prev": 3.1074182503845833,
+     "k": 82.8,
+     "d": 82.5,
+     "j": 83.4,
+     "k_prev": 78.0,
+     "macd_cross_down_bars_ago": 37.0,
+     "macd_cross_down_date": "2026-04-06",
+     "kdj_cross_down_bars_ago": 1.0,
+     "kdj_cross_down_date": "2026-12-14",
+     "fresh_crosses": false,
+     "expanding": false,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": true,
+     "hist_prev2": 3.9571746275914332,
+     "weekly_path": false,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": -0.19544155642540195,
+     "daily_hist_prev": -0.6606487800693439,
+     "daily_hist_prev2": -1.1485131048317188,
+     "daily_hist_prev3": -1.624961702195311,
+     "daily_kdj_k": 72.7,
+     "daily_kdj_d": 53.8,
+     "daily_kdj_k_prev": 59.8,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": -0.19544155642540195,
+     "hist_prev": -0.6606487800693439,
+     "hist_prev2": -1.1485131048317188,
+     "hist_prev3": -1.624961702195311,
+     "hist_shrinking_3plus": false,
+     "k": 72.7,
+     "d": 53.8,
+     "j": 110.4,
+     "k_prev": 59.8,
+     "down": false,
+     "weekly_kdj_down": false,
+     "context": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 329.16,
+     "checkpoint_kind": "resistance",
+     "dist_below_pct": 2.19,
+     "daily_boll_mid": 316.856999206543,
+     "bounce_20d_low_pct": 5.81,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.7666990297420968,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       null
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2,
+      "key_strong": true,
+      "key_reason": "heavy consolidation",
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       7.6
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0,
+      "key_strong": false,
+      "key_reason": null,
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "above_ema20_sma50",
+     "cmf_accumulation",
+     "momentum_flip_up",
+     "double_bottom_sr",
+     "weekly_mid_slope_up",
+     "major_support_consolidation",
+     "lower_band_curl",
+     "sr_area"
+    ],
+    "confirmation_families": [
+     "cmf",
+     "lower_band_curl",
+     "momentum",
+     "reclaim"
+    ],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "f13_net",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "margin_trend",
+     "momentum_icons",
+     "momentum_streak",
+     "monthly_trend",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "P/E expensive vs own history",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "headline": "CME HOLD low \u00b7 $321.96",
+    "plan_row": "",
+    "why_bullets": [
+     "Price: lower-band curl at major support $310.35, daily double bottom at support, resistance $329.16",
+     "Trend: daily RSI 61, monthly trend up, weekly middle band turning up",
+     "Value: Score n/a, Value Fair, 73% above fair value"
+    ],
+    "risk_line": "Risk: P/E expensive vs own history; daily MACD negative",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": {
+    "ticker": "CME",
+    "conditions": [
+     "Bollinger bandwidth squeeze (lowest quartile of the past year) with momentum turning up"
+    ],
+    "fund_rank": 0,
+    "fund_note": null,
+    "trigger_level": 329.16,
+    "trigger_note": "Trigger: a push through $329.16 resistance",
+    "wall_note": " \u00b7 call wall $330.00 within reach (2% away)"
+   },
    "squeeze_coil": null,
    "changes": []
   },
@@ -62060,7 +63029,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "falling",
    "rs_bench": "SPY",
    "rationale": "weekly downtrend, daily RSI 40 weak, daily MACD turning up, 4H MACD positive and rising, pressing shelf resistance",
-   "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 48% below fair value; 13F net selling $336M",
+   "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 47% below fair value; 13F net selling $336M",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -62305,15 +63274,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 170.0,
-     "oi": 3995,
-     "oi_share": 0.078,
+     "oi": 4255,
+     "oi_share": 0.077,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.921,
-     "opp_oi": 2110,
+     "top_expiry_share": 0.908,
+     "opp_oi": 2280,
      "level_touches": 10,
      "level_broke": true,
      "level_broke_days": 6,
@@ -62323,15 +63292,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 2688,
-     "oi_share": 0.052,
-     "oi_extreme": true,
+     "oi": 2687,
+     "oi_share": 0.049,
+     "oi_extreme": false,
      "dist_pct": 28,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.996,
-     "opp_oi": 489,
+     "opp_oi": 39,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -62347,14 +63316,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 51516,
+    "total_oi": 55197,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.39,
+     "pct": 2.34,
      "expiry": "2026-12-31",
      "strike": 172.5,
-     "straddle": 4.1
+     "straddle": 4.03
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -62379,7 +63348,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score n/a",
      "Value Fair",
-     "48% below fair value",
+     "47% below fair value",
      "\ud83d\udc8e undervalued",
      "support $149.61",
      "resistance $174.46",
@@ -62688,7 +63657,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $149.61, resistance $174.46, in sell area",
      "Trend: daily RSI 40, monthly trend up, daily MACD positive",
-     "Value: Score n/a, Value Fair, 48% below fair value"
+     "Value: Score n/a, Value Fair, 47% below fair value"
     ],
     "risk_line": "Risk: daily Bollinger lower -1.2%/wk + middle -1.4%/wk sloping down, weekly middle -0.80%/wk; no weekly stabilization",
     "changed_line": "",
@@ -63251,15 +64220,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 70.0,
-     "oi": 8827,
-     "oi_share": 0.028,
+     "oi": 8891,
+     "oi_share": 0.024,
      "oi_extreme": false,
      "dist_pct": 31,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.669,
-     "opp_oi": 39,
+     "top_expiry_share": 0.655,
+     "opp_oi": 66,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -63270,7 +64239,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 880.0,
      "oi": 14102,
-     "oi_share": 0.045,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 765,
      "near": false,
@@ -63285,7 +64254,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 93.5,
+    "max_pain": 95.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -63293,7 +64262,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 312207,
+    "total_oi": 374302,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -64304,16 +65273,16 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 95.0,
-     "oi": 5436,
-     "oi_share": 0.058,
-     "oi_extreme": true,
-     "dist_pct": 30,
+     "strike": 97.5,
+     "oi": 4039,
+     "oi_share": 0.041,
+     "oi_extreme": false,
+     "dist_pct": 28,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 43,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -64323,15 +65292,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 150.0,
-     "oi": 4952,
-     "oi_share": 0.053,
-     "oi_extreme": true,
+     "oi": 4898,
+     "oi_share": 0.049,
+     "oi_extreme": false,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.928,
-     "opp_oi": 360,
+     "top_expiry_share": 0.924,
+     "opp_oi": 328,
      "level_touches": 7,
      "level_broke": true,
      "level_broke_days": 4,
@@ -64339,7 +65308,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 127.0,
+    "max_pain": 129.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -64347,7 +65316,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 93332,
+    "total_oi": 99650,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -64754,6 +65723,1031 @@ window.__BOLLINGER_TA_CARDS__ = {
    "squeeze": null,
    "squeeze_coil": null,
    "changes": []
+  },
+  "COST": {
+   "ticker": "COST",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 1051.81005859375,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Neutral",
+    "4h": "Neutral"
+   },
+   "rsi_w": 58.29052371226487,
+   "rsi_d": 49.4186551682352,
+   "rsi_4h": 51.78833064367123,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": 1,
+    "daily": -1,
+    "4h": 1
+   },
+   "support": 1032.1299,
+   "resistance": 1072.655,
+   "support_tactical": 997.0599975585938,
+   "resistance_tactical": 1118.449951171875,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 1021.8086,
+     "hi": 1042.4512,
+     "center": 1032.1299,
+     "kind": "shelf",
+     "score": 7.7,
+     "evidence": "t2 (H2/L0) w5 last 2026-04-06",
+     "dist_pct": -1.9,
+     "touches": 2,
+     "weeks_in": 5,
+     "tests": 2,
+     "last_touch": "2026-04-06",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-02-16",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       8.9,
+       null
+      ],
+      "gaps_bars": [
+       4
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": false
+    },
+    "resistance": {
+     "lo": 1061.9284,
+     "hi": 1083.3815,
+     "center": 1072.655,
+     "kind": "shelf",
+     "score": 7.3,
+     "evidence": "t2 (H2/L0) w1 last 2025-06-02",
+     "dist_pct": 2.0,
+     "touches": 2,
+     "weeks_in": 1,
+     "tests": 4,
+     "last_touch": "2025-06-02",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2025-02-10",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       5.4
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "next_support": {
+     "lo": 993.7372,
+     "hi": 1013.8127,
+     "center": 1003.775,
+     "kind": "shelf",
+     "score": 12.0,
+     "evidence": "t2 (H2/L0) w15 last 2025-08-18",
+     "dist_pct": -4.6,
+     "touches": 2,
+     "weeks_in": 15,
+     "tests": 4,
+     "last_touch": "2025-08-18",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-12-16",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.9,
+       null
+      ],
+      "gaps_bars": [
+       6
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-12-16",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "next_resistance": {
+     "lo": 1085.535,
+     "hi": 1107.465,
+     "center": 1096.5,
+     "kind": "shelf",
+     "score": 6.3,
+     "evidence": "t1 (H1/L0) w4 last 2026-05-18",
+     "dist_pct": 4.2,
+     "touches": 1,
+     "weeks_in": 4,
+     "tests": 3,
+     "last_touch": "2026-05-18",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-05-18",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       7.5
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "broken_support": null,
+    "broken_resistance": null,
+    "ath": 1123.6700439453125,
+    "ath_week": "2026-11-16",
+    "ath_dist_pct": -6.4,
+    "atl": 5.875,
+    "atl_week": "1987-11-30",
+    "atl_dist_pct": 17803.1,
+    "first_bar": "1986-07-07"
+   },
+   "level_strength": {
+    "support": {
+     "label": "medium",
+     "score": 7.7,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 5,
+     "tests": 2,
+     "last_touch": "2026-04-06",
+     "dist_pct": -1.9,
+     "evidence": "t2 (H2/L0) w5 last 2026-04-06",
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       8.9,
+       null
+      ],
+      "gaps_bars": [
+       4
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
+     }
+    },
+    "resistance": {
+     "label": "weak",
+     "score": 7.3,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 1,
+     "tests": 4,
+     "last_touch": "2025-06-02",
+     "dist_pct": 2.0,
+     "evidence": "t2 (H2/L0) w1 last 2025-06-02",
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       5.4
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": -6.5,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 1,
+   "align_down": 0,
+   "align_detail": {
+    "rsi_state": {
+     "up": [
+      "4H"
+     ]
+    }
+   },
+   "align_breadth_up": 0,
+   "align_breadth_down": 0,
+   "monthly_trend": "up",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": false,
+   "fib": {
+    "weekly": {
+     "level": 956.087,
+     "kind": "support",
+     "swing_high": 1123.6700439453125,
+     "swing_low": 852.5,
+     "near": false,
+     "confluent": true,
+     "confluent_with": "FVG"
+    },
+    "daily": {
+     "level": 974.9977,
+     "kind": "support",
+     "swing_high": 1123.6700439453125,
+     "swing_low": 883.0999755859375,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": true,
+   "cmf_daily": -0.11475169858742622,
+   "cmf_weekly": 0.19646930853094577,
+   "cmf_state": "dist",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "dist",
+   "cmf_streak_days": 19,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": 0.3293,
+   "momentum_icons": 3,
+   "momentum_streak_state": "down",
+   "momentum_streak_days": 23,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -15515255,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": 5.5,
+   "sector_rs_rising": true,
+   "sector_benchmark": "XLP",
+   "rs_3m_pct": 18.0,
+   "rs_dir": "falling",
+   "rs_state": "neutral",
+   "rs_3m": 18.0,
+   "rs_3m_trend": "falling",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 49 mid-range, 4H MACD positive and rising, sitting on shelf support",
+   "fundamentals_note": "conflict \u2014 price 207% above fair value; P/E expensive vs own history/sector",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": true,
+    "buy_reasons": [],
+    "sell_reasons": [
+     "KDJ stretched (J 104 D)"
+    ]
+   },
+   "sell_zone": {
+    "low": 1061.93,
+    "high": 1083.38,
+    "extension": false
+   },
+   "sell_trigger": 1018.83,
+   "kdj": {
+    "weekly": {
+     "k": 60.9,
+     "d": 71.4,
+     "j": 40.0
+    },
+    "daily": {
+     "k": 64.2,
+     "d": 44.2,
+     "j": 104.3
+    },
+    "4h": {
+     "k": 89.1,
+     "d": 80.4,
+     "j": 106.4
+    }
+   },
+   "structure": {
+    "weekly": "mixed",
+    "daily": "LH/LL",
+    "4h": "LH/LL"
+   },
+   "fvg": {
+    "weekly": {
+     "below": {
+      "low": 953.25,
+      "high": 985.01,
+      "partial": true,
+      "filled_pct": 15,
+      "bars_ago": 9
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 996.42,
+      "high": 1014.34,
+      "partial": true,
+      "filled_pct": 96,
+      "bars_ago": 37
+     },
+     "above": {
+      "low": 1050.0,
+      "high": 1061.97,
+      "partial": true,
+      "filled_pct": 26,
+      "bars_ago": 8
+     },
+     "below_virgin": {
+      "low": 966.0,
+      "high": 977.24,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 49
+     },
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "choch",
+     "level": 1078.23,
+     "bars_ago": 6,
+     "close": 1106.21,
+     "volume_confirmed": false,
+     "dist_pct": 2.59,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "down",
+     "kind": "choch",
+     "level": 1067.92,
+     "bars_ago": 10,
+     "close": 1066.32,
+     "volume_confirmed": false,
+     "dist_pct": 0.15,
+     "fresh": false
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": null,
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "trigger_proximity_pct": 3.2,
+    "trigger_danger": false,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": true,
+     "4h": true
+    },
+    "candle_pattern": {
+     "weekly": {
+      "kind": "bullish_engulfing",
+      "dir": 1,
+      "vol_ratio": 0.59,
+      "vol_ratio_backing": 0.59,
+      "scored": false
+     },
+     "daily": {
+      "kind": "hammer",
+      "dir": 1,
+      "vol_ratio": 0.32,
+      "vol_ratio_backing": 0.4,
+      "scored": false
+     },
+     "4h": null
+    },
+    "compression": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 542.58,
+      "fresh_break": true,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 978.7,
+      "fresh_break": true,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "choch",
+      "level": 1078.23,
+      "bars_ago": 6,
+      "close": 1106.21,
+      "volume_confirmed": false,
+      "dist_pct": 2.59,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "down",
+      "kind": "choch",
+      "level": 1067.92,
+      "bars_ago": 10,
+      "close": 1066.32,
+      "volume_confirmed": false,
+      "dist_pct": 0.15,
+      "fresh": false
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": {
+       "low": 953.25,
+       "high": 985.01,
+       "partial": true,
+       "filled_pct": 15,
+       "bars_ago": 9
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 996.42,
+       "high": 1014.34,
+       "partial": true,
+       "filled_pct": 96,
+       "bars_ago": 37
+      },
+      "above": {
+       "low": 1050.0,
+       "high": 1061.97,
+       "partial": true,
+       "filled_pct": 26,
+       "bars_ago": 8
+      },
+      "below_virgin": {
+       "low": 966.0,
+       "high": 977.24,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 49
+      },
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": false,
+     "daily": true,
+     "4h": false
+    },
+    "rs20": -6.5,
+    "earnings": null,
+    "trigger_danger_raw": false
+   },
+   "options": {
+    "put_wall": {
+     "strike": 770.0,
+     "oi": 6171,
+     "oi_share": 0.04,
+     "oi_extreme": false,
+     "dist_pct": 27,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.521,
+     "opp_oi": 168,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 1570.0,
+     "oi": 5043,
+     "oi_share": 0.032,
+     "oi_extreme": false,
+     "dist_pct": 49,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 0,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 1050.0,
+    "max_pain_expiry": "2026-12-31",
+    "expiries": [
+     "2026-12-31",
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-22"
+    ],
+    "total_oi": 155866,
+    "thin": false,
+    "confluence": [],
+    "implied_move": {
+     "pct": 1.56,
+     "expiry": "2026-12-31",
+     "strike": 1050.0,
+     "straddle": 16.42
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.315717742086738,
+   "atr_pct": 1.6812444261809452,
+   "atr_pct_rank": 13.94422310756972,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": {
+    "target": 997.0599975585938,
+    "rr": 1.73,
+    "would_flag": true
+   },
+   "reco": {
+    "ticker": "COST",
+    "price": 1051.81005859375,
+    "verdict": "trim",
+    "label": "TRIM",
+    "conviction": "low-medium",
+    "why": [
+     "weekly EMA10 reclaim (+0.4% vs EMA10, weekly middle slope +3.4%/5w)",
+     "daily double bottom at support, neckline $978.70",
+     "Score 4/10 Mixed",
+     "Value Expensive",
+     "207% above fair value",
+     "support $1,032.13",
+     "resistance $1,072.65",
+     "daily RSI 49",
+     "in sell area",
+     "monthly trend up",
+     "weekly middle band turning up (+0.68%/wk)",
+     "decent S/R area: +1.9% above support $1,032.13 (medium shelf score 7.7)",
+     "timeframes bullish 1/3",
+     "weekly CMF accumulation +0.20",
+     "weekly MACD positive",
+     "unfilled bullish FVG below"
+    ],
+    "plan": "trim here \u00b7 rebuy zone $1,032.13 \u00b7 invalidation close above $1,083.38",
+    "risks": [
+     "daily Bollinger lower -1.1%/wk + middle -1.2%/wk sloping down, weekly middle +0.68%/wk \u2014 no buy unless major support",
+     "money flow distribution",
+     "daily CMF distribution -0.11",
+     "P/E expensive vs own history",
+     "daily MACD negative"
+    ],
+    "zone_low": null,
+    "zone_high": null,
+    "invalidation": 1083.38,
+    "target": 1032.13,
+    "targets": [
+     1032.13
+    ],
+    "rr": 0.62,
+    "watch_price": 1032.13,
+    "setup": "overbought_resistance",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": true,
+     "support": 1032.1299,
+     "dist_pct": 1.9,
+     "strength_label": "medium",
+     "score": 7.7,
+     "key_strong": false,
+     "add_exception": false
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 17.68,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "daily",
+     "neckline": 978.7,
+     "fresh_break": false
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": 0.4,
+     "ema10_dist_prev_pct": -0.54,
+     "mid_slope5_pct": 3.38,
+     "mid_slope5_prev_pct": 4.02,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": true,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.68,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": -1.19,
+    "boll_slopes": {
+     "daily_lower_pct_wk": -1.15,
+     "daily_mid_pct_wk": -1.19,
+     "weekly_lower_pct_wk": 0.22,
+     "weekly_mid_pct_wk": 0.68
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": -1.15,
+     "weekly_pct_wk": 0.22
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": -1.19,
+     "weekly_pct_wk": 0.68
+    },
+    "major_support": false,
+    "major_reason": null,
+    "boll_guard": {
+     "daily_bands_down": true,
+     "daily_lower_slope_pct_wk": -1.15,
+     "daily_mid_slope_pct_wk": -1.19,
+     "weekly_mid_slope_pct_wk": 0.68,
+     "at_major_support": false,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "major_below": 1003.775,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-6% below 60d high, weekly middle down 0w, -6% below ATH)",
+     "drawdown_60d_pct": -6.4,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": true
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": false,
+     "slope_pct_wk": -1.15,
+     "slope_prev_pct_wk": -1.9,
+     "slope_prev2_pct_wk": -2.86,
+     "slope_prev3_pct_wk": -4.18,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": -2.941695613841822,
+     "daily_kdj_k": 64.2,
+     "daily_kdj_d": 44.2
+    },
+    "weekly_macd_kdj": {
+     "hist": 6.448362280768258,
+     "hist_prev": 9.421608003447055,
+     "k": 60.9,
+     "d": 71.4,
+     "j": 40.0,
+     "k_prev": 66.4,
+     "macd_cross_down_bars_ago": 30.0,
+     "macd_cross_down_date": "2026-05-25",
+     "kdj_cross_down_bars_ago": 2.0,
+     "kdj_cross_down_date": "2026-12-07",
+     "fresh_crosses": false,
+     "expanding": true,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": true,
+     "hist_prev2": 14.150117868635746,
+     "weekly_path": true,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": -2.941695613841822,
+     "daily_hist_prev": -4.642064901162873,
+     "daily_hist_prev2": -6.395414403250955,
+     "daily_hist_prev3": -8.752121639274415,
+     "daily_kdj_k": 64.2,
+     "daily_kdj_d": 44.2,
+     "daily_kdj_k_prev": 47.5,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": -2.941695613841822,
+     "hist_prev": -4.642064901162873,
+     "hist_prev2": -6.395414403250955,
+     "hist_prev3": -8.752121639274415,
+     "hist_shrinking_3plus": false,
+     "k": 64.2,
+     "d": 44.2,
+     "j": 104.3,
+     "k_prev": 47.5,
+     "down": false,
+     "weekly_kdj_down": true,
+     "context": true,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 1061.1735107421875,
+     "checkpoint_kind": "daily Bollinger middle band",
+     "dist_below_pct": 0.88,
+     "daily_boll_mid": 1061.1735107421875,
+     "bounce_20d_low_pct": 5.49,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.42014826356214485,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       8.9,
+       null
+      ],
+      "gaps_bars": [
+       4
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1,
+      "key_strong": false,
+      "key_reason": null,
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       5.4
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 1,
+      "key_strong": true,
+      "key_reason": "3+ bounces",
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "double_bottom_sr",
+     "weekly_ema10_reclaim",
+     "weekly_mid_slope_up",
+     "boll_down_no_major",
+     "sr_area"
+    ],
+    "confirmation_families": [],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bw_pct_rank",
+     "candle",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_above",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "momentum_icons",
+     "momentum_streak",
+     "monthly_trend",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "roic",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "daily CMF distribution -0.11",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "stage": null,
+    "next_trigger": "rebuy at support zone",
+    "headline": "COST TRIM low-medium \u00b7 $1,051.81 \u00b7 rebuy $1,032.13",
+    "plan_row": "Rebuy $1,032.13 \u00b7 Invalid $1,083.38",
+    "why_bullets": [
+     "Price: daily double bottom at support, support $1,032.13, resistance $1,072.65",
+     "Trend: weekly EMA10 reclaim, daily RSI 49, monthly trend up",
+     "Value: Score 4/10 Mixed, Value Expensive, 207% above fair value"
+    ],
+    "risk_line": "Risk: daily Bollinger lower -1.1%/wk + middle -1.2%/wk sloping down, weekly middle +0.68%/wk; money flow distribution",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": null,
+   "squeeze_coil": null,
+   "changes": [],
+   "macro_notes": [
+    "Rates headwind (10Y rising)"
+   ]
   },
   "CPAY": {
    "ticker": "CPAY",
@@ -65316,7 +67310,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 410.0,
      "oi": 390,
-     "oi_share": 0.12,
+     "oi_share": 0.105,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
@@ -65332,11 +67326,11 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 560.0,
-     "oi": 174,
-     "oi_share": 0.054,
-     "oi_extreme": true,
-     "dist_pct": 19,
+     "strike": 510.0,
+     "oi": 182,
+     "oi_share": 0.049,
+     "oi_extreme": false,
+     "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
@@ -65349,12 +67343,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 420.0,
+    "max_pain": 430.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 3244,
+    "total_oi": 3719,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -66266,7 +68260,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 25.0,
      "oi": 3243,
-     "oi_share": 0.114,
+     "oi_share": 0.106,
      "oi_extreme": true,
      "dist_pct": 27,
      "near": false,
@@ -66282,16 +68276,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 50.0,
-     "oi": 3178,
-     "oi_share": 0.112,
+     "strike": 35.0,
+     "oi": 4597,
+     "oi_share": 0.15,
      "oi_extreme": true,
-     "dist_pct": 46,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 7,
+     "opp_oi": 136,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -66304,14 +68298,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 28357,
+    "total_oi": 30651,
     "thin": false,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 sell zone"
+    ],
     "implied_move": {
-     "pct": 6.52,
+     "pct": 6.37,
      "expiry": "2027-01-15",
      "strike": 35.0,
-     "straddle": 2.22
+     "straddle": 2.17
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -66349,7 +68345,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +27.7% vs support $26.74 (key strong score 10.7)",
      "daily CMF distribution -0.17",
      "estimates 90d -5%",
-     "FCF YoY -21%"
+     "call wall 35 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -66650,939 +68646,6 @@ window.__BOLLINGER_TA_CARDS__ = {
    "squeeze": null,
    "squeeze_coil": null,
    "changes": []
-  },
-  "CPT": {
-   "ticker": "CPT",
-   "index": null,
-   "tf_short": "4H",
-   "as_of": "2026-12-24",
-   "price": 101.76000213623047,
-   "call": "Sideways",
-   "biases": {
-    "weekly": "Bearish",
-    "daily": "Bullish",
-    "4h": "Bullish"
-   },
-   "rsi_w": 49.77401925585259,
-   "rsi_d": 63.98506757588468,
-   "rsi_4h": 69.16858629618599,
-   "prediction": null,
-   "macd_sign": {
-    "weekly": 1,
-    "daily": 1,
-    "4h": 1
-   },
-   "support": 95.3571,
-   "resistance": 121.0908,
-   "support_tactical": 95.08000183105469,
-   "resistance_tactical": 100.27999877929688,
-   "sr": {
-    "mode": "range",
-    "support": {
-     "lo": 89.595,
-     "hi": 99.3335,
-     "center": 95.3571,
-     "kind": "range lower bound",
-     "score": 23.0,
-     "evidence": "156w range 93.46-125.80 closes since 2023-12-25; bound shelves t7",
-     "dist_pct": -6.3,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "monthly": false,
-     "age_years": null,
-     "formed": null,
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 2,
-      "bounces_pct": [
-       11.8,
-       null
-      ],
-      "gaps_bars": [
-       8
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": true,
-     "key_reason": "heavy consolidation",
-     "major_support": true,
-     "major_reason": "long weekly consolidation",
-     "major_kind": "consolidation",
-     "violent_bounce_pct": 12.2,
-     "violent_bounce_episodes": [
-      12.2,
-      12.1,
-      11.8
-     ],
-     "heavy_consolidation": true
-    },
-    "resistance": {
-     "lo": 115.1989,
-     "hi": 127.818,
-     "center": 121.0908,
-     "kind": "range upper bound",
-     "score": 33.7,
-     "evidence": "156w range 93.46-125.80 closes since 2023-12-25; bound shelves t12",
-     "dist_pct": 19.0,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "monthly": false,
-     "age_years": null,
-     "formed": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       10.0
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-07-06",
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": true,
-     "key_reason": "heavy consolidation",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": true
-    },
-    "next_support": null,
-    "next_resistance": null,
-    "broken_support": null,
-    "broken_resistance": null,
-    "ath": 180.3699951171875,
-    "ath_week": "2021-12-27",
-    "ath_dist_pct": -43.6,
-    "atl": 16.3799991607666,
-    "atl_week": "2009-03-02",
-    "atl_dist_pct": 521.2,
-    "first_bar": "1993-07-19"
-   },
-   "level_strength": {
-    "support": {
-     "label": "strong",
-     "score": 23.0,
-     "kind": "range lower bound",
-     "monthly": false,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "dist_pct": -6.3,
-     "evidence": "156w range 93.46-125.80 closes since 2023-12-25; bound shelves t7",
-     "key_strong": true,
-     "key_reason": "heavy consolidation",
-     "major_support": true,
-     "major_reason": "long weekly consolidation",
-     "major_kind": "consolidation",
-     "violent_bounce_pct": 12.2,
-     "violent_bounce_episodes": [
-      12.2,
-      12.1,
-      11.8
-     ],
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 2,
-      "bounces_pct": [
-       11.8,
-       null
-      ],
-      "gaps_bars": [
-       8
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 0
-     }
-    },
-    "resistance": {
-     "label": "strong",
-     "score": 33.7,
-     "kind": "range upper bound",
-     "monthly": false,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "dist_pct": 19.0,
-     "evidence": "156w range 93.46-125.80 closes since 2023-12-25; bound shelves t12",
-     "key_strong": true,
-     "key_reason": "heavy consolidation",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       10.0
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-07-06",
-      "excluded_wrong_side_bars": 0
-     }
-    }
-   },
-   "sr_near": {
-    "support": false,
-    "resistance": false
-   },
-   "rs20": -0.8,
-   "earnings_next": null,
-   "earnings_in_days": null,
-   "earn_suffix": null,
-   "regime_conflict": false,
-   "align_up": 1,
-   "align_down": 0,
-   "align_detail": {
-    "momentum_turn": {
-     "up": [
-      "W"
-     ]
-    }
-   },
-   "align_breadth_up": 0,
-   "align_breadth_down": 0,
-   "monthly_trend": "down",
-   "bearish_fade": false,
-   "monthly_conviction": null,
-   "monthly_macd_up": false,
-   "fib": {
-    "weekly": {
-     "level": 110.2944,
-     "kind": "resistance",
-     "swing_high": 119.80999755859375,
-     "swing_low": 94.9000015258789,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    },
-    "daily": {
-     "level": 110.2944,
-     "kind": "resistance",
-     "swing_high": 119.80999755859375,
-     "swing_low": 94.9000015258789,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    }
-   },
-   "fib_near": false,
-   "fib_confluent": false,
-   "cmf_daily": 0.09398890418075657,
-   "cmf_weekly": -0.15433982730328927,
-   "cmf_state": "acc",
-   "cmf_accumulating": false,
-   "cmf_distributing": false,
-   "cmf_streak_state": "acc",
-   "cmf_streak_days": 7,
-   "cmf_streak_prev_state": null,
-   "cmf_streak_prev_days": null,
-   "cmf_streak_quiet": false,
-   "momentum_norm": null,
-   "momentum_icons": null,
-   "momentum_streak_state": "up",
-   "momentum_streak_days": 4,
-   "momentum_streak_prev_state": null,
-   "momentum_streak_prev_days": null,
-   "insider_avg_buy_price_3m": null,
-   "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": 0,
-   "insider_buy_shares_3m": 0,
-   "insider_dollars_partial": false,
-   "insider_form4": null,
-   "insider_marker": null,
-   "sector_rs_pct": -5.0,
-   "sector_rs_rising": false,
-   "sector_benchmark": "XLRE",
-   "rs_3m_pct": 7.7,
-   "rs_dir": "rising",
-   "rs_state": "leader",
-   "rs_3m": 7.7,
-   "rs_3m_trend": "rising",
-   "rs_bench": "SPY",
-   "rationale": "weekly downtrend, daily RSI 64 firm, daily MACD turning up, 4H MACD positive and rising, daily above upper Bollinger band (extended)",
-   "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; price >300% above fair value",
-   "turnaround": null,
-   "area": {
-    "buy": false,
-    "sell": false,
-    "buy_reasons": [],
-    "sell_reasons": []
-   },
-   "sell_zone": {
-    "low": 115.2,
-    "high": 127.82,
-    "extension": false
-   },
-   "sell_trigger": 101.59,
-   "kdj": {
-    "weekly": {
-     "k": 34.8,
-     "d": 29.0,
-     "j": 46.4
-    },
-    "daily": {
-     "k": 82.9,
-     "d": 66.3,
-     "j": 116.0
-    },
-    "4h": {
-     "k": 93.3,
-     "d": 84.1,
-     "j": 111.7
-    }
-   },
-   "structure": {
-    "weekly": "LH/LL",
-    "daily": "mixed",
-    "4h": "LH/LL"
-   },
-   "fvg": {
-    "weekly": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "daily": {
-     "below": null,
-     "above": {
-      "low": 100.79,
-      "high": 102.55,
-      "partial": true,
-      "filled_pct": 60,
-      "bars_ago": 32
-     },
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "4h": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    }
-   },
-   "bos": {
-    "weekly": {
-     "dir": "down",
-     "kind": "break",
-     "level": 96.53,
-     "bars_ago": 12,
-     "close": 95.96,
-     "volume_confirmed": true,
-     "dist_pct": 0.59,
-     "fresh": false
-    },
-    "daily": {
-     "dir": "up",
-     "kind": "break",
-     "level": 100.97,
-     "bars_ago": 0,
-     "close": 101.76,
-     "volume_confirmed": false,
-     "dist_pct": 0.78,
-     "fresh": true
-    }
-   },
-   "hl": {
-    "rsi_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "j_extreme": {
-     "weekly": null,
-     "daily": "ob",
-     "4h": null
-    },
-    "aligned": null,
-    "vol_tier": 0,
-    "band_break": {
-     "weekly": null,
-     "daily": "up",
-     "4h": "up"
-    },
-    "trigger_proximity_pct": 0.2,
-    "trigger_danger": true,
-    "in_sell_zone": false,
-    "atr_extreme": false,
-    "macd_flip": {
-     "weekly": true,
-     "daily": false,
-     "4h": false
-    },
-    "fund_conflict": false,
-    "structure_flip": {
-     "weekly": true,
-     "daily": false,
-     "4h": false
-    },
-    "candle_pattern": {
-     "weekly": {
-      "kind": "bullish_engulfing",
-      "dir": 1,
-      "vol_ratio": 0.78,
-      "vol_ratio_backing": 0.78,
-      "scored": false
-     },
-     "daily": null,
-     "4h": null
-    },
-    "compression": {
-     "weekly": {
-      "state": "compression_forming",
-      "context": "down",
-      "bw_pct": 15.8,
-      "bw_5ago_pct": 23.5,
-      "bw_rank": 40,
-      "dist_mid_pct": 1.1,
-      "pct_b": 0.57,
-      "mid_slope5_pct": -3.3,
-      "vol_backing": 0.78
-     },
-     "daily": null,
-     "4h": null
-    },
-    "chart_pattern": {
-     "weekly": {
-      "kind": "double_bottom",
-      "neckline": 119.81,
-      "fresh_break": false,
-      "scored": false
-     },
-     "daily": {
-      "kind": "double_bottom",
-      "neckline": 100.2,
-      "fresh_break": true,
-      "scored": false
-     },
-     "4h": null
-    },
-    "gap": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "divergence": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "bos": {
-     "weekly": {
-      "dir": "down",
-      "kind": "break",
-      "level": 96.53,
-      "bars_ago": 12,
-      "close": 95.96,
-      "volume_confirmed": true,
-      "dist_pct": 0.59,
-      "fresh": false
-     },
-     "daily": {
-      "dir": "up",
-      "kind": "break",
-      "level": 100.97,
-      "bars_ago": 0,
-      "close": 101.76,
-      "volume_confirmed": false,
-      "dist_pct": 0.78,
-      "fresh": true
-     },
-     "4h": null
-    },
-    "fvg": {
-     "weekly": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "daily": {
-      "below": null,
-      "above": {
-       "low": 100.79,
-       "high": 102.55,
-       "partial": true,
-       "filled_pct": 60,
-       "bars_ago": 32
-      },
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "4h": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     }
-    },
-    "fvg_near": {
-     "weekly": false,
-     "daily": true,
-     "4h": false
-    },
-    "rs20": -0.8,
-    "earnings": null,
-    "trigger_danger_raw": true
-   },
-   "options": {
-    "put_wall": {
-     "strike": 95.0,
-     "oi": 956,
-     "oi_share": 0.77,
-     "oi_extreme": true,
-     "dist_pct": 7,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 6,
-     "level_touches": 2,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "call_wall": {
-     "strike": 105.0,
-     "oi": 30,
-     "oi_share": 0.024,
-     "oi_extreme": false,
-     "dist_pct": 3,
-     "near": true,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 1,
-     "level_touches": 1,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "max_pain": 100.0,
-    "max_pain_expiry": "2027-01-15",
-    "expiries": [
-     "2027-01-15"
-    ],
-    "total_oi": 1241,
-    "thin": true,
-    "confluence": [
-     "put wall \u2248 support"
-    ],
-    "implied_move": {
-     "pct": 6.83,
-     "expiry": "2027-01-15",
-     "strike": 95.0,
-     "straddle": 6.95
-    },
-    "wall_breaks": [],
-    "wall_expiries": []
-   },
-   "vol_ratio": 0.40469454432620877,
-   "atr_pct": 1.7577925390008358,
-   "atr_pct_rank": 11.952191235059761,
-   "trader_flag": null,
-   "trader_note": null,
-   "trader_lt": false,
-   "trader_shadow": null,
-   "reco": {
-    "ticker": "CPT",
-    "price": 101.76000213623047,
-    "verdict": "hold",
-    "label": "HOLD",
-    "conviction": "low",
-    "why": [
-     "weekly EMA10 reclaim (+2.5% vs EMA10, weekly middle slope -3.3%/5w)",
-     "daily double bottom at support, neckline $100.20",
-     "Score 1/10 Weak",
-     "Value Shrinking",
-     ">+300% above fair value",
-     "support $95.36",
-     "resistance $121.09",
-     "daily RSI 64",
-     "monthly trend down",
-     "decent S/R area: +6.7% above support $95.36 (key strong score 23.0)",
-     "timeframes bullish 2/3",
-     "fresh daily break of structure up",
-     "in reclaim/reclaim scan",
-     "daily CMF accumulation +0.09"
-    ],
-    "plan": "hold if owned; no buy/sell setup at this price",
-    "risks": [
-     "weekly Bollinger compression forming (bounce risk): bandwidth 15.8% (was 23.5% 5 bars ago), +1.1% vs middle band, %B 0.57",
-     "monthly trend down",
-     "weekly middle band falling steep (-0.66%/wk) \u2014 buy conviction -1.0",
-     "health dots 3/7 red",
-     "daily at upper Bollinger band",
-     "weekly CMF distribution -0.15"
-    ],
-    "zone_low": null,
-    "zone_high": null,
-    "invalidation": null,
-    "target": null,
-    "targets": [],
-    "rr": null,
-    "watch_price": null,
-    "setup": "none",
-    "trend": "Sideways",
-    "index": false,
-    "name_cn": null,
-    "sr_area": {
-     "decent": true,
-     "support": 95.3571,
-     "dist_pct": 6.7,
-     "strength_label": "strong",
-     "score": 23.0,
-     "key_strong": true,
-     "add_exception": true
-    },
-    "invalidation_atr_widened": true,
-    "invalidation_atr_capped": false,
-    "atr_daily": 1.79,
-    "double_pattern": {
-     "kind": "double_bottom",
-     "tf": "daily",
-     "neckline": 100.2,
-     "fresh_break": false
-    },
-    "compression": {
-     "tf": "weekly",
-     "state": "compression_forming",
-     "context": "down",
-     "bw_pct": 15.8,
-     "bw_5ago_pct": 23.5,
-     "bw_rank": 40,
-     "dist_mid_pct": 1.1,
-     "pct_b": 0.57,
-     "mid_slope5_pct": -3.3,
-     "vol_backing": 0.78
-    },
-    "weekly_guard": {
-     "ema10_dist_pct": 2.52,
-     "ema10_dist_prev_pct": -1.84,
-     "mid_slope5_pct": -3.3,
-     "mid_slope5_prev_pct": -3.92,
-     "slope_flattening": false,
-     "slope_positive": false,
-     "slope_stabilized": false,
-     "no_stabilization": false,
-     "ema10_reclaim": true,
-     "slope_bucket": "steep_down",
-     "slope_pts": -1.0,
-     "slope_pct_wk": -0.66,
-     "angle_bucket": "steep"
-    },
-    "daily_mid_slope_pct_wk": 0.54,
-    "boll_slopes": {
-     "daily_lower_pct_wk": 0.13,
-     "daily_mid_pct_wk": 0.54,
-     "weekly_lower_pct_wk": 0.19,
-     "weekly_mid_pct_wk": -0.66
-    },
-    "boll_lower_slope": {
-     "daily_pct_wk": 0.13,
-     "weekly_pct_wk": 0.19
-    },
-    "boll_mid_slope": {
-     "daily_pct_wk": 0.54,
-     "weekly_pct_wk": -0.66
-    },
-    "major_support": true,
-    "major_reason": "long weekly consolidation",
-    "boll_guard": {
-     "daily_bands_down": false,
-     "daily_lower_slope_pct_wk": 0.13,
-     "daily_mid_slope_pct_wk": 0.54,
-     "weekly_mid_slope_pct_wk": -0.66,
-     "at_major_support": true,
-     "major_support": true,
-     "major_reason": "long weekly consolidation",
-     "major_kind": "consolidation",
-     "major_below": 95.3571,
-     "capitulation_small_starter": false,
-     "prior_downtrend": true,
-     "prior_downtrend_txt": "weekly middle angle down 14 weeks",
-     "drawdown_60d_pct": -4.55,
-     "weekly_mid_down_weeks": 14.0,
-     "blocked": false
-    },
-    "size_cap_pct": null,
-    "lower_band_curl": {
-     "present": false,
-     "at_major_support": true,
-     "slope_pct_wk": 0.13,
-     "slope_prev_pct_wk": 0.56,
-     "slope_prev2_pct_wk": 0.62,
-     "slope_prev3_pct_wk": 0.3,
-     "slope_leg": false,
-     "macd_leg": true,
-     "kdj_leg": true,
-     "daily_macd_hist": 0.47435996144982595,
-     "daily_kdj_k": 82.9,
-     "daily_kdj_d": 66.3
-    },
-    "weekly_macd_kdj": {
-     "hist": 0.1218011818688085,
-     "hist_prev": -0.24860380741904242,
-     "k": 34.8,
-     "d": 29.0,
-     "j": 46.4,
-     "k_prev": 22.9,
-     "macd_cross_down_bars_ago": 18.0,
-     "macd_cross_down_date": "2026-08-17",
-     "kdj_cross_down_bars_ago": 2.0,
-     "kdj_cross_down_date": "2026-12-07",
-     "fresh_crosses": false,
-     "expanding": false,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "failed_high_guard": {
-     "major_price": null,
-     "major_date": null,
-     "lower_price": null,
-     "lower_date": null,
-     "lower_pct_below": null,
-     "weeks_between": null,
-     "hist_shrinking": false,
-     "hist_prev2": -0.28862910826569266,
-     "weekly_path": false,
-     "daily_path": false,
-     "daily_hist_shrinking": false,
-     "daily_hist": 0.47435996144982595,
-     "daily_hist_prev": 0.2949602018538641,
-     "daily_hist_prev2": 0.15063338164647705,
-     "daily_hist_prev3": 0.039771186704466444,
-     "daily_kdj_k": 82.9,
-     "daily_kdj_d": 66.3,
-     "daily_kdj_k_prev": 74.9,
-     "down": false,
-     "blocked": false,
-     "curl_override": false,
-     "capitulation_exception": false
-    },
-    "daily_macd_kdj": {
-     "hist": 0.47435996144982595,
-     "hist_prev": 0.2949602018538641,
-     "hist_prev2": 0.15063338164647705,
-     "hist_prev3": 0.039771186704466444,
-     "hist_shrinking_3plus": false,
-     "k": 82.9,
-     "d": 66.3,
-     "j": 116.0,
-     "k_prev": 74.9,
-     "down": false,
-     "weekly_kdj_down": false,
-     "context": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "resistance_checkpoint": {
-     "checkpoint": 121.0908,
-     "checkpoint_kind": "resistance",
-     "dist_below_pct": 15.96,
-     "daily_boll_mid": 98.1625,
-     "bounce_20d_low_pct": 7.03,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "lower_band_sticking": {
-     "pct_b_d": 1.2240702945371609,
-     "sticking": false,
-     "eth_bands_down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "divergence_daily": null,
-    "price_action": {
-     "hammer": null,
-     "shooting_star": null,
-     "gap_held_up": null,
-     "gap_held_down": null
-    },
-    "regime_down": false,
-    "cooldown": null,
-    "sr_fatigue": {
-     "support": {
-      "side": "support",
-      "tests_6m": 2,
-      "bounces_pct": [
-       11.8,
-       null
-      ],
-      "gaps_bars": [
-       8
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 0,
-      "key_strong": true,
-      "key_reason": "heavy consolidation",
-      "active": false
-     },
-     "resistance": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       10.0
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-07-06",
-      "excluded_wrong_side_bars": 0,
-      "key_strong": true,
-      "key_reason": "heavy consolidation",
-      "active": false
-     }
-    },
-    "confirmation_types": [
-     "reclaim_ema20",
-     "bos_up",
-     "above_ema20_sma50",
-     "cmf_accumulation",
-     "double_bottom_sr",
-     "compression_forming_upper",
-     "weekly_ema10_reclaim",
-     "weekly_mid_slope_steep_down",
-     "major_support_consolidation",
-     "sr_area"
-    ],
-    "confirmation_families": [
-     "bos",
-     "cmf",
-     "reclaim"
-    ],
-    "data_used": [
-     "align_up",
-     "analyst_target",
-     "atr_pct",
-     "beta",
-     "biases",
-     "bos",
-     "bw_pct_rank",
-     "candle",
-     "chart",
-     "cmf_daily",
-     "cmf_streak",
-     "cmf_weekly",
-     "compression",
-     "days_to_cover",
-     "earn_surprise",
-     "est_rev_pct",
-     "f13_net",
-     "fcf_yield",
-     "fcf_yoy",
-     "forward_pe",
-     "fv_pct",
-     "fvg_above",
-     "health_dots",
-     "insider_net",
-     "int_coverage",
-     "macd_d",
-     "macd_w",
-     "momentum_streak",
-     "monthly_trend",
-     "options",
-     "pct_b_d",
-     "pct_b_w",
-     "pe",
-     "pe_highlight",
-     "pe_vs_own_pct",
-     "regime_conflict",
-     "resistance",
-     "revenue_growth",
-     "roic",
-     "rs20",
-     "rs_3m_pct",
-     "rsi_d",
-     "rsi_w",
-     "score",
-     "sector_rs_pct",
-     "short_pct",
-     "specials",
-     "sr_fatigue",
-     "structure_d",
-     "support",
-     "value_verdict",
-     "vix_level",
-     "vol_ratio"
-    ],
-    "counter_evidence": "health dots 3/7 red",
-    "sell_trend_gate": {
-     "strong_uptrend": false,
-     "weekly_slope_positive": false,
-     "above_weekly_ema10": true,
-     "weekly_higher_highs": false,
-     "monthly_up": false,
-     "rejection": false,
-     "blowoff_legs": false,
-     "trim_cooldown": null,
-     "gated": false
-    },
-    "headline": "CPT HOLD low \u00b7 $101.76",
-    "plan_row": "",
-    "why_bullets": [
-     "Price: daily double bottom at support, support $95.36, resistance $121.09",
-     "Trend: weekly EMA10 reclaim, daily RSI 64, monthly trend down",
-     "Value: Score 1/10 Weak, Value Shrinking, >+300% above fair value"
-    ],
-    "risk_line": "Risk: weekly Bollinger compression forming; monthly trend down",
-    "changed_line": "",
-    "form4_line": ""
-   },
-   "warning": null,
-   "warnings": [],
-   "squeeze": null,
-   "squeeze_coil": null,
-   "changes": [],
-   "macro_notes": [
-    "Rates headwind (10Y rising)"
-   ]
   },
   "CRH": {
    "ticker": "CRH",
@@ -68187,15 +69250,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 85.0,
-     "oi": 2689,
-     "oi_share": 0.133,
+     "oi": 2712,
+     "oi_share": 0.127,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
-     "opp_oi": 205,
+     "top_expiry_share": 0.992,
+     "opp_oi": 216,
      "level_touches": 28,
      "level_broke": true,
      "level_broke_days": 19,
@@ -68206,14 +69269,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 100.0,
      "oi": 3761,
-     "oi_share": 0.186,
+     "oi_share": 0.177,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.997,
-     "opp_oi": 364,
+     "opp_oi": 351,
      "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
@@ -68221,7 +69284,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 89.0,
+    "max_pain": 88.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -68229,14 +69292,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 20237,
+    "total_oi": 21301,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.08,
+     "pct": 3.02,
      "expiry": "2026-12-31",
      "strike": 88.0,
-     "straddle": 2.73
+     "straddle": 2.67
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -68940,7 +70003,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": null,
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -13463160,
+   "insider_net_dollars_3m": -13536900,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -68955,7 +70018,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 61 firm, daily MACD turning up, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 price 254% above fair value; P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 price 270% above fair value; P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -69181,7 +70244,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 330.0,
      "oi": 453,
-     "oi_share": 0.359,
+     "oi_share": 0.32,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -69198,8 +70261,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 400.0,
-     "oi": 97,
-     "oi_share": 0.077,
+     "oi": 99,
+     "oi_share": 0.07,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -69219,16 +70282,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1262,
+    "total_oi": 1415,
     "thin": true,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 8.42,
+     "pct": 8.48,
      "expiry": "2027-01-15",
      "strike": 360.0,
-     "straddle": 30.35
+     "straddle": 30.55
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -69249,7 +70312,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score 4/10 Mixed",
      "Value Shrinking",
-     "254% above fair value",
+     "270% above fair value",
      "support $332.80",
      "resistance $375.64",
      "daily RSI 61",
@@ -69563,7 +70626,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $332.80, resistance $375.64, in reclaim/reclaim scan",
      "Trend: daily RSI 61, monthly trend up, weekly middle band turning up",
-     "Value: Score 4/10 Mixed, Value Shrinking, 254% above fair value"
+     "Value: Score 4/10 Mixed, Value Shrinking, 270% above fair value"
     ],
     "risk_line": "Risk: money flow distribution; not at decent S/R area",
     "changed_line": "",
@@ -71337,7 +72400,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "sector_benchmark": "XLK",
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -209051335,
+   "insider_net_dollars_3m": -203888980,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": {
@@ -72960,15 +74023,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 80.0,
-     "oi": 14398,
-     "oi_share": 0.045,
+     "oi": 14424,
+     "oi_share": 0.042,
      "oi_extreme": false,
      "dist_pct": 40,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.998,
-     "opp_oi": 4513,
+     "opp_oi": 3638,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -72977,16 +74040,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 135.0,
-     "oi": 14848,
-     "oi_share": 0.046,
+     "strike": 140.0,
+     "oi": 16103,
+     "oi_share": 0.047,
      "oi_extreme": false,
-     "dist_pct": 1,
-     "near": true,
-     "very_near": true,
+     "dist_pct": 5,
+     "near": false,
+     "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.945,
-     "opp_oi": 88,
+     "top_expiry_share": 0.919,
+     "opp_oi": 133,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -72994,7 +74057,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 107.0,
+    "max_pain": 120.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -73002,17 +74065,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 319476,
+    "total_oi": 344410,
     "thin": false,
-    "confluence": [
-     "call wall \u2248 resistance",
-     "call wall \u2248 sell zone"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 3.0,
+     "pct": 2.95,
      "expiry": "2026-12-31",
      "strike": 133.0,
-     "straddle": 4.0
+     "straddle": 3.93
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -74025,15 +75085,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 31.0,
-     "oi": 7530,
-     "oi_share": 0.205,
+     "oi": 7533,
+     "oi_share": 0.186,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 27,
+     "opp_oi": 60,
      "level_touches": 39,
      "level_broke": true,
      "level_broke_days": 31,
@@ -74044,7 +75104,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 55.0,
      "oi": 5714,
-     "oi_share": 0.155,
+     "oi_share": 0.141,
      "oi_extreme": true,
      "dist_pct": 71,
      "near": false,
@@ -74059,19 +75119,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 33.0,
+    "max_pain": 32.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 36786,
+    "total_oi": 40530,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 8.86,
+     "pct": 8.78,
      "expiry": "2027-01-15",
      "strike": 32.0,
-     "straddle": 2.85
+     "straddle": 2.83
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -74101,9 +75161,9 @@ window.__BOLLINGER_TA_CARDS__ = {
      "4th test of key support $28.58 in 6m, bounces still strong 10%\u219223% \u2014 no fatigue yet",
      "weekly middle band turning up (+0.62%/wk)",
      "timeframes bullish 2/3",
+     "in squeeze scan",
      "weekly MACD positive",
-     "unfilled bullish FVG below",
-     "estimates 90d +3%"
+     "unfilled bullish FVG below"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
@@ -74402,6 +75462,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "score",
      "sector_rs_pct",
      "short_pct",
+     "specials",
      "sr_fatigue",
      "structure_d",
      "support",
@@ -74435,7 +75496,11 @@ window.__BOLLINGER_TA_CARDS__ = {
    "warning": null,
    "warnings": [],
    "squeeze": null,
-   "squeeze_coil": null,
+   "squeeze_coil": {
+    "coil_low": 26.52,
+    "coil_high": 35.63,
+    "weeks": 19
+   },
    "changes": []
   },
   "CVNA": {
@@ -75060,9 +76125,9 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 16.0,
-     "oi": 15374,
-     "oi_share": 0.051,
-     "oi_extreme": true,
+     "oi": 14579,
+     "oi_share": 0.047,
+     "oi_extreme": false,
      "dist_pct": 80,
      "near": false,
      "very_near": false,
@@ -75077,16 +76142,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 136.0,
-     "oi": 9360,
+     "strike": 90.0,
+     "oi": 9712,
      "oi_share": 0.031,
      "oi_extreme": false,
-     "dist_pct": 69,
+     "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 0,
+     "top_expiry_share": 0.906,
+     "opp_oi": 431,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -75094,7 +76159,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 78.0,
+    "max_pain": 79.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -75102,14 +76167,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 302334,
+    "total_oi": 313077,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.53,
+     "pct": 3.57,
      "expiry": "2026-12-31",
      "strike": 81.0,
-     "straddle": 2.85
+     "straddle": 2.88
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -76044,7 +77109,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 50.0,
      "oi": 10378,
-     "oi_share": 0.082,
+     "oi_share": 0.079,
      "oi_extreme": true,
      "dist_pct": 38,
      "near": false,
@@ -76061,15 +77126,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 90.0,
-     "oi": 5954,
-     "oi_share": 0.047,
+     "oi": 5938,
+     "oi_share": 0.045,
      "oi_extreme": false,
      "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.905,
-     "opp_oi": 676,
+     "top_expiry_share": 0.902,
+     "opp_oi": 656,
      "level_touches": 19,
      "level_broke": true,
      "level_broke_days": 13,
@@ -76077,7 +77142,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 82.0,
+    "max_pain": 81.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -76085,14 +77150,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 127254,
+    "total_oi": 131773,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.28,
+     "pct": 2.39,
      "expiry": "2026-12-31",
      "strike": 80.0,
-     "straddle": 1.83
+     "straddle": 1.92
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -77074,7 +78139,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 47.5,
      "oi": 2002,
-     "oi_share": 0.138,
+     "oi_share": 0.137,
      "oi_extreme": true,
      "dist_pct": 69,
      "near": false,
@@ -77091,7 +78156,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 165.0,
-     "oi": 273,
+     "oi": 278,
      "oi_share": 0.019,
      "oi_extreme": false,
      "dist_pct": 9,
@@ -77112,7 +78177,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 14513,
+    "total_oi": 14630,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -77151,7 +78216,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "timeframes bullish 3/3",
      "fresh weekly break of structure up",
      "weekly CMF accumulation +0.07",
-     "weekly MACD positive"
+     "in pullback scan"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
@@ -77431,6 +78496,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "score",
      "sector_rs_pct",
      "short_pct",
+     "specials",
      "sr_fatigue",
      "structure_d",
      "support",
@@ -78004,8 +79070,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 250.0,
-     "oi": 252,
-     "oi_share": 0.13,
+     "oi": 253,
+     "oi_share": 0.114,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -78022,8 +79088,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 280.0,
-     "oi": 411,
-     "oi_share": 0.212,
+     "oi": 362,
+     "oi_share": 0.163,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
@@ -78043,16 +79109,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1941,
+    "total_oi": 2215,
     "thin": true,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 4.3,
+     "pct": 4.22,
      "expiry": "2027-01-15",
      "strike": 270.0,
-     "straddle": 11.65
+     "straddle": 11.45
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -78954,15 +80020,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 120.0,
-     "oi": 968,
-     "oi_share": 0.053,
+     "oi": 1164,
+     "oi_share": 0.058,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.992,
-     "opp_oi": 110,
+     "top_expiry_share": 0.923,
+     "opp_oi": 115,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -78972,8 +80038,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 180.0,
-     "oi": 2173,
-     "oi_share": 0.119,
+     "oi": 2170,
+     "oi_share": 0.108,
      "oi_extreme": true,
      "dist_pct": 37,
      "near": false,
@@ -78988,7 +80054,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 136.0,
+    "max_pain": 123.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -78996,16 +80062,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 18337,
+    "total_oi": 20119,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 6.38,
+     "pct": 3.08,
      "expiry": "2026-12-31",
-     "strike": 140.0,
-     "straddle": 8.39
+     "strike": 130.0,
+     "straddle": 4.05
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -79921,7 +80987,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 205.0,
      "oi": 4911,
-     "oi_share": 0.128,
+     "oi_share": 0.116,
      "oi_extreme": true,
      "dist_pct": 14,
      "near": false,
@@ -79938,14 +81004,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 250.0,
-     "oi": 7178,
-     "oi_share": 0.186,
+     "oi": 7320,
+     "oi_share": 0.173,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.986,
+     "top_expiry_share": 0.974,
      "opp_oi": 5,
      "level_touches": 0,
      "level_broke": false,
@@ -79954,7 +81020,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 235.0,
+    "max_pain": 237.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -79962,14 +81028,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 38507,
+    "total_oi": 42322,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.13,
+     "pct": 2.35,
      "expiry": "2026-12-31",
-     "strike": 225.0,
-     "straddle": 14.69
+     "strike": 237.5,
+     "straddle": 5.62
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -80879,15 +81945,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 100.0,
-     "oi": 7549,
-     "oi_share": 0.046,
+     "oi": 7547,
+     "oi_share": 0.043,
      "oi_extreme": false,
      "dist_pct": 27,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.997,
-     "opp_oi": 448,
+     "opp_oi": 447,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -80897,14 +81963,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 150.0,
-     "oi": 21066,
-     "oi_share": 0.129,
+     "oi": 21358,
+     "oi_share": 0.121,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
+     "top_expiry_share": 0.999,
      "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
@@ -80913,7 +81979,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 129.0,
+    "max_pain": 130.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -80921,14 +81987,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 162850,
+    "total_oi": 176641,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 1.94,
+     "pct": 1.81,
      "expiry": "2026-12-31",
-     "strike": 135.0,
-     "straddle": 2.65
+     "strike": 136.0,
+     "straddle": 2.46
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -81905,14 +82971,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 160.0,
-     "oi": 1747,
-     "oi_share": 0.119,
+     "oi": 1689,
+     "oi_share": 0.105,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.994,
+     "top_expiry_share": 0.992,
      "opp_oi": 107,
      "level_touches": 0,
      "level_broke": false,
@@ -81923,15 +82989,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 190.0,
-     "oi": 1337,
-     "oi_share": 0.091,
+     "oi": 1394,
+     "oi_share": 0.087,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.945,
-     "opp_oi": 1,
+     "top_expiry_share": 0.907,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -81939,7 +83005,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 167.5,
+    "max_pain": 170.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -81947,14 +83013,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 14694,
+    "total_oi": 16081,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 7.1,
+     "pct": 2.45,
      "expiry": "2026-12-31",
-     "strike": 162.5,
-     "straddle": 12.4
+     "strike": 175.0,
+     "straddle": 4.28
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -82949,34 +84015,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 60.0,
-     "oi": 1760,
-     "oi_share": 0.045,
+     "strike": 135.0,
+     "oi": 1762,
+     "oi_share": 0.044,
      "oi_extreme": false,
-     "dist_pct": 59,
+     "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 85,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "top_expiry_share": 0.974,
+     "opp_oi": 6710,
+     "level_touches": 30,
+     "level_broke": true,
+     "level_broke_days": 28,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 150.0,
-     "oi": 975,
-     "oi_share": 0.025,
+     "oi": 983,
+     "oi_share": 0.024,
      "oi_extreme": false,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.853,
-     "opp_oi": 585,
+     "top_expiry_share": 0.847,
+     "opp_oi": 584,
      "level_touches": 10,
      "level_broke": true,
      "level_broke_days": 5,
@@ -82984,7 +84050,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 141.0,
+    "max_pain": 142.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -82992,16 +84058,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 39205,
+    "total_oi": 40360,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 2.84,
+     "pct": 2.99,
      "expiry": "2026-12-31",
-     "strike": 147.0,
-     "straddle": 4.19
+     "strike": 148.0,
+     "straddle": 4.41
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -84021,7 +85087,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 18,
+     "opp_oi": 15,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -84031,8 +85097,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 40.0,
-     "oi": 10860,
-     "oi_share": 0.077,
+     "oi": 10759,
+     "oi_share": 0.076,
      "oi_extreme": true,
      "dist_pct": 53,
      "near": false,
@@ -84047,7 +85113,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 28.0,
+    "max_pain": 26.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -84055,7 +85121,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 141046,
+    "total_oi": 141620,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -84995,8 +86061,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 280.0,
-     "oi": 790,
-     "oi_share": 0.085,
+     "oi": 792,
+     "oi_share": 0.084,
      "oi_extreme": true,
      "dist_pct": 26,
      "near": false,
@@ -85013,7 +86079,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 400.0,
-     "oi": 643,
+     "oi": 644,
      "oi_share": 0.069,
      "oi_extreme": true,
      "dist_pct": 6,
@@ -85034,16 +86100,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 9287,
+    "total_oi": 9389,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 5.01,
+     "pct": 5.18,
      "expiry": "2027-01-15",
      "strike": 380.0,
-     "straddle": 18.95
+     "straddle": 19.6
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -85672,8 +86738,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 250.52999877929688,
      "swing_low": 183.33999633789062,
      "near": false,
-     "confluent": false,
-     "confluent_with": null
+     "confluent": true,
+     "confluent_with": "put wall"
     },
     "daily": {
      "level": 213.7281,
@@ -85686,7 +86752,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     }
    },
    "fib_near": false,
-   "fib_confluent": false,
+   "fib_confluent": true,
    "cmf_daily": -0.07972051518493457,
    "cmf_weekly": -0.1185106646523771,
    "cmf_state": "dist",
@@ -85964,29 +87030,29 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 230.0,
-     "oi": 444,
-     "oi_share": 0.075,
+     "strike": 210.0,
+     "oi": 477,
+     "oi_share": 0.068,
      "oi_extreme": true,
-     "dist_pct": 6,
+     "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 434,
-     "level_touches": 44,
+     "opp_oi": 388,
+     "level_touches": 14,
      "level_broke": true,
-     "level_broke_days": 38,
+     "level_broke_days": 14,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 270.0,
-     "oi": 479,
-     "oi_share": 0.081,
+     "strike": 260.0,
+     "oi": 857,
+     "oi_share": 0.123,
      "oi_extreme": true,
-     "dist_pct": 10,
+     "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
@@ -86004,16 +87070,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 5931,
+    "total_oi": 6993,
     "thin": false,
-    "confluence": [
-     "put wall \u2248 support"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 4.92,
+     "pct": 4.84,
      "expiry": "2027-01-15",
      "strike": 240.0,
-     "straddle": 12.05
+     "straddle": 11.85
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -86037,7 +87101,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "conviction": "low",
     "why": [
      "daily double bottom at support, neckline $246.83",
-     "Score 4/10 Mixed",
+     "Score 1/10 Weak",
      "Value Fair",
      "45% above fair value",
      "\u26a0\ufe0f high debt",
@@ -86056,9 +87120,9 @@ window.__BOLLINGER_TA_CARDS__ = {
     "risks": [
      "money flow distribution",
      "not at decent S/R area: +6.9% vs support $229.01 (weak shelf score 6.3)",
-     "health dots 3/7 red",
      "weekly CMF distribution -0.12",
-     "daily CMF distribution -0.08"
+     "daily CMF distribution -0.08",
+     "call wall 260 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -86312,11 +87376,9 @@ window.__BOLLINGER_TA_CARDS__ = {
      "int_coverage",
      "macd_d",
      "macd_w",
-     "margin_trend",
      "momentum_icons",
      "momentum_streak",
      "monthly_trend",
-     "nd_ebitda",
      "options",
      "pct_b_d",
      "pct_b_w",
@@ -86340,7 +87402,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "vix_level",
      "vol_ratio"
     ],
-    "counter_evidence": "health dots 3/7 red",
+    "counter_evidence": "weekly CMF distribution -0.12",
     "sell_trend_gate": {
      "strong_uptrend": true,
      "weekly_slope_positive": true,
@@ -86359,7 +87421,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: daily double bottom at support, support $229.01, resistance $250.53",
      "Trend: daily RSI 61, monthly trend up, weekly middle band turning up",
-     "Value: Score 4/10 Mixed, Value Fair, 45% above fair value"
+     "Value: Score 1/10 Weak, Value Fair, 45% above fair value"
     ],
     "risk_line": "Risk: money flow distribution; not at decent S/R area",
     "changed_line": "",
@@ -86985,7 +88047,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 145.0,
-     "oi": 3107,
+     "oi": 3132,
      "oi_share": 0.113,
      "oi_extreme": true,
      "dist_pct": 12,
@@ -87004,7 +88066,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 270.0,
      "oi": 5559,
-     "oi_share": 0.202,
+     "oi_share": 0.2,
      "oi_extreme": true,
      "dist_pct": 63,
      "near": false,
@@ -87024,7 +88086,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 27568,
+    "total_oi": 27751,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -87999,15 +89061,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 85.0,
-     "oi": 8235,
-     "oi_share": 0.043,
+     "oi": 8166,
+     "oi_share": 0.041,
      "oi_extreme": false,
      "dist_pct": 17,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.993,
-     "opp_oi": 2966,
+     "opp_oi": 2943,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 1,
@@ -88017,8 +89079,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 140.0,
-     "oi": 20505,
-     "oi_share": 0.106,
+     "oi": 21667,
+     "oi_share": 0.109,
      "oi_extreme": true,
      "dist_pct": 36,
      "near": false,
@@ -88033,7 +89095,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 93.0,
+    "max_pain": 94.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -88041,14 +89103,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 192665,
+    "total_oi": 199320,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.55,
+     "pct": 3.43,
      "expiry": "2026-12-31",
      "strike": 103.0,
-     "straddle": 3.65
+     "straddle": 3.52
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -88404,7 +89466,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "squeeze": {
     "ticker": "ECHO",
     "conditions": [
-     "high short interest (21.8% of float, 5.5d to cover)"
+     "high short interest (22.2% of float, 7.5d to cover)"
     ],
     "fund_rank": 1,
     "fund_note": "\ud83d\udc8e undervalued; P/E cheap vs own history/sector",
@@ -88969,27 +90031,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 250.0,
-     "oi": 407,
-     "oi_share": 0.083,
+     "strike": 280.0,
+     "oi": 437,
+     "oi_share": 0.081,
      "oi_extreme": true,
-     "dist_pct": 19,
+     "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 82,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 27,
+     "level_touches": 12,
+     "level_broke": true,
+     "level_broke_days": 7,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 330.0,
-     "oi": 666,
-     "oi_share": 0.136,
+     "oi": 645,
+     "oi_share": 0.12,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -89009,14 +90071,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4897,
-    "thin": true,
+    "total_oi": 5394,
+    "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.65,
+     "pct": 3.63,
      "expiry": "2027-01-15",
      "strike": 310.0,
-     "straddle": 11.2
+     "straddle": 11.15
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -89932,15 +90994,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 115.0,
-     "oi": 1713,
-     "oi_share": 0.215,
+     "oi": 1703,
+     "oi_share": 0.177,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 350,
+     "opp_oi": 1276,
      "level_touches": 30,
      "level_broke": true,
      "level_broke_days": 25,
@@ -89950,15 +91012,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 120.0,
-     "oi": 1066,
-     "oi_share": 0.134,
+     "oi": 1760,
+     "oi_share": 0.183,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 179,
+     "opp_oi": 180,
      "level_touches": 18,
      "level_broke": true,
      "level_broke_days": 9,
@@ -89971,7 +91033,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7981,
+    "total_oi": 9597,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
@@ -90327,6 +91389,931 @@ window.__BOLLINGER_TA_CARDS__ = {
      "Value: Score 1/10 Weak, Value Expensive, \u26a0\ufe0f high debt"
     ],
     "risk_line": "Risk: daily Bollinger lower -1.0%/wk + middle -0.7%/wk sloping down, weekly middle +0.35%/wk; health dots 4/7 red",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": null,
+   "squeeze_coil": null,
+   "changes": []
+  },
+  "EG": {
+   "ticker": "EG",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 403.25,
+   "call": "Sideways",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Bearish",
+    "4h": "Neutral"
+   },
+   "rsi_w": 56.16831003130002,
+   "rsi_d": 49.85803808563798,
+   "rsi_4h": 56.12316016653992,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": -1,
+    "daily": -1,
+    "4h": 1
+   },
+   "support": 319.1117,
+   "resistance": 407.7257,
+   "support_tactical": 382.05999755859375,
+   "resistance_tactical": 437.69000244140625,
+   "sr": {
+    "mode": "range",
+    "support": {
+     "lo": 301.3164,
+     "hi": 330.9804,
+     "center": 319.1117,
+     "kind": "range lower bound",
+     "score": 28.0,
+     "evidence": "156w range 309.97-436.00 closes since 2023-12-25; bound shelves t12",
+     "dist_pct": -20.9,
+     "touches": null,
+     "weeks_in": null,
+     "tests": null,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": null,
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 0,
+      "bounces_pct": [],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": null,
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": 12.8,
+     "violent_bounce_episodes": [
+      12.7,
+      12.8,
+      3.6
+     ],
+     "heavy_consolidation": true
+    },
+    "resistance": {
+     "lo": 398.6911,
+     "hi": 442.1477,
+     "center": 407.7257,
+     "kind": "range upper bound",
+     "score": 16.3,
+     "evidence": "156w range 309.97-436.00 closes since 2023-12-25; bound shelves t7",
+     "dist_pct": 1.1,
+     "touches": null,
+     "weeks_in": null,
+     "tests": null,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.6,
+       5.4
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-19",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": true
+    },
+    "next_support": null,
+    "next_resistance": null,
+    "broken_support": null,
+    "broken_resistance": null,
+    "ath": 437.7699890136719,
+    "ath_week": "2026-11-16",
+    "ath_dist_pct": -7.9,
+    "atl": 18.5,
+    "atl_week": "1995-10-02",
+    "atl_dist_pct": 2079.7,
+    "first_bar": "1995-10-02"
+   },
+   "level_strength": {
+    "support": {
+     "label": "strong",
+     "score": 28.0,
+     "kind": "range lower bound",
+     "monthly": false,
+     "touches": null,
+     "weeks_in": null,
+     "tests": null,
+     "last_touch": null,
+     "dist_pct": -20.9,
+     "evidence": "156w range 309.97-436.00 closes since 2023-12-25; bound shelves t12",
+     "key_strong": true,
+     "key_reason": "heavy consolidation",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": 12.8,
+     "violent_bounce_episodes": [
+      12.7,
+      12.8,
+      3.6
+     ],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 0,
+      "bounces_pct": [],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": null,
+      "excluded_wrong_side_bars": 0
+     }
+    },
+    "resistance": {
+     "label": "strong",
+     "score": 16.3,
+     "kind": "range upper bound",
+     "monthly": false,
+     "touches": null,
+     "weeks_in": null,
+     "tests": null,
+     "last_touch": null,
+     "dist_pct": 1.1,
+     "evidence": "156w range 309.97-436.00 closes since 2023-12-25; bound shelves t7",
+     "key_strong": true,
+     "key_reason": "heavy consolidation",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.6,
+       5.4
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-19",
+      "excluded_wrong_side_bars": 1
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": -10.3,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 1,
+   "align_down": 0,
+   "align_detail": {
+    "rsi_state": {
+     "up": [
+      "4H"
+     ]
+    }
+   },
+   "align_breadth_up": 0,
+   "align_breadth_down": 0,
+   "monthly_trend": "up",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": true,
+   "fib": {
+    "weekly": {
+     "level": 356.3918,
+     "kind": "support",
+     "swing_high": 437.7699890136719,
+     "swing_low": 306.0899963378906,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 384.8507,
+     "kind": "support",
+     "swing_high": 437.7699890136719,
+     "swing_low": 352.1400146484375,
+     "near": false,
+     "confluent": true,
+     "confluent_with": "FVG"
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": true,
+   "cmf_daily": -0.3268214836966152,
+   "cmf_weekly": 0.04531696003691836,
+   "cmf_state": "dist",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "dist",
+   "cmf_streak_days": 19,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": null,
+   "momentum_icons": null,
+   "momentum_streak_state": "down",
+   "momentum_streak_days": 19,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -3158079,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": 6.6,
+   "sector_rs_rising": false,
+   "sector_benchmark": "XLF",
+   "rs_3m_pct": 12.9,
+   "rs_dir": "falling",
+   "rs_state": "neutral",
+   "rs_3m": 12.9,
+   "rs_3m_trend": "falling",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 50 mid-range, 4H MACD positive and rising, pressing shelf resistance",
+   "fundamentals_note": "lean positive \u2014 \ud83d\udc8e undervalued; price 59% below fair value; P/E cheap vs own history/sector",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": true,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 398.69,
+    "high": 442.15,
+    "extension": false
+   },
+   "sell_trigger": 385.51,
+   "kdj": {
+    "weekly": {
+     "k": 43.9,
+     "d": 57.6,
+     "j": 16.5
+    },
+    "daily": {
+     "k": 62.2,
+     "d": 38.3,
+     "j": 110.1
+    },
+    "4h": {
+     "k": 87.7,
+     "d": 76.2,
+     "j": 110.8
+    }
+   },
+   "structure": {
+    "weekly": "HH/HL",
+    "daily": "LH/LL",
+    "4h": "mixed"
+   },
+   "fvg": {
+    "weekly": {
+     "below": {
+      "low": 375.43,
+      "high": 385.72,
+      "partial": true,
+      "filled_pct": 36,
+      "bars_ago": 9
+     },
+     "above": {
+      "low": 395.3,
+      "high": 409.33,
+      "partial": true,
+      "filled_pct": 58,
+      "bars_ago": 1
+     },
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 376.45,
+      "high": 380.42,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 48
+     },
+     "above": {
+      "low": 401.4,
+      "high": 410.51,
+      "partial": true,
+      "filled_pct": 23,
+      "bars_ago": 9
+     },
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "bos",
+     "level": 417.92,
+     "bars_ago": 6,
+     "close": 427.19,
+     "volume_confirmed": false,
+     "dist_pct": 2.22,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "down",
+     "kind": "break",
+     "level": 385.51,
+     "bars_ago": 6,
+     "close": 384.55,
+     "volume_confirmed": false,
+     "dist_pct": 0.25,
+     "fresh": false
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": null,
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": "up"
+    },
+    "trigger_proximity_pct": 4.6,
+    "trigger_danger": false,
+    "in_sell_zone": true,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": true,
+     "4h": false
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 361.27,
+      "fresh_break": true,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 383.04,
+      "fresh_break": true,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "bos",
+      "level": 417.92,
+      "bars_ago": 6,
+      "close": 427.19,
+      "volume_confirmed": false,
+      "dist_pct": 2.22,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "down",
+      "kind": "break",
+      "level": 385.51,
+      "bars_ago": 6,
+      "close": 384.55,
+      "volume_confirmed": false,
+      "dist_pct": 0.25,
+      "fresh": false
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": {
+       "low": 375.43,
+       "high": 385.72,
+       "partial": true,
+       "filled_pct": 36,
+       "bars_ago": 9
+      },
+      "above": {
+       "low": 395.3,
+       "high": 409.33,
+       "partial": true,
+       "filled_pct": 58,
+       "bars_ago": 1
+      },
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 376.45,
+       "high": 380.42,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 48
+      },
+      "above": {
+       "low": 401.4,
+       "high": 410.51,
+       "partial": true,
+       "filled_pct": 23,
+       "bars_ago": 9
+      },
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": true,
+     "daily": true,
+     "4h": false
+    },
+    "rs20": -10.3,
+    "earnings": null,
+    "trigger_danger_raw": false
+   },
+   "options": {
+    "put_wall": {
+     "strike": 400.0,
+     "oi": 649,
+     "oi_share": 0.237,
+     "oi_extreme": true,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 30,
+     "level_touches": 34,
+     "level_broke": true,
+     "level_broke_days": 32,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 450.0,
+     "oi": 350,
+     "oi_share": 0.128,
+     "oi_extreme": true,
+     "dist_pct": 12,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 2,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 390.0,
+    "max_pain_expiry": "2027-01-15",
+    "expiries": [
+     "2027-01-15"
+    ],
+    "total_oi": 2735,
+    "thin": true,
+    "confluence": [],
+    "implied_move": {
+     "pct": 3.97,
+     "expiry": "2027-01-15",
+     "strike": 400.0,
+     "straddle": 16.0
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.2688600935727992,
+   "atr_pct": 1.9398817057793578,
+   "atr_pct_rank": 14.342629482071715,
+   "trader_flag": "sell",
+   "trader_note": "SELL \u2014 entry $403 \u00b7 exit above $442 \u00b7 target $319 \u00b7 RR 2.2\u00d7 \u00b7 VIX 14.8 calm",
+   "trader_lt": false,
+   "trader_shadow": {
+    "target": 382.05999755859375,
+    "rr": 0.54,
+    "would_flag": false
+   },
+   "reco": {
+    "ticker": "EG",
+    "price": 403.25,
+    "verdict": "sell",
+    "label": "SELL",
+    "conviction": "low",
+    "why": [
+     "weekly EMA10 reclaim (+0.2% vs EMA10, weekly middle slope +1.9%/5w)",
+     "Score n/a",
+     "Value Shrinking",
+     "59% below fair value",
+     "\ud83d\udc8e undervalued",
+     "support $319.11",
+     "resistance $407.73",
+     "daily RSI 50",
+     "in sell area",
+     "monthly trend up",
+     "weekly middle band turning up (+0.38%/wk)",
+     "in reclaim/reclaim scan",
+     "P/E cheap vs own history",
+     "unfilled bullish FVG below",
+     "RS 3m +13% leader"
+    ],
+    "plan": "sell/avoid \u00b7 target $319.11 \u00b7 invalidation close above $442.15",
+    "risks": [
+     "weekly MACD hist -1.57 (crossed down 1w ago (2026-12-14)), weekly KDJ K 44 < D 58 (J 16) (crossed down 2w ago (2026-12-07)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+     "daily Bollinger lower -1.7%/wk + middle -1.9%/wk sloping down, weekly middle +0.38%/wk \u2014 no buy unless major support",
+     "money flow distribution",
+     "not at decent S/R area: +26.4% vs support $319.11 (key strong score 28.0)",
+     "daily CMF distribution -0.33",
+     "weekly MACD negative",
+     "revenue growth -14%"
+    ],
+    "zone_low": null,
+    "zone_high": null,
+    "invalidation": 442.15,
+    "target": 319.11,
+    "targets": [
+     319.11
+    ],
+    "rr": 2.16,
+    "watch_price": null,
+    "setup": "weak_extended",
+    "trend": "Sideways",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": false,
+     "support": 319.1117,
+     "dist_pct": 26.4,
+     "strength_label": "strong",
+     "score": 28.0,
+     "key_strong": true,
+     "add_exception": true
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 7.82,
+    "weekly_guard": {
+     "ema10_dist_pct": 0.19,
+     "ema10_dist_prev_pct": -3.16,
+     "mid_slope5_pct": 1.9,
+     "mid_slope5_prev_pct": 2.96,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": true,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.38,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": -1.85,
+    "boll_slopes": {
+     "daily_lower_pct_wk": -1.72,
+     "daily_mid_pct_wk": -1.85,
+     "weekly_lower_pct_wk": 0.06,
+     "weekly_mid_pct_wk": 0.38
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": -1.72,
+     "weekly_pct_wk": 0.06
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": -1.85,
+     "weekly_pct_wk": 0.38
+    },
+    "major_support": true,
+    "major_reason": "long weekly consolidation",
+    "boll_guard": {
+     "daily_bands_down": true,
+     "daily_lower_slope_pct_wk": -1.72,
+     "daily_mid_slope_pct_wk": -1.85,
+     "weekly_mid_slope_pct_wk": 0.38,
+     "at_major_support": false,
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "major_below": 319.1117,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-8% below 60d high, weekly middle down 0w, -8% below ATH)",
+     "drawdown_60d_pct": -7.89,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": true
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": false,
+     "slope_pct_wk": -1.72,
+     "slope_prev_pct_wk": -2.89,
+     "slope_prev2_pct_wk": -3.97,
+     "slope_prev3_pct_wk": -4.8,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": -0.46150134829151757,
+     "daily_kdj_k": 62.2,
+     "daily_kdj_d": 38.3
+    },
+    "weekly_macd_kdj": {
+     "hist": -1.5728928787644794,
+     "hist_prev": -1.1783341186546288,
+     "k": 43.9,
+     "d": 57.6,
+     "j": 16.5,
+     "k_prev": 46.8,
+     "macd_cross_down_bars_ago": 1.0,
+     "macd_cross_down_date": "2026-12-14",
+     "kdj_cross_down_bars_ago": 2.0,
+     "kdj_cross_down_date": "2026-12-07",
+     "fresh_crosses": true,
+     "expanding": true,
+     "down": true,
+     "blocked": true,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": true,
+     "hist_prev2": 0.725724021394857,
+     "weekly_path": true,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": -0.46150134829151757,
+     "daily_hist_prev": -1.550068731889355,
+     "daily_hist_prev2": -2.5267648301247556,
+     "daily_hist_prev3": -3.4586729943693726,
+     "daily_kdj_k": 62.2,
+     "daily_kdj_d": 38.3,
+     "daily_kdj_k_prev": 43.8,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": -0.46150134829151757,
+     "hist_prev": -1.550068731889355,
+     "hist_prev2": -2.5267648301247556,
+     "hist_prev3": -3.4586729943693726,
+     "hist_shrinking_3plus": false,
+     "k": 62.2,
+     "d": 38.3,
+     "j": 110.1,
+     "k_prev": 43.8,
+     "down": false,
+     "weekly_kdj_down": true,
+     "context": true,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 405.4079986572266,
+     "checkpoint_kind": "daily Bollinger middle band",
+     "dist_below_pct": 0.53,
+     "daily_boll_mid": 405.4079986572266,
+     "bounce_20d_low_pct": 5.55,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.46681675296835995,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 0,
+      "bounces_pct": [],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": null,
+      "excluded_wrong_side_bars": 0,
+      "key_strong": true,
+      "key_reason": "heavy consolidation",
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.6,
+       5.4
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-19",
+      "excluded_wrong_side_bars": 1,
+      "key_strong": true,
+      "key_reason": "heavy consolidation",
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "reclaim_ema20",
+     "above_ema20_sma50",
+     "weekly_ema10_reclaim",
+     "weekly_mid_slope_up",
+     "boll_down_no_major",
+     "weekly_macd_kdj_down",
+     "sr_area"
+    ],
+    "confirmation_families": [
+     "reclaim"
+    ],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_above",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "momentum_streak",
+     "monthly_trend",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "specials",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "daily CMF distribution -0.33",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "stage": null,
+    "next_trigger": "reclaim above invalidation",
+    "headline": "EG SELL low \u00b7 $403.25",
+    "plan_row": "Invalid $442.15",
+    "why_bullets": [
+     "Price: support $319.11, resistance $407.73, in sell area",
+     "Trend: weekly EMA10 reclaim, daily RSI 50, monthly trend up",
+     "Value: Score n/a, Value Shrinking, 59% below fair value"
+    ],
+    "risk_line": "Risk: weekly MACD hist -1.57, weekly KDJ K 44 < D 58; daily Bollinger lower -1.7%/wk + middle -1.9%/wk sloping down, weekly middle +0.38%/wk",
     "changed_line": "",
     "form4_line": ""
    },
@@ -90930,8 +92917,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 52.5,
-     "oi": 11394,
-     "oi_share": 0.138,
+     "oi": 11393,
+     "oi_share": 0.133,
      "oi_extreme": true,
      "dist_pct": 19,
      "near": false,
@@ -90947,20 +92934,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 82.5,
-     "oi": 10625,
-     "oi_share": 0.128,
+     "strike": 65.0,
+     "oi": 11768,
+     "oi_share": 0.137,
      "oi_extreme": true,
-     "dist_pct": 27,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 0,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 17,
-     "level_touches": 0,
+     "opp_oi": 4712,
+     "level_touches": 2,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": true,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -90969,9 +92956,11 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 82706,
+    "total_oi": 85897,
     "thin": false,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 sell zone"
+    ],
     "implied_move": {
      "pct": 5.32,
      "expiry": "2027-01-15",
@@ -91348,7 +93337,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "fund_note": "price 29% below fair value; P/E cheap vs own history/sector",
     "trigger_level": 65.95,
     "trigger_note": "Trigger: a push through $65.95 resistance",
-    "wall_note": null
+    "wall_note": " \u00b7 call wall $65.00 within reach (0% away)"
    },
    "squeeze_coil": null,
    "changes": []
@@ -91954,7 +93943,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 80.0,
      "oi": 4603,
-     "oi_share": 0.081,
+     "oi_share": 0.079,
      "oi_extreme": true,
      "dist_pct": 23,
      "near": false,
@@ -91970,24 +93959,24 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 130.0,
-     "oi": 3442,
-     "oi_share": 0.06,
+     "strike": 110.0,
+     "oi": 3452,
+     "oi_share": 0.059,
      "oi_extreme": true,
-     "dist_pct": 25,
+     "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.994,
-     "opp_oi": 25,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "top_expiry_share": 0.993,
+     "opp_oi": 2114,
+     "level_touches": 26,
+     "level_broke": true,
+     "level_broke_days": 16,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 110.0,
+    "max_pain": 106.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -91995,14 +93984,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 57041,
+    "total_oi": 58256,
     "thin": false,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 resistance"
+    ],
     "implied_move": {
-     "pct": 4.16,
+     "pct": 4.23,
      "expiry": "2026-12-31",
      "strike": 108.0,
-     "straddle": 4.33
+     "straddle": 4.4
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -92931,30 +94922,30 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 850.0,
-     "oi": 1522,
-     "oi_share": 0.234,
+     "strike": 950.0,
+     "oi": 1303,
+     "oi_share": 0.203,
      "oi_extreme": true,
-     "dist_pct": 21,
+     "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 0,
+     "opp_oi": 16,
+     "level_touches": 2,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": true,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 1120.0,
-     "oi": 144,
-     "oi_share": 0.022,
+     "strike": 1100.0,
+     "oi": 156,
+     "oi_share": 0.024,
      "oi_extreme": false,
-     "dist_pct": 4,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
@@ -92971,10 +94962,10 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6517,
+    "total_oi": 6413,
     "thin": false,
     "confluence": [
-     "call wall \u2248 resistance"
+     "call wall \u2248 sell zone"
     ],
     "implied_move": {
      "pct": 4.72,
@@ -93025,7 +95016,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "3rd test of key resistance $1,116.72 in 6m, rejections still strong 11%\u219212% \u2014 no fatigue yet, rejection risk",
      "daily at upper Bollinger band",
      "daily CMF distribution -0.07",
-     "call wall 1,120 overhead"
+     "call wall 1,100 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -93913,14 +95904,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 45.0,
-     "oi": 35112,
-     "oi_share": 0.281,
+     "oi": 35124,
+     "oi_share": 0.269,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
+     "top_expiry_share": 0.996,
      "opp_oi": 983,
      "level_touches": 0,
      "level_broke": false,
@@ -93932,7 +95923,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 80.0,
      "oi": 11680,
-     "oi_share": 0.094,
+     "oi_share": 0.09,
      "oi_extreme": true,
      "dist_pct": 64,
      "near": false,
@@ -93947,7 +95938,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 49.0,
+    "max_pain": 47.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -93955,14 +95946,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 124801,
+    "total_oi": 130501,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.67,
+     "pct": 2.7,
      "expiry": "2026-12-31",
      "strike": 48.5,
-     "straddle": 1.3
+     "straddle": 1.31
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -94909,29 +96900,11 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 80.0,
-     "oi": 130,
-     "oi_share": 0.32,
+     "strike": 75.0,
+     "oi": 734,
+     "oi_share": 0.315,
      "oi_extreme": true,
-     "dist_pct": 5,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 5,
-     "level_touches": 11,
-     "level_broke": true,
-     "level_broke_days": 7,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "call_wall": {
-     "strike": 90.0,
-     "oi": 176,
-     "oi_share": 0.433,
-     "oi_extreme": true,
-     "dist_pct": 6,
+     "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
@@ -94944,17 +96917,32 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 80.0,
+    "call_wall": {
+     "strike": 85.0,
+     "oi": 1005,
+     "oi_share": 0.431,
+     "oi_extreme": true,
+     "dist_pct": 0,
+     "near": true,
+     "very_near": true,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 1,
+     "level_touches": 35,
+     "level_broke": true,
+     "level_broke_days": 30,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 82.5,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 406,
+    "total_oi": 2333,
     "thin": true,
-    "confluence": [
-     "call wall \u2248 resistance",
-     "put wall \u2248 support"
-    ],
+    "confluence": [],
     "wall_breaks": [],
     "wall_expiries": []
    },
@@ -95649,7 +97637,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 58 firm, pressing shelf resistance",
-   "fundamentals_note": "conflict \u2014 price 103% above fair value; P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 price 104% above fair value; P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -95875,7 +97863,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 60.0,
      "oi": 8067,
-     "oi_share": 0.323,
+     "oi_share": 0.313,
      "oi_extreme": true,
      "dist_pct": 43,
      "near": false,
@@ -95892,8 +97880,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 110.0,
-     "oi": 2945,
-     "oi_share": 0.118,
+     "oi": 3925,
+     "oi_share": 0.152,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
@@ -95913,14 +97901,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 24986,
+    "total_oi": 25777,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.48,
+     "pct": 4.57,
      "expiry": "2027-01-15",
      "strike": 105.0,
-     "straddle": 4.75
+     "straddle": 4.85
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -95941,7 +97929,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score 9/10 Strongest",
      "Value Expensive",
-     "103% above fair value",
+     "104% above fair value",
      "support $95.39",
      "resistance $107.57",
      "daily RSI 58",
@@ -96247,7 +98235,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $95.39, resistance $107.57, unfilled bullish FVG below",
      "Trend: daily RSI 58, monthly trend up, weekly middle band turning up",
-     "Value: Score 9/10 Strongest, Value Expensive, 103% above fair value"
+     "Value: Score 9/10 Strongest, Value Expensive, 104% above fair value"
     ],
     "risk_line": "Risk: money flow distribution; not at decent S/R area",
     "changed_line": "",
@@ -96889,8 +98877,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 40.0,
-     "oi": 2119,
-     "oi_share": 0.101,
+     "oi": 2118,
+     "oi_share": 0.095,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
@@ -96908,7 +98896,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 48.0,
      "oi": 2686,
-     "oi_share": 0.127,
+     "oi_share": 0.121,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
@@ -96923,19 +98911,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 45.0,
+    "max_pain": 44.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 21074,
+    "total_oi": 22268,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.46,
+     "pct": 3.52,
      "expiry": "2027-01-15",
-     "strike": 44.0,
-     "straddle": 1.52
+     "strike": 45.0,
+     "straddle": 1.55
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -97318,1078 +99306,6 @@ window.__BOLLINGER_TA_CARDS__ = {
       "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
      ],
      "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
-    }
-   ],
-   "squeeze": null,
-   "squeeze_coil": null,
-   "changes": []
-  },
-  "EXE": {
-   "ticker": "EXE",
-   "index": null,
-   "tf_short": "4H",
-   "as_of": "2026-12-24",
-   "price": 86.13999938964844,
-   "call": "Down",
-   "biases": {
-    "weekly": "Bearish",
-    "daily": "Neutral",
-    "4h": "Bullish"
-   },
-   "rsi_w": 45.87601223655624,
-   "rsi_d": 54.880718221241,
-   "rsi_4h": 61.466523581616556,
-   "prediction": null,
-   "macd_sign": {
-    "weekly": -1,
-    "daily": 1,
-    "4h": 1
-   },
-   "support": 83.3168,
-   "resistance": 88.5335,
-   "support_tactical": 79.64800262451172,
-   "resistance_tactical": 88.89700317382812,
-   "sr": {
-    "mode": "nearest-strong",
-    "support": {
-     "lo": 82.4836,
-     "hi": 84.1499,
-     "center": 83.3168,
-     "kind": "shelf",
-     "score": 14.3,
-     "evidence": "t4 (H2/L2) w7 last 2026-09-28",
-     "dist_pct": -3.3,
-     "touches": 4,
-     "weeks_in": 7,
-     "tests": 5,
-     "last_touch": "2026-09-28",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2024-01-08",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       13.9,
-       7.0,
-       6.7
-      ],
-      "gaps_bars": [
-       5,
-       4
-      ],
-      "shrinking": true,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-30",
-      "excluded_wrong_side_bars": 1
-     },
-     "key_strong": true,
-     "key_reason": "heavy consolidation + 3+ bounces",
-     "major_support": true,
-     "major_reason": "long weekly consolidation",
-     "major_kind": "consolidation",
-     "violent_bounce_pct": 13.9,
-     "violent_bounce_episodes": [
-      13.9,
-      6.7
-     ],
-     "heavy_consolidation": true
-    },
-    "resistance": {
-     "lo": 87.6482,
-     "hi": 89.4188,
-     "center": 88.5335,
-     "kind": "shelf",
-     "score": 10.7,
-     "evidence": "t2 (H2/L0) w8 last 2026-11-30",
-     "dist_pct": 2.8,
-     "touches": 2,
-     "weeks_in": 8,
-     "tests": 5,
-     "last_touch": "2026-11-30",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2024-10-07",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 4,
-      "bounces_pct": [
-       4.0,
-       3.1,
-       4.9,
-       10.0
-      ],
-      "gaps_bars": [
-       3,
-       10,
-       7
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-30",
-      "excluded_wrong_side_bars": 3
-     },
-     "key_strong": true,
-     "key_reason": "heavy consolidation + 3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": true
-    },
-    "next_support": {
-     "lo": 79.6554,
-     "hi": 81.2646,
-     "center": 80.46,
-     "kind": "shelf",
-     "score": 8.3,
-     "evidence": "t1 (H0/L1) w1 last 2026-11-23; weekly lower band confluence",
-     "dist_pct": -6.6,
-     "touches": 1,
-     "weeks_in": 1,
-     "tests": 4,
-     "last_touch": "2026-11-23",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2026-11-23",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       null
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": 4.7,
-     "violent_bounce_episodes": [
-      4.7
-     ],
-     "heavy_consolidation": false
-    },
-    "next_resistance": {
-     "lo": 90.1123,
-     "hi": 91.9327,
-     "center": 91.0225,
-     "kind": "shelf",
-     "score": 8.7,
-     "evidence": "t2 (H1/L1) w5 last 2025-08-18",
-     "dist_pct": 5.7,
-     "touches": 2,
-     "weeks_in": 5,
-     "tests": 7,
-     "last_touch": "2025-08-18",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2024-04-01",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 3,
-      "bounces_pct": [
-       5.7,
-       7.5,
-       11.6
-      ],
-      "gaps_bars": [
-       15,
-       4
-      ],
-      "shrinking": false,
-      "faster": true,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-02",
-      "excluded_wrong_side_bars": 2
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "broken_support": null,
-    "broken_resistance": null,
-    "ath": 126.62100219726562,
-    "ath_week": "2025-12-01",
-    "ath_dist_pct": -32.0,
-    "atl": 40.0,
-    "atl_week": "2021-03-22",
-    "atl_dist_pct": 115.3,
-    "first_bar": "2021-02-08"
-   },
-   "level_strength": {
-    "support": {
-     "label": "strong",
-     "score": 14.3,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 4,
-     "weeks_in": 7,
-     "tests": 5,
-     "last_touch": "2026-09-28",
-     "dist_pct": -3.3,
-     "evidence": "t4 (H2/L2) w7 last 2026-09-28",
-     "key_strong": true,
-     "key_reason": "heavy consolidation + 3+ bounces",
-     "major_support": true,
-     "major_reason": "long weekly consolidation",
-     "major_kind": "consolidation",
-     "violent_bounce_pct": 13.9,
-     "violent_bounce_episodes": [
-      13.9,
-      6.7
-     ],
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       13.9,
-       7.0,
-       6.7
-      ],
-      "gaps_bars": [
-       5,
-       4
-      ],
-      "shrinking": true,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-30",
-      "excluded_wrong_side_bars": 1
-     }
-    },
-    "resistance": {
-     "label": "strong",
-     "score": 10.7,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 2,
-     "weeks_in": 8,
-     "tests": 5,
-     "last_touch": "2026-11-30",
-     "dist_pct": 2.8,
-     "evidence": "t2 (H2/L0) w8 last 2026-11-30",
-     "key_strong": true,
-     "key_reason": "heavy consolidation + 3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 4,
-      "bounces_pct": [
-       4.0,
-       3.1,
-       4.9,
-       10.0
-      ],
-      "gaps_bars": [
-       3,
-       10,
-       7
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-30",
-      "excluded_wrong_side_bars": 3
-     }
-    }
-   },
-   "sr_near": {
-    "support": false,
-    "resistance": false
-   },
-   "rs20": -4.0,
-   "earnings_next": null,
-   "earnings_in_days": null,
-   "earn_suffix": null,
-   "regime_conflict": false,
-   "align_up": 1,
-   "align_down": 0,
-   "align_detail": {
-    "momentum_turn": {
-     "up": [
-      "W"
-     ]
-    }
-   },
-   "align_breadth_up": 0,
-   "align_breadth_down": 0,
-   "monthly_trend": "mixed",
-   "bearish_fade": false,
-   "monthly_conviction": "high",
-   "monthly_macd_up": false,
-   "fib": {
-    "weekly": {
-     "level": 101.3781,
-     "kind": "resistance",
-     "swing_high": 114.80999755859375,
-     "swing_low": 79.64800262451172,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    },
-    "daily": {
-     "level": 92.3121,
-     "kind": "resistance",
-     "swing_high": 100.13999938964844,
-     "swing_low": 79.64800262451172,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    }
-   },
-   "fib_near": false,
-   "fib_confluent": false,
-   "cmf_daily": -0.22010200622284487,
-   "cmf_weekly": -0.028762023259388668,
-   "cmf_state": "dist",
-   "cmf_accumulating": false,
-   "cmf_distributing": false,
-   "cmf_streak_state": "dist",
-   "cmf_streak_days": 29,
-   "cmf_streak_prev_state": null,
-   "cmf_streak_prev_days": null,
-   "cmf_streak_quiet": false,
-   "momentum_norm": 0.0342,
-   "momentum_icons": 1,
-   "momentum_streak_state": "up",
-   "momentum_streak_days": 3,
-   "momentum_streak_prev_state": null,
-   "momentum_streak_prev_days": null,
-   "insider_avg_buy_price_3m": 81.56,
-   "insider_buy_dollars_3m": 81560,
-   "insider_net_dollars_3m": 81560,
-   "insider_buy_shares_3m": 1000,
-   "insider_dollars_partial": false,
-   "insider_form4": null,
-   "insider_marker": null,
-   "sector_rs_pct": -0.9,
-   "sector_rs_rising": true,
-   "sector_benchmark": "XLE",
-   "rs_3m_pct": 3.2,
-   "rs_dir": "falling",
-   "rs_state": "neutral",
-   "rs_3m": 3.2,
-   "rs_3m_trend": "falling",
-   "rs_bench": "SPY",
-   "rationale": "weekly downtrend, daily RSI 55 mid-range, daily MACD turning up, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; P/E cheap vs own history/sector",
-   "turnaround": null,
-   "area": {
-    "buy": false,
-    "sell": true,
-    "buy_reasons": [],
-    "sell_reasons": [
-     "KDJ stretched (J 116 D)"
-    ]
-   },
-   "sell_zone": {
-    "low": 87.65,
-    "high": 89.42,
-    "extension": false
-   },
-   "sell_trigger": 84.99,
-   "kdj": {
-    "weekly": {
-     "k": 29.5,
-     "d": 28.0,
-     "j": 32.4
-    },
-    "daily": {
-     "k": 74.5,
-     "d": 54.0,
-     "j": 115.5
-    },
-    "4h": {
-     "k": 86.9,
-     "d": 79.0,
-     "j": 102.9
-    }
-   },
-   "structure": {
-    "weekly": "LH/LL",
-    "daily": "LH/LL",
-    "4h": "LH/LL"
-   },
-   "fvg": {
-    "weekly": {
-     "below": {
-      "low": 73.49,
-      "high": 77.41,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 117
-     },
-     "above": {
-      "low": 100.08,
-      "high": 103.55,
-      "partial": true,
-      "filled_pct": 83,
-      "bars_ago": 36
-     },
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "daily": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "4h": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    }
-   },
-   "bos": {
-    "weekly": {
-     "dir": "down",
-     "kind": "bos",
-     "level": 83.25,
-     "bars_ago": 5,
-     "close": 81.27,
-     "volume_confirmed": false,
-     "dist_pct": 2.38,
-     "fresh": true
-    },
-    "daily": {
-     "dir": "down",
-     "kind": "bos",
-     "level": 80.46,
-     "bars_ago": 6,
-     "close": 80.2,
-     "volume_confirmed": true,
-     "dist_pct": 0.32,
-     "fresh": false
-    }
-   },
-   "hl": {
-    "rsi_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "j_extreme": {
-     "weekly": null,
-     "daily": "ob",
-     "4h": null
-    },
-    "aligned": null,
-    "vol_tier": 0,
-    "band_break": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "trigger_proximity_pct": 1.4,
-    "trigger_danger": false,
-    "in_sell_zone": false,
-    "atr_extreme": false,
-    "macd_flip": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "fund_conflict": false,
-    "structure_flip": {
-     "weekly": false,
-     "daily": false,
-     "4h": true
-    },
-    "candle_pattern": {
-     "weekly": null,
-     "daily": {
-      "kind": "bullish_engulfing",
-      "dir": 1,
-      "vol_ratio": 0.26,
-      "vol_ratio_backing": 0.27,
-      "scored": false
-     },
-     "4h": null
-    },
-    "compression": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "chart_pattern": {
-     "weekly": {
-      "kind": "double_bottom",
-      "neckline": 83.0,
-      "fresh_break": true,
-      "scored": false
-     },
-     "daily": {
-      "kind": "double_bottom",
-      "neckline": 88.9,
-      "fresh_break": false,
-      "scored": false
-     },
-     "4h": null
-    },
-    "gap": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "divergence": {
-     "weekly": null,
-     "daily": "bullish",
-     "4h": null
-    },
-    "bos": {
-     "weekly": {
-      "dir": "down",
-      "kind": "bos",
-      "level": 83.25,
-      "bars_ago": 5,
-      "close": 81.27,
-      "volume_confirmed": false,
-      "dist_pct": 2.38,
-      "fresh": true
-     },
-     "daily": {
-      "dir": "down",
-      "kind": "bos",
-      "level": 80.46,
-      "bars_ago": 6,
-      "close": 80.2,
-      "volume_confirmed": true,
-      "dist_pct": 0.32,
-      "fresh": false
-     },
-     "4h": null
-    },
-    "fvg": {
-     "weekly": {
-      "below": {
-       "low": 73.49,
-       "high": 77.41,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 117
-      },
-      "above": {
-       "low": 100.08,
-       "high": 103.55,
-       "partial": true,
-       "filled_pct": 83,
-       "bars_ago": 36
-      },
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "daily": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "4h": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     }
-    },
-    "fvg_near": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "rs20": -4.0,
-    "earnings": null,
-    "trigger_danger_raw": false
-   },
-   "options": {
-    "put_wall": {
-     "strike": 80.0,
-     "oi": 6443,
-     "oi_share": 0.068,
-     "oi_extreme": true,
-     "dist_pct": 7,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.985,
-     "opp_oi": 443,
-     "level_touches": 1,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "call_wall": {
-     "strike": 90.0,
-     "oi": 17278,
-     "oi_share": 0.182,
-     "oi_extreme": true,
-     "dist_pct": 4,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.992,
-     "opp_oi": 1015,
-     "level_touches": 17,
-     "level_broke": true,
-     "level_broke_days": 14,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "max_pain": 84.0,
-    "max_pain_expiry": "2026-12-31",
-    "expiries": [
-     "2026-12-31",
-     "2027-01-08",
-     "2027-01-15",
-     "2027-01-22"
-    ],
-    "total_oi": 94811,
-    "thin": false,
-    "confluence": [],
-    "implied_move": {
-     "pct": 2.38,
-     "expiry": "2026-12-31",
-     "strike": 86.0,
-     "straddle": 2.05
-    },
-    "wall_breaks": [],
-    "wall_expiries": []
-   },
-   "vol_ratio": 0.25990263070132963,
-   "atr_pct": 2.5002769633944175,
-   "atr_pct_rank": 13.94422310756972,
-   "trader_flag": null,
-   "trader_note": null,
-   "trader_lt": false,
-   "trader_shadow": {
-    "target": 79.64800262451172,
-    "rr": 1.98,
-    "would_flag": true
-   },
-   "reco": {
-    "ticker": "EXE",
-    "price": 86.13999938964844,
-    "verdict": "trim",
-    "label": "TRIM",
-    "conviction": "low-medium",
-    "why": [
-     "lower-band curl at major support $83.32 (long weekly consolidation): daily lower band slope +1.0%/wk pointing up (was -0.4% -> +0.6%/wk), daily MACD hist +0.52 turning up, daily KDJ K 74 turning up (D 54)",
-     "bullish daily RSI divergence at support",
-     "weekly EMA10 reclaim (+0.3% vs EMA10, weekly middle slope -1.7%/5w)",
-     "daily double bottom at support, neckline $88.90",
-     "Score 4/10 Mixed",
-     "Value Cheap",
-     "\ud83d\udc8e undervalued",
-     "support $83.32",
-     "resistance $88.53",
-     "daily RSI 55",
-     "in sell area",
-     "monthly trend mixed",
-     "decent S/R area: +3.4% above support $83.32 (key strong score 14.3)",
-     "bullish RSI divergence",
-     "in reclaim/both scan",
-     "P/E cheap vs own history",
-     "daily MACD positive"
-    ],
-    "plan": "trim here \u00b7 rebuy zone $83.32 \u00b7 invalidation close above $89.42",
-    "risks": [
-     "4th test of key support $83.32 in 6m, bounces 14%\u21927% shrinking \u2014 break risk higher, confirmation required",
-     "trend still Down",
-     "money flow distribution",
-     "4th test of key resistance $88.53 in 6m, rejections still strong 4%\u219210% \u2014 no fatigue yet, rejection risk",
-     "weekly middle band falling moderate (-0.34%/wk) \u2014 buy conviction -0.5",
-     "fresh weekly break of structure down",
-     "daily CMF distribution -0.22",
-     "weekly MACD negative"
-    ],
-    "zone_low": null,
-    "zone_high": null,
-    "invalidation": 89.42,
-    "target": 83.32,
-    "targets": [
-     83.32
-    ],
-    "rr": 0.86,
-    "watch_price": 83.32,
-    "setup": "overbought_resistance",
-    "trend": "Down",
-    "index": false,
-    "name_cn": null,
-    "sr_area": {
-     "decent": true,
-     "support": 83.3168,
-     "dist_pct": 3.4,
-     "strength_label": "strong",
-     "score": 14.3,
-     "key_strong": true,
-     "add_exception": true
-    },
-    "invalidation_atr_widened": true,
-    "invalidation_atr_capped": true,
-    "atr_daily": 2.15,
-    "double_pattern": {
-     "kind": "double_bottom",
-     "tf": "daily",
-     "neckline": 88.9,
-     "fresh_break": false
-    },
-    "weekly_guard": {
-     "ema10_dist_pct": 0.34,
-     "ema10_dist_prev_pct": -3.25,
-     "mid_slope5_pct": -1.7,
-     "mid_slope5_prev_pct": -1.23,
-     "slope_flattening": false,
-     "slope_positive": false,
-     "slope_stabilized": false,
-     "no_stabilization": false,
-     "ema10_reclaim": true,
-     "slope_bucket": "down",
-     "slope_pts": -0.5,
-     "slope_pct_wk": -0.34,
-     "angle_bucket": "moderate"
-    },
-    "daily_mid_slope_pct_wk": 0.52,
-    "boll_slopes": {
-     "daily_lower_pct_wk": 0.99,
-     "daily_mid_pct_wk": 0.52,
-     "weekly_lower_pct_wk": -0.71,
-     "weekly_mid_pct_wk": -0.34
-    },
-    "boll_lower_slope": {
-     "daily_pct_wk": 0.99,
-     "weekly_pct_wk": -0.71
-    },
-    "boll_mid_slope": {
-     "daily_pct_wk": 0.52,
-     "weekly_pct_wk": -0.34
-    },
-    "major_support": true,
-    "major_reason": "long weekly consolidation",
-    "boll_guard": {
-     "daily_bands_down": false,
-     "daily_lower_slope_pct_wk": 0.99,
-     "daily_mid_slope_pct_wk": 0.52,
-     "weekly_mid_slope_pct_wk": -0.34,
-     "at_major_support": true,
-     "major_support": true,
-     "major_reason": "long weekly consolidation",
-     "major_kind": "consolidation",
-     "major_below": 83.3168,
-     "capitulation_small_starter": false,
-     "prior_downtrend": true,
-     "prior_downtrend_txt": "weekly middle angle down 6 weeks",
-     "drawdown_60d_pct": -9.25,
-     "weekly_mid_down_weeks": 6.0,
-     "blocked": false
-    },
-    "size_cap_pct": null,
-    "lower_band_curl": {
-     "present": true,
-     "at_major_support": true,
-     "slope_pct_wk": 0.99,
-     "slope_prev_pct_wk": 0.6,
-     "slope_prev2_pct_wk": -0.37,
-     "slope_prev3_pct_wk": -1.47,
-     "slope_leg": true,
-     "macd_leg": true,
-     "kdj_leg": true,
-     "daily_macd_hist": 0.5160933608977218,
-     "daily_kdj_k": 74.5,
-     "daily_kdj_d": 54.0
-    },
-    "weekly_macd_kdj": {
-     "hist": -0.16459916928688756,
-     "hist_prev": -0.42912546083836745,
-     "k": 29.5,
-     "d": 28.0,
-     "j": 32.4,
-     "k_prev": 23.0,
-     "macd_cross_down_bars_ago": 5.0,
-     "macd_cross_down_date": "2026-11-16",
-     "kdj_cross_down_bars_ago": 7.0,
-     "kdj_cross_down_date": "2026-11-02",
-     "fresh_crosses": false,
-     "expanding": false,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "failed_high_guard": {
-     "major_price": 100.14,
-     "major_date": "2026-08-31",
-     "lower_price": 94.92,
-     "lower_date": "2026-10-26",
-     "lower_pct_below": 5.2,
-     "weeks_between": 8,
-     "hist_shrinking": false,
-     "hist_prev2": -0.45437023970863155,
-     "weekly_path": false,
-     "daily_path": false,
-     "daily_hist_shrinking": false,
-     "daily_hist": 0.5160933608977218,
-     "daily_hist_prev": 0.3701201677834298,
-     "daily_hist_prev2": 0.21973706763867273,
-     "daily_hist_prev3": -0.08972258507793995,
-     "daily_kdj_k": 74.5,
-     "daily_kdj_d": 54.0,
-     "daily_kdj_k_prev": 63.2,
-     "down": false,
-     "blocked": false,
-     "curl_override": false,
-     "capitulation_exception": false
-    },
-    "daily_macd_kdj": {
-     "hist": 0.5160933608977218,
-     "hist_prev": 0.3701201677834298,
-     "hist_prev2": 0.21973706763867273,
-     "hist_prev3": -0.08972258507793995,
-     "hist_shrinking_3plus": false,
-     "k": 74.5,
-     "d": 54.0,
-     "j": 115.5,
-     "k_prev": 63.2,
-     "down": false,
-     "weekly_kdj_down": false,
-     "context": true,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "resistance_checkpoint": {
-     "checkpoint": 88.5335,
-     "checkpoint_kind": "resistance",
-     "dist_below_pct": 2.7,
-     "daily_boll_mid": 84.24099998474121,
-     "bounce_20d_low_pct": 8.15,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "lower_band_sticking": {
-     "pct_b_d": 0.7010699660526449,
-     "sticking": false,
-     "eth_bands_down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "divergence_daily": "bullish",
-    "price_action": {
-     "hammer": null,
-     "shooting_star": null,
-     "gap_held_up": null,
-     "gap_held_down": null
-    },
-    "regime_down": false,
-    "cooldown": null,
-    "sr_fatigue": {
-     "support": {
-      "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       13.9,
-       7.0,
-       6.7
-      ],
-      "gaps_bars": [
-       5,
-       4
-      ],
-      "shrinking": true,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-30",
-      "excluded_wrong_side_bars": 1,
-      "key_strong": true,
-      "key_reason": "heavy consolidation + 3+ bounces",
-      "active": true
-     },
-     "resistance": {
-      "side": "resistance",
-      "tests_6m": 4,
-      "bounces_pct": [
-       4.0,
-       3.1,
-       4.9,
-       10.0
-      ],
-      "gaps_bars": [
-       3,
-       10,
-       7
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-30",
-      "excluded_wrong_side_bars": 3,
-      "key_strong": true,
-      "key_reason": "heavy consolidation + 3+ bounces",
-      "active": false
-     }
-    },
-    "confirmation_types": [
-     "reclaim_ema20",
-     "above_ema20_sma50",
-     "momentum_flip_up",
-     "double_bottom_sr",
-     "sr_fatigue_support",
-     "weekly_ema10_reclaim",
-     "weekly_mid_slope_down",
-     "major_support_consolidation",
-     "lower_band_curl",
-     "div_bull_daily",
-     "sr_area"
-    ],
-    "confirmation_families": [
-     "divergence",
-     "lower_band_curl",
-     "momentum",
-     "reclaim"
-    ],
-    "data_used": [
-     "align_up",
-     "analyst_target",
-     "atr_pct",
-     "beta",
-     "biases",
-     "bos",
-     "bw_pct_rank",
-     "candle",
-     "chart",
-     "cmf_daily",
-     "cmf_streak",
-     "cmf_weekly",
-     "days_to_cover",
-     "divergence",
-     "earn_surprise",
-     "est_rev_pct",
-     "f13_net",
-     "fcf_yield",
-     "fcf_yoy",
-     "forward_pe",
-     "fv_pct",
-     "health_dots",
-     "insider_avg_buy_price",
-     "insider_net",
-     "int_coverage",
-     "macd_d",
-     "macd_w",
-     "momentum_icons",
-     "momentum_streak",
-     "monthly_trend",
-     "options",
-     "pct_b_d",
-     "pct_b_w",
-     "pe",
-     "pe_highlight",
-     "regime_conflict",
-     "resistance",
-     "revenue_growth",
-     "roic",
-     "rs20",
-     "rs_3m_pct",
-     "rsi_d",
-     "rsi_w",
-     "score",
-     "sector_rs_pct",
-     "short_pct",
-     "specials",
-     "sr_fatigue",
-     "structure_d",
-     "support",
-     "value_verdict",
-     "vix_level",
-     "vol_ratio"
-    ],
-    "counter_evidence": "4th test of key support $83.32 in 6m, bounces 14%\u21927% shrinking \u2014 break risk higher, confirmation required",
-    "sell_trend_gate": {
-     "strong_uptrend": false,
-     "weekly_slope_positive": false,
-     "above_weekly_ema10": true,
-     "weekly_higher_highs": false,
-     "monthly_up": false,
-     "rejection": false,
-     "blowoff_legs": false,
-     "trim_cooldown": null,
-     "gated": false
-    },
-    "stage": null,
-    "next_trigger": "rebuy at support zone",
-    "headline": "EXE TRIM low-medium \u00b7 $86.14 \u00b7 rebuy $83.32",
-    "plan_row": "Rebuy $83.32 \u00b7 Invalid $89.42",
-    "why_bullets": [
-     "Price: lower-band curl at major support $83.32, daily double bottom at support, resistance $88.53",
-     "Trend: bullish daily RSI divergence at support, weekly EMA10 reclaim, daily RSI 55",
-     "Value: Score 4/10 Mixed, Value Cheap, \ud83d\udc8e undervalued"
-    ],
-    "risk_line": "Risk: 4th test of key support $83.32 in 6m, bounces 14%\u21927% shrinking; trend still Down",
-    "changed_line": "",
-    "form4_line": ""
-   },
-   "warning": {
-    "ticker": "EXE",
-    "kind": "downside",
-    "risk_score": 3,
-    "fund_boost": 0,
-    "vote": -2,
-    "why": "weekly bearish; daily EMA50 rolling over",
-    "confirm_level": 84.99,
-    "grouped_lines": [
-     "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    ],
-    "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-   },
-   "warnings": [
-    {
-     "ticker": "EXE",
-     "kind": "downside",
-     "risk_score": 3,
-     "fund_boost": 0,
-     "vote": -2,
-     "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 84.99,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
     }
    ],
    "squeeze": null,
@@ -98943,7 +99859,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 180.0,
      "oi": 111,
-     "oi_share": 0.203,
+     "oi_share": 0.101,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -98960,8 +99876,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 210.0,
-     "oi": 270,
-     "oi_share": 0.495,
+     "oi": 340,
+     "oi_share": 0.309,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
@@ -98981,7 +99897,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 546,
+    "total_oi": 1100,
     "thin": true,
     "confluence": [
      "call wall \u2248 resistance"
@@ -99024,8 +99940,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "weekly middle band turning up (+0.71%/wk)",
      "timeframes bullish 3/3",
      "weekly CMF accumulation +0.16",
-     "sector RS +9% leader",
-     "revenue growth +42%"
+     "in pullback scan",
+     "sector RS +9% leader"
     ],
     "plan": "trim here \u00b7 rebuy zone $183.85 \u00b7 invalidation close above $210.74",
     "risks": [
@@ -99319,6 +100235,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "score",
      "sector_rs_pct",
      "short_pct",
+     "specials",
      "sr_fatigue",
      "structure_d",
      "support",
@@ -99874,8 +100791,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 145.0,
-     "oi": 474,
-     "oi_share": 0.444,
+     "oi": 475,
+     "oi_share": 0.391,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
@@ -99892,8 +100809,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 160.0,
-     "oi": 185,
-     "oi_share": 0.173,
+     "oi": 327,
+     "oi_share": 0.269,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
@@ -99913,7 +100830,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1067,
+    "total_oi": 1215,
     "thin": true,
     "confluence": [],
     "wall_breaks": [],
@@ -100817,7 +101734,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 115.0,
      "oi": 1529,
-     "oi_share": 0.057,
+     "oi_share": 0.056,
      "oi_extreme": true,
      "dist_pct": 34,
      "near": false,
@@ -100834,8 +101751,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 4132,
-     "oi_share": 0.153,
+     "oi": 4120,
+     "oi_share": 0.152,
      "oi_extreme": true,
      "dist_pct": 26,
      "near": false,
@@ -100850,12 +101767,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 175.0,
+    "max_pain": 170.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 26921,
+    "total_oi": 27078,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -101843,15 +102760,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 35.0,
-     "oi": 30291,
-     "oi_share": 0.071,
+     "oi": 30299,
+     "oi_share": 0.069,
      "oi_extreme": true,
      "dist_pct": 32,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.999,
-     "opp_oi": 2496,
+     "opp_oi": 2252,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -101860,24 +102777,24 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 60.0,
-     "oi": 26349,
-     "oi_share": 0.062,
+     "strike": 55.0,
+     "oi": 33634,
+     "oi_share": 0.076,
      "oi_extreme": true,
-     "dist_pct": 17,
+     "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.945,
-     "opp_oi": 14112,
-     "level_touches": 36,
+     "top_expiry_share": 0.979,
+     "opp_oi": 10844,
+     "level_touches": 38,
      "level_broke": true,
-     "level_broke_days": 33,
+     "level_broke_days": 38,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 53.0,
+    "max_pain": 52.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -101885,14 +102802,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 424776,
+    "total_oi": 440820,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.69,
+     "pct": 3.66,
      "expiry": "2026-12-31",
      "strike": 51.0,
-     "straddle": 1.89
+     "straddle": 1.88
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -102897,15 +103814,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 45.0,
-     "oi": 3169,
-     "oi_share": 0.145,
+     "oi": 3189,
+     "oi_share": 0.149,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1471,
+     "opp_oi": 2177,
      "level_touches": 22,
      "level_broke": true,
      "level_broke_days": 17,
@@ -102915,15 +103832,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 47.0,
-     "oi": 7109,
-     "oi_share": 0.326,
+     "oi": 7130,
+     "oi_share": 0.332,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 196,
+     "opp_oi": 201,
      "level_touches": 23,
      "level_broke": true,
      "level_broke_days": 17,
@@ -102936,7 +103853,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 21831,
+    "total_oi": 21453,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
@@ -103645,8 +104562,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 483.29998779296875,
      "swing_low": 254.2100067138672,
      "near": false,
-     "confluent": true,
-     "confluent_with": "put wall"
+     "confluent": false,
+     "confluent_with": null
     },
     "daily": {
      "level": 412.9891,
@@ -103917,34 +104834,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 340.0,
-     "oi": 268,
-     "oi_share": 0.034,
-     "oi_extreme": false,
-     "dist_pct": 24,
+     "strike": 400.0,
+     "oi": 465,
+     "oi_share": 0.05,
+     "oi_extreme": true,
+     "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 54,
-     "level_touches": 23,
+     "opp_oi": 539,
+     "level_touches": 34,
      "level_broke": true,
-     "level_broke_days": 23,
+     "level_broke_days": 31,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 520.0,
-     "oi": 310,
-     "oi_share": 0.04,
+     "strike": 550.0,
+     "oi": 345,
+     "oi_share": 0.037,
      "oi_extreme": false,
-     "dist_pct": 16,
+     "dist_pct": 22,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 4,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -103952,19 +104869,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 370.0,
+    "max_pain": 400.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7782,
+    "total_oi": 9392,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 8.1,
+     "pct": 8.14,
      "expiry": "2027-01-15",
      "strike": 450.0,
-     "straddle": 36.45
+     "straddle": 36.65
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -104906,14 +105823,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 1120.0,
      "oi": 387,
-     "oi_share": 0.065,
+     "oi_share": 0.061,
      "oi_extreme": true,
      "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 44,
+     "opp_oi": 38,
      "level_touches": 21,
      "level_broke": true,
      "level_broke_days": 16,
@@ -104922,36 +105839,36 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 2400.0,
-     "oi": 175,
-     "oi_share": 0.029,
+     "strike": 1240.0,
+     "oi": 208,
+     "oi_share": 0.033,
      "oi_extreme": false,
-     "dist_pct": 101,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 107,
+     "level_touches": 30,
+     "level_broke": true,
+     "level_broke_days": 27,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 1240.0,
+    "max_pain": 1220.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 5964,
+    "total_oi": 6316,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 9.55,
+     "pct": 9.57,
      "expiry": "2027-01-15",
      "strike": 1200.0,
-     "straddle": 113.8
+     "straddle": 114.05
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -105875,7 +106792,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 45.0,
      "oi": 68,
-     "oi_share": 0.084,
+     "oi_share": 0.065,
      "oi_extreme": true,
      "dist_pct": 32,
      "near": false,
@@ -105892,15 +106809,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 70.0,
-     "oi": 27,
-     "oi_share": 0.033,
-     "oi_extreme": false,
+     "oi": 269,
+     "oi_share": 0.258,
+     "oi_extreme": true,
      "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1,
+     "opp_oi": 2,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -105913,7 +106830,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 810,
+    "total_oi": 1044,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -106851,16 +107768,16 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 50.0,
-     "oi": 4733,
-     "oi_share": 0.202,
+     "strike": 60.0,
+     "oi": 5134,
+     "oi_share": 0.18,
      "oi_extreme": true,
-     "dist_pct": 33,
+     "dist_pct": 19,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 633,
+     "opp_oi": 291,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -106870,15 +107787,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 75.0,
-     "oi": 2999,
-     "oi_share": 0.128,
+     "oi": 2753,
+     "oi_share": 0.097,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 9,
+     "opp_oi": 314,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -106891,14 +107808,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 23412,
+    "total_oi": 28502,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.9,
+     "pct": 5.77,
      "expiry": "2027-01-15",
      "strike": 75.0,
-     "straddle": 4.38
+     "straddle": 4.28
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -107764,9 +108681,9 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 105.0,
-     "oi": 11,
-     "oi_share": 0.134,
-     "oi_extreme": true,
+     "oi": 14,
+     "oi_share": 0.014,
+     "oi_extreme": false,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
@@ -107782,8 +108699,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 115.0,
-     "oi": 37,
-     "oi_share": 0.451,
+     "oi": 64,
+     "oi_share": 0.062,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
@@ -107803,7 +108720,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 82,
+    "total_oi": 1035,
     "thin": true,
     "confluence": [],
     "wall_breaks": [],
@@ -108750,14 +109667,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 65.0,
-     "oi": 3555,
-     "oi_share": 0.045,
+     "oi": 3558,
+     "oi_share": 0.042,
      "oi_extreme": false,
      "dist_pct": 68,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
+     "top_expiry_share": 0.999,
      "opp_oi": 110,
      "level_touches": 0,
      "level_broke": false,
@@ -108768,15 +109685,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 1698,
+     "oi": 1912,
      "oi_share": 0.022,
      "oi_extreme": false,
      "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.912,
-     "opp_oi": 3,
+     "top_expiry_share": 0.832,
+     "opp_oi": 1,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -108784,7 +109701,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 165.0,
+    "max_pain": 175.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -108792,14 +109709,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 78891,
+    "total_oi": 85567,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.29,
+     "pct": 4.28,
      "expiry": "2026-12-31",
      "strike": 202.5,
-     "straddle": 8.68
+     "straddle": 8.65
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -109178,6 +110095,962 @@ window.__BOLLINGER_TA_CARDS__ = {
    "macro_notes": [
     "Rates headwind (10Y rising)"
    ]
+  },
+  "FTV": {
+   "ticker": "FTV",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 65.05000305175781,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Bullish",
+    "4h": "Neutral"
+   },
+   "rsi_w": 56.882849053050485,
+   "rsi_d": 51.34937487843871,
+   "rsi_4h": 54.7395979439243,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": 1,
+    "daily": -1,
+    "4h": 1
+   },
+   "support": 62.7167,
+   "resistance": 68.91,
+   "support_tactical": 61.52000045776367,
+   "resistance_tactical": 68.87999725341797,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 62.0895,
+     "hi": 63.3439,
+     "center": 62.7167,
+     "kind": "shelf",
+     "score": 15.0,
+     "evidence": "t5 (H5/L0) w6 last 2026-06-08",
+     "dist_pct": -3.6,
+     "touches": 5,
+     "weeks_in": 6,
+     "tests": 4,
+     "last_touch": "2026-06-08",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2025-01-27",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       null
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "resistance": {
+     "lo": 68.2209,
+     "hi": 69.5991,
+     "center": 68.91,
+     "kind": "shelf",
+     "score": 7.3,
+     "evidence": "t2 (H2/L0) w1 last 2026-11-30",
+     "dist_pct": 5.9,
+     "touches": 2,
+     "weeks_in": 1,
+     "tests": 2,
+     "last_touch": "2026-11-30",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-11-02",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       10.7
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "next_support": {
+     "lo": 59.2605,
+     "hi": 60.4577,
+     "center": 59.8591,
+     "kind": "shelf",
+     "score": 15.7,
+     "evidence": "t4 (H4/L0) w14 last 2024-11-25",
+     "dist_pct": -8.0,
+     "touches": 4,
+     "weeks_in": 14,
+     "tests": 4,
+     "last_touch": "2024-11-25",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-05-13",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 3,
+      "bounces_pct": [
+       7.9,
+       2.9,
+       15.2
+      ],
+      "gaps_bars": [
+       7,
+       11
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-26",
+      "excluded_wrong_side_bars": 2
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation; old weekly base zone, origin 2024-05-13",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "next_resistance": null,
+    "broken_support": null,
+    "broken_resistance": null,
+    "ath": 68.94000244140625,
+    "ath_week": "2026-11-02",
+    "ath_dist_pct": -5.6,
+    "atl": 23.528076171875,
+    "atl_week": "2020-03-16",
+    "atl_dist_pct": 176.5,
+    "first_bar": "2016-07-04"
+   },
+   "level_strength": {
+    "support": {
+     "label": "strong",
+     "score": 15.0,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 5,
+     "weeks_in": 6,
+     "tests": 4,
+     "last_touch": "2026-06-08",
+     "dist_pct": -3.6,
+     "evidence": "t5 (H5/L0) w6 last 2026-06-08",
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       null
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1
+     }
+    },
+    "resistance": {
+     "label": "weak",
+     "score": 7.3,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 1,
+     "tests": 2,
+     "last_touch": "2026-11-30",
+     "dist_pct": 5.9,
+     "evidence": "t2 (H2/L0) w1 last 2026-11-30",
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       10.7
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": -4.9,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 1,
+   "align_down": 1,
+   "align_detail": {
+    "momentum_turn": {
+     "down": [
+      "W"
+     ]
+    },
+    "rsi_state": {
+     "up": [
+      "D"
+     ]
+    }
+   },
+   "align_breadth_up": 0,
+   "align_breadth_down": 0,
+   "monthly_trend": "up",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": true,
+   "fib": {
+    "weekly": {
+     "level": 58.7368,
+     "kind": "support",
+     "swing_high": 68.94000244140625,
+     "swing_low": 52.43000030517578,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 59.7893,
+     "kind": "support",
+     "swing_high": 68.94000244140625,
+     "swing_low": 54.132999420166016,
+     "near": false,
+     "confluent": true,
+     "confluent_with": "put wall"
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": true,
+   "cmf_daily": -0.08159643262047267,
+   "cmf_weekly": 0.04529127555479745,
+   "cmf_state": "dist",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "dist",
+   "cmf_streak_days": 13,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": 0.4888,
+   "momentum_icons": 4,
+   "momentum_streak_state": "down",
+   "momentum_streak_days": 14,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -4837600,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": 30.6,
+   "sector_rs_rising": true,
+   "sector_benchmark": "XLK",
+   "rs_3m_pct": 20.0,
+   "rs_dir": "rising",
+   "rs_state": "leader",
+   "rs_3m": 20.0,
+   "rs_3m_trend": "rising",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 51 mid-range, 4H MACD positive and rising",
+   "fundamentals_note": "conflict \u2014 price 145% above fair value; P/E expensive vs own history/sector",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": false,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 68.22,
+    "high": 69.6,
+    "extension": false
+   },
+   "sell_trigger": 64.44,
+   "kdj": {
+    "weekly": {
+     "k": 65.8,
+     "d": 70.2,
+     "j": 57.0
+    },
+    "daily": {
+     "k": 68.8,
+     "d": 50.2,
+     "j": 105.9
+    },
+    "4h": {
+     "k": 80.1,
+     "d": 73.3,
+     "j": 93.8
+    }
+   },
+   "structure": {
+    "weekly": "mixed",
+    "daily": "LH/LL",
+    "4h": "LH/LL"
+   },
+   "fvg": {
+    "weekly": {
+     "below": {
+      "low": 60.94,
+      "high": 64.44,
+      "partial": true,
+      "filled_pct": 83,
+      "bars_ago": 7
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 61.02,
+      "high": 63.19,
+      "partial": true,
+      "filled_pct": 77,
+      "bars_ago": 40
+     },
+     "above": {
+      "low": 64.94,
+      "high": 65.96,
+      "partial": true,
+      "filled_pct": 33,
+      "bars_ago": 9
+     },
+     "below_virgin": {
+      "low": 58.88,
+      "high": 59.64,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 43
+     },
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "break",
+     "level": 65.64,
+     "bars_ago": 6,
+     "close": 67.92,
+     "volume_confirmed": false,
+     "dist_pct": 3.48,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "down",
+     "kind": "bos",
+     "level": 63.89,
+     "bars_ago": 8,
+     "close": 62.84,
+     "volume_confirmed": false,
+     "dist_pct": 1.64,
+     "fresh": false
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": null,
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "trigger_proximity_pct": 0.9,
+    "trigger_danger": true,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": true
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 56.27,
+      "fresh_break": true,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 62.62,
+      "fresh_break": true,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "break",
+      "level": 65.64,
+      "bars_ago": 6,
+      "close": 67.92,
+      "volume_confirmed": false,
+      "dist_pct": 3.48,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "down",
+      "kind": "bos",
+      "level": 63.89,
+      "bars_ago": 8,
+      "close": 62.84,
+      "volume_confirmed": false,
+      "dist_pct": 1.64,
+      "fresh": false
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": {
+       "low": 60.94,
+       "high": 64.44,
+       "partial": true,
+       "filled_pct": 83,
+       "bars_ago": 7
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 61.02,
+       "high": 63.19,
+       "partial": true,
+       "filled_pct": 77,
+       "bars_ago": 40
+      },
+      "above": {
+       "low": 64.94,
+       "high": 65.96,
+       "partial": true,
+       "filled_pct": 33,
+       "bars_ago": 9
+      },
+      "below_virgin": {
+       "low": 58.88,
+       "high": 59.64,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 43
+      },
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": true,
+     "daily": true,
+     "4h": false
+    },
+    "rs20": -4.9,
+    "earnings": null,
+    "trigger_danger_raw": true
+   },
+   "options": {
+    "put_wall": {
+     "strike": 60.0,
+     "oi": 37,
+     "oi_share": 0.018,
+     "oi_extreme": false,
+     "dist_pct": 8,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 0,
+     "level_touches": 22,
+     "level_broke": true,
+     "level_broke_days": 19,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 70.0,
+     "oi": 1920,
+     "oi_share": 0.943,
+     "oi_extreme": true,
+     "dist_pct": 8,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 0,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 65.0,
+    "max_pain_expiry": "2027-01-15",
+    "expiries": [
+     "2027-01-15"
+    ],
+    "total_oi": 2035,
+    "thin": true,
+    "confluence": [],
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.2127812327185587,
+   "atr_pct": 1.9968979121206154,
+   "atr_pct_rank": 11.155378486055776,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": null,
+   "reco": {
+    "ticker": "FTV",
+    "price": 65.05000305175781,
+    "verdict": "watch",
+    "label": "WATCH",
+    "conviction": "low-medium",
+    "why": [
+     "at major support $62.72 (long weekly consolidation) \u2014 daily Bollinger lower -0.4%/wk + middle -0.3%/wk sloping down, major support exception",
+     "daily double bottom at support, neckline $62.62",
+     "Score 7/10 Solid",
+     "Value Fair",
+     "145% above fair value",
+     "support $62.72",
+     "resistance $68.91",
+     "daily RSI 51",
+     "monthly trend up",
+     "weekly middle band turning up (+0.34%/wk)",
+     "decent S/R area: +3.7% above support $62.72 (key strong score 15.0)",
+     "timeframes bullish 2/3",
+     "weekly MACD positive",
+     "unfilled bullish FVG below",
+     "sector RS +31% leader"
+    ],
+    "plan": "not at this price \u00b7 watch $62.72\u2013$64.60 (support)",
+    "risks": [
+     "money flow distribution",
+     "daily CMF distribution -0.08",
+     "P/E expensive vs own history",
+     "daily MACD negative"
+    ],
+    "zone_low": 62.72,
+    "zone_high": 64.6,
+    "invalidation": 62.09,
+    "target": 68.91,
+    "targets": [
+     68.91
+    ],
+    "rr": 1.3,
+    "watch_price": 62.72,
+    "setup": "quality_watch",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": true,
+     "support": 62.7167,
+     "dist_pct": 3.7,
+     "strength_label": "strong",
+     "score": 15.0,
+     "key_strong": true,
+     "add_exception": true
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 1.3,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "daily",
+     "neckline": 62.62,
+     "fresh_break": false
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": 1.27,
+     "ema10_dist_prev_pct": 0.64,
+     "mid_slope5_pct": 1.71,
+     "mid_slope5_prev_pct": 1.67,
+     "slope_flattening": true,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": false,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.34,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": -0.32,
+    "boll_slopes": {
+     "daily_lower_pct_wk": -0.42,
+     "daily_mid_pct_wk": -0.32,
+     "weekly_lower_pct_wk": -0.17,
+     "weekly_mid_pct_wk": 0.34
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": -0.42,
+     "weekly_pct_wk": -0.17
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": -0.32,
+     "weekly_pct_wk": 0.34
+    },
+    "major_support": true,
+    "major_reason": "long weekly consolidation",
+    "boll_guard": {
+     "daily_bands_down": true,
+     "daily_lower_slope_pct_wk": -0.42,
+     "daily_mid_slope_pct_wk": -0.32,
+     "weekly_mid_slope_pct_wk": 0.34,
+     "at_major_support": true,
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "major_below": 59.8591,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-6% below 60d high, weekly middle down 0w, -6% below ATH)",
+     "drawdown_60d_pct": -5.64,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": false
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": true,
+     "slope_pct_wk": -0.42,
+     "slope_prev_pct_wk": -0.72,
+     "slope_prev2_pct_wk": -1.29,
+     "slope_prev3_pct_wk": -2.33,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": -0.10677088983305277,
+     "daily_kdj_k": 68.8,
+     "daily_kdj_d": 50.2
+    },
+    "weekly_macd_kdj": {
+     "hist": 0.3478096514415223,
+     "hist_prev": 0.46358320594042657,
+     "k": 65.8,
+     "d": 70.2,
+     "j": 57.0,
+     "k_prev": 70.1,
+     "macd_cross_down_bars_ago": 21.0,
+     "macd_cross_down_date": "2026-07-27",
+     "kdj_cross_down_bars_ago": 1.0,
+     "kdj_cross_down_date": "2026-12-14",
+     "fresh_crosses": false,
+     "expanding": true,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": true,
+     "hist_prev2": 0.648684834726055,
+     "weekly_path": true,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": -0.10677088983305277,
+     "daily_hist_prev": -0.20011296541655874,
+     "daily_hist_prev2": -0.2931016409831306,
+     "daily_hist_prev3": -0.3856041733680128,
+     "daily_kdj_k": 68.8,
+     "daily_kdj_d": 50.2,
+     "daily_kdj_k_prev": 56.1,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": -0.10677088983305277,
+     "hist_prev": -0.20011296541655874,
+     "hist_prev2": -0.2931016409831306,
+     "hist_prev3": -0.3856041733680128,
+     "hist_shrinking_3plus": false,
+     "k": 68.8,
+     "d": 50.2,
+     "j": 105.9,
+     "k_prev": 56.1,
+     "down": false,
+     "weekly_kdj_down": true,
+     "context": true,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 65.35399990081787,
+     "checkpoint_kind": "daily Bollinger middle band",
+     "dist_below_pct": 0.47,
+     "daily_boll_mid": 65.35399990081787,
+     "bounce_20d_low_pct": 5.74,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.4603952341848132,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       null
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 1,
+      "key_strong": true,
+      "key_reason": "heavy consolidation + 3+ bounces",
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       10.7
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 0,
+      "key_strong": false,
+      "key_reason": null,
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "above_ema20_sma50",
+     "double_bottom_sr",
+     "weekly_mid_slope_up",
+     "major_support_consolidation",
+     "sr_area"
+    ],
+    "confirmation_families": [
+     "reclaim"
+    ],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_above",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "margin_trend",
+     "momentum_icons",
+     "momentum_streak",
+     "monthly_trend",
+     "nd_ebitda",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "roic",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "daily CMF distribution -0.08",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "stage": 0,
+    "next_trigger": "washout at watch price $62.72 (RSI/KDJ extreme, divergence, engulfing+volume)",
+    "headline": "FTV WATCH low-medium \u00b7 $65.05 \u00b7 watch $62.72",
+    "plan_row": "Buy zone $62.72\u2013$64.60 \u00b7 Invalid $62.09 \u00b7 Target $68.91 \u00b7 RR 1.3\u00d7",
+    "why_bullets": [
+     "Price: at major support $62.72, daily double bottom at support, resistance $68.91",
+     "Trend: daily RSI 51, monthly trend up, weekly middle band turning up",
+     "Value: Score 7/10 Solid, Value Fair, 145% above fair value"
+    ],
+    "risk_line": "Risk: money flow distribution; daily CMF distribution -0.08",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": null,
+   "squeeze_coil": null,
+   "changes": []
   },
   "GEN": {
    "ticker": "GEN",
@@ -109741,15 +111614,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 30.0,
-     "oi": 2573,
-     "oi_share": 0.108,
+     "oi": 2589,
+     "oi_share": 0.109,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1339,
+     "opp_oi": 1250,
      "level_touches": 44,
      "level_broke": true,
      "level_broke_days": 34,
@@ -109759,7 +111632,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 33.0,
-     "oi": 3337,
+     "oi": 3341,
      "oi_share": 0.141,
      "oi_extreme": true,
      "dist_pct": 1,
@@ -109767,7 +111640,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1908,
+     "opp_oi": 1707,
      "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
@@ -109780,7 +111653,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 23726,
+    "total_oi": 23761,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -110716,15 +112589,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 150.0,
-     "oi": 2554,
-     "oi_share": 0.04,
+     "oi": 2592,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.983,
-     "opp_oi": 5135,
+     "top_expiry_share": 0.968,
+     "opp_oi": 5608,
      "level_touches": 14,
      "level_broke": true,
      "level_broke_days": 8,
@@ -110734,14 +112607,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 170.0,
-     "oi": 10741,
-     "oi_share": 0.169,
+     "oi": 10580,
+     "oi_share": 0.155,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.981,
+     "top_expiry_share": 0.977,
      "opp_oi": 600,
      "level_touches": 27,
      "level_broke": true,
@@ -110750,7 +112623,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 162.5,
+    "max_pain": 160.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -110758,14 +112631,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 63638,
+    "total_oi": 68338,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.44,
+     "pct": 2.42,
      "expiry": "2026-12-31",
      "strike": 162.5,
-     "straddle": 3.98
+     "straddle": 3.96
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -111418,12 +113291,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 42.20000076293945,
      "swing_low": 29.489999771118164,
      "near": false,
-     "confluent": false,
-     "confluent_with": null
+     "confluent": true,
+     "confluent_with": "call wall"
     }
    },
    "fib_near": false,
-   "fib_confluent": false,
+   "fib_confluent": true,
    "cmf_daily": -0.3503061464224208,
    "cmf_weekly": -0.07500042581245803,
    "cmf_state": "dist",
@@ -111682,15 +113555,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 30.0,
-     "oi": 7178,
-     "oi_share": 0.097,
+     "oi": 7576,
+     "oi_share": 0.101,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1106,
+     "opp_oi": 1735,
      "level_touches": 2,
      "level_broke": true,
      "level_broke_days": 1,
@@ -111699,33 +113572,31 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 35.0,
-     "oi": 5840,
-     "oi_share": 0.079,
+     "strike": 37.5,
+     "oi": 5780,
+     "oi_share": 0.077,
      "oi_extreme": true,
-     "dist_pct": 13,
+     "dist_pct": 21,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 3168,
-     "level_touches": 16,
-     "level_broke": true,
-     "level_broke_days": 10,
-     "virgin": false,
+     "opp_oi": 900,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 37.5,
+    "max_pain": 35.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 74313,
+    "total_oi": 75166,
     "thin": false,
-    "confluence": [
-     "call wall \u2248 sell zone"
-    ],
+    "confluence": [],
     "implied_move": {
      "pct": 6.3,
      "expiry": "2027-01-15",
@@ -112669,15 +114540,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 145.0,
-     "oi": 620,
-     "oi_share": 0.251,
+     "oi": 623,
+     "oi_share": 0.252,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 301,
+     "opp_oi": 302,
      "level_touches": 56,
      "level_broke": true,
      "level_broke_days": 55,
@@ -112690,7 +114561,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2472,
+    "total_oi": 2473,
     "thin": true,
     "confluence": [
      "put wall \u2248 support"
@@ -114785,15 +116656,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 60.0,
-     "oi": 7659,
-     "oi_share": 0.072,
+     "oi": 7639,
+     "oi_share": 0.063,
      "oi_extreme": true,
      "dist_pct": 35,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
-     "opp_oi": 4360,
+     "top_expiry_share": 1.0,
+     "opp_oi": 4345,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -114803,15 +116674,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 92.5,
-     "oi": 3190,
-     "oi_share": 0.03,
+     "oi": 2970,
+     "oi_share": 0.025,
      "oi_extreme": false,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 456,
+     "opp_oi": 460,
      "level_touches": 2,
      "level_broke": false,
      "level_broke_days": 0,
@@ -114819,7 +116690,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 82.0,
+    "max_pain": 84.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -114827,14 +116698,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 106603,
+    "total_oi": 120618,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.6,
+     "pct": 2.63,
      "expiry": "2026-12-31",
      "strike": 92.0,
-     "straddle": 2.38
+     "straddle": 2.41
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -115804,34 +117675,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 230.0,
-     "oi": 876,
-     "oi_share": 0.036,
+     "strike": 210.0,
+     "oi": 949,
+     "oi_share": 0.035,
      "oi_extreme": false,
-     "dist_pct": 4,
+     "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.994,
-     "opp_oi": 1046,
-     "level_touches": 62,
+     "top_expiry_share": 0.98,
+     "opp_oi": 312,
+     "level_touches": 44,
      "level_broke": true,
-     "level_broke_days": 60,
+     "level_broke_days": 39,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 280.0,
-     "oi": 824,
-     "oi_share": 0.034,
+     "strike": 260.0,
+     "oi": 850,
+     "oi_share": 0.031,
      "oi_extreme": false,
-     "dist_pct": 17,
+     "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.993,
-     "opp_oi": 2,
+     "top_expiry_share": 0.951,
+     "opp_oi": 17,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -115839,7 +117710,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 205.0,
+    "max_pain": 215.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -115847,16 +117718,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 24564,
+    "total_oi": 27326,
     "thin": false,
-    "confluence": [
-     "put wall \u2248 support"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 6.19,
+     "pct": 4.86,
      "expiry": "2026-12-31",
-     "strike": 250.0,
-     "straddle": 14.83
+     "strike": 240.0,
+     "straddle": 11.65
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -118143,15 +120012,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 225.0,
-     "oi": 78716,
-     "oi_share": 0.065,
+     "oi": 78699,
+     "oi_share": 0.062,
      "oi_extreme": true,
      "dist_pct": 23,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.992,
-     "opp_oi": 1537,
+     "opp_oi": 1535,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -118161,15 +120030,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 300.0,
-     "oi": 103135,
-     "oi_share": 0.086,
+     "oi": 111948,
+     "oi_share": 0.088,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.862,
-     "opp_oi": 18250,
+     "top_expiry_share": 0.801,
+     "opp_oi": 18511,
      "level_touches": 27,
      "level_broke": true,
      "level_broke_days": 24,
@@ -118177,26 +120046,28 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 280.0,
+    "max_pain": 285.0,
     "max_pain_expiry": "2026-12-28",
     "expiries": [
      "2026-12-28",
      "2026-12-30",
      "2026-12-31",
+     "2027-01-04",
+     "2027-01-06",
      "2027-01-08",
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 1203351,
+    "total_oi": 1265807,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 1.43,
+     "pct": 1.32,
      "expiry": "2026-12-28",
-     "strike": 295.0,
-     "straddle": 4.2
+     "strike": 292.5,
+     "straddle": 3.86
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -120619,7 +122490,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 1280.0,
      "oi": 559,
-     "oi_share": 0.126,
+     "oi_share": 0.125,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -120636,15 +122507,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 1460.0,
-     "oi": 127,
-     "oi_share": 0.029,
+     "oi": 118,
+     "oi_share": 0.026,
      "oi_extreme": false,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 10,
+     "opp_oi": 19,
      "level_touches": 14,
      "level_broke": true,
      "level_broke_days": 11,
@@ -120652,19 +122523,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 1290.0,
+    "max_pain": 1300.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4438,
+    "total_oi": 4486,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 4.04,
+     "pct": 3.99,
      "expiry": "2027-01-15",
      "strike": 1440.0,
-     "straddle": 57.85
+     "straddle": 57.25
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -121684,27 +123555,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 25.0,
-     "oi": 14306,
-     "oi_share": 0.071,
+     "strike": 30.0,
+     "oi": 11606,
+     "oi_share": 0.058,
      "oi_extreme": true,
-     "dist_pct": 19,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.996,
-     "opp_oi": 921,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "top_expiry_share": 0.983,
+     "opp_oi": 10506,
+     "level_touches": 7,
+     "level_broke": true,
+     "level_broke_days": 6,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 37.0,
-     "oi": 41088,
-     "oi_share": 0.204,
+     "oi": 41090,
+     "oi_share": 0.206,
      "oi_extreme": true,
      "dist_pct": 19,
      "near": false,
@@ -121727,14 +123598,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 201130,
+    "total_oi": 199801,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.58,
+     "pct": 2.66,
      "expiry": "2026-12-31",
      "strike": 31.0,
-     "straddle": 0.8
+     "straddle": 0.82
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -122124,963 +123995,6 @@ window.__BOLLINGER_TA_CARDS__ = {
    "squeeze_coil": null,
    "changes": []
   },
-  "HAS": {
-   "ticker": "HAS",
-   "index": null,
-   "tf_short": "4H",
-   "as_of": "2026-12-24",
-   "price": 107.52999877929688,
-   "call": "Sideways",
-   "biases": {
-    "weekly": "Bullish",
-    "daily": "Bearish",
-    "4h": "Bearish"
-   },
-   "rsi_w": 54.47630348718774,
-   "rsi_d": 39.91496386968037,
-   "rsi_4h": 36.70514186389408,
-   "prediction": null,
-   "macd_sign": {
-    "weekly": 1,
-    "daily": -1,
-    "4h": -1
-   },
-   "support": 98.7,
-   "resistance": 126.87,
-   "support_tactical": 103.93000030517578,
-   "resistance_tactical": 120.83000183105469,
-   "sr": {
-    "mode": "nearest-strong",
-    "support": {
-     "lo": 97.713,
-     "hi": 99.687,
-     "center": 98.7,
-     "kind": "shelf",
-     "score": 7.0,
-     "evidence": "t2 (H2/L0) w3 last 2026-08-24",
-     "dist_pct": -8.2,
-     "touches": 2,
-     "weeks_in": 3,
-     "tests": 1,
-     "last_touch": "2026-08-24",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2026-04-20",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       26.3
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-10-19",
-      "excluded_wrong_side_bars": 1
-     },
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": [],
-     "heavy_consolidation": false
-    },
-    "resistance": {
-     "lo": 126.87,
-     "hi": 126.87,
-     "center": 126.87,
-     "kind": "ATH",
-     "score": 10.0,
-     "evidence": "ATH week of 2019-07-29",
-     "dist_pct": 18.0,
-     "touches": null,
-     "weeks_in": null,
-     "tests": 0,
-     "last_touch": null,
-     "monthly": false,
-     "age_years": null,
-     "formed": "2019-07-29",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       15.2
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-09",
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "next_support": {
-     "lo": 88.308,
-     "hi": 90.092,
-     "center": 89.2,
-     "kind": "shelf",
-     "score": 6.7,
-     "evidence": "t1 (H1/L0) w5 last 2026-01-05",
-     "dist_pct": -17.0,
-     "touches": 1,
-     "weeks_in": 5,
-     "tests": 6,
-     "last_touch": "2026-01-05",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2026-01-05",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 3,
-      "bounces_pct": [
-       10.1,
-       4.3,
-       39.0
-      ],
-      "gaps_bars": [
-       5,
-       4
-      ],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-10-05",
-      "excluded_wrong_side_bars": 2
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": 11.2,
-     "violent_bounce_episodes": [
-      11.2
-     ],
-     "heavy_consolidation": false
-    },
-    "next_resistance": null,
-    "broken_support": null,
-    "broken_resistance": null,
-    "ath": 126.87000274658203,
-    "ath_week": "2019-07-29",
-    "ath_dist_pct": -15.2,
-    "atl": 0.07901199907064438,
-    "atl_week": "1980-03-24",
-    "atl_dist_pct": 135993.3,
-    "first_bar": "1980-03-17"
-   },
-   "level_strength": {
-    "support": {
-     "label": "weak",
-     "score": 7.0,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 2,
-     "weeks_in": 3,
-     "tests": 1,
-     "last_touch": "2026-08-24",
-     "dist_pct": -8.2,
-     "evidence": "t2 (H2/L0) w3 last 2026-08-24",
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": [],
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       26.3
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-10-19",
-      "excluded_wrong_side_bars": 1
-     }
-    },
-    "resistance": {
-     "label": "strong",
-     "score": 10.0,
-     "kind": "ATH",
-     "monthly": false,
-     "touches": null,
-     "weeks_in": null,
-     "tests": 0,
-     "last_touch": null,
-     "dist_pct": 18.0,
-     "evidence": "ATH week of 2019-07-29",
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       15.2
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-09",
-      "excluded_wrong_side_bars": 0
-     }
-    }
-   },
-   "sr_near": {
-    "support": false,
-    "resistance": false
-   },
-   "rs20": -6.0,
-   "earnings_next": null,
-   "earnings_in_days": null,
-   "earn_suffix": null,
-   "regime_conflict": false,
-   "align_up": 0,
-   "align_down": 1,
-   "align_detail": {
-    "rsi_state": {
-     "down": [
-      "W"
-     ]
-    }
-   },
-   "align_breadth_up": 0,
-   "align_breadth_down": 0,
-   "monthly_trend": "up",
-   "bearish_fade": false,
-   "monthly_conviction": null,
-   "monthly_macd_up": true,
-   "fib": {
-    "weekly": {
-     "level": 94.0723,
-     "kind": "support",
-     "swing_high": 124.62000274658203,
-     "swing_low": 75.19000244140625,
-     "near": false,
-     "confluent": true,
-     "confluent_with": "put wall"
-    },
-    "daily": {
-     "level": 94.0723,
-     "kind": "support",
-     "swing_high": 124.62000274658203,
-     "swing_low": 75.19000244140625,
-     "near": false,
-     "confluent": true,
-     "confluent_with": "put wall"
-    }
-   },
-   "fib_near": false,
-   "fib_confluent": true,
-   "cmf_daily": -0.01612644284387343,
-   "cmf_weekly": 0.0538205587739579,
-   "cmf_state": "neutral",
-   "cmf_accumulating": false,
-   "cmf_distributing": false,
-   "cmf_streak_state": "dist",
-   "cmf_streak_days": 1,
-   "cmf_streak_prev_state": "acc",
-   "cmf_streak_prev_days": 1,
-   "cmf_streak_quiet": false,
-   "momentum_norm": null,
-   "momentum_icons": null,
-   "momentum_streak_state": "down",
-   "momentum_streak_days": 6,
-   "momentum_streak_prev_state": null,
-   "momentum_streak_prev_days": null,
-   "insider_avg_buy_price_3m": null,
-   "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -1852603,
-   "insider_buy_shares_3m": 0,
-   "insider_dollars_partial": false,
-   "insider_form4": null,
-   "insider_marker": null,
-   "sector_rs_pct": 14.4,
-   "sector_rs_rising": false,
-   "sector_benchmark": "XLY",
-   "rs_3m_pct": 26.1,
-   "rs_dir": "falling",
-   "rs_state": "neutral",
-   "rs_3m": 26.1,
-   "rs_3m_trend": "falling",
-   "rs_bench": "SPY",
-   "rationale": "weekly uptrend intact, daily RSI 40 weak",
-   "fundamentals_note": "mixed \u2014 13F net buying $178M; P/E cheap vs own history/sector; \u26a0\ufe0f high debt; price 86% above fair value",
-   "turnaround": null,
-   "area": {
-    "buy": false,
-    "sell": false,
-    "buy_reasons": [],
-    "sell_reasons": []
-   },
-   "sell_zone": {
-    "low": 126.87,
-    "high": 126.87,
-    "extension": false
-   },
-   "sell_trigger": 103.93,
-   "kdj": {
-    "weekly": {
-     "k": 51.0,
-     "d": 65.2,
-     "j": 22.7
-    },
-    "daily": {
-     "k": 25.5,
-     "d": 34.2,
-     "j": 8.2
-    },
-    "4h": {
-     "k": 28.1,
-     "d": 25.4,
-     "j": 33.3
-    }
-   },
-   "structure": {
-    "weekly": "HH/HL",
-    "daily": "LH/LL",
-    "4h": "LH/LL"
-   },
-   "fvg": {
-    "weekly": {
-     "below": {
-      "low": 100.05,
-      "high": 116.57,
-      "partial": true,
-      "filled_pct": 77,
-      "bars_ago": 8
-     },
-     "above": null,
-     "below_virgin": {
-      "low": 53.69,
-      "high": 60.04,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 86
-     },
-     "above_virgin": null
-    },
-    "daily": {
-     "below": {
-      "low": 100.05,
-      "high": 109.6,
-      "partial": true,
-      "filled_pct": 59,
-      "bars_ago": 45
-     },
-     "above": {
-      "low": 111.73,
-      "high": 114.46,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 3
-     },
-     "below_virgin": {
-      "low": 95.47,
-      "high": 97.45,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 48
-     },
-     "above_virgin": null
-    },
-    "4h": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    }
-   },
-   "bos": {
-    "weekly": {
-     "dir": "up",
-     "kind": "choch",
-     "level": 105.13,
-     "bars_ago": 9,
-     "close": 117.44,
-     "volume_confirmed": true,
-     "dist_pct": 11.71,
-     "fresh": false
-    },
-    "daily": {
-     "dir": "down",
-     "kind": "bos",
-     "level": 107.55,
-     "bars_ago": 3,
-     "close": 105.07,
-     "volume_confirmed": true,
-     "dist_pct": 2.31,
-     "fresh": true
-    }
-   },
-   "hl": {
-    "rsi_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "j_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "aligned": null,
-    "vol_tier": 0,
-    "band_break": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "trigger_proximity_pct": 3.5,
-    "trigger_danger": false,
-    "in_sell_zone": false,
-    "atr_extreme": true,
-    "macd_flip": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "fund_conflict": false,
-    "structure_flip": {
-     "weekly": true,
-     "daily": true,
-     "4h": false
-    },
-    "candle_pattern": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "compression": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "chart_pattern": {
-     "weekly": {
-      "kind": "double_bottom",
-      "neckline": 73.46,
-      "fresh_break": true,
-      "scored": false
-     },
-     "daily": {
-      "kind": "double_bottom",
-      "neckline": 85.15,
-      "fresh_break": true,
-      "scored": false
-     },
-     "4h": null
-    },
-    "gap": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "divergence": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "bos": {
-     "weekly": {
-      "dir": "up",
-      "kind": "choch",
-      "level": 105.13,
-      "bars_ago": 9,
-      "close": 117.44,
-      "volume_confirmed": true,
-      "dist_pct": 11.71,
-      "fresh": false
-     },
-     "daily": {
-      "dir": "down",
-      "kind": "bos",
-      "level": 107.55,
-      "bars_ago": 3,
-      "close": 105.07,
-      "volume_confirmed": true,
-      "dist_pct": 2.31,
-      "fresh": true
-     },
-     "4h": null
-    },
-    "fvg": {
-     "weekly": {
-      "below": {
-       "low": 100.05,
-       "high": 116.57,
-       "partial": true,
-       "filled_pct": 77,
-       "bars_ago": 8
-      },
-      "above": null,
-      "below_virgin": {
-       "low": 53.69,
-       "high": 60.04,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 86
-      },
-      "above_virgin": null
-     },
-     "daily": {
-      "below": {
-       "low": 100.05,
-       "high": 109.6,
-       "partial": true,
-       "filled_pct": 59,
-       "bars_ago": 45
-      },
-      "above": {
-       "low": 111.73,
-       "high": 114.46,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 3
-      },
-      "below_virgin": {
-       "low": 95.47,
-       "high": 97.45,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 48
-      },
-      "above_virgin": null
-     },
-     "4h": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     }
-    },
-    "fvg_near": {
-     "weekly": true,
-     "daily": true,
-     "4h": false
-    },
-    "rs20": -6.0,
-    "earnings": null,
-    "trigger_danger_raw": false
-   },
-   "options": {
-    "put_wall": {
-     "strike": 95.0,
-     "oi": 1088,
-     "oi_share": 0.094,
-     "oi_extreme": true,
-     "dist_pct": 12,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 39,
-     "level_touches": 14,
-     "level_broke": true,
-     "level_broke_days": 12,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "call_wall": {
-     "strike": 120.0,
-     "oi": 1590,
-     "oi_share": 0.137,
-     "oi_extreme": true,
-     "dist_pct": 12,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 346,
-     "level_touches": 18,
-     "level_broke": true,
-     "level_broke_days": 8,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "max_pain": 105.0,
-    "max_pain_expiry": "2027-01-15",
-    "expiries": [
-     "2027-01-15"
-    ],
-    "total_oi": 11626,
-    "thin": false,
-    "confluence": [],
-    "implied_move": {
-     "pct": 6.35,
-     "expiry": "2027-01-15",
-     "strike": 110.0,
-     "straddle": 6.83
-    },
-    "wall_breaks": [],
-    "wall_expiries": []
-   },
-   "vol_ratio": 0.20453924944734594,
-   "atr_pct": 3.426513784885938,
-   "atr_pct_rank": 92.82868525896414,
-   "trader_flag": null,
-   "trader_note": null,
-   "trader_lt": false,
-   "trader_shadow": null,
-   "reco": {
-    "ticker": "HAS",
-    "price": 107.52999877929688,
-    "verdict": "hold",
-    "label": "HOLD",
-    "conviction": "low",
-    "why": [
-     "Score 4/10 Mixed",
-     "Value Cheap",
-     "86% above fair value",
-     "\u26a0\ufe0f high debt",
-     "support $98.70",
-     "resistance $126.87",
-     "daily RSI 40",
-     "monthly trend up",
-     "weekly middle band turning up (+1.27%/wk)",
-     "weekly CMF accumulation +0.05",
-     "P/E cheap vs own history",
-     "weekly MACD positive",
-     "unfilled bullish FVG below"
-    ],
-    "plan": "hold if owned; no buy/sell setup at this price",
-    "risks": [
-     "price sticking on daily lower band (%B 0.17), middle slope -1.0%/wk + lower -3.4%/wk sloping down \u2014 continuation, no buy even at major support (capitulation small starter only)",
-     "daily Bollinger lower -3.4%/wk + middle -1.0%/wk sloping down, weekly middle +1.27%/wk \u2014 no buy unless major support",
-     "not at decent S/R area: +8.9% vs support $98.70 (weak shelf score 7.0)",
-     "timeframes bearish 2/3",
-     "fresh daily break of structure down",
-     "interest coverage 0.4\u00d7"
-    ],
-    "zone_low": null,
-    "zone_high": null,
-    "invalidation": null,
-    "target": null,
-    "targets": [],
-    "rr": null,
-    "watch_price": null,
-    "setup": "none",
-    "trend": "Sideways",
-    "index": false,
-    "name_cn": null,
-    "sr_area": {
-     "decent": false,
-     "support": 98.7,
-     "dist_pct": 8.9,
-     "strength_label": "weak",
-     "score": 7.0,
-     "key_strong": false,
-     "add_exception": false
-    },
-    "invalidation_atr_widened": true,
-    "invalidation_atr_capped": false,
-    "atr_daily": 3.68,
-    "weekly_guard": {
-     "ema10_dist_pct": -2.65,
-     "ema10_dist_prev_pct": 1.14,
-     "mid_slope5_pct": 6.34,
-     "mid_slope5_prev_pct": 8.43,
-     "slope_flattening": false,
-     "slope_positive": true,
-     "slope_stabilized": true,
-     "no_stabilization": false,
-     "ema10_reclaim": false,
-     "slope_bucket": "up",
-     "slope_pts": 0.5,
-     "slope_pct_wk": 1.27,
-     "angle_bucket": "rising"
-    },
-    "daily_mid_slope_pct_wk": -1.03,
-    "boll_slopes": {
-     "daily_lower_pct_wk": -3.38,
-     "daily_mid_pct_wk": -1.03,
-     "weekly_lower_pct_wk": 2.09,
-     "weekly_mid_pct_wk": 1.27
-    },
-    "boll_lower_slope": {
-     "daily_pct_wk": -3.38,
-     "weekly_pct_wk": 2.09
-    },
-    "boll_mid_slope": {
-     "daily_pct_wk": -1.03,
-     "weekly_pct_wk": 1.27
-    },
-    "major_support": false,
-    "major_reason": null,
-    "boll_guard": {
-     "daily_bands_down": true,
-     "daily_lower_slope_pct_wk": -3.38,
-     "daily_mid_slope_pct_wk": -1.03,
-     "weekly_mid_slope_pct_wk": 1.27,
-     "at_major_support": false,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "major_below": null,
-     "capitulation_small_starter": false,
-     "prior_downtrend": false,
-     "prior_downtrend_txt": "no prior downtrend (-14% below 60d high, weekly middle down 0w, -15% below ATH)",
-     "drawdown_60d_pct": -13.71,
-     "weekly_mid_down_weeks": 0.0,
-     "blocked": true
-    },
-    "size_cap_pct": null,
-    "lower_band_curl": {
-     "present": false,
-     "at_major_support": false,
-     "slope_pct_wk": -3.38,
-     "slope_prev_pct_wk": -2.86,
-     "slope_prev2_pct_wk": -2.21,
-     "slope_prev3_pct_wk": -1.16,
-     "slope_leg": false,
-     "macd_leg": false,
-     "kdj_leg": false,
-     "daily_macd_hist": -1.2196401531799732,
-     "daily_kdj_k": 25.5,
-     "daily_kdj_d": 34.2
-    },
-    "weekly_macd_kdj": {
-     "hist": 0.2321197428235351,
-     "hist_prev": 0.9873493561576385,
-     "k": 51.0,
-     "d": 65.2,
-     "j": 22.7,
-     "k_prev": 67.8,
-     "macd_cross_down_bars_ago": 13.0,
-     "macd_cross_down_date": "2026-09-21",
-     "kdj_cross_down_bars_ago": 4.0,
-     "kdj_cross_down_date": "2026-11-23",
-     "fresh_crosses": false,
-     "expanding": true,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "failed_high_guard": {
-     "major_price": null,
-     "major_date": null,
-     "lower_price": null,
-     "lower_date": null,
-     "lower_pct_below": null,
-     "weeks_between": null,
-     "hist_shrinking": true,
-     "hist_prev2": 1.5300449500182314,
-     "weekly_path": true,
-     "daily_path": false,
-     "daily_hist_shrinking": false,
-     "daily_hist": -1.2196401531799732,
-     "daily_hist_prev": -1.2399080324845015,
-     "daily_hist_prev2": -1.1622276244022167,
-     "daily_hist_prev3": -0.9576089199394912,
-     "daily_kdj_k": 25.5,
-     "daily_kdj_d": 34.2,
-     "daily_kdj_k_prev": 27.3,
-     "down": false,
-     "blocked": false,
-     "curl_override": false,
-     "capitulation_exception": false
-    },
-    "daily_macd_kdj": {
-     "hist": -1.2196401531799732,
-     "hist_prev": -1.2399080324845015,
-     "hist_prev2": -1.1622276244022167,
-     "hist_prev3": -0.9576089199394912,
-     "hist_shrinking_3plus": false,
-     "k": 25.5,
-     "d": 34.2,
-     "j": 8.2,
-     "k_prev": 27.3,
-     "down": false,
-     "weekly_kdj_down": true,
-     "context": true,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "resistance_checkpoint": {
-     "checkpoint": 113.18500022888183,
-     "checkpoint_kind": "daily Bollinger middle band",
-     "dist_below_pct": 5.0,
-     "daily_boll_mid": 113.18500022888183,
-     "bounce_20d_low_pct": 3.46,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "lower_band_sticking": {
-     "pct_b_d": 0.1664087837527144,
-     "sticking": true,
-     "eth_bands_down": false,
-     "blocked": true,
-     "capitulation_exception": false
-    },
-    "divergence_daily": null,
-    "price_action": {
-     "hammer": null,
-     "shooting_star": null,
-     "gap_held_up": null,
-     "gap_held_down": null
-    },
-    "regime_down": false,
-    "cooldown": null,
-    "sr_fatigue": {
-     "support": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       26.3
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-10-19",
-      "excluded_wrong_side_bars": 1,
-      "key_strong": false,
-      "key_reason": null,
-      "active": false
-     },
-     "resistance": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       15.2
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": "2026-11-09",
-      "excluded_wrong_side_bars": 0,
-      "key_strong": false,
-      "key_reason": null,
-      "active": false
-     }
-    },
-    "confirmation_types": [
-     "weekly_mid_slope_up",
-     "boll_down_no_major",
-     "lower_band_sticking",
-     "no_sr_area"
-    ],
-    "confirmation_families": [],
-    "data_used": [
-     "align_up",
-     "analyst_target",
-     "atr_pct",
-     "beta",
-     "biases",
-     "bos",
-     "bw_pct_rank",
-     "chart",
-     "cmf_daily",
-     "cmf_streak",
-     "cmf_weekly",
-     "days_to_cover",
-     "earn_surprise",
-     "est_rev_pct",
-     "f13_net",
-     "fcf_yield",
-     "fcf_yoy",
-     "forward_pe",
-     "fv_pct",
-     "fvg_above",
-     "fvg_below",
-     "health_dots",
-     "insider_net",
-     "int_coverage",
-     "macd_d",
-     "macd_w",
-     "momentum_streak",
-     "monthly_trend",
-     "options",
-     "pct_b_d",
-     "pct_b_w",
-     "pe",
-     "pe_highlight",
-     "pe_vs_own_pct",
-     "regime_conflict",
-     "resistance",
-     "revenue_growth",
-     "roic",
-     "rs20",
-     "rs_3m_pct",
-     "rsi_d",
-     "rsi_w",
-     "score",
-     "sector_rs_pct",
-     "short_pct",
-     "sr_fatigue",
-     "structure_d",
-     "support",
-     "value_verdict",
-     "vix_level",
-     "vol_ratio"
-    ],
-    "counter_evidence": "timeframes bearish 2/3",
-    "sell_trend_gate": {
-     "strong_uptrend": false,
-     "weekly_slope_positive": true,
-     "above_weekly_ema10": false,
-     "weekly_higher_highs": false,
-     "monthly_up": true,
-     "rejection": false,
-     "blowoff_legs": false,
-     "trim_cooldown": null,
-     "gated": false
-    },
-    "headline": "HAS HOLD low \u00b7 $107.53",
-    "plan_row": "",
-    "why_bullets": [
-     "Price: support $98.70, resistance $126.87, unfilled bullish FVG below",
-     "Trend: daily RSI 40, monthly trend up, weekly middle band turning up",
-     "Value: Score 4/10 Mixed, Value Cheap, 86% above fair value"
-    ],
-    "risk_line": "Risk: price sticking on daily lower band, middle slope -1.0%/wk + lower -3.4%/wk sloping down; not at decent S/R area",
-    "changed_line": "",
-    "form4_line": ""
-   },
-   "warning": null,
-   "warnings": [],
-   "squeeze": null,
-   "squeeze_coil": null,
-   "changes": []
-  },
   "HBAN": {
    "ticker": "HBAN",
    "index": null,
@@ -123421,7 +124335,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "falling",
    "rs_bench": "SPY",
    "rationale": "weekly downtrend, daily RSI 43 weak, daily MACD turning up, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 43% below fair value",
+   "fundamentals_note": "conflict \u2014 \ud83d\udc8e undervalued; price 41% below fair value",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -123660,8 +124574,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 11.0,
-     "oi": 15788,
-     "oi_share": 0.166,
+     "oi": 15728,
+     "oi_share": 0.169,
      "oi_extreme": true,
      "dist_pct": 19,
      "near": false,
@@ -123678,8 +124592,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 14.0,
-     "oi": 27046,
-     "oi_share": 0.285,
+     "oi": 27080,
+     "oi_share": 0.291,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
@@ -123699,7 +124613,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 94872,
+    "total_oi": 93023,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
@@ -123733,7 +124647,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score n/a",
      "Value Fair",
-     "43% below fair value",
+     "41% below fair value",
      "\ud83d\udc8e undervalued",
      "support $13.24",
      "resistance $13.91",
@@ -124044,7 +124958,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $13.24, resistance $13.91, in sell area",
      "Trend: daily RSI 43, monthly trend mixed, daily MACD positive",
-     "Value: Score n/a, Value Fair, 43% below fair value"
+     "Value: Score n/a, Value Fair, 41% below fair value"
     ],
     "risk_line": "Risk: price $13.59 within 1.0% below daily Bollinger middle band checkpoint $13.72 after +8% bounce off 20d low, daily Bollinger middle slope -2.3%/wk + lower -1.6%/wk sloping down steep; no weekly stabilization",
     "changed_line": "",
@@ -124634,14 +125548,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 450.0,
      "oi": 1828,
-     "oi_share": 0.143,
+     "oi_share": 0.138,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 222,
+     "opp_oi": 220,
      "level_touches": 15,
      "level_broke": true,
      "level_broke_days": 11,
@@ -124652,7 +125566,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 520.0,
      "oi": 943,
-     "oi_share": 0.074,
+     "oi_share": 0.071,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
@@ -124667,19 +125581,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 460.0,
+    "max_pain": 470.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 12758,
+    "total_oi": 13237,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.92,
+     "pct": 4.82,
      "expiry": "2027-01-15",
-     "strike": 520.0,
-     "straddle": 25.35
+     "strike": 515.0,
+     "straddle": 24.85
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -125573,34 +126487,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 300.0,
-     "oi": 31,
-     "oi_share": 0.104,
+     "strike": 320.0,
+     "oi": 123,
+     "oi_share": 0.208,
      "oi_extreme": true,
-     "dist_pct": 7,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 19,
-     "level_touches": 41,
+     "opp_oi": 26,
+     "level_touches": 63,
      "level_broke": true,
-     "level_broke_days": 36,
+     "level_broke_days": 63,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
-     "strike": 340.0,
-     "oi": 25,
-     "oi_share": 0.084,
+     "strike": 330.0,
+     "oi": 120,
+     "oi_share": 0.203,
      "oi_extreme": true,
-     "dist_pct": 6,
-     "near": false,
+     "dist_pct": 2,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
+     "opp_oi": 4,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -125608,19 +126522,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 290.0,
+    "max_pain": 310.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 297,
+    "total_oi": 591,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 5.4,
+     "pct": 5.42,
      "expiry": "2027-01-15",
-     "strike": 330.0,
-     "straddle": 17.4
+     "strike": 320.0,
+     "straddle": 17.45
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -125656,7 +126570,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "money flow distribution",
      "not at decent S/R area: +22.7% vs support $262.68 (key strong score 35.3)",
      "daily at upper Bollinger band",
-     "call wall 340 overhead",
+     "call wall 330 overhead",
      "momentum icons 5/5 (extended)"
     ],
     "zone_low": null,
@@ -125965,7 +126879,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "fund_note": "P/E cheap vs own history/sector",
     "trigger_level": 359.055,
     "trigger_note": "Trigger: a push through $359.06 resistance",
-    "wall_note": null
+    "wall_note": " \u00b7 call wall $330.00 within reach (2% away)"
    },
    "squeeze_coil": null,
    "changes": []
@@ -126478,8 +127392,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 210.0,
-     "oi": 1239,
-     "oi_share": 0.087,
+     "oi": 1238,
+     "oi_share": 0.082,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
@@ -126496,8 +127410,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 260.0,
-     "oi": 1915,
-     "oi_share": 0.134,
+     "oi": 1919,
+     "oi_share": 0.127,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -126520,14 +127434,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 14271,
+    "total_oi": 15088,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.37,
+     "pct": 2.23,
      "expiry": "2026-12-31",
      "strike": 235.0,
-     "straddle": 5.55
+     "straddle": 5.22
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -127405,8 +128319,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 145.0,
-     "oi": 953,
-     "oi_share": 0.123,
+     "oi": 955,
+     "oi_share": 0.112,
      "oi_extreme": true,
      "dist_pct": 17,
      "near": false,
@@ -127424,7 +128338,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 210.0,
      "oi": 791,
-     "oi_share": 0.102,
+     "oi_share": 0.093,
      "oi_extreme": true,
      "dist_pct": 21,
      "near": false,
@@ -127444,14 +128358,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7720,
+    "total_oi": 8494,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.81,
+     "pct": 6.84,
      "expiry": "2027-01-15",
      "strike": 175.0,
-     "straddle": 11.85
+     "straddle": 11.9
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -128408,15 +129322,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 55.0,
-     "oi": 17816,
-     "oi_share": 0.034,
+     "oi": 17744,
+     "oi_share": 0.031,
      "oi_extreme": false,
      "dist_pct": 28,
      "near": false,
      "very_near": false,
      "top_expiry": "2026-12-31",
-     "top_expiry_share": 0.569,
-     "opp_oi": 2137,
+     "top_expiry_share": 0.571,
+     "opp_oi": 2133,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -128425,19 +129339,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 120.0,
-     "oi": 20613,
-     "oi_share": 0.039,
+     "strike": 80.0,
+     "oi": 23707,
+     "oi_share": 0.041,
      "oi_extreme": false,
-     "dist_pct": 57,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.823,
-     "opp_oi": 1842,
-     "level_touches": 3,
-     "level_broke": false,
-     "level_broke_days": 0,
+     "top_expiry_share": 0.52,
+     "opp_oi": 13286,
+     "level_touches": 35,
+     "level_broke": true,
+     "level_broke_days": 34,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
@@ -128450,14 +129364,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 524271,
+    "total_oi": 575714,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.68,
+     "pct": 5.71,
      "expiry": "2026-12-31",
      "strike": 77.0,
-     "straddle": 4.35
+     "straddle": 4.38
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -128831,6 +129745,1030 @@ window.__BOLLINGER_TA_CARDS__ = {
     }
    ],
    "squeeze": null,
+   "squeeze_coil": null,
+   "changes": []
+  },
+  "HPQ": {
+   "ticker": "HPQ",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 32.939998626708984,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Bullish",
+    "4h": "Bullish"
+   },
+   "rsi_w": 57.77034821591165,
+   "rsi_d": 63.98200992134615,
+   "rsi_4h": 72.92395288582301,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": -1,
+    "daily": 1,
+    "4h": 1
+   },
+   "support": 32.2425,
+   "resistance": 33.325,
+   "support_tactical": 26.700000762939453,
+   "resistance_tactical": 33.119998931884766,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 31.9201,
+     "hi": 32.5649,
+     "center": 32.2425,
+     "kind": "shelf",
+     "score": 13.7,
+     "evidence": "t4 (H1/L3) w5 last 2026-08-10",
+     "dist_pct": -2.1,
+     "touches": 4,
+     "weeks_in": 5,
+     "tests": 7,
+     "last_touch": "2026-08-10",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-08-05",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       9.1
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-09-14",
+      "excluded_wrong_side_bars": 2
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": 16.2,
+     "violent_bounce_episodes": [
+      14.4,
+      16.2,
+      9.4
+     ],
+     "heavy_consolidation": false
+    },
+    "resistance": {
+     "lo": 32.9917,
+     "hi": 33.6582,
+     "center": 33.325,
+     "kind": "shelf",
+     "score": 10.3,
+     "evidence": "t2 (H1/L1) w7 last 2026-11-30",
+     "dist_pct": 1.2,
+     "touches": 2,
+     "weeks_in": 7,
+     "tests": 6,
+     "last_touch": "2026-11-30",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-11-25",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 3,
+      "bounces_pct": [
+       11.1,
+       19.1,
+       19.9
+      ],
+      "gaps_bars": [
+       4,
+       9
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 2
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": true
+    },
+    "next_support": {
+     "lo": 30.6281,
+     "hi": 31.2469,
+     "center": 30.9375,
+     "kind": "shelf",
+     "score": 12.0,
+     "evidence": "t4 (H3/L1) w3 last 2025-02-03",
+     "dist_pct": -6.1,
+     "touches": 4,
+     "weeks_in": 3,
+     "tests": 4,
+     "last_touch": "2025-02-03",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-01-08",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       10.8,
+       7.1
+      ],
+      "gaps_bars": [
+       12
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-30",
+      "excluded_wrong_side_bars": 3
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": 14.0,
+     "violent_bounce_episodes": [
+      14.0,
+      10.8
+     ],
+     "heavy_consolidation": false
+    },
+    "next_resistance": {
+     "lo": 34.0263,
+     "hi": 34.7137,
+     "center": 34.37,
+     "kind": "shelf",
+     "score": 11.3,
+     "evidence": "t3 (H2/L1) w4 last 2026-10-26",
+     "dist_pct": 4.3,
+     "touches": 3,
+     "weeks_in": 4,
+     "tests": 5,
+     "last_touch": "2026-10-26",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-07-01",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       21.6
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-26",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "broken_support": null,
+    "broken_resistance": {
+     "lo": 30.6281,
+     "hi": 31.2469,
+     "center": 30.9375,
+     "kind": "broken resistance",
+     "score": 9.0,
+     "evidence": "t4 (H3/L1) w3 last 2025-02-03",
+     "dist_pct": -6.1,
+     "touches": null,
+     "weeks_in": null,
+     "tests": null,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": null,
+     "fatigue": null,
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "ath": 41.470001220703125,
+    "ath_week": "2022-04-04",
+    "ath_dist_pct": -20.6,
+    "atl": 0.05410600081086159,
+    "atl_week": "1962-06-18",
+    "atl_dist_pct": 60780.5,
+    "first_bar": "1962-01-01"
+   },
+   "level_strength": {
+    "support": {
+     "label": "strong",
+     "score": 13.7,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 4,
+     "weeks_in": 5,
+     "tests": 7,
+     "last_touch": "2026-08-10",
+     "dist_pct": -2.1,
+     "evidence": "t4 (H1/L3) w5 last 2026-08-10",
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": 16.2,
+     "violent_bounce_episodes": [
+      14.4,
+      16.2,
+      9.4
+     ],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       9.1
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-09-14",
+      "excluded_wrong_side_bars": 2
+     }
+    },
+    "resistance": {
+     "label": "strong",
+     "score": 10.3,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 7,
+     "tests": 6,
+     "last_touch": "2026-11-30",
+     "dist_pct": 1.2,
+     "evidence": "t2 (H1/L1) w7 last 2026-11-30",
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 3,
+      "bounces_pct": [
+       11.1,
+       19.1,
+       19.9
+      ],
+      "gaps_bars": [
+       4,
+       9
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 2
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": true
+   },
+   "rs20": 2.5,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 2,
+   "align_down": 0,
+   "align_detail": {
+    "momentum_turn": {
+     "up": [
+      "W"
+     ]
+    },
+    "tf_align": {
+     "up": [
+      "W",
+      "D",
+      "4H"
+     ]
+    }
+   },
+   "align_breadth_up": 1,
+   "align_breadth_down": 0,
+   "monthly_trend": "mixed",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": true,
+   "fib": {
+    "weekly": {
+     "level": 24.6919,
+     "kind": "support",
+     "swing_high": 36.22999954223633,
+     "swing_low": 17.559999465942383,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 27.2319,
+     "kind": "support",
+     "swing_high": 36.22999954223633,
+     "swing_low": 21.670000076293945,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": false,
+   "cmf_daily": 0.08020951467693418,
+   "cmf_weekly": 0.14573748203757236,
+   "cmf_state": "acc",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "acc",
+   "cmf_streak_days": 4,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": 0.6046,
+   "momentum_icons": 4,
+   "momentum_streak_state": "up",
+   "momentum_streak_days": 4,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -2604823,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": 19.9,
+   "sector_rs_rising": true,
+   "sector_benchmark": "XLK",
+   "rs_3m_pct": 9.3,
+   "rs_dir": "rising",
+   "rs_state": "leader",
+   "rs_3m": 9.3,
+   "rs_3m_trend": "rising",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 64 firm, daily MACD turning up, 4H MACD positive and rising, pressing shelf resistance",
+   "fundamentals_note": "mixed \u2014 price 32% below fair value; \u26a0\ufe0f high debt",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": false,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 32.99,
+    "high": 33.66,
+    "extension": false
+   },
+   "sell_trigger": 32.22,
+   "kdj": {
+    "weekly": {
+     "k": 53.9,
+     "d": 45.0,
+     "j": 71.7
+    },
+    "daily": {
+     "k": 81.8,
+     "d": 65.5,
+     "j": 114.6
+    },
+    "4h": {
+     "k": 90.8,
+     "d": 86.7,
+     "j": 98.9
+    }
+   },
+   "structure": {
+    "weekly": "HH/HL",
+    "daily": "LH/LL",
+    "4h": "mixed"
+   },
+   "fvg": {
+    "weekly": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 30.03,
+      "high": 31.18,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 2
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "bos",
+     "level": 35.28,
+     "bars_ago": 15,
+     "close": 35.48,
+     "volume_confirmed": false,
+     "dist_pct": 0.57,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "down",
+     "kind": "bos",
+     "level": 27.46,
+     "bars_ago": 7,
+     "close": 27.34,
+     "volume_confirmed": false,
+     "dist_pct": 0.44,
+     "fresh": false
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": "ob"
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": "up",
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": "up"
+    },
+    "trigger_proximity_pct": 2.2,
+    "trigger_danger": false,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 39.8,
+      "fresh_break": false,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 26.05,
+      "fresh_break": true,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "bos",
+      "level": 35.28,
+      "bars_ago": 15,
+      "close": 35.48,
+      "volume_confirmed": false,
+      "dist_pct": 0.57,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "down",
+      "kind": "bos",
+      "level": 27.46,
+      "bars_ago": 7,
+      "close": 27.34,
+      "volume_confirmed": false,
+      "dist_pct": 0.44,
+      "fresh": false
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 30.03,
+       "high": 31.18,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 2
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "rs20": 2.5,
+    "earnings": null,
+    "trigger_danger_raw": false
+   },
+   "options": {
+    "put_wall": {
+     "strike": 28.0,
+     "oi": 24823,
+     "oi_share": 0.172,
+     "oi_extreme": true,
+     "dist_pct": 15,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.962,
+     "opp_oi": 5665,
+     "level_touches": 9,
+     "level_broke": true,
+     "level_broke_days": 5,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 35.0,
+     "oi": 16569,
+     "oi_share": 0.115,
+     "oi_extreme": true,
+     "dist_pct": 6,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.946,
+     "opp_oi": 58,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 30.5,
+    "max_pain_expiry": "2026-12-31",
+    "expiries": [
+     "2026-12-31",
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-22"
+    ],
+    "total_oi": 144707,
+    "thin": false,
+    "confluence": [],
+    "implied_move": {
+     "pct": 3.72,
+     "expiry": "2026-12-31",
+     "strike": 33.0,
+     "straddle": 1.23
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.4408145474283419,
+   "atr_pct": 4.058805074204302,
+   "atr_pct_rank": 40.23904382470119,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": null,
+   "reco": {
+    "ticker": "HPQ",
+    "price": 32.939998626708984,
+    "verdict": "hold",
+    "label": "HOLD",
+    "conviction": "low",
+    "why": [
+     "weekly EMA10 reclaim (+7.8% vs EMA10, weekly middle slope +3.8%/5w)",
+     "weekly double bottom at support, neckline $39.80",
+     "Score 2/10 Weak",
+     "Value Expensive",
+     "32% below fair value",
+     "\u26a0\ufe0f high debt",
+     "support $32.24",
+     "resistance $33.33",
+     "daily RSI 64",
+     "monthly trend mixed",
+     "weekly middle band turning up (+0.76%/wk)",
+     "decent S/R area: +2.2% above support $32.24 (key strong score 13.7)",
+     "timeframes bullish 3/3",
+     "weekly CMF accumulation +0.15",
+     "in reclaim/reclaim scan",
+     "daily CMF accumulation +0.08"
+    ],
+    "plan": "hold if owned; no buy/sell setup at this price",
+    "risks": [
+     "3rd test of key resistance $33.33 in 6m, rejections still strong 11%\u219220% \u2014 no fatigue yet, rejection risk",
+     "weekly MACD negative",
+     "call wall 35 overhead",
+     "momentum icons 4/5 (extended)"
+    ],
+    "zone_low": null,
+    "zone_high": null,
+    "invalidation": null,
+    "target": null,
+    "targets": [],
+    "rr": null,
+    "watch_price": null,
+    "setup": "none",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": true,
+     "support": 32.2425,
+     "dist_pct": 2.2,
+     "strength_label": "strong",
+     "score": 13.7,
+     "key_strong": true,
+     "add_exception": false
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 1.34,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "weekly",
+     "neckline": 39.8,
+     "fresh_break": false
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": 7.79,
+     "ema10_dist_prev_pct": -0.6,
+     "mid_slope5_pct": 3.8,
+     "mid_slope5_prev_pct": 5.09,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": true,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.76,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": 2.34,
+    "boll_slopes": {
+     "daily_lower_pct_wk": 2.84,
+     "daily_mid_pct_wk": 2.34,
+     "weekly_lower_pct_wk": 2.39,
+     "weekly_mid_pct_wk": 0.76
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": 2.84,
+     "weekly_pct_wk": 2.39
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": 2.34,
+     "weekly_pct_wk": 0.76
+    },
+    "major_support": false,
+    "major_reason": null,
+    "boll_guard": {
+     "daily_bands_down": false,
+     "daily_lower_slope_pct_wk": 2.84,
+     "daily_mid_slope_pct_wk": 2.34,
+     "weekly_mid_slope_pct_wk": 0.76,
+     "at_major_support": false,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "major_below": null,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-4% below 60d high, weekly middle down 0w, -21% below ATH)",
+     "drawdown_60d_pct": -3.88,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": false
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": false,
+     "slope_pct_wk": 2.84,
+     "slope_prev_pct_wk": 3.35,
+     "slope_prev2_pct_wk": 2.11,
+     "slope_prev3_pct_wk": 0.98,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": 0.3747077266435642,
+     "daily_kdj_k": 81.8,
+     "daily_kdj_d": 65.5
+    },
+    "weekly_macd_kdj": {
+     "hist": -0.23749537692603884,
+     "hist_prev": -0.45494774281103845,
+     "k": 53.9,
+     "d": 45.0,
+     "j": 71.7,
+     "k_prev": 39.7,
+     "macd_cross_down_bars_ago": 8.0,
+     "macd_cross_down_date": "2026-10-26",
+     "kdj_cross_down_bars_ago": 2.0,
+     "kdj_cross_down_date": "2026-12-07",
+     "fresh_crosses": false,
+     "expanding": false,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": 36.23,
+     "major_date": "2026-09-07",
+     "lower_price": 33.12,
+     "lower_date": "2026-11-30",
+     "lower_pct_below": 8.6,
+     "weeks_between": 12,
+     "hist_shrinking": false,
+     "hist_prev2": -0.4707061493973552,
+     "weekly_path": false,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": 0.3747077266435642,
+     "daily_hist_prev": 0.26745063396225577,
+     "daily_hist_prev2": 0.16882147017088708,
+     "daily_hist_prev3": 0.023943106606656633,
+     "daily_kdj_k": 81.8,
+     "daily_kdj_d": 65.5,
+     "daily_kdj_k_prev": 75.8,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": 0.3747077266435642,
+     "hist_prev": 0.26745063396225577,
+     "hist_prev2": 0.16882147017088708,
+     "hist_prev3": 0.023943106606656633,
+     "hist_shrinking_3plus": false,
+     "k": 81.8,
+     "d": 65.5,
+     "j": 114.6,
+     "k_prev": 75.8,
+     "down": false,
+     "weekly_kdj_down": false,
+     "context": true,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 33.325,
+     "checkpoint_kind": "resistance",
+     "dist_below_pct": 1.16,
+     "daily_boll_mid": 30.466000270843505,
+     "bounce_20d_low_pct": 23.37,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.8910511738942144,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 1,
+      "bounces_pct": [
+       9.1
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-09-14",
+      "excluded_wrong_side_bars": 2,
+      "key_strong": true,
+      "key_reason": "3+ bounces",
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 3,
+      "bounces_pct": [
+       11.1,
+       19.1,
+       19.9
+      ],
+      "gaps_bars": [
+       4,
+       9
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-07",
+      "excluded_wrong_side_bars": 2,
+      "key_strong": true,
+      "key_reason": "heavy consolidation + 3+ bounces",
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "reclaim_ema20",
+     "above_ema20_sma50",
+     "cmf_accumulation",
+     "double_bottom_sr",
+     "weekly_ema10_reclaim",
+     "weekly_mid_slope_up",
+     "sr_area"
+    ],
+    "confirmation_families": [
+     "cmf",
+     "reclaim"
+    ],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "momentum_icons",
+     "momentum_streak",
+     "monthly_trend",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "roic",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "specials",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "weekly MACD negative",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "headline": "HPQ HOLD low \u00b7 $32.94",
+    "plan_row": "",
+    "why_bullets": [
+     "Price: weekly double bottom at support, support $32.24, resistance $33.33",
+     "Trend: weekly EMA10 reclaim, daily RSI 64, monthly trend mixed",
+     "Value: Score 2/10 Weak, Value Expensive, 32% below fair value"
+    ],
+    "risk_line": "Risk: 3rd test of key resistance $33.33 in 6m, rejections still strong 11%\u219220%; weekly MACD negative",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": {
+    "ticker": "HPQ",
+    "conditions": [
+     "high short interest (10.3% of float, 5.2d to cover)"
+    ],
+    "fund_rank": 0,
+    "fund_note": "price 32% below fair value",
+    "trigger_level": 33.325,
+    "trigger_note": "Trigger: a push through $33.33 resistance",
+    "wall_note": null
+   },
    "squeeze_coil": null,
    "changes": []
   },
@@ -129410,33 +131348,33 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 15.0,
-     "oi": 2051,
-     "oi_share": 0.039,
+     "strike": 18.0,
+     "oi": 2339,
+     "oi_share": 0.043,
      "oi_extreme": false,
-     "dist_pct": 20,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.998,
-     "opp_oi": 56,
-     "level_touches": 0,
+     "top_expiry_share": 0.746,
+     "opp_oi": 4806,
+     "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": true,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 30.0,
-     "oi": 20217,
-     "oi_share": 0.389,
+     "oi": 20228,
+     "oi_share": 0.371,
      "oi_extreme": true,
      "dist_pct": 60,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
+     "top_expiry_share": 0.998,
      "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
@@ -129445,7 +131383,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 19.0,
+    "max_pain": 18.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -129453,7 +131391,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 51976,
+    "total_oi": 54500,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -130483,7 +132421,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 22.28,
-     "oi": 2168,
+     "oi": 2170,
      "oi_share": 0.327,
      "oi_extreme": true,
      "dist_pct": 7,
@@ -130491,7 +132429,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 34,
+     "opp_oi": 33,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 1,
@@ -130522,7 +132460,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6636,
+    "total_oi": 6645,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -131476,14 +133414,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 220.0,
      "oi": 3228,
-     "oi_share": 0.06,
+     "oi_share": 0.064,
      "oi_extreme": true,
      "dist_pct": 49,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 187,
+     "opp_oi": 6,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -131493,14 +133431,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 470.0,
-     "oi": 2442,
-     "oi_share": 0.045,
+     "oi": 2473,
+     "oi_share": 0.049,
      "oi_extreme": false,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.995,
+     "top_expiry_share": 0.988,
      "opp_oi": 4,
      "level_touches": 0,
      "level_broke": false,
@@ -131509,7 +133447,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 405.0,
+    "max_pain": 420.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -131517,14 +133455,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 54190,
+    "total_oi": 50067,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.11,
+     "pct": 3.38,
      "expiry": "2026-12-31",
-     "strike": 425.0,
-     "straddle": 17.9
+     "strike": 432.5,
+     "straddle": 14.7
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -132482,8 +134420,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 175.0,
-     "oi": 7873,
-     "oi_share": 0.273,
+     "oi": 7874,
+     "oi_share": 0.257,
      "oi_extreme": true,
      "dist_pct": 30,
      "near": false,
@@ -132500,15 +134438,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 260.0,
-     "oi": 1252,
-     "oi_share": 0.043,
-     "oi_extreme": false,
+     "oi": 1624,
+     "oi_share": 0.053,
+     "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.914,
-     "opp_oi": 182,
+     "top_expiry_share": 0.735,
+     "opp_oi": 185,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -132516,7 +134454,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 220.0,
+    "max_pain": 237.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -132524,7 +134462,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 28816,
+    "total_oi": 30654,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
@@ -133464,7 +135402,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 50.0,
      "oi": 4991,
-     "oi_share": 0.071,
+     "oi_share": 0.068,
      "oi_extreme": true,
      "dist_pct": 40,
      "near": false,
@@ -133481,15 +135419,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 90.0,
-     "oi": 3166,
+     "oi": 3271,
      "oi_share": 0.045,
      "oi_extreme": false,
      "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.983,
-     "opp_oi": 1687,
+     "top_expiry_share": 0.945,
+     "opp_oi": 1686,
      "level_touches": 2,
      "level_broke": true,
      "level_broke_days": 1,
@@ -133497,7 +135435,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 76.0,
+    "max_pain": 78.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -133505,14 +135443,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 70270,
+    "total_oi": 73382,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.08,
+     "pct": 2.99,
      "expiry": "2026-12-31",
-     "strike": 82.0,
-     "straddle": 2.55
+     "strike": 83.0,
+     "straddle": 2.47
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -134457,15 +136395,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 230.0,
-     "oi": 5894,
-     "oi_share": 0.034,
+     "oi": 5900,
+     "oi_share": 0.032,
      "oi_extreme": false,
      "dist_pct": 19,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.975,
-     "opp_oi": 1925,
+     "opp_oi": 1920,
      "level_touches": 20,
      "level_broke": true,
      "level_broke_days": 16,
@@ -134475,15 +136413,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 300.0,
-     "oi": 13844,
-     "oi_share": 0.079,
+     "oi": 13786,
+     "oi_share": 0.075,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.795,
-     "opp_oi": 97,
+     "top_expiry_share": 0.766,
+     "opp_oi": 106,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -134491,7 +136429,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 265.0,
+    "max_pain": 270.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -134499,14 +136437,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 175181,
+    "total_oi": 184709,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.64,
+     "pct": 2.61,
      "expiry": "2026-12-31",
      "strike": 285.0,
-     "straddle": 7.5
+     "straddle": 7.43
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -135464,15 +137402,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 700.0,
-     "oi": 55,
-     "oi_share": 0.034,
+     "oi": 56,
+     "oi_share": 0.033,
      "oi_extreme": false,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 155,
+     "opp_oi": 154,
      "level_touches": 47,
      "level_broke": true,
      "level_broke_days": 41,
@@ -135483,7 +137421,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 780.0,
      "oi": 86,
-     "oi_share": 0.053,
+     "oi_share": 0.051,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -135503,14 +137441,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1630,
+    "total_oi": 1684,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 4.51,
+     "pct": 4.64,
      "expiry": "2027-01-15",
      "strike": 730.0,
-     "straddle": 33.0
+     "straddle": 33.95
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -136570,14 +138508,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 77.5,
      "oi": 14,
-     "oi_share": 0.023,
+     "oi_share": 0.016,
      "oi_extreme": false,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 13,
+     "opp_oi": 11,
      "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
@@ -136587,15 +138525,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 80.0,
-     "oi": 454,
-     "oi_share": 0.754,
+     "oi": 473,
+     "oi_share": 0.539,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 4,
+     "opp_oi": 24,
      "level_touches": 58,
      "level_broke": true,
      "level_broke_days": 52,
@@ -136603,12 +138541,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 77.5,
+    "max_pain": 80.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 602,
+    "total_oi": 878,
     "thin": true,
     "confluence": [
      "call wall \u2248 resistance",
@@ -137607,15 +139545,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 200.0,
-     "oi": 1272,
-     "oi_share": 0.09,
+     "oi": 1279,
+     "oi_share": 0.087,
      "oi_extreme": true,
      "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 219,
+     "opp_oi": 223,
      "level_touches": 10,
      "level_broke": true,
      "level_broke_days": 3,
@@ -137624,36 +139562,38 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 250.0,
-     "oi": 312,
-     "oi_share": 0.022,
+     "strike": 240.0,
+     "oi": 626,
+     "oi_share": 0.042,
      "oi_extreme": false,
-     "dist_pct": 7,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 137,
-     "level_touches": 26,
+     "opp_oi": 184,
+     "level_touches": 29,
      "level_broke": true,
      "level_broke_days": 25,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 190.0,
+    "max_pain": 195.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 14076,
+    "total_oi": 14760,
     "thin": false,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 sell zone"
+    ],
     "implied_move": {
-     "pct": 10.33,
+     "pct": 10.2,
      "expiry": "2027-01-15",
      "strike": 230.0,
-     "straddle": 24.05
+     "straddle": 23.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -138602,15 +140542,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 20.0,
-     "oi": 76917,
-     "oi_share": 0.041,
+     "oi": 76963,
+     "oi_share": 0.039,
      "oi_extreme": false,
      "dist_pct": 65,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 10291,
+     "opp_oi": 10274,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -138619,24 +140559,24 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 65.0,
-     "oi": 72931,
-     "oi_share": 0.039,
+     "strike": 60.0,
+     "oi": 84330,
+     "oi_share": 0.043,
      "oi_extreme": false,
-     "dist_pct": 14,
+     "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.667,
-     "opp_oi": 21509,
-     "level_touches": 27,
+     "top_expiry_share": 0.717,
+     "opp_oi": 33280,
+     "level_touches": 38,
      "level_broke": true,
-     "level_broke_days": 26,
+     "level_broke_days": 32,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 55.0,
+    "max_pain": 56.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -138644,7 +140584,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 1879730,
+    "total_oi": 1966422,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -139026,987 +140966,6 @@ window.__BOLLINGER_TA_CARDS__ = {
    "macro_notes": [
     "Rates headwind (10Y rising)"
    ]
-  },
-  "IP": {
-   "ticker": "IP",
-   "index": null,
-   "tf_short": "4H",
-   "as_of": "2026-12-24",
-   "price": 30.100000381469727,
-   "call": "Down",
-   "biases": {
-    "weekly": "Bearish",
-    "daily": "Bearish",
-    "4h": "Neutral"
-   },
-   "rsi_w": 40.71831135457625,
-   "rsi_d": 45.630847671586125,
-   "rsi_4h": 55.76875851734277,
-   "prediction": null,
-   "macd_sign": {
-    "weekly": -1,
-    "daily": 1,
-    "4h": 1
-   },
-   "support": 29.355,
-   "resistance": 31.13,
-   "support_tactical": 28.520000457763672,
-   "resistance_tactical": 34.70000076293945,
-   "sr": {
-    "mode": "nearest-strong",
-    "support": {
-     "lo": 29.0615,
-     "hi": 29.6486,
-     "center": 29.355,
-     "kind": "shelf",
-     "score": 6.3,
-     "evidence": "t2 (H0/L2) w1 last 2026-05-18",
-     "dist_pct": -2.5,
-     "touches": 2,
-     "weeks_in": 1,
-     "tests": 2,
-     "last_touch": "2026-05-18",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2026-04-27",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       11.5
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": true,
-     "major_reason": "violent prior bounce +29% in 4w",
-     "major_kind": "bounce",
-     "violent_bounce_pct": 28.9,
-     "violent_bounce_episodes": [
-      16.7,
-      28.9
-     ],
-     "heavy_consolidation": false
-    },
-    "resistance": {
-     "lo": 30.8187,
-     "hi": 31.4413,
-     "center": 31.13,
-     "kind": "shelf",
-     "score": 6.3,
-     "evidence": "t2 (H0/L2) w1 last 2026-10-26",
-     "dist_pct": 3.4,
-     "touches": 2,
-     "weeks_in": 1,
-     "tests": 1,
-     "last_touch": "2026-10-26",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2026-10-05",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       null
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 2
-     },
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "next_support": null,
-    "next_resistance": {
-     "lo": 32.9744,
-     "hi": 33.6406,
-     "center": 33.3075,
-     "kind": "shelf",
-     "score": 12.7,
-     "evidence": "t4 (H0/L4) w5 last 2026-03-16",
-     "dist_pct": 10.7,
-     "touches": 4,
-     "weeks_in": 5,
-     "tests": 3,
-     "last_touch": "2026-03-16",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2024-02-05",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       14.4
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 4
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "broken_support": {
-     "lo": 30.8187,
-     "hi": 31.4413,
-     "center": 31.13,
-     "kind": "broken support",
-     "score": 5.3,
-     "evidence": "t2 (H0/L2) w1 last 2026-10-26",
-     "dist_pct": 3.4,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "monthly": false,
-     "age_years": null,
-     "formed": null,
-     "fatigue": null,
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": [],
-     "heavy_consolidation": false
-    },
-    "broken_resistance": null,
-    "ath": 63.39015197753906,
-    "ath_week": "2018-01-29",
-    "ath_dist_pct": -52.5,
-    "atl": 3.670207977294922,
-    "atl_week": "2009-03-02",
-    "atl_dist_pct": 720.1,
-    "first_bar": "1962-01-01"
-   },
-   "level_strength": {
-    "support": {
-     "label": "weak",
-     "score": 6.3,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 2,
-     "weeks_in": 1,
-     "tests": 2,
-     "last_touch": "2026-05-18",
-     "dist_pct": -2.5,
-     "evidence": "t2 (H0/L2) w1 last 2026-05-18",
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": true,
-     "major_reason": "violent prior bounce +29% in 4w",
-     "major_kind": "bounce",
-     "violent_bounce_pct": 28.9,
-     "violent_bounce_episodes": [
-      16.7,
-      28.9
-     ],
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       11.5
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 0
-     }
-    },
-    "resistance": {
-     "label": "weak",
-     "score": 6.3,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 2,
-     "weeks_in": 1,
-     "tests": 1,
-     "last_touch": "2026-10-26",
-     "dist_pct": 3.4,
-     "evidence": "t2 (H0/L2) w1 last 2026-10-26",
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       null
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 2
-     }
-    }
-   },
-   "sr_near": {
-    "support": false,
-    "resistance": false
-   },
-   "rs20": -9.5,
-   "earnings_next": null,
-   "earnings_in_days": null,
-   "earn_suffix": null,
-   "regime_conflict": false,
-   "align_up": 1,
-   "align_down": 0,
-   "align_detail": {
-    "momentum_turn": {
-     "up": [
-      "D",
-      "4H"
-     ]
-    }
-   },
-   "align_breadth_up": 1,
-   "align_breadth_down": 0,
-   "monthly_trend": "down",
-   "bearish_fade": false,
-   "monthly_conviction": "high",
-   "monthly_macd_up": false,
-   "fib": {
-    "weekly": {
-     "level": 41.9109,
-     "kind": "resistance",
-     "swing_high": 50.25,
-     "swing_low": 28.420000076293945,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    },
-    "daily": {
-     "level": 38.5552,
-     "kind": "resistance",
-     "swing_high": 44.81999969482422,
-     "swing_low": 28.420000076293945,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    }
-   },
-   "fib_near": false,
-   "fib_confluent": false,
-   "cmf_daily": -0.17283235456159343,
-   "cmf_weekly": -0.11148894327990776,
-   "cmf_state": "dist",
-   "cmf_accumulating": false,
-   "cmf_distributing": false,
-   "cmf_streak_state": "dist",
-   "cmf_streak_days": 24,
-   "cmf_streak_prev_state": null,
-   "cmf_streak_prev_days": null,
-   "cmf_streak_quiet": false,
-   "momentum_norm": 0.3371,
-   "momentum_icons": 3,
-   "momentum_streak_state": "up",
-   "momentum_streak_days": 1,
-   "momentum_streak_prev_state": "down",
-   "momentum_streak_prev_days": 12,
-   "insider_avg_buy_price_3m": null,
-   "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": 0,
-   "insider_buy_shares_3m": 0,
-   "insider_dollars_partial": false,
-   "insider_form4": null,
-   "insider_marker": null,
-   "sector_rs_pct": -21.7,
-   "sector_rs_rising": false,
-   "sector_benchmark": "XLY",
-   "rs_3m_pct": -10.0,
-   "rs_dir": "falling",
-   "rs_state": "laggard",
-   "rs_3m": -10.0,
-   "rs_3m_trend": "falling",
-   "rs_bench": "SPY",
-   "rationale": "weekly downtrend, daily RSI 46 mid-range, daily MACD turning up, 4H MACD positive and rising",
-   "fundamentals_note": "confirm \u2014 \u26a0\ufe0f high debt; price 219% above fair value",
-   "turnaround": null,
-   "area": {
-    "buy": false,
-    "sell": false,
-    "buy_reasons": [],
-    "sell_reasons": []
-   },
-   "sell_zone": {
-    "low": 30.82,
-    "high": 31.44,
-    "extension": false
-   },
-   "sell_trigger": 29.45,
-   "kdj": {
-    "weekly": {
-     "k": 24.8,
-     "d": 31.5,
-     "j": 11.2
-    },
-    "daily": {
-     "k": 38.3,
-     "d": 25.3,
-     "j": 64.4
-    },
-    "4h": {
-     "k": 60.5,
-     "d": 44.0,
-     "j": 93.6
-    }
-   },
-   "structure": {
-    "weekly": "mixed",
-    "daily": "mixed",
-    "4h": "mixed"
-   },
-   "fvg": {
-    "weekly": {
-     "below": null,
-     "above": {
-      "low": 37.46,
-      "high": 39.14,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 15
-     },
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "daily": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "4h": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    }
-   },
-   "bos": {
-    "weekly": {
-     "dir": "down",
-     "kind": "break",
-     "level": 29.26,
-     "bars_ago": 1,
-     "close": 29.15,
-     "volume_confirmed": true,
-     "dist_pct": 0.38,
-     "fresh": true
-    },
-    "daily": {
-     "dir": "down",
-     "kind": "choch",
-     "level": 29.26,
-     "bars_ago": 22,
-     "close": 28.98,
-     "volume_confirmed": true,
-     "dist_pct": 0.96,
-     "fresh": false
-    }
-   },
-   "hl": {
-    "rsi_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "j_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "aligned": null,
-    "vol_tier": 0,
-    "band_break": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "trigger_proximity_pct": 2.2,
-    "trigger_danger": false,
-    "in_sell_zone": false,
-    "atr_extreme": false,
-    "macd_flip": {
-     "weekly": false,
-     "daily": true,
-     "4h": true
-    },
-    "fund_conflict": false,
-    "structure_flip": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "candle_pattern": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "compression": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "chart_pattern": {
-     "weekly": {
-      "kind": "double_bottom",
-      "neckline": 41.28,
-      "fresh_break": false,
-      "scored": false
-     },
-     "daily": {
-      "kind": "double_bottom",
-      "neckline": 34.7,
-      "fresh_break": false,
-      "scored": false
-     },
-     "4h": null
-    },
-    "gap": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "divergence": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "bos": {
-     "weekly": {
-      "dir": "down",
-      "kind": "break",
-      "level": 29.26,
-      "bars_ago": 1,
-      "close": 29.15,
-      "volume_confirmed": true,
-      "dist_pct": 0.38,
-      "fresh": true
-     },
-     "daily": {
-      "dir": "down",
-      "kind": "choch",
-      "level": 29.26,
-      "bars_ago": 22,
-      "close": 28.98,
-      "volume_confirmed": true,
-      "dist_pct": 0.96,
-      "fresh": false
-     },
-     "4h": null
-    },
-    "fvg": {
-     "weekly": {
-      "below": null,
-      "above": {
-       "low": 37.46,
-       "high": 39.14,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 15
-      },
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "daily": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "4h": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     }
-    },
-    "fvg_near": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "rs20": -9.5,
-    "earnings": null,
-    "trigger_danger_raw": false
-   },
-   "options": {
-    "put_wall": {
-     "strike": 30.0,
-     "oi": 1077,
-     "oi_share": 0.102,
-     "oi_extreme": true,
-     "dist_pct": 0,
-     "near": true,
-     "very_near": true,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.97,
-     "opp_oi": 382,
-     "level_touches": 13,
-     "level_broke": true,
-     "level_broke_days": 9,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "call_wall": {
-     "strike": 42.5,
-     "oi": 1538,
-     "oi_share": 0.145,
-     "oi_extreme": true,
-     "dist_pct": 41,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 39,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
-     "wall_touches": 0,
-     "wall_since": null
-    },
-    "max_pain": 31.0,
-    "max_pain_expiry": "2026-12-31",
-    "expiries": [
-     "2026-12-31",
-     "2027-01-08",
-     "2027-01-15",
-     "2027-01-22"
-    ],
-    "total_oi": 10585,
-    "thin": false,
-    "confluence": [],
-    "implied_move": {
-     "pct": 3.65,
-     "expiry": "2026-12-31",
-     "strike": 30.0,
-     "straddle": 1.1
-    },
-    "wall_breaks": [],
-    "wall_expiries": []
-   },
-   "vol_ratio": 0.36554693759099915,
-   "atr_pct": 4.151093039551705,
-   "atr_pct_rank": 69.7211155378486,
-   "trader_flag": null,
-   "trader_note": null,
-   "trader_lt": false,
-   "trader_shadow": null,
-   "reco": {
-    "ticker": "IP",
-    "price": 30.100000381469727,
-    "verdict": "hold",
-    "label": "HOLD",
-    "conviction": "low",
-    "why": [
-     "at major support $29.36 (violent prior bounce +29% in 4w) \u2014 daily Bollinger lower -2.2%/wk + middle -1.1%/wk sloping down, major support exception",
-     "bullish daily RSI divergence at support",
-     "daily double bottom at support, neckline $34.70",
-     "Score 0/10 Weak",
-     "Value Cheap",
-     "219% above fair value",
-     "\u26a0\ufe0f high debt",
-     "support $29.36",
-     "resistance $31.13",
-     "daily RSI 46",
-     "monthly trend down",
-     "in reclaim/divergence scan",
-     "daily MACD positive",
-     "FCF yield +15%",
-     "short interest 17% (squeeze fuel)"
-    ],
-    "plan": "hold if owned; no buy/sell setup at this price",
-    "risks": [
-     "no weekly stabilization: price -6.1% vs weekly EMA10, weekly middle band falling steep (-1.19%/wk)",
-     "trend still Down",
-     "monthly trend down",
-     "money flow distribution",
-     "weekly middle band falling steep (-1.19%/wk) \u2014 buy conviction -1.0",
-     "not at decent S/R area: +2.5% vs support $29.36 (weak shelf score 6.3)",
-     "timeframes bearish 2/3",
-     "health dots 4/7 red",
-     "fresh weekly break of structure down"
-    ],
-    "zone_low": null,
-    "zone_high": null,
-    "invalidation": null,
-    "target": null,
-    "targets": [],
-    "rr": null,
-    "watch_price": null,
-    "setup": "none",
-    "trend": "Down",
-    "index": false,
-    "name_cn": null,
-    "sr_area": {
-     "decent": false,
-     "support": 29.355,
-     "dist_pct": 2.5,
-     "strength_label": "weak",
-     "score": 6.3,
-     "key_strong": false,
-     "add_exception": false
-    },
-    "invalidation_atr_widened": false,
-    "invalidation_atr_capped": false,
-    "atr_daily": 1.25,
-    "double_pattern": {
-     "kind": "double_bottom",
-     "tf": "daily",
-     "neckline": 34.7,
-     "fresh_break": false
-    },
-    "weekly_guard": {
-     "ema10_dist_pct": -6.07,
-     "ema10_dist_prev_pct": -10.24,
-     "mid_slope5_pct": -5.96,
-     "mid_slope5_prev_pct": -4.46,
-     "slope_flattening": false,
-     "slope_positive": false,
-     "slope_stabilized": false,
-     "no_stabilization": true,
-     "ema10_reclaim": false,
-     "slope_bucket": "steep_down",
-     "slope_pts": -1.0,
-     "slope_pct_wk": -1.19,
-     "angle_bucket": "steep"
-    },
-    "daily_mid_slope_pct_wk": -1.06,
-    "boll_slopes": {
-     "daily_lower_pct_wk": -2.2,
-     "daily_mid_pct_wk": -1.06,
-     "weekly_lower_pct_wk": -1.25,
-     "weekly_mid_pct_wk": -1.19
-    },
-    "boll_lower_slope": {
-     "daily_pct_wk": -2.2,
-     "weekly_pct_wk": -1.25
-    },
-    "boll_mid_slope": {
-     "daily_pct_wk": -1.06,
-     "weekly_pct_wk": -1.19
-    },
-    "major_support": true,
-    "major_reason": "violent prior bounce +29% in 4w",
-    "boll_guard": {
-     "daily_bands_down": true,
-     "daily_lower_slope_pct_wk": -2.2,
-     "daily_mid_slope_pct_wk": -1.06,
-     "weekly_mid_slope_pct_wk": -1.19,
-     "at_major_support": true,
-     "major_support": true,
-     "major_reason": "violent prior bounce +29% in 4w",
-     "major_kind": "bounce",
-     "major_below": 29.355,
-     "capitulation_small_starter": false,
-     "prior_downtrend": true,
-     "prior_downtrend_txt": "-19% below 60d high",
-     "drawdown_60d_pct": -19.04,
-     "weekly_mid_down_weeks": 8.0,
-     "blocked": false
-    },
-    "size_cap_pct": null,
-    "lower_band_curl": {
-     "present": false,
-     "at_major_support": true,
-     "slope_pct_wk": -2.2,
-     "slope_prev_pct_wk": -2.71,
-     "slope_prev2_pct_wk": -3.34,
-     "slope_prev3_pct_wk": -3.91,
-     "slope_leg": false,
-     "macd_leg": true,
-     "kdj_leg": true,
-     "daily_macd_hist": 0.0139220585720633,
-     "daily_kdj_k": 38.3,
-     "daily_kdj_d": 25.3
-    },
-    "weekly_macd_kdj": {
-     "hist": -0.4221118971574702,
-     "hist_prev": -0.43961840973622746,
-     "k": 24.8,
-     "d": 31.5,
-     "j": 11.2,
-     "k_prev": 27.5,
-     "macd_cross_down_bars_ago": 14.0,
-     "macd_cross_down_date": "2026-09-14",
-     "kdj_cross_down_bars_ago": 2.0,
-     "kdj_cross_down_date": "2026-12-07",
-     "fresh_crosses": false,
-     "expanding": false,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "failed_high_guard": {
-     "major_price": null,
-     "major_date": null,
-     "lower_price": null,
-     "lower_date": null,
-     "lower_pct_below": null,
-     "weeks_between": null,
-     "hist_shrinking": false,
-     "hist_prev2": -0.31466764231054745,
-     "weekly_path": false,
-     "daily_path": false,
-     "daily_hist_shrinking": false,
-     "daily_hist": 0.0139220585720633,
-     "daily_hist_prev": -0.07901967493420203,
-     "daily_hist_prev2": -0.15087299962069578,
-     "daily_hist_prev3": -0.17521326750523059,
-     "daily_kdj_k": 38.3,
-     "daily_kdj_d": 25.3,
-     "daily_kdj_k_prev": 23.8,
-     "down": false,
-     "blocked": false,
-     "curl_override": false,
-     "capitulation_exception": false
-    },
-    "daily_macd_kdj": {
-     "hist": 0.0139220585720633,
-     "hist_prev": -0.07901967493420203,
-     "hist_prev2": -0.15087299962069578,
-     "hist_prev3": -0.17521326750523059,
-     "hist_shrinking_3plus": false,
-     "k": 38.3,
-     "d": 25.3,
-     "j": 64.4,
-     "k_prev": 23.8,
-     "down": false,
-     "weekly_kdj_down": true,
-     "context": true,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "resistance_checkpoint": {
-     "checkpoint": 30.764999866485596,
-     "checkpoint_kind": "daily Bollinger middle band",
-     "dist_below_pct": 2.16,
-     "daily_boll_mid": 30.764999866485596,
-     "bounce_20d_low_pct": 5.54,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "lower_band_sticking": {
-     "pct_b_d": 0.393458583591044,
-     "sticking": false,
-     "eth_bands_down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "divergence_daily": "bullish",
-    "price_action": {
-     "hammer": null,
-     "shooting_star": null,
-     "gap_held_up": null,
-     "gap_held_down": null
-    },
-    "regime_down": false,
-    "cooldown": null,
-    "sr_fatigue": {
-     "support": {
-      "side": "support",
-      "tests_6m": 1,
-      "bounces_pct": [
-       11.5
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 0,
-      "key_strong": false,
-      "key_reason": null,
-      "active": false
-     },
-     "resistance": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       null
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-14",
-      "excluded_wrong_side_bars": 2,
-      "key_strong": false,
-      "key_reason": null,
-      "active": false
-     }
-    },
-    "confirmation_types": [
-     "reclaim_ema20",
-     "momentum_flip_up",
-     "kdj_macd_cross_up",
-     "double_bottom_sr",
-     "weekly_no_stabilization",
-     "weekly_mid_slope_steep_down",
-     "major_support_bounce",
-     "div_bull_daily",
-     "no_sr_area"
-    ],
-    "confirmation_families": [
-     "divergence",
-     "momentum",
-     "reclaim"
-    ],
-    "data_used": [
-     "align_up",
-     "analyst_target",
-     "atr_pct",
-     "beta",
-     "biases",
-     "bos",
-     "bw_pct_rank",
-     "chart",
-     "cmf_daily",
-     "cmf_streak",
-     "cmf_weekly",
-     "days_to_cover",
-     "earn_surprise",
-     "est_rev_pct",
-     "f13_net",
-     "fcf_yield",
-     "fcf_yoy",
-     "forward_pe",
-     "fv_pct",
-     "health_dots",
-     "insider_net",
-     "int_coverage",
-     "macd_d",
-     "macd_w",
-     "momentum_icons",
-     "momentum_streak",
-     "monthly_trend",
-     "options",
-     "pct_b_d",
-     "pct_b_w",
-     "regime_conflict",
-     "resistance",
-     "revenue_growth",
-     "roic",
-     "rs20",
-     "rs_3m_pct",
-     "rsi_d",
-     "rsi_w",
-     "score",
-     "sector_rs_pct",
-     "short_pct",
-     "specials",
-     "sr_fatigue",
-     "structure_d",
-     "support",
-     "value_verdict",
-     "vix_level",
-     "vol_ratio"
-    ],
-    "counter_evidence": "no weekly stabilization: price -6.1% vs weekly EMA10, weekly middle band falling steep (-1.19%/wk)",
-    "sell_trend_gate": {
-     "strong_uptrend": false,
-     "weekly_slope_positive": false,
-     "above_weekly_ema10": false,
-     "weekly_higher_highs": false,
-     "monthly_up": false,
-     "rejection": false,
-     "blowoff_legs": false,
-     "trim_cooldown": null,
-     "gated": false
-    },
-    "headline": "IP HOLD low \u00b7 $30.10",
-    "plan_row": "",
-    "why_bullets": [
-     "Price: at major support $29.36, daily double bottom at support, resistance $31.13",
-     "Trend: bullish daily RSI divergence at support, daily RSI 46, monthly trend down",
-     "Value: Score 0/10 Weak, Value Cheap, 219% above fair value"
-    ],
-    "risk_line": "Risk: no weekly stabilization; trend still Down",
-    "changed_line": "",
-    "form4_line": ""
-   },
-   "warning": {
-    "ticker": "IP",
-    "kind": "downside",
-    "risk_score": 4,
-    "fund_boost": 1,
-    "vote": -5,
-    "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-    "confirm_level": 29.45,
-    "grouped_lines": [
-     "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-     "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
-    ],
-    "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
-   },
-   "warnings": [
-    {
-     "ticker": "IP",
-     "kind": "downside",
-     "risk_score": 4,
-     "fund_boost": 1,
-     "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over; \u26a0\ufe0f high debt",
-     "confirm_level": 29.45,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over",
-      "Fundamental risk \u00b7 \u26a0\ufe0f high debt"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over | Fundamental risk \u00b7 \u26a0\ufe0f high debt"
-    }
-   ],
-   "squeeze": null,
-   "squeeze_coil": null,
-   "changes": []
   },
   "IQV": {
    "ticker": "IQV",
@@ -140561,27 +141520,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 240.0,
-     "oi": 282,
-     "oi_share": 0.063,
+     "strike": 250.0,
+     "oi": 459,
+     "oi_share": 0.089,
      "oi_extreme": true,
-     "dist_pct": 13,
+     "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 93,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 47,
+     "level_touches": 6,
+     "level_broke": true,
+     "level_broke_days": 2,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 300.0,
-     "oi": 337,
-     "oi_share": 0.076,
+     "oi": 338,
+     "oi_share": 0.065,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -140596,19 +141555,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 250.0,
+    "max_pain": 260.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4462,
-    "thin": true,
+    "total_oi": 5181,
+    "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.04,
+     "pct": 5.98,
      "expiry": "2027-01-15",
      "strike": 280.0,
-     "straddle": 16.7
+     "straddle": 16.55
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -141631,15 +142590,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 110.0,
-     "oi": 1279,
-     "oi_share": 0.111,
+     "oi": 1314,
+     "oi_share": 0.12,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.998,
-     "opp_oi": 240,
+     "opp_oi": 239,
      "level_touches": 31,
      "level_broke": true,
      "level_broke_days": 22,
@@ -141649,14 +142608,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 120.0,
-     "oi": 658,
-     "oi_share": 0.057,
+     "oi": 762,
+     "oi_share": 0.07,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.863,
+     "top_expiry_share": 0.748,
      "opp_oi": 126,
      "level_touches": 0,
      "level_broke": false,
@@ -141665,7 +142624,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 102.0,
+    "max_pain": 108.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -141673,17 +142632,17 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 11479,
+    "total_oi": 10933,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 7.4,
+     "pct": 2.83,
      "expiry": "2026-12-31",
-     "strike": 108.0,
-     "straddle": 8.55
+     "strike": 115.0,
+     "straddle": 3.27
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -142617,14 +143576,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 155.0,
      "oi": 388,
-     "oi_share": 0.409,
+     "oi_share": 0.419,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 20,
+     "opp_oi": 22,
      "level_touches": 29,
      "level_broke": true,
      "level_broke_days": 25,
@@ -142634,8 +143593,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 160.0,
-     "oi": 117,
-     "oi_share": 0.123,
+     "oi": 118,
+     "oi_share": 0.127,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
@@ -142655,7 +143614,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 948,
+    "total_oi": 926,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -143637,15 +144596,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 250.0,
-     "oi": 7067,
-     "oi_share": 0.062,
+     "oi": 7049,
+     "oi_share": 0.058,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.931,
-     "opp_oi": 4130,
+     "top_expiry_share": 0.923,
+     "opp_oi": 4424,
      "level_touches": 3,
      "level_broke": true,
      "level_broke_days": 1,
@@ -143655,15 +144614,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 280.0,
-     "oi": 8882,
-     "oi_share": 0.078,
+     "oi": 8820,
+     "oi_share": 0.073,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.89,
-     "opp_oi": 337,
+     "top_expiry_share": 0.895,
+     "opp_oi": 211,
      "level_touches": 9,
      "level_broke": true,
      "level_broke_days": 6,
@@ -143671,7 +144630,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 260.0,
+    "max_pain": 257.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -143679,14 +144638,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 113198,
+    "total_oi": 121364,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 1.76,
+     "pct": 1.81,
      "expiry": "2026-12-31",
      "strike": 257.5,
-     "straddle": 4.54
+     "straddle": 4.66
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -144658,15 +145617,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 15.0,
-     "oi": 7135,
-     "oi_share": 0.186,
+     "oi": 7134,
+     "oi_share": 0.168,
      "oi_extreme": true,
      "dist_pct": 17,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 144,
+     "opp_oi": 134,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -144677,7 +145636,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 25.0,
      "oi": 4692,
-     "oi_share": 0.122,
+     "oi_share": 0.111,
      "oi_extreme": true,
      "dist_pct": 38,
      "near": false,
@@ -144692,12 +145651,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 19.0,
+    "max_pain": 18.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 38455,
+    "total_oi": 42433,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -145635,15 +146594,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 22.0,
-     "oi": 4351,
-     "oi_share": 0.044,
+     "oi": 4353,
+     "oi_share": 0.039,
      "oi_extreme": false,
      "dist_pct": 35,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 89,
+     "opp_oi": 86,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -145653,15 +146612,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 35.0,
-     "oi": 15820,
-     "oi_share": 0.161,
+     "oi": 19311,
+     "oi_share": 0.174,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.883,
-     "opp_oi": 144,
+     "top_expiry_share": 0.739,
+     "opp_oi": 155,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -145677,7 +146636,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 98143,
+    "total_oi": 111258,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -146041,6 +147000,1004 @@ window.__BOLLINGER_TA_CARDS__ = {
    "squeeze": null,
    "squeeze_coil": null,
    "changes": []
+  },
+  "KO": {
+   "ticker": "KO",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 94.06999969482422,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Neutral",
+    "4h": "Neutral"
+   },
+   "rsi_w": 59.00483508612319,
+   "rsi_d": 47.701658895235965,
+   "rsi_4h": 50.559318399971026,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": -1,
+    "daily": -1,
+    "4h": 1
+   },
+   "support": 90.64,
+   "resistance": 100.56,
+   "support_tactical": 91.69000244140625,
+   "resistance_tactical": 98.77999877929688,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 89.7336,
+     "hi": 91.5464,
+     "center": 90.64,
+     "kind": "shelf",
+     "score": 6.3,
+     "evidence": "t2 (H2/L0) w1 last 2026-09-14",
+     "dist_pct": -3.6,
+     "touches": 2,
+     "weeks_in": 1,
+     "tests": 1,
+     "last_touch": "2026-09-14",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-07-27",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       10.9,
+       null
+      ],
+      "gaps_bars": [
+       7
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": false
+    },
+    "resistance": {
+     "lo": 100.56,
+     "hi": 100.56,
+     "center": 100.56,
+     "kind": "ATH",
+     "score": 10.0,
+     "evidence": "ATH week of 2026-11-16",
+     "dist_pct": 6.9,
+     "touches": null,
+     "weeks_in": null,
+     "tests": 0,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-11-16",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       8.8
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "next_support": {
+     "lo": 84.1005,
+     "hi": 85.7995,
+     "center": 84.95,
+     "kind": "shelf",
+     "score": 9.7,
+     "evidence": "t3 (H2/L1) w2 last 2026-10-05",
+     "dist_pct": -9.7,
+     "touches": 3,
+     "weeks_in": 2,
+     "tests": 2,
+     "last_touch": "2026-10-05",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-06-08",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       8.9,
+       14.6
+      ],
+      "gaps_bars": [
+       8
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-10-05",
+      "excluded_wrong_side_bars": 1
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": false
+    },
+    "next_resistance": null,
+    "broken_support": null,
+    "broken_resistance": null,
+    "ath": 100.55999755859375,
+    "ath_week": "2026-11-16",
+    "ath_dist_pct": -6.5,
+    "atl": 0.18229199945926666,
+    "atl_week": "1962-05-28",
+    "atl_dist_pct": 51504.0,
+    "first_bar": "1962-01-01"
+   },
+   "level_strength": {
+    "support": {
+     "label": "weak",
+     "score": 6.3,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 1,
+     "tests": 1,
+     "last_touch": "2026-09-14",
+     "dist_pct": -3.6,
+     "evidence": "t2 (H2/L0) w1 last 2026-09-14",
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       10.9,
+       null
+      ],
+      "gaps_bars": [
+       7
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2
+     }
+    },
+    "resistance": {
+     "label": "strong",
+     "score": 10.0,
+     "kind": "ATH",
+     "monthly": false,
+     "touches": null,
+     "weeks_in": null,
+     "tests": 0,
+     "last_touch": null,
+     "dist_pct": 6.9,
+     "evidence": "ATH week of 2026-11-16",
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       8.8
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": -6.9,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 1,
+   "align_down": 0,
+   "align_detail": {
+    "rsi_state": {
+     "up": [
+      "4H"
+     ]
+    }
+   },
+   "align_breadth_up": 0,
+   "align_breadth_down": 0,
+   "monthly_trend": "up",
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": true,
+   "fib": {
+    "weekly": {
+     "level": 79.9868,
+     "kind": "support",
+     "swing_high": 100.55999755859375,
+     "swing_low": 67.2699966430664,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 88.3669,
+     "kind": "support",
+     "swing_high": 100.55999755859375,
+     "swing_low": 80.83000183105469,
+     "near": false,
+     "confluent": true,
+     "confluent_with": "FVG"
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": true,
+   "cmf_daily": -0.07687771063234401,
+   "cmf_weekly": 0.06566165102571411,
+   "cmf_state": "dist",
+   "cmf_accumulating": false,
+   "cmf_distributing": false,
+   "cmf_streak_state": "dist",
+   "cmf_streak_days": 18,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": false,
+   "momentum_norm": 0.1003,
+   "momentum_icons": 1,
+   "momentum_streak_state": "down",
+   "momentum_streak_days": 25,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": -25614701,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": -1.3,
+   "sector_rs_rising": false,
+   "sector_benchmark": "XLP",
+   "rs_3m_pct": 11.2,
+   "rs_dir": "falling",
+   "rs_state": "neutral",
+   "rs_3m": 11.2,
+   "rs_3m_trend": "falling",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 48 mid-range, 4H MACD positive and rising",
+   "fundamentals_note": "conflict \u2014 13F net buying $188M; insiders net sold $26M (3mo); price 78% above fair value; P/E expensive vs own history/sector",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": false,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 100.56,
+    "high": 100.56,
+    "extension": false
+   },
+   "sell_trigger": 93.61,
+   "kdj": {
+    "weekly": {
+     "k": 47.7,
+     "d": 60.9,
+     "j": 21.4
+    },
+    "daily": {
+     "k": 51.5,
+     "d": 36.6,
+     "j": 81.1
+    },
+    "4h": {
+     "k": 75.6,
+     "d": 64.0,
+     "j": 98.9
+    }
+   },
+   "structure": {
+    "weekly": "HH/HL",
+    "daily": "LH/LL",
+    "4h": "LH/LL"
+   },
+   "fvg": {
+    "weekly": {
+     "below": {
+      "low": 88.48,
+      "high": 92.55,
+      "partial": true,
+      "filled_pct": 48,
+      "bars_ago": 9
+     },
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": {
+      "low": 90.56,
+      "high": 91.72,
+      "partial": true,
+      "filled_pct": 98,
+      "bars_ago": 49
+     },
+     "above": null,
+     "below_virgin": {
+      "low": 88.48,
+      "high": 89.67,
+      "partial": false,
+      "filled_pct": 0,
+      "bars_ago": 51
+     },
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "bos",
+     "level": 92.49,
+     "bars_ago": 10,
+     "close": 93.9,
+     "volume_confirmed": false,
+     "dist_pct": 1.52,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "down",
+     "kind": "break",
+     "level": 93.0,
+     "bars_ago": 5,
+     "close": 92.79,
+     "volume_confirmed": false,
+     "dist_pct": 0.23,
+     "fresh": true
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "aligned": null,
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "trigger_proximity_pct": 0.5,
+    "trigger_danger": true,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": true,
+     "4h": false
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": {
+      "state": "compression_forming",
+      "context": "up",
+      "bw_pct": 16.7,
+      "bw_5ago_pct": 20.8,
+      "bw_rank": 56,
+      "dist_mid_pct": 2.1,
+      "pct_b": 0.63,
+      "mid_slope5_pct": 2.95,
+      "vol_backing": 0.66
+     },
+     "daily": {
+      "state": "compression_forming",
+      "context": "down",
+      "bw_pct": 5.9,
+      "bw_5ago_pct": 6.4,
+      "bw_rank": 25,
+      "dist_mid_pct": -0.5,
+      "pct_b": 0.41,
+      "mid_slope5_pct": -0.89,
+      "vol_backing": 0.43
+     },
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_bottom",
+      "neckline": 74.38,
+      "fresh_break": true,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 100.56,
+      "fresh_break": false,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "bos",
+      "level": 92.49,
+      "bars_ago": 10,
+      "close": 93.9,
+      "volume_confirmed": false,
+      "dist_pct": 1.52,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "down",
+      "kind": "break",
+      "level": 93.0,
+      "bars_ago": 5,
+      "close": 92.79,
+      "volume_confirmed": false,
+      "dist_pct": 0.23,
+      "fresh": true
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": {
+       "low": 88.48,
+       "high": 92.55,
+       "partial": true,
+       "filled_pct": 48,
+       "bars_ago": 9
+      },
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": {
+       "low": 90.56,
+       "high": 91.72,
+       "partial": true,
+       "filled_pct": 98,
+       "bars_ago": 49
+      },
+      "above": null,
+      "below_virgin": {
+       "low": 88.48,
+       "high": 89.67,
+       "partial": false,
+       "filled_pct": 0,
+       "bars_ago": 51
+      },
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": true,
+     "daily": false,
+     "4h": false
+    },
+    "rs20": -6.9,
+    "earnings": null,
+    "trigger_danger_raw": true
+   },
+   "options": {
+    "put_wall": {
+     "strike": 90.0,
+     "oi": 14901,
+     "oi_share": 0.062,
+     "oi_extreme": true,
+     "dist_pct": 4,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.808,
+     "opp_oi": 5415,
+     "level_touches": 13,
+     "level_broke": true,
+     "level_broke_days": 12,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 100.0,
+     "oi": 12987,
+     "oi_share": 0.054,
+     "oi_extreme": true,
+     "dist_pct": 6,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.802,
+     "opp_oi": 84,
+     "level_touches": 1,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 94.0,
+    "max_pain_expiry": "2026-12-31",
+    "expiries": [
+     "2026-12-31",
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-22"
+    ],
+    "total_oi": 240358,
+    "thin": false,
+    "confluence": [
+     "call wall \u2248 resistance",
+     "call wall \u2248 sell zone",
+     "put wall \u2248 support"
+    ],
+    "implied_move": {
+     "pct": 1.48,
+     "expiry": "2026-12-31",
+     "strike": 94.0,
+     "straddle": 1.4
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.3638083414619728,
+   "atr_pct": 1.5459511571724565,
+   "atr_pct_rank": 25.89641434262948,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": null,
+   "reco": {
+    "ticker": "KO",
+    "price": 94.06999969482422,
+    "verdict": "watch",
+    "label": "WATCH",
+    "conviction": "low-medium",
+    "why": [
+     "daily double bottom at support, neckline $100.56",
+     "Score 8/10 Solid",
+     "Value Fair",
+     "78% above fair value",
+     "support $90.64",
+     "resistance $100.56",
+     "daily RSI 48",
+     "monthly trend up",
+     "weekly middle band turning up (+0.59%/wk)",
+     "timeframes bullish 1/3",
+     "weekly CMF accumulation +0.07",
+     "unfilled bullish FVG below",
+     "RS 3m +11% leader"
+    ],
+    "plan": "not at this price \u00b7 watch $90.64\u2013$93.36 (support)",
+    "risks": [
+     "weekly MACD hist -0.35 (crossed down 1w ago (2026-12-14)), weekly KDJ K 48 < D 61 (J 21) (crossed down 3w ago (2026-11-30)) \u2014 weekly MACD+KDJ just crossed down, no buy (major support does not override)",
+     "daily Bollinger lower -0.7%/wk + middle -0.9%/wk sloping down, weekly middle +0.59%/wk \u2014 no buy unless major support",
+     "daily Bollinger compression forming (lower half of band \u2014 down-break risk, no buy credit until reclaim): bandwidth 5.9% (was 6.4% 5 bars ago), -0.5% vs middle band, %B 0.41",
+     "money flow distribution",
+     "insiders net selling",
+     "not at decent S/R area: +3.8% vs support $90.64 (weak shelf score 6.3)",
+     "fresh daily break of structure down",
+     "insiders net sold $26M",
+     "daily CMF distribution -0.08"
+    ],
+    "zone_low": 90.64,
+    "zone_high": 93.36,
+    "invalidation": 89.73,
+    "target": 100.56,
+    "targets": [
+     100.56
+    ],
+    "rr": 1.5,
+    "watch_price": 90.64,
+    "setup": "quality_watch",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": false,
+     "support": 90.64,
+     "dist_pct": 3.8,
+     "strength_label": "weak",
+     "score": 6.3,
+     "key_strong": false,
+     "add_exception": false
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 1.45,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "daily",
+     "neckline": 100.56,
+     "fresh_break": false
+    },
+    "compression": {
+     "tf": "daily",
+     "state": "compression_forming",
+     "context": "down",
+     "bw_pct": 5.9,
+     "bw_5ago_pct": 6.4,
+     "bw_rank": 25,
+     "dist_mid_pct": -0.5,
+     "pct_b": 0.41,
+     "mid_slope5_pct": -0.89,
+     "vol_backing": 0.43
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": -0.1,
+     "ema10_dist_prev_pct": -0.85,
+     "mid_slope5_pct": 2.95,
+     "mid_slope5_prev_pct": 3.95,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": false,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.59,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": -0.89,
+    "boll_slopes": {
+     "daily_lower_pct_wk": -0.67,
+     "daily_mid_pct_wk": -0.89,
+     "weekly_lower_pct_wk": 1.06,
+     "weekly_mid_pct_wk": 0.59
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": -0.67,
+     "weekly_pct_wk": 1.06
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": -0.89,
+     "weekly_pct_wk": 0.59
+    },
+    "major_support": false,
+    "major_reason": null,
+    "boll_guard": {
+     "daily_bands_down": true,
+     "daily_lower_slope_pct_wk": -0.67,
+     "daily_mid_slope_pct_wk": -0.89,
+     "weekly_mid_slope_pct_wk": 0.59,
+     "at_major_support": false,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "major_below": null,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-6% below 60d high, weekly middle down 0w, -6% below ATH)",
+     "drawdown_60d_pct": -6.45,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": true
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": false,
+     "slope_pct_wk": -0.67,
+     "slope_prev_pct_wk": -1.11,
+     "slope_prev2_pct_wk": -1.35,
+     "slope_prev3_pct_wk": -1.34,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": -0.16544192517334733,
+     "daily_kdj_k": 51.5,
+     "daily_kdj_d": 36.6
+    },
+    "weekly_macd_kdj": {
+     "hist": -0.34853548085431596,
+     "hist_prev": -0.19987109101431022,
+     "k": 47.7,
+     "d": 60.9,
+     "j": 21.4,
+     "k_prev": 54.1,
+     "macd_cross_down_bars_ago": 1.0,
+     "macd_cross_down_date": "2026-12-14",
+     "kdj_cross_down_bars_ago": 3.0,
+     "kdj_cross_down_date": "2026-11-30",
+     "fresh_crosses": true,
+     "expanding": true,
+     "down": true,
+     "blocked": true,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": true,
+     "hist_prev2": 0.06948894241641712,
+     "weekly_path": true,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": -0.16544192517334733,
+     "daily_hist_prev": -0.2665332967835267,
+     "daily_hist_prev2": -0.35170449523020486,
+     "daily_hist_prev3": -0.4226312649879264,
+     "daily_kdj_k": 51.5,
+     "daily_kdj_d": 36.6,
+     "daily_kdj_k_prev": 34.9,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": -0.16544192517334733,
+     "hist_prev": -0.2665332967835267,
+     "hist_prev2": -0.35170449523020486,
+     "hist_prev3": -0.4226312649879264,
+     "hist_shrinking_3plus": false,
+     "k": 51.5,
+     "d": 36.6,
+     "j": 81.1,
+     "k_prev": 34.9,
+     "down": false,
+     "weekly_kdj_down": true,
+     "context": true,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 94.55450019836425,
+     "checkpoint_kind": "daily Bollinger middle band",
+     "dist_below_pct": 0.51,
+     "daily_boll_mid": 94.55450019836425,
+     "bounce_20d_low_pct": 2.6,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 0.4135514167534311,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       10.9,
+       null
+      ],
+      "gaps_bars": [
+       7
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 2,
+      "key_strong": false,
+      "key_reason": null,
+      "active": false
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       8.8
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-23",
+      "excluded_wrong_side_bars": 0,
+      "key_strong": false,
+      "key_reason": null,
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "double_bottom_sr",
+     "compression_forming_lower",
+     "weekly_mid_slope_up",
+     "boll_down_no_major",
+     "weekly_macd_kdj_down",
+     "no_sr_area"
+    ],
+    "confirmation_families": [],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bos",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "compression",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "f13_net",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "fv_pct",
+     "fvg_below",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "margin_trend",
+     "momentum_icons",
+     "momentum_streak",
+     "monthly_trend",
+     "nd_ebitda",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "pe_vs_own_pct",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "roic",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "fresh daily break of structure down",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": false,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "stage": 0,
+    "next_trigger": "washout at watch price $90.64 (RSI/KDJ extreme, divergence, engulfing+volume)",
+    "headline": "KO WATCH low-medium \u00b7 $94.07 \u00b7 watch $90.64",
+    "plan_row": "Buy zone $90.64\u2013$93.36 \u00b7 Invalid $89.73 \u00b7 Target $100.56 \u00b7 RR 1.5\u00d7",
+    "why_bullets": [
+     "Price: daily double bottom at support, support $90.64, unfilled bullish FVG below",
+     "Trend: daily RSI 48, monthly trend up, weekly middle band turning up",
+     "Value: Score 8/10 Solid, Value Fair, 78% above fair value"
+    ],
+    "risk_line": "Risk: weekly MACD hist -0.35, weekly KDJ K 48 < D 61; daily Bollinger lower -0.7%/wk + middle -0.9%/wk sloping down, weekly middle +0.59%/wk",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": null,
+   "squeeze_coil": null,
+   "changes": [],
+   "macro_notes": [
+    "Rates headwind (10Y rising)"
+   ]
   },
   "LEN": {
    "ticker": "LEN",
@@ -146631,15 +148588,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 60.0,
-     "oi": 1292,
-     "oi_share": 0.031,
-     "oi_extreme": false,
+     "oi": 3740,
+     "oi_share": 0.06,
+     "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.809,
-     "opp_oi": 319,
+     "top_expiry_share": 0.495,
+     "opp_oi": 367,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -146648,24 +148605,24 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 110.0,
-     "oi": 3599,
-     "oi_share": 0.087,
+     "strike": 64.0,
+     "oi": 6705,
+     "oi_share": 0.108,
      "oi_extreme": true,
-     "dist_pct": 74,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 5,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
+     "top_expiry": "2026-12-31",
+     "top_expiry_share": 0.963,
+     "opp_oi": 352,
+     "level_touches": 60,
+     "level_broke": true,
+     "level_broke_days": 60,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 70.0,
+    "max_pain": 63.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -146673,7 +148630,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 41325,
+    "total_oi": 61881,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
@@ -147602,27 +149559,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 290.0,
-     "oi": 136,
-     "oi_share": 0.041,
-     "oi_extreme": false,
-     "dist_pct": 24,
-     "near": false,
-     "very_near": false,
+     "strike": 380.0,
+     "oi": 366,
+     "oi_share": 0.096,
+     "oi_extreme": true,
+     "dist_pct": 0,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 57,
+     "level_touches": 61,
+     "level_broke": true,
+     "level_broke_days": 55,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 410.0,
-     "oi": 1184,
-     "oi_share": 0.359,
+     "oi": 1186,
+     "oi_share": 0.312,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -147637,12 +149594,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 290.0,
+    "max_pain": 340.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 3296,
+    "total_oi": 3807,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -148588,15 +150545,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 800.0,
-     "oi": 2299,
-     "oi_share": 0.022,
+     "oi": 2359,
+     "oi_share": 0.02,
      "oi_extreme": false,
      "dist_pct": 41,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.975,
-     "opp_oi": 247,
+     "top_expiry_share": 0.953,
+     "opp_oi": 249,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -148606,15 +150563,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 1400.0,
-     "oi": 2509,
+     "oi": 2841,
      "oi_share": 0.024,
      "oi_extreme": false,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.776,
-     "opp_oi": 1026,
+     "top_expiry_share": 0.686,
+     "opp_oi": 998,
      "level_touches": 26,
      "level_broke": true,
      "level_broke_days": 17,
@@ -148622,7 +150579,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 1380.0,
+    "max_pain": 1355.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -148630,14 +150587,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 103884,
+    "total_oi": 118481,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.45,
+     "pct": 2.44,
      "expiry": "2026-12-31",
      "strike": 1350.0,
-     "straddle": 33.08
+     "straddle": 32.98
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -149579,15 +151536,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 45.0,
-     "oi": 4398,
-     "oi_share": 0.136,
+     "oi": 4522,
+     "oi_share": 0.15,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 43,
+     "opp_oi": 59,
      "level_touches": 1,
      "level_broke": true,
      "level_broke_days": 1,
@@ -149596,29 +151553,29 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 65.0,
-     "oi": 1961,
-     "oi_share": 0.061,
+     "strike": 50.0,
+     "oi": 2204,
+     "oi_share": 0.073,
      "oi_extreme": true,
-     "dist_pct": 38,
+     "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 313,
-     "level_touches": 10,
+     "opp_oi": 831,
+     "level_touches": 54,
      "level_broke": true,
-     "level_broke_days": 9,
+     "level_broke_days": 54,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 55.0,
+    "max_pain": 50.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 32369,
+    "total_oi": 30106,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -150584,14 +152541,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 210.0,
-     "oi": 1290,
+     "oi": 1302,
      "oi_share": 0.011,
      "oi_extreme": false,
      "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.97,
+     "top_expiry_share": 0.969,
      "opp_oi": 14,
      "level_touches": 0,
      "level_broke": false,
@@ -150608,14 +152565,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 115277,
+    "total_oi": 115775,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.66,
+     "pct": 2.28,
      "expiry": "2026-12-31",
-     "strike": 185.0,
-     "straddle": 13.15
+     "strike": 197.5,
+     "straddle": 4.5
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -151217,7 +153174,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 65 firm, daily MACD turning up, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 13F net buying $1.83B; \u26a0\ufe0f high debt; price 78% above fair value; P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 13F net buying $1.83B; \u26a0\ufe0f high debt; price 87% above fair value; P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -151465,33 +153422,33 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 600.0,
-     "oi": 1551,
-     "oi_share": 0.033,
+     "strike": 630.0,
+     "oi": 1631,
+     "oi_share": 0.032,
      "oi_extreme": false,
-     "dist_pct": 12,
+     "dist_pct": 8,
      "near": false,
      "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.917,
-     "opp_oi": 940,
-     "level_touches": 13,
+     "top_expiry": "2026-12-31",
+     "top_expiry_share": 0.56,
+     "opp_oi": 382,
+     "level_touches": 28,
      "level_broke": true,
-     "level_broke_days": 12,
+     "level_broke_days": 25,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 700.0,
-     "oi": 1887,
-     "oi_share": 0.041,
+     "oi": 2162,
+     "oi_share": 0.043,
      "oi_extreme": false,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.706,
+     "top_expiry_share": 0.719,
      "opp_oi": 57,
      "level_touches": 0,
      "level_broke": false,
@@ -151500,7 +153457,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 650.0,
+    "max_pain": 655.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -151508,16 +153465,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 46579,
+    "total_oi": 50615,
     "thin": false,
-    "confluence": [
-     "put wall \u2248 support"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 1.6,
+     "pct": 1.64,
      "expiry": "2026-12-31",
      "strike": 685.0,
-     "straddle": 11.0
+     "straddle": 11.25
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -151538,7 +153493,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score n/a",
      "Value Fair",
-     "78% above fair value",
+     "87% above fair value",
      "\u26a0\ufe0f high debt",
      "support $601.54",
      "daily RSI 65",
@@ -151831,7 +153786,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $601.54, fresh daily break of structure up",
      "Trend: daily RSI 65, monthly trend up, weekly middle band turning up",
-     "Value: Score n/a, Value Fair, 78% above fair value"
+     "Value: Score n/a, Value Fair, 87% above fair value"
     ],
     "risk_line": "Risk: not at decent S/R area; weekly at upper Bollinger band",
     "changed_line": "",
@@ -152473,7 +154428,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 65.0,
      "oi": 2116,
-     "oi_share": 0.316,
+     "oi_share": 0.307,
      "oi_extreme": true,
      "dist_pct": 16,
      "near": false,
@@ -152490,15 +154445,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 85.0,
-     "oi": 1760,
-     "oi_share": 0.263,
+     "oi": 1774,
+     "oi_share": 0.257,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 136,
+     "opp_oi": 135,
      "level_touches": 23,
      "level_broke": true,
      "level_broke_days": 14,
@@ -152511,7 +154466,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6704,
+    "total_oi": 6892,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -153427,7 +155382,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 840.0,
      "oi": 260,
-     "oi_share": 0.043,
+     "oi_share": 0.041,
      "oi_extreme": false,
      "dist_pct": 23,
      "near": false,
@@ -153445,7 +155400,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 1170.0,
      "oi": 202,
-     "oi_share": 0.033,
+     "oi_share": 0.032,
      "oi_extreme": false,
      "dist_pct": 7,
      "near": false,
@@ -153460,12 +155415,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 860.0,
+    "max_pain": 880.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6093,
+    "total_oi": 6308,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -155698,8 +157653,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 530.0,
-     "oi": 404,
-     "oi_share": 0.085,
+     "oi": 403,
+     "oi_share": 0.08,
      "oi_extreme": true,
      "dist_pct": 6,
      "near": false,
@@ -155717,7 +157672,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 680.0,
      "oi": 380,
-     "oi_share": 0.08,
+     "oi_share": 0.075,
      "oi_extreme": true,
      "dist_pct": 20,
      "near": false,
@@ -155737,14 +157692,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4760,
-    "thin": true,
+    "total_oi": 5050,
+    "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.31,
+     "pct": 5.34,
      "expiry": "2027-01-15",
      "strike": 570.0,
-     "straddle": 30.05
+     "straddle": 30.25
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -156460,7 +158415,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 54 mid-range, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt; price 101% above fair value; P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt; price 103% above fair value; P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -156686,7 +158641,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 65.0,
      "oi": 5445,
-     "oi_share": 0.143,
+     "oi_share": 0.136,
      "oi_extreme": true,
      "dist_pct": 65,
      "near": false,
@@ -156702,20 +158657,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 200.0,
-     "oi": 2134,
-     "oi_share": 0.056,
+     "strike": 195.0,
+     "oi": 2561,
+     "oi_share": 0.064,
      "oi_extreme": true,
-     "dist_pct": 7,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.919,
-     "opp_oi": 43,
-     "level_touches": 0,
+     "top_expiry_share": 0.59,
+     "opp_oi": 195,
+     "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": true,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -156727,14 +158682,17 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 38017,
+    "total_oi": 40155,
     "thin": false,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 resistance",
+     "call wall \u2248 sell zone"
+    ],
     "implied_move": {
-     "pct": 1.97,
+     "pct": 1.99,
      "expiry": "2026-12-31",
      "strike": 187.5,
-     "straddle": 3.68
+     "straddle": 3.72
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -156755,7 +158713,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score 5/10 Mixed",
      "Value Expensive",
-     "101% above fair value",
+     "103% above fair value",
      "\u26a0\ufe0f high debt",
      "support $172.32",
      "resistance $195.70",
@@ -156773,7 +158731,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +8.5% vs support $172.32 (key strong score 16.7)",
      "P/E expensive vs own history",
      "daily MACD negative",
-     "call wall 200 overhead"
+     "call wall 195 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -157076,7 +159034,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $172.32, resistance $195.70, 4th test of key support $172.32 in 6m, bounces still strong 7%\u219214%",
      "Trend: daily RSI 54, monthly trend up, weekly middle band turning up",
-     "Value: Score 5/10 Mixed, Value Expensive, 101% above fair value"
+     "Value: Score 5/10 Mixed, Value Expensive, 103% above fair value"
     ],
     "risk_line": "Risk: not at decent S/R area; P/E expensive vs own history",
     "changed_line": "",
@@ -157653,8 +159611,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 42.5,
-     "oi": 1809,
-     "oi_share": 0.039,
+     "oi": 1826,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 5,
      "near": false,
@@ -157672,7 +159630,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 55.0,
      "oi": 5050,
-     "oi_share": 0.108,
+     "oi_share": 0.105,
      "oi_extreme": true,
      "dist_pct": 24,
      "near": false,
@@ -157692,14 +159650,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 46856,
+    "total_oi": 48034,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.77,
+     "pct": 4.72,
      "expiry": "2027-01-15",
      "strike": 45.0,
-     "straddle": 2.12
+     "straddle": 2.1
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -158598,14 +160556,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 57.5,
      "oi": 17432,
-     "oi_share": 0.144,
+     "oi_share": 0.136,
      "oi_extreme": true,
      "dist_pct": 26,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 637,
+     "opp_oi": 545,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -158615,15 +160573,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 77.5,
-     "oi": 9393,
-     "oi_share": 0.078,
+     "oi": 9479,
+     "oi_share": 0.074,
      "oi_extreme": true,
      "dist_pct": 0,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 684,
+     "opp_oi": 680,
      "level_touches": 14,
      "level_broke": true,
      "level_broke_days": 10,
@@ -158631,7 +160589,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 75.0,
+    "max_pain": 76.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -158639,14 +160597,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 120830,
+    "total_oi": 127758,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.06,
+     "pct": 2.1,
      "expiry": "2026-12-31",
      "strike": 77.0,
-     "straddle": 1.59
+     "straddle": 1.62
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -159523,15 +161481,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 20.0,
-     "oi": 18734,
-     "oi_share": 0.146,
+     "oi": 18745,
+     "oi_share": 0.137,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.993,
-     "opp_oi": 5587,
+     "opp_oi": 5580,
      "level_touches": 28,
      "level_broke": true,
      "level_broke_days": 24,
@@ -159541,8 +161499,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 35.0,
-     "oi": 17585,
-     "oi_share": 0.137,
+     "oi": 17584,
+     "oi_share": 0.129,
      "oi_extreme": true,
      "dist_pct": 56,
      "near": false,
@@ -159557,7 +161515,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 19.5,
+    "max_pain": 20.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -159565,14 +161523,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 127977,
+    "total_oi": 136480,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.79,
+     "pct": 4.24,
      "expiry": "2026-12-31",
-     "strike": 23.0,
-     "straddle": 1.07
+     "strike": 22.5,
+     "straddle": 0.95
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -160484,15 +162442,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 350.0,
-     "oi": 3375,
-     "oi_share": 0.09,
+     "oi": 3355,
+     "oi_share": 0.086,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 488,
+     "opp_oi": 494,
      "level_touches": 7,
      "level_broke": true,
      "level_broke_days": 5,
@@ -160501,19 +162459,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 400.0,
-     "oi": 1144,
-     "oi_share": 0.031,
+     "strike": 380.0,
+     "oi": 1836,
+     "oi_share": 0.047,
      "oi_extreme": false,
-     "dist_pct": 9,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 311,
-     "level_touches": 31,
+     "opp_oi": 2184,
+     "level_touches": 42,
      "level_broke": true,
-     "level_broke_days": 28,
+     "level_broke_days": 36,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
@@ -160523,14 +162481,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 37302,
+    "total_oi": 39067,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 7.02,
+     "pct": 6.94,
      "expiry": "2027-01-15",
      "strike": 370.0,
-     "straddle": 25.7
+     "straddle": 25.4
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -160569,7 +162527,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +52.7% vs support $239.82 (key strong score 8.3)",
      "timeframes bearish 2/3",
      "weekly MACD negative",
-     "call wall 400 overhead"
+     "call wall 380 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -161438,15 +163396,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 25.0,
-     "oi": 17602,
-     "oi_share": 0.064,
+     "oi": 17600,
+     "oi_share": 0.057,
      "oi_extreme": true,
      "dist_pct": 90,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1850,
+     "opp_oi": 1846,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -161455,20 +163413,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 300.0,
-     "oi": 3304,
-     "oi_share": 0.012,
+     "strike": 270.0,
+     "oi": 5363,
+     "oi_share": 0.017,
      "oi_extreme": false,
-     "dist_pct": 20,
+     "dist_pct": 8,
      "near": false,
      "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.639,
-     "opp_oi": 31,
-     "level_touches": 0,
+     "top_expiry": "2026-12-31",
+     "top_expiry_share": 0.684,
+     "opp_oi": 436,
+     "level_touches": 4,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": true,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -161480,7 +163438,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 273196,
+    "total_oi": 307701,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -162410,7 +164368,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 180.0,
      "oi": 1254,
-     "oi_share": 0.159,
+     "oi_share": 0.142,
      "oi_extreme": true,
      "dist_pct": 16,
      "near": false,
@@ -162427,8 +164385,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 1610,
-     "oi_share": 0.204,
+     "oi": 1831,
+     "oi_share": 0.207,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
@@ -162443,19 +164401,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 185.0,
+    "max_pain": 195.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7880,
+    "total_oi": 8851,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.41,
+     "pct": 4.46,
      "expiry": "2027-01-15",
      "strike": 220.0,
-     "straddle": 9.45
+     "straddle": 9.55
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -164466,7 +166424,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 58 firm, 4H MACD positive and rising, pressing shelf resistance",
-   "fundamentals_note": "conflict \u2014 price 50% above fair value; P/E expensive vs own history/sector",
+   "fundamentals_note": "conflict \u2014 price 54% above fair value; P/E expensive vs own history/sector",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -164704,7 +166662,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 620.0,
      "oi": 107,
-     "oi_share": 0.07,
+     "oi_share": 0.066,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
@@ -164720,20 +166678,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 740.0,
-     "oi": 168,
-     "oi_share": 0.11,
+     "strike": 660.0,
+     "oi": 188,
+     "oi_share": 0.115,
      "oi_extreme": true,
-     "dist_pct": 13,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 20,
+     "level_touches": 12,
+     "level_broke": true,
+     "level_broke_days": 7,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -164742,14 +166700,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1530,
+    "total_oi": 1631,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 4.26,
+     "pct": 4.15,
      "expiry": "2027-01-15",
      "strike": 650.0,
-     "straddle": 27.85
+     "straddle": 27.15
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -164774,7 +166732,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score n/a",
      "Value Fair",
-     "50% above fair value",
+     "54% above fair value",
      "support $475.77",
      "resistance $635.18",
      "daily RSI 58",
@@ -164791,7 +166749,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +37.5% vs support $475.77 (key strong score 9.7)",
      "P/E expensive vs own history",
      "daily MACD negative",
-     "FVG supply overhead"
+     "call wall 660 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -165086,7 +167044,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $475.77, resistance $635.18, in sell area",
      "Trend: daily RSI 58, monthly trend up, weekly middle band turning up",
-     "Value: Score n/a, Value Fair, 50% above fair value"
+     "Value: Score n/a, Value Fair, 54% above fair value"
     ],
     "risk_line": "Risk: not at decent S/R area; P/E expensive vs own history",
     "changed_line": "",
@@ -166713,7 +168671,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 68 firm, pressing shelf resistance",
-   "fundamentals_note": "conflict \u2014 13F net buying $166M; \u26a0\ufe0f high debt; insiders net sold $221M (3mo); price 107% above fair value",
+   "fundamentals_note": "conflict \u2014 13F net buying $166M; \u26a0\ufe0f high debt; insiders net sold $221M (3mo); price 111% above fair value",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -166927,7 +168885,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 380.0,
      "oi": 320,
-     "oi_share": 0.049,
+     "oi_share": 0.048,
      "oi_extreme": false,
      "dist_pct": 33,
      "near": false,
@@ -166944,8 +168902,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 600.0,
-     "oi": 660,
-     "oi_share": 0.101,
+     "oi": 669,
+     "oi_share": 0.1,
      "oi_extreme": true,
      "dist_pct": 6,
      "near": false,
@@ -166965,14 +168923,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6561,
+    "total_oi": 6705,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.48,
+     "pct": 3.61,
      "expiry": "2027-01-15",
      "strike": 570.0,
-     "straddle": 19.8
+     "straddle": 20.55
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -166993,7 +168951,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score 6/10 Mixed",
      "Value Fair",
-     "107% above fair value",
+     "111% above fair value",
      "\u26a0\ufe0f high debt",
      "support $489.52",
      "resistance $574.52",
@@ -167302,7 +169260,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $489.52, resistance $574.52",
      "Trend: daily RSI 68, monthly trend up, weekly middle band turning up",
-     "Value: Score 6/10 Mixed, Value Fair, 107% above fair value"
+     "Value: Score 6/10 Mixed, Value Fair, 111% above fair value"
     ],
     "risk_line": "Risk: insiders net selling; not at decent S/R area",
     "changed_line": "",
@@ -167905,15 +169863,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 40.0,
-     "oi": 55164,
-     "oi_share": 0.061,
+     "oi": 61554,
+     "oi_share": 0.053,
      "oi_extreme": true,
      "dist_pct": 39,
      "near": false,
      "very_near": false,
-     "top_expiry": "2026-12-31",
-     "top_expiry_share": 0.435,
-     "opp_oi": 200,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 0.409,
+     "opp_oi": 317,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -167923,15 +169881,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 115.0,
-     "oi": 33562,
-     "oi_share": 0.037,
+     "oi": 33544,
+     "oi_share": 0.029,
      "oi_extreme": false,
      "dist_pct": 75,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.882,
-     "opp_oi": 875,
+     "top_expiry_share": 0.88,
+     "opp_oi": 524,
      "level_touches": 35,
      "level_broke": true,
      "level_broke_days": 34,
@@ -167939,7 +169897,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 65.0,
+    "max_pain": 61.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -167947,7 +169905,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 905455,
+    "total_oi": 1164514,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -168904,15 +170862,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 190.0,
-     "oi": 565,
-     "oi_share": 0.186,
+     "oi": 575,
+     "oi_share": 0.174,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 2,
+     "opp_oi": 70,
      "level_touches": 8,
      "level_broke": true,
      "level_broke_days": 7,
@@ -168923,14 +170881,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 230.0,
      "oi": 406,
-     "oi_share": 0.134,
+     "oi_share": 0.123,
      "oi_extreme": true,
      "dist_pct": 20,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 6,
+     "opp_oi": 2,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -168938,19 +170896,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 210.0,
+    "max_pain": 200.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 3040,
+    "total_oi": 3308,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 4.48,
+     "pct": 4.43,
      "expiry": "2027-01-15",
      "strike": 195.0,
-     "straddle": 8.6
+     "straddle": 8.5
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -169626,7 +171584,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "falling",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 53 mid-range, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt; price 132% above fair value",
+   "fundamentals_note": "conflict \u2014 \u26a0\ufe0f high debt; price 136% above fair value",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -169852,7 +171810,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 1480.0,
      "oi": 152,
-     "oi_share": 0.053,
+     "oi_share": 0.052,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
@@ -169870,7 +171828,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 2160.0,
      "oi": 484,
-     "oi_share": 0.17,
+     "oi_share": 0.166,
      "oi_extreme": true,
      "dist_pct": 28,
      "near": false,
@@ -169890,14 +171848,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2843,
+    "total_oi": 2913,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 4.56,
+     "pct": 4.65,
      "expiry": "2027-01-15",
      "strike": 1700.0,
-     "straddle": 77.25
+     "straddle": 78.7
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -169918,7 +171876,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score 7/10 Solid",
      "Value Fair",
-     "132% above fair value",
+     "136% above fair value",
      "\u26a0\ufe0f high debt",
      "support $1,528.68",
      "resistance $1,806.58",
@@ -170225,7 +172183,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $1,528.68, resistance $1,806.58, in reclaim/reclaim scan",
      "Trend: daily RSI 53, monthly trend up, weekly middle band turning up",
-     "Value: Score 7/10 Solid, Value Fair, 132% above fair value"
+     "Value: Score 7/10 Solid, Value Fair, 136% above fair value"
     ],
     "risk_line": "Risk: not at decent S/R area; daily MACD negative",
     "changed_line": "",
@@ -172364,15 +174322,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 15.0,
-     "oi": 20512,
+     "oi": 21318,
      "oi_share": 0.128,
      "oi_extreme": true,
      "dist_pct": 19,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
-     "opp_oi": 2827,
+     "top_expiry_share": 0.963,
+     "opp_oi": 2832,
      "level_touches": 14,
      "level_broke": true,
      "level_broke_days": 7,
@@ -172381,16 +174339,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 25.0,
-     "oi": 15682,
+     "strike": 20.0,
+     "oi": 16270,
      "oi_share": 0.098,
      "oi_extreme": true,
-     "dist_pct": 36,
+     "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.999,
-     "opp_oi": 44,
+     "top_expiry_share": 0.932,
+     "opp_oi": 18914,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -172406,14 +174364,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 159702,
+    "total_oi": 166205,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.58,
+     "pct": 4.07,
      "expiry": "2026-12-31",
-     "strike": 18.5,
-     "straddle": 0.66
+     "strike": 18.0,
+     "straddle": 0.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -173350,7 +175308,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 100.0,
      "oi": 356,
-     "oi_share": 0.048,
+     "oi_share": 0.045,
      "oi_extreme": false,
      "dist_pct": 13,
      "near": false,
@@ -173368,7 +175326,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 140.0,
      "oi": 666,
-     "oi_share": 0.09,
+     "oi_share": 0.085,
      "oi_extreme": true,
      "dist_pct": 22,
      "near": false,
@@ -173383,7 +175341,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 109.0,
+    "max_pain": 112.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -173391,7 +175349,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 7370,
+    "total_oi": 7837,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -174352,15 +176310,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 105.0,
-     "oi": 9660,
-     "oi_share": 0.048,
+     "oi": 10044,
+     "oi_share": 0.049,
      "oi_extreme": false,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.995,
-     "opp_oi": 2263,
+     "top_expiry_share": 0.992,
+     "opp_oi": 2259,
      "level_touches": 14,
      "level_broke": true,
      "level_broke_days": 10,
@@ -174370,15 +176328,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 120.0,
-     "oi": 9578,
-     "oi_share": 0.048,
-     "oi_extreme": false,
+     "oi": 10178,
+     "oi_share": 0.05,
+     "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.785,
-     "opp_oi": 1305,
+     "top_expiry_share": 0.749,
+     "opp_oi": 1298,
      "level_touches": 7,
      "level_broke": true,
      "level_broke_days": 3,
@@ -174394,14 +176352,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 199395,
+    "total_oi": 203156,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.54,
+     "pct": 3.49,
      "expiry": "2026-12-31",
      "strike": 109.0,
-     "straddle": 3.84
+     "straddle": 3.79
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -179113,7 +181071,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 50.0,
      "oi": 7269,
-     "oi_share": 0.14,
+     "oi_share": 0.134,
      "oi_extreme": true,
      "dist_pct": 54,
      "near": false,
@@ -179130,15 +181088,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 110.0,
-     "oi": 6561,
-     "oi_share": 0.126,
+     "oi": 6304,
+     "oi_share": 0.116,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2026-12-31",
-     "top_expiry_share": 0.624,
-     "opp_oi": 921,
+     "top_expiry_share": 0.648,
+     "opp_oi": 998,
      "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
@@ -179154,16 +181112,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 51878,
+    "total_oi": 54388,
     "thin": false,
     "confluence": [
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 3.54,
+     "pct": 3.68,
      "expiry": "2026-12-31",
-     "strike": 110.0,
-     "straddle": 3.88
+     "strike": 109.0,
+     "straddle": 4.03
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -180085,8 +182043,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 50.0,
-     "oi": 1485,
-     "oi_share": 0.058,
+     "oi": 1484,
+     "oi_share": 0.056,
      "oi_extreme": true,
      "dist_pct": 82,
      "near": false,
@@ -180103,7 +182061,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 300.0,
-     "oi": 1231,
+     "oi": 1286,
      "oi_share": 0.048,
      "oi_extreme": false,
      "dist_pct": 9,
@@ -180124,7 +182082,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 25645,
+    "total_oi": 26637,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -184656,16 +186614,16 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 25.0,
-     "oi": 7,
-     "oi_share": 0.152,
+     "strike": 22.5,
+     "oi": 9,
+     "oi_share": 0.161,
      "oi_extreme": true,
-     "dist_pct": 18,
+     "dist_pct": 26,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 3,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -184676,7 +186634,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 35.0,
      "oi": 15,
-     "oi_share": 0.326,
+     "oi_share": 0.268,
      "oi_extreme": true,
      "dist_pct": 15,
      "near": false,
@@ -184696,11 +186654,9 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 46,
+    "total_oi": 56,
     "thin": true,
-    "confluence": [
-     "put wall \u2248 support"
-    ],
+    "confluence": [],
     "implied_move": {
      "pct": 18.01,
      "expiry": "2027-01-15",
@@ -185648,7 +187604,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 33111,
+    "total_oi": 33107,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -186611,7 +188567,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 70.0,
      "oi": 1395,
-     "oi_share": 0.034,
+     "oi_share": 0.031,
      "oi_extreme": false,
      "dist_pct": 26,
      "near": false,
@@ -186627,20 +188583,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 120.0,
-     "oi": 6717,
-     "oi_share": 0.164,
+     "strike": 95.0,
+     "oi": 9223,
+     "oi_share": 0.202,
      "oi_extreme": true,
-     "dist_pct": 26,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 0,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 264,
+     "level_touches": 7,
+     "level_broke": true,
+     "level_broke_days": 5,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -186649,14 +188605,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 40947,
+    "total_oi": 45589,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.61,
+     "pct": 4.58,
      "expiry": "2027-01-15",
      "strike": 95.0,
-     "straddle": 4.38
+     "straddle": 4.35
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -186698,7 +188654,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +38.4% vs support $68.56 (key strong score 12.3)",
      "daily at upper Bollinger band",
      "weekly MACD negative",
-     "FVG supply overhead"
+     "call wall 95 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -187319,7 +189275,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": null,
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -12765769,
+   "insider_net_dollars_3m": -8436888,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -187568,7 +189524,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 70.0,
      "oi": 2548,
-     "oi_share": 0.041,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 70,
      "near": false,
@@ -187584,20 +189540,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 280.0,
-     "oi": 1974,
-     "oi_share": 0.032,
+     "strike": 240.0,
+     "oi": 2067,
+     "oi_share": 0.031,
      "oi_extreme": false,
-     "dist_pct": 21,
+     "dist_pct": 4,
      "near": false,
      "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.984,
-     "opp_oi": 12,
-     "level_touches": 0,
+     "top_expiry": "2026-12-31",
+     "top_expiry_share": 0.585,
+     "opp_oi": 1393,
+     "level_touches": 1,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": true,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -187609,14 +189565,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 61913,
+    "total_oi": 67721,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.42,
+     "pct": 5.41,
      "expiry": "2026-12-31",
      "strike": 230.0,
-     "straddle": 12.5
+     "straddle": 12.48
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -187658,7 +189614,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +40.4% vs support $164.18 (strong shelf score 12.0)",
      "daily CMF distribution -0.10",
      "P/E expensive vs own history",
-     "shooting star pattern"
+     "call wall 240 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -188542,15 +190498,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 90.0,
-     "oi": 206,
-     "oi_share": 0.048,
+     "oi": 216,
+     "oi_share": 0.043,
      "oi_extreme": false,
      "dist_pct": 1,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 996,
+     "opp_oi": 1033,
      "level_touches": 55,
      "level_broke": true,
      "level_broke_days": 52,
@@ -188559,19 +190515,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 95.0,
-     "oi": 1016,
-     "oi_share": 0.234,
+     "strike": 92.5,
+     "oi": 1021,
+     "oi_share": 0.203,
      "oi_extreme": true,
-     "dist_pct": 4,
-     "near": false,
+     "dist_pct": 1,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 58,
-     "level_touches": 4,
-     "level_broke": false,
-     "level_broke_days": 0,
+     "opp_oi": 14,
+     "level_touches": 7,
+     "level_broke": true,
+     "level_broke_days": 5,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
@@ -188581,14 +190537,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4333,
-    "thin": true,
-    "confluence": [],
+    "total_oi": 5021,
+    "thin": false,
+    "confluence": [
+     "call wall \u2248 resistance"
+    ],
     "implied_move": {
-     "pct": 5.1,
+     "pct": 5.12,
      "expiry": "2027-01-15",
      "strike": 90.0,
-     "straddle": 4.65
+     "straddle": 4.68
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -190741,7 +192699,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 65.0,
-     "oi": 90,
+     "oi": 92,
      "oi_share": 0.032,
      "oi_extreme": false,
      "dist_pct": 9,
@@ -190759,15 +192717,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 72.5,
-     "oi": 1576,
-     "oi_share": 0.559,
+     "oi": 1585,
+     "oi_share": 0.547,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 71,
+     "opp_oi": 63,
      "level_touches": 37,
      "level_broke": true,
      "level_broke_days": 34,
@@ -190780,7 +192738,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2820,
+    "total_oi": 2897,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -191730,15 +193688,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 50.0,
-     "oi": 9950,
-     "oi_share": 0.032,
+     "oi": 10411,
+     "oi_share": 0.031,
      "oi_extreme": false,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.736,
-     "opp_oi": 6477,
+     "top_expiry_share": 0.734,
+     "opp_oi": 6492,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 4,
@@ -191748,8 +193706,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 65.0,
-     "oi": 69272,
-     "oi_share": 0.22,
+     "oi": 69263,
+     "oi_share": 0.205,
      "oi_extreme": true,
      "dist_pct": 24,
      "near": false,
@@ -191772,14 +193730,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 314187,
+    "total_oi": 337797,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.43,
+     "pct": 2.49,
      "expiry": "2026-12-31",
      "strike": 53.0,
-     "straddle": 1.27
+     "straddle": 1.31
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -192739,14 +194697,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 65.0,
      "oi": 4114,
-     "oi_share": 0.069,
+     "oi_share": 0.067,
      "oi_extreme": true,
      "dist_pct": 54,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 478,
+     "opp_oi": 473,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -192756,7 +194714,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 145.0,
-     "oi": 2241,
+     "oi": 2266,
      "oi_share": 0.037,
      "oi_extreme": false,
      "dist_pct": 3,
@@ -192777,14 +194735,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 59926,
+    "total_oi": 61035,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 11.27,
+     "pct": 11.12,
      "expiry": "2027-01-15",
      "strike": 140.0,
-     "straddle": 15.85
+     "straddle": 15.65
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -196536,15 +198494,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 13.0,
-     "oi": 40899,
-     "oi_share": 0.032,
+     "oi": 49834,
+     "oi_share": 0.038,
      "oi_extreme": false,
      "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.752,
-     "opp_oi": 12342,
+     "top_expiry_share": 0.796,
+     "opp_oi": 12315,
      "level_touches": 27,
      "level_broke": true,
      "level_broke_days": 17,
@@ -196554,15 +198512,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 16.0,
-     "oi": 202915,
-     "oi_share": 0.157,
+     "oi": 200225,
+     "oi_share": 0.152,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.997,
-     "opp_oi": 3527,
+     "top_expiry_share": 0.995,
+     "opp_oi": 3584,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -196570,7 +198528,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 14.0,
+    "max_pain": 14.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -196578,14 +198536,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 1295311,
+    "total_oi": 1314336,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.86,
+     "pct": 2.83,
      "expiry": "2026-12-31",
      "strike": 15.0,
-     "straddle": 0.43
+     "straddle": 0.42
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -197510,15 +199468,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 165.0,
-     "oi": 7409,
-     "oi_share": 0.06,
+     "oi": 7480,
+     "oi_share": 0.057,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.922,
-     "opp_oi": 9260,
+     "top_expiry_share": 0.913,
+     "opp_oi": 9409,
      "level_touches": 30,
      "level_broke": true,
      "level_broke_days": 27,
@@ -197528,15 +199486,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 180.0,
-     "oi": 9903,
-     "oi_share": 0.081,
+     "oi": 9925,
+     "oi_share": 0.075,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.898,
-     "opp_oi": 431,
+     "top_expiry_share": 0.889,
+     "opp_oi": 709,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -197552,7 +199510,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 122881,
+    "total_oi": 131541,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
@@ -198517,15 +200475,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 105.0,
-     "oi": 519,
-     "oi_share": 0.074,
+     "oi": 527,
+     "oi_share": 0.072,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.703,
-     "opp_oi": 0,
+     "top_expiry_share": 0.693,
+     "opp_oi": 1,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -198536,7 +200494,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 170.0,
      "oi": 553,
-     "oi_share": 0.079,
+     "oi_share": 0.076,
      "oi_extreme": true,
      "dist_pct": 49,
      "near": false,
@@ -198551,7 +200509,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 125.0,
+    "max_pain": 120.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -198559,16 +200517,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 7034,
+    "total_oi": 7297,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 3.05,
+     "pct": 3.03,
      "expiry": "2026-12-31",
-     "strike": 115.0,
-     "straddle": 3.48
+     "strike": 113.0,
+     "straddle": 3.45
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -199528,8 +201486,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 120.0,
-     "oi": 2045,
-     "oi_share": 0.088,
+     "oi": 2119,
+     "oi_share": 0.09,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
@@ -199547,14 +201505,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 140.0,
      "oi": 1761,
-     "oi_share": 0.076,
+     "oi_share": 0.075,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 229,
+     "opp_oi": 227,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -199567,14 +201525,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 23219,
+    "total_oi": 23476,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.04,
+     "pct": 3.93,
      "expiry": "2027-01-15",
      "strike": 135.0,
-     "straddle": 5.38
+     "straddle": 5.22
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -202001,15 +203959,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 165.0,
-     "oi": 2190,
-     "oi_share": 0.046,
-     "oi_extreme": false,
+     "oi": 2264,
+     "oi_share": 0.05,
+     "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.987,
-     "opp_oi": 414,
+     "top_expiry_share": 0.983,
+     "opp_oi": 13,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -202019,15 +203977,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 200.0,
-     "oi": 7462,
-     "oi_share": 0.158,
+     "oi": 7147,
+     "oi_share": 0.157,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.97,
-     "opp_oi": 383,
+     "top_expiry_share": 0.975,
+     "opp_oi": 376,
      "level_touches": 23,
      "level_broke": true,
      "level_broke_days": 16,
@@ -202043,14 +204001,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 47178,
+    "total_oi": 45536,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.07,
+     "pct": 2.1,
      "expiry": "2026-12-31",
      "strike": 185.0,
-     "straddle": 3.83
+     "straddle": 3.88
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -203014,15 +204972,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 65.0,
-     "oi": 575,
-     "oi_share": 0.125,
+     "oi": 577,
+     "oi_share": 0.086,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 172,
+     "opp_oi": 1967,
      "level_touches": 30,
      "level_broke": true,
      "level_broke_days": 26,
@@ -203032,8 +204990,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 70.0,
-     "oi": 657,
-     "oi_share": 0.143,
+     "oi": 659,
+     "oi_share": 0.098,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
@@ -203053,8 +205011,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4610,
-    "thin": true,
+    "total_oi": 6748,
+    "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone",
@@ -204074,8 +206032,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 30.0,
-     "oi": 13342,
-     "oi_share": 0.526,
+     "oi": 13364,
+     "oi_share": 0.525,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
@@ -204092,8 +206050,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 36.0,
-     "oi": 2670,
-     "oi_share": 0.105,
+     "oi": 2657,
+     "oi_share": 0.104,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -204113,7 +206071,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 25368,
+    "total_oi": 25469,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -205105,7 +207063,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 110.0,
      "oi": 1105,
-     "oi_share": 0.065,
+     "oi_share": 0.063,
      "oi_extreme": true,
      "dist_pct": 44,
      "near": false,
@@ -205122,8 +207080,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 210.0,
-     "oi": 6546,
-     "oi_share": 0.388,
+     "oi": 6547,
+     "oi_share": 0.375,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -205143,7 +207101,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 16888,
+    "total_oi": 17466,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -206155,15 +208113,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 520.0,
-     "oi": 2441,
-     "oi_share": 0.144,
+     "oi": 2440,
+     "oi_share": 0.133,
      "oi_extreme": true,
      "dist_pct": 22,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 120,
+     "opp_oi": 116,
      "level_touches": 1,
      "level_broke": true,
      "level_broke_days": 1,
@@ -206172,20 +208130,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 700.0,
-     "oi": 694,
-     "oi_share": 0.041,
-     "oi_extreme": false,
-     "dist_pct": 5,
+     "strike": 760.0,
+     "oi": 933,
+     "oi_share": 0.051,
+     "oi_extreme": true,
+     "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 165,
-     "level_touches": 5,
-     "level_broke": true,
-     "level_broke_days": 3,
-     "virgin": false,
+     "opp_oi": 4,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -206194,17 +208152,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 16993,
+    "total_oi": 18388,
     "thin": false,
-    "confluence": [
-     "call wall \u2248 resistance",
-     "call wall \u2248 sell zone"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 7.38,
+     "pct": 7.5,
      "expiry": "2027-01-15",
      "strike": 670.0,
-     "straddle": 49.3
+     "straddle": 50.1
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -206242,8 +208197,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "risks": [
      "3rd test of key resistance $701.33 in 6m, rejections still strong 21%\u219217% \u2014 no fatigue yet, rejection risk",
      "P/E expensive vs own history",
-     "call wall 700 overhead",
-     "FVG supply overhead"
+     "FVG supply overhead",
+     "momentum icons 5/5 (extended)"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -207135,15 +209090,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 110.0,
-     "oi": 1153,
-     "oi_share": 0.022,
+     "oi": 1355,
+     "oi_share": 0.024,
      "oi_extreme": false,
      "dist_pct": 23,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.958,
-     "opp_oi": 3909,
+     "top_expiry_share": 0.861,
+     "opp_oi": 3785,
      "level_touches": 28,
      "level_broke": true,
      "level_broke_days": 17,
@@ -207153,15 +209108,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 150.0,
-     "oi": 2165,
+     "oi": 2379,
      "oi_share": 0.042,
      "oi_extreme": false,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.915,
-     "opp_oi": 6,
+     "top_expiry_share": 0.797,
+     "opp_oi": 17,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -207169,7 +209124,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 124.0,
+    "max_pain": 125.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -207177,14 +209132,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 51607,
+    "total_oi": 56957,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 9.79,
+     "pct": 5.88,
      "expiry": "2026-12-31",
-     "strike": 155.0,
-     "straddle": 13.97
+     "strike": 143.0,
+     "straddle": 8.4
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -209546,7 +211501,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 820.0,
      "oi": 541,
-     "oi_share": 0.055,
+     "oi_share": 0.051,
      "oi_extreme": true,
      "dist_pct": 22,
      "near": false,
@@ -209562,16 +211517,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 1070.0,
-     "oi": 154,
-     "oi_share": 0.016,
+     "strike": 1100.0,
+     "oi": 157,
+     "oi_share": 0.015,
      "oi_extreme": false,
-     "dist_pct": 2,
-     "near": true,
+     "dist_pct": 5,
+     "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.578,
-     "opp_oi": 11,
+     "top_expiry_share": 0.873,
+     "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -209579,7 +211534,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 950.0,
+    "max_pain": 1012.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -209587,14 +211542,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 9868,
+    "total_oi": 10701,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.07,
+     "pct": 5.09,
      "expiry": "2026-12-31",
      "strike": 1000.0,
-     "straddle": 53.25
+     "straddle": 53.4
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -210530,8 +212485,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 22.0,
-     "oi": 4448,
-     "oi_share": 0.118,
+     "oi": 4446,
+     "oi_share": 0.107,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
@@ -210549,7 +212504,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 32.0,
      "oi": 3172,
-     "oi_share": 0.084,
+     "oi_share": 0.077,
      "oi_extreme": true,
      "dist_pct": 30,
      "near": false,
@@ -210569,7 +212524,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 37699,
+    "total_oi": 41361,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
@@ -211555,14 +213510,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 7.0,
      "oi": 34721,
-     "oi_share": 0.088,
+     "oi_share": 0.081,
      "oi_extreme": true,
      "dist_pct": 88,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 893,
+     "opp_oi": 889,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -211572,15 +213527,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 65.0,
-     "oi": 16536,
+     "oi": 18055,
      "oi_share": 0.042,
      "oi_extreme": false,
      "dist_pct": 15,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.828,
-     "opp_oi": 7130,
+     "top_expiry_share": 0.787,
+     "opp_oi": 6996,
      "level_touches": 15,
      "level_broke": true,
      "level_broke_days": 13,
@@ -211588,7 +213543,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 56.0,
+    "max_pain": 57.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -211596,7 +213551,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 392568,
+    "total_oi": 429553,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -212616,34 +214571,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 12.2,
-     "oi": 15901,
+     "strike": 14.2,
+     "oi": 16202,
      "oi_share": 0.064,
      "oi_extreme": true,
-     "dist_pct": 22,
+     "dist_pct": 9,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 16267,
-     "level_touches": 25,
+     "opp_oi": 19791,
+     "level_touches": 39,
      "level_broke": true,
-     "level_broke_days": 25,
+     "level_broke_days": 36,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 19.2,
-     "oi": 33534,
-     "oi_share": 0.135,
+     "oi": 33396,
+     "oi_share": 0.132,
      "oi_extreme": true,
      "dist_pct": 23,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 427,
+     "opp_oi": 365,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -212651,7 +214606,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 14.5,
+    "max_pain": 15.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -212659,14 +214614,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 247805,
+    "total_oi": 253036,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.74,
+     "pct": 4.44,
      "expiry": "2026-12-31",
-     "strike": 15.5,
-     "straddle": 0.58
+     "strike": 16.0,
+     "straddle": 0.7
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -213595,7 +215550,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 185.0,
      "oi": 3774,
-     "oi_share": 0.213,
+     "oi_share": 0.214,
      "oi_extreme": true,
      "dist_pct": 24,
      "near": false,
@@ -213612,8 +215567,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 270.0,
-     "oi": 588,
-     "oi_share": 0.033,
+     "oi": 599,
+     "oi_share": 0.034,
      "oi_extreme": false,
      "dist_pct": 11,
      "near": false,
@@ -213633,7 +215588,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 17721,
+    "total_oi": 17642,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
@@ -214559,34 +216514,34 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 35.0,
-     "oi": 99,
-     "oi_share": 0.043,
-     "oi_extreme": false,
-     "dist_pct": 9,
+     "strike": 32.5,
+     "oi": 3814,
+     "oi_share": 0.347,
+     "oi_extreme": true,
+     "dist_pct": 16,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 111,
-     "level_touches": 27,
+     "opp_oi": 180,
+     "level_touches": 16,
      "level_broke": true,
-     "level_broke_days": 25,
+     "level_broke_days": 13,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 40.0,
-     "oi": 862,
-     "oi_share": 0.374,
+     "oi": 951,
+     "oi_share": 0.087,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 6,
+     "opp_oi": 3784,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -214594,13 +216549,13 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 32.5,
+    "max_pain": 40.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2307,
-    "thin": true,
+    "total_oi": 10991,
+    "thin": false,
     "confluence": [],
     "implied_move": {
      "pct": 6.4,
@@ -215481,15 +217436,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 190.0,
-     "oi": 4088,
-     "oi_share": 0.154,
+     "oi": 4114,
+     "oi_share": 0.14,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.989,
-     "opp_oi": 240,
+     "top_expiry_share": 0.983,
+     "opp_oi": 243,
      "level_touches": 2,
      "level_broke": true,
      "level_broke_days": 1,
@@ -215498,20 +217453,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 270.0,
-     "oi": 1235,
-     "oi_share": 0.046,
-     "oi_extreme": false,
-     "dist_pct": 39,
+     "strike": 202.5,
+     "oi": 2610,
+     "oi_share": 0.089,
+     "oi_extreme": true,
+     "dist_pct": 5,
      "near": false,
      "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
-     "opp_oi": 1,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "top_expiry": "2026-12-31",
+     "top_expiry_share": 0.997,
+     "opp_oi": 23,
+     "level_touches": 51,
+     "level_broke": true,
+     "level_broke_days": 50,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -215523,14 +217478,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 26606,
+    "total_oi": 29482,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.61,
+     "pct": 2.59,
      "expiry": "2026-12-31",
      "strike": 195.0,
-     "straddle": 5.05
+     "straddle": 5.03
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -216463,15 +218418,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 230.0,
-     "oi": 515,
-     "oi_share": 0.225,
+     "oi": 525,
+     "oi_share": 0.182,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 55,
+     "opp_oi": 54,
      "level_touches": 19,
      "level_broke": true,
      "level_broke_days": 16,
@@ -216480,20 +218435,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 260.0,
-     "oi": 399,
-     "oi_share": 0.174,
+     "strike": 250.0,
+     "oi": 549,
+     "oi_share": 0.19,
      "oi_extreme": true,
-     "dist_pct": 5,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 2,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 3,
+     "level_touches": 17,
+     "level_broke": true,
+     "level_broke_days": 10,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -216502,16 +218457,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2293,
+    "total_oi": 2888,
     "thin": true,
-    "confluence": [
-     "call wall \u2248 resistance"
-    ],
+    "confluence": [],
     "implied_move": {
-     "pct": 4.34,
+     "pct": 5.4,
      "expiry": "2027-01-15",
-     "strike": 240.0,
-     "straddle": 10.77
+     "strike": 260.0,
+     "straddle": 13.42
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -217174,7 +219127,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "momentum_streak_prev_days": null,
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -235728,
+   "insider_net_dollars_3m": 0,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": null,
@@ -217433,7 +219386,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 160.0,
      "oi": 516,
-     "oi_share": 0.399,
+     "oi_share": 0.398,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
@@ -217453,7 +219406,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1292,
+    "total_oi": 1295,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -218458,8 +220411,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 160.0,
      "oi": 18,
-     "oi_share": 0.062,
-     "oi_extreme": true,
+     "oi_share": 0.047,
+     "oi_extreme": false,
      "dist_pct": 17,
      "near": false,
      "very_near": false,
@@ -218474,19 +220427,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 195.0,
-     "oi": 38,
-     "oi_share": 0.131,
+     "strike": 200.0,
+     "oi": 75,
+     "oi_share": 0.197,
      "oi_extreme": true,
-     "dist_pct": 1,
-     "near": true,
+     "dist_pct": 4,
+     "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
      "opp_oi": 0,
-     "level_touches": 3,
-     "level_broke": true,
-     "level_broke_days": 1,
+     "level_touches": 1,
+     "level_broke": false,
+     "level_broke_days": 0,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
@@ -218496,12 +220449,9 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 290,
+    "total_oi": 381,
     "thin": true,
-    "confluence": [
-     "call wall \u2248 resistance",
-     "call wall \u2248 sell zone"
-    ],
+    "confluence": [],
     "implied_move": {
      "pct": 11.94,
      "expiry": "2027-01-15",
@@ -218552,7 +220502,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "3rd test of key resistance $195.08 in 6m, rejections still strong 12%\u219214% \u2014 no fatigue yet, rejection risk",
      "daily at upper Bollinger band",
      "revenue growth -2%",
-     "call wall 195 overhead"
+     "call wall 200 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -220562,7 +222512,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 100.0,
      "oi": 547,
-     "oi_share": 0.064,
+     "oi_share": 0.057,
      "oi_extreme": true,
      "dist_pct": 23,
      "near": false,
@@ -220579,8 +222529,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 140.0,
-     "oi": 1184,
-     "oi_share": 0.139,
+     "oi": 1215,
+     "oi_share": 0.127,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -220600,14 +222550,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 8542,
+    "total_oi": 9599,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.08,
+     "pct": 5.16,
      "expiry": "2027-01-15",
      "strike": 130.0,
-     "straddle": 6.6
+     "straddle": 6.7
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -221618,15 +223568,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 7.0,
-     "oi": 18298,
-     "oi_share": 0.066,
+     "oi": 18281,
+     "oi_share": 0.063,
      "oi_extreme": true,
      "dist_pct": 20,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.954,
-     "opp_oi": 7099,
+     "opp_oi": 6620,
      "level_touches": 25,
      "level_broke": true,
      "level_broke_days": 19,
@@ -221637,7 +223587,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 17.0,
      "oi": 57940,
-     "oi_share": 0.208,
+     "oi_share": 0.199,
      "oi_extreme": true,
      "dist_pct": 94,
      "near": false,
@@ -221660,7 +223610,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 277906,
+    "total_oi": 290845,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -222649,8 +224599,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 35.0,
-     "oi": 11158,
-     "oi_share": 0.037,
+     "oi": 11157,
+     "oi_share": 0.036,
      "oi_extreme": false,
      "dist_pct": 26,
      "near": false,
@@ -222668,7 +224618,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 65.0,
      "oi": 107475,
-     "oi_share": 0.358,
+     "oi_share": 0.351,
      "oi_extreme": true,
      "dist_pct": 38,
      "near": false,
@@ -222691,14 +224641,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 300506,
+    "total_oi": 306242,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.85,
+     "pct": 2.74,
      "expiry": "2026-12-31",
      "strike": 47.0,
-     "straddle": 1.34
+     "straddle": 1.29
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -223631,15 +225581,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 220.0,
-     "oi": 2541,
-     "oi_share": 0.129,
+     "oi": 3002,
+     "oi_share": 0.127,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 375,
+     "opp_oi": 352,
      "level_touches": 39,
      "level_broke": true,
      "level_broke_days": 32,
@@ -223649,15 +225599,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 270.0,
-     "oi": 1459,
-     "oi_share": 0.074,
+     "oi": 2313,
+     "oi_share": 0.098,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 25,
+     "opp_oi": 26,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -223665,22 +225615,22 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 230.0,
+    "max_pain": 240.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 19663,
+    "total_oi": 23646,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 8.01,
+     "pct": 8.27,
      "expiry": "2027-01-15",
      "strike": 250.0,
-     "straddle": 19.7
+     "straddle": 20.35
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -224672,15 +226622,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 100.0,
-     "oi": 31798,
-     "oi_share": 0.015,
+     "oi": 34615,
+     "oi_share": 0.016,
      "oi_extreme": false,
      "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.532,
-     "opp_oi": 30647,
+     "top_expiry_share": 0.538,
+     "opp_oi": 30681,
      "level_touches": 42,
      "level_broke": true,
      "level_broke_days": 39,
@@ -224688,7 +226638,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 90.0,
+    "max_pain": 88.75,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -224696,7 +226646,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 2169694,
+    "total_oi": 2199531,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -226298,6 +228248,1039 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "squeeze": null
   },
+  "SOLV": {
+   "ticker": "SOLV",
+   "index": null,
+   "tf_short": "4H",
+   "as_of": "2026-12-24",
+   "price": 90.2300033569336,
+   "call": "Up",
+   "biases": {
+    "weekly": "Bullish",
+    "daily": "Bullish",
+    "4h": "Bullish"
+   },
+   "rsi_w": 57.22181259551357,
+   "rsi_d": 61.63376173144832,
+   "rsi_4h": 64.87367952699644,
+   "prediction": null,
+   "macd_sign": {
+    "weekly": -1,
+    "daily": 1,
+    "4h": 1
+   },
+   "support": 86.14,
+   "resistance": 93.63,
+   "support_tactical": 83.44999694824219,
+   "resistance_tactical": 89.62999725341797,
+   "sr": {
+    "mode": "nearest-strong",
+    "support": {
+     "lo": 85.2786,
+     "hi": 87.0014,
+     "center": 86.14,
+     "kind": "shelf",
+     "score": 9.0,
+     "evidence": "t2 (H2/L0) w6 last 2026-01-05",
+     "dist_pct": -4.5,
+     "touches": 2,
+     "weeks_in": 6,
+     "tests": 4,
+     "last_touch": "2026-01-05",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2025-02-24",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 4,
+      "bounces_pct": [
+       9.3,
+       8.1,
+       6.4,
+       4.1
+      ],
+      "gaps_bars": [
+       3,
+       9,
+       3
+      ],
+      "shrinking": true,
+      "faster": false,
+      "fatigue": true,
+      "strength": "moderate",
+      "current_test": false,
+      "last_test": "2026-11-30",
+      "excluded_wrong_side_bars": 4
+     },
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": true
+    },
+    "resistance": {
+     "lo": 92.6937,
+     "hi": 94.5663,
+     "center": 93.63,
+     "kind": "shelf",
+     "score": 8.0,
+     "evidence": "t2 (H2/L0) w0 last 2026-11-02",
+     "dist_pct": 3.8,
+     "touches": 2,
+     "weeks_in": 0,
+     "tests": 3,
+     "last_touch": "2026-11-02",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-08-31",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.0,
+       12.8
+      ],
+      "gaps_bars": [
+       10
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "next_support": {
+     "lo": 82.6006,
+     "hi": 84.2693,
+     "center": 83.435,
+     "kind": "shelf",
+     "score": 9.3,
+     "evidence": "t2 (H1/L1) w4 last 2026-11-30",
+     "dist_pct": -7.5,
+     "touches": 2,
+     "weeks_in": 4,
+     "tests": 3,
+     "last_touch": "2026-11-30",
+     "monthly": false,
+     "age_years": null,
+     "formed": "2026-06-01",
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.6,
+       null
+      ],
+      "gaps_bars": [
+       5
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": true,
+      "last_test": "2026-12-14",
+      "excluded_wrong_side_bars": 3
+     },
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "heavy_consolidation": false
+    },
+    "next_resistance": {
+     "lo": 96.05,
+     "hi": 96.05,
+     "center": 96.05,
+     "kind": "ATH",
+     "score": 10.0,
+     "evidence": "ATH week of 2024-03-25",
+     "dist_pct": 6.5,
+     "touches": null,
+     "weeks_in": null,
+     "tests": 0,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": "2024-03-25",
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 1,
+      "bounces_pct": [
+       10.2
+      ],
+      "gaps_bars": [],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-08-31",
+      "excluded_wrong_side_bars": 0
+     },
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "broken_support": null,
+    "broken_resistance": {
+     "lo": 87.318,
+     "hi": 89.082,
+     "center": 88.2,
+     "kind": "broken resistance",
+     "score": 4.0,
+     "evidence": "t1 (H1/L0) w6 last 2025-12-01",
+     "dist_pct": -2.2,
+     "touches": null,
+     "weeks_in": null,
+     "tests": null,
+     "last_touch": null,
+     "monthly": false,
+     "age_years": null,
+     "formed": null,
+     "fatigue": null,
+     "key_strong": false,
+     "key_reason": null,
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "heavy_consolidation": false
+    },
+    "ath": 96.05000305175781,
+    "ath_week": "2024-03-25",
+    "ath_dist_pct": -6.1,
+    "atl": 47.15999984741211,
+    "atl_week": "2024-07-15",
+    "atl_dist_pct": 91.3,
+    "first_bar": "2024-03-25"
+   },
+   "level_strength": {
+    "support": {
+     "label": "medium",
+     "score": 9.0,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 6,
+     "tests": 4,
+     "last_touch": "2026-01-05",
+     "dist_pct": -4.5,
+     "evidence": "t2 (H2/L0) w6 last 2026-01-05",
+     "key_strong": true,
+     "key_reason": "heavy consolidation + 3+ bounces",
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": [],
+     "fatigue": {
+      "side": "support",
+      "tests_6m": 4,
+      "bounces_pct": [
+       9.3,
+       8.1,
+       6.4,
+       4.1
+      ],
+      "gaps_bars": [
+       3,
+       9,
+       3
+      ],
+      "shrinking": true,
+      "faster": false,
+      "fatigue": true,
+      "strength": "moderate",
+      "current_test": false,
+      "last_test": "2026-11-30",
+      "excluded_wrong_side_bars": 4
+     }
+    },
+    "resistance": {
+     "label": "medium",
+     "score": 8.0,
+     "kind": "shelf",
+     "monthly": false,
+     "touches": 2,
+     "weeks_in": 0,
+     "tests": 3,
+     "last_touch": "2026-11-02",
+     "dist_pct": 3.8,
+     "evidence": "t2 (H2/L0) w0 last 2026-11-02",
+     "key_strong": true,
+     "key_reason": "3+ bounces",
+     "major_support": false,
+     "major_reason": null,
+     "major_kind": null,
+     "violent_bounce_pct": null,
+     "violent_bounce_episodes": null,
+     "fatigue": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.0,
+       12.8
+      ],
+      "gaps_bars": [
+       10
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 0
+     }
+    }
+   },
+   "sr_near": {
+    "support": false,
+    "resistance": false
+   },
+   "rs20": 0.2,
+   "earnings_next": null,
+   "earnings_in_days": null,
+   "earn_suffix": null,
+   "regime_conflict": false,
+   "align_up": 2,
+   "align_down": 0,
+   "align_detail": {
+    "momentum_turn": {
+     "up": [
+      "W"
+     ]
+    },
+    "tf_align": {
+     "up": [
+      "W",
+      "D",
+      "4H"
+     ]
+    }
+   },
+   "align_breadth_up": 1,
+   "align_breadth_down": 0,
+   "monthly_trend": null,
+   "bearish_fade": false,
+   "monthly_conviction": null,
+   "monthly_macd_up": null,
+   "fib": {
+    "weekly": {
+     "level": 74.52,
+     "kind": "support",
+     "swing_high": 94.16000366210938,
+     "swing_low": 62.380001068115234,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    },
+    "daily": {
+     "level": 82.1708,
+     "kind": "support",
+     "swing_high": 94.16000366210938,
+     "swing_low": 74.76000213623047,
+     "near": false,
+     "confluent": false,
+     "confluent_with": null
+    }
+   },
+   "fib_near": false,
+   "fib_confluent": false,
+   "cmf_daily": -0.05407710381093336,
+   "cmf_weekly": 0.044010271888977805,
+   "cmf_state": "dist",
+   "cmf_accumulating": false,
+   "cmf_distributing": true,
+   "cmf_streak_state": "dist",
+   "cmf_streak_days": 13,
+   "cmf_streak_prev_state": null,
+   "cmf_streak_prev_days": null,
+   "cmf_streak_quiet": true,
+   "momentum_norm": 0.5699,
+   "momentum_icons": 4,
+   "momentum_streak_state": "up",
+   "momentum_streak_days": 7,
+   "momentum_streak_prev_state": null,
+   "momentum_streak_prev_days": null,
+   "insider_avg_buy_price_3m": null,
+   "insider_buy_dollars_3m": 0,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_shares_3m": 0,
+   "insider_dollars_partial": false,
+   "insider_form4": null,
+   "insider_marker": null,
+   "sector_rs_pct": -5.5,
+   "sector_rs_rising": true,
+   "sector_benchmark": "XLV",
+   "rs_3m_pct": 4.9,
+   "rs_dir": "rising",
+   "rs_state": "leader",
+   "rs_3m": 4.9,
+   "rs_3m_trend": "rising",
+   "rs_bench": "SPY",
+   "rationale": "weekly uptrend intact, daily RSI 62 firm, daily MACD turning up, 4H MACD positive and rising, daily above upper Bollinger band (extended)",
+   "fundamentals_note": "conflict \u2014 P/E expensive vs own history/sector",
+   "turnaround": null,
+   "area": {
+    "buy": false,
+    "sell": false,
+    "buy_reasons": [],
+    "sell_reasons": []
+   },
+   "sell_zone": {
+    "low": 92.69,
+    "high": 94.57,
+    "extension": false
+   },
+   "sell_trigger": 86.53,
+   "kdj": {
+    "weekly": {
+     "k": 57.2,
+     "d": 49.3,
+     "j": 72.9
+    },
+    "daily": {
+     "k": 81.2,
+     "d": 69.6,
+     "j": 104.4
+    },
+    "4h": {
+     "k": 81.4,
+     "d": 74.2,
+     "j": 95.8
+    }
+   },
+   "structure": {
+    "weekly": "mixed",
+    "daily": "mixed",
+    "4h": "HH/HL"
+   },
+   "fvg": {
+    "weekly": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "daily": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    },
+    "4h": {
+     "below": null,
+     "above": null,
+     "below_virgin": null,
+     "above_virgin": null
+    }
+   },
+   "bos": {
+    "weekly": {
+     "dir": "up",
+     "kind": "choch",
+     "level": 88.2,
+     "bars_ago": 19,
+     "close": 88.59,
+     "volume_confirmed": false,
+     "dist_pct": 0.44,
+     "fresh": false
+    },
+    "daily": {
+     "dir": "up",
+     "kind": "break",
+     "level": 89.1,
+     "bars_ago": 0,
+     "close": 90.23,
+     "volume_confirmed": false,
+     "dist_pct": 1.27,
+     "fresh": true
+    }
+   },
+   "hl": {
+    "rsi_extreme": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "j_extreme": {
+     "weekly": null,
+     "daily": "ob",
+     "4h": null
+    },
+    "aligned": "up",
+    "vol_tier": 0,
+    "band_break": {
+     "weekly": null,
+     "daily": "up",
+     "4h": null
+    },
+    "trigger_proximity_pct": 4.3,
+    "trigger_danger": false,
+    "in_sell_zone": false,
+    "atr_extreme": false,
+    "macd_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "fund_conflict": false,
+    "structure_flip": {
+     "weekly": false,
+     "daily": false,
+     "4h": true
+    },
+    "candle_pattern": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "compression": {
+     "weekly": {
+      "state": "compression_forming",
+      "context": "up",
+      "bw_pct": 11.6,
+      "bw_5ago_pct": 19.1,
+      "bw_rank": 7,
+      "dist_mid_pct": 2.8,
+      "pct_b": 0.74,
+      "mid_slope5_pct": 1.86,
+      "vol_backing": 0.67
+     },
+     "daily": null,
+     "4h": null
+    },
+    "chart_pattern": {
+     "weekly": {
+      "kind": "double_top",
+      "neckline": 80.76,
+      "fresh_break": false,
+      "scored": false
+     },
+     "daily": {
+      "kind": "double_bottom",
+      "neckline": 89.1,
+      "fresh_break": true,
+      "scored": false
+     },
+     "4h": null
+    },
+    "gap": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "divergence": {
+     "weekly": null,
+     "daily": null,
+     "4h": null
+    },
+    "bos": {
+     "weekly": {
+      "dir": "up",
+      "kind": "choch",
+      "level": 88.2,
+      "bars_ago": 19,
+      "close": 88.59,
+      "volume_confirmed": false,
+      "dist_pct": 0.44,
+      "fresh": false
+     },
+     "daily": {
+      "dir": "up",
+      "kind": "break",
+      "level": 89.1,
+      "bars_ago": 0,
+      "close": 90.23,
+      "volume_confirmed": false,
+      "dist_pct": 1.27,
+      "fresh": true
+     },
+     "4h": null
+    },
+    "fvg": {
+     "weekly": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "daily": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     },
+     "4h": {
+      "below": null,
+      "above": null,
+      "below_virgin": null,
+      "above_virgin": null
+     }
+    },
+    "fvg_near": {
+     "weekly": false,
+     "daily": false,
+     "4h": false
+    },
+    "rs20": 0.2,
+    "earnings": null,
+    "trigger_danger_raw": false
+   },
+   "options": {
+    "put_wall": {
+     "strike": 85.0,
+     "oi": 155,
+     "oi_share": 0.033,
+     "oi_extreme": false,
+     "dist_pct": 6,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 119,
+     "level_touches": 19,
+     "level_broke": true,
+     "level_broke_days": 11,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 110.0,
+     "oi": 2002,
+     "oi_share": 0.432,
+     "oi_extreme": true,
+     "dist_pct": 22,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 0,
+     "level_touches": 0,
+     "level_broke": false,
+     "level_broke_days": 0,
+     "virgin": true,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 80.0,
+    "max_pain_expiry": "2027-01-15",
+    "expiries": [
+     "2027-01-15"
+    ],
+    "total_oi": 4632,
+    "thin": true,
+    "confluence": [],
+    "implied_move": {
+     "pct": 7.23,
+     "expiry": "2027-01-15",
+     "strike": 95.0,
+     "straddle": 6.53
+    },
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
+   "vol_ratio": 0.29675678845815495,
+   "atr_pct": 2.4096829148645815,
+   "atr_pct_rank": 18.725099601593627,
+   "trader_flag": null,
+   "trader_note": null,
+   "trader_lt": false,
+   "trader_shadow": null,
+   "reco": {
+    "ticker": "SOLV",
+    "price": 90.2300033569336,
+    "verdict": "hold",
+    "label": "HOLD",
+    "conviction": "low",
+    "why": [
+     "daily double bottom at support, neckline $89.10",
+     "Score 1/10 Weak",
+     "Value Expensive",
+     "support $86.14",
+     "resistance $93.63",
+     "daily RSI 62",
+     "weekly middle band turning up (+0.37%/wk)",
+     "decent S/R area: +4.7% above support $86.14 (key strong score 9.0)",
+     "timeframes bullish 3/3",
+     "fresh daily break of structure up",
+     "in reclaim/reclaim scan",
+     "daily MACD positive"
+    ],
+    "plan": "hold if owned; no buy/sell setup at this price",
+    "risks": [
+     "5th test of key support $86.14 in 6m, bounces 9%\u21924% shrinking \u2014 break risk higher, confirmation required",
+     "money flow distribution",
+     "health dots 3/7 red",
+     "daily at upper Bollinger band",
+     "daily CMF distribution -0.05"
+    ],
+    "zone_low": null,
+    "zone_high": null,
+    "invalidation": null,
+    "target": null,
+    "targets": [],
+    "rr": null,
+    "watch_price": null,
+    "setup": "none",
+    "trend": "Up",
+    "index": false,
+    "name_cn": null,
+    "sr_area": {
+     "decent": true,
+     "support": 86.14,
+     "dist_pct": 4.7,
+     "strength_label": "medium",
+     "score": 9.0,
+     "key_strong": true,
+     "add_exception": true
+    },
+    "invalidation_atr_widened": false,
+    "invalidation_atr_capped": false,
+    "atr_daily": 2.17,
+    "double_pattern": {
+     "kind": "double_bottom",
+     "tf": "daily",
+     "neckline": 89.1,
+     "fresh_break": false
+    },
+    "compression": {
+     "tf": "weekly",
+     "state": "compression_forming",
+     "context": "up",
+     "bw_pct": 11.6,
+     "bw_5ago_pct": 19.1,
+     "bw_rank": 7,
+     "dist_mid_pct": 2.8,
+     "pct_b": 0.74,
+     "mid_slope5_pct": 1.86,
+     "vol_backing": 0.67
+    },
+    "weekly_guard": {
+     "ema10_dist_pct": 3.43,
+     "ema10_dist_prev_pct": 2.29,
+     "mid_slope5_pct": 1.86,
+     "mid_slope5_prev_pct": 2.19,
+     "slope_flattening": false,
+     "slope_positive": true,
+     "slope_stabilized": true,
+     "no_stabilization": false,
+     "ema10_reclaim": false,
+     "slope_bucket": "up",
+     "slope_pts": 0.5,
+     "slope_pct_wk": 0.37,
+     "angle_bucket": "rising"
+    },
+    "daily_mid_slope_pct_wk": 0.73,
+    "boll_slopes": {
+     "daily_lower_pct_wk": -0.14,
+     "daily_mid_pct_wk": 0.73,
+     "weekly_lower_pct_wk": 1.22,
+     "weekly_mid_pct_wk": 0.37
+    },
+    "boll_lower_slope": {
+     "daily_pct_wk": -0.14,
+     "weekly_pct_wk": 1.22
+    },
+    "boll_mid_slope": {
+     "daily_pct_wk": 0.73,
+     "weekly_pct_wk": 0.37
+    },
+    "major_support": true,
+    "major_reason": "long weekly consolidation",
+    "boll_guard": {
+     "daily_bands_down": false,
+     "daily_lower_slope_pct_wk": -0.14,
+     "daily_mid_slope_pct_wk": 0.73,
+     "weekly_mid_slope_pct_wk": 0.37,
+     "at_major_support": true,
+     "major_support": true,
+     "major_reason": "long weekly consolidation",
+     "major_kind": "consolidation",
+     "major_below": 86.14,
+     "capitulation_small_starter": false,
+     "prior_downtrend": false,
+     "prior_downtrend_txt": "no prior downtrend (-3% below 60d high, weekly middle down 0w, -6% below ATH)",
+     "drawdown_60d_pct": -3.08,
+     "weekly_mid_down_weeks": 0.0,
+     "blocked": false
+    },
+    "size_cap_pct": null,
+    "lower_band_curl": {
+     "present": false,
+     "at_major_support": true,
+     "slope_pct_wk": -0.14,
+     "slope_prev_pct_wk": 0.17,
+     "slope_prev2_pct_wk": 0.25,
+     "slope_prev3_pct_wk": 0.34,
+     "slope_leg": false,
+     "macd_leg": true,
+     "kdj_leg": true,
+     "daily_macd_hist": 0.43896071265875836,
+     "daily_kdj_k": 81.2,
+     "daily_kdj_d": 69.6
+    },
+    "weekly_macd_kdj": {
+     "hist": -0.30546326201863483,
+     "hist_prev": -0.550308444349342,
+     "k": 57.2,
+     "d": 49.3,
+     "j": 72.9,
+     "k_prev": 47.4,
+     "macd_cross_down_bars_ago": 10.0,
+     "macd_cross_down_date": "2026-10-12",
+     "kdj_cross_down_bars_ago": 2.0,
+     "kdj_cross_down_date": "2026-12-07",
+     "fresh_crosses": false,
+     "expanding": false,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "failed_high_guard": {
+     "major_price": null,
+     "major_date": null,
+     "lower_price": null,
+     "lower_date": null,
+     "lower_pct_below": null,
+     "weeks_between": null,
+     "hist_shrinking": false,
+     "hist_prev2": -0.7586320613788597,
+     "weekly_path": false,
+     "daily_path": false,
+     "daily_hist_shrinking": false,
+     "daily_hist": 0.43896071265875836,
+     "daily_hist_prev": 0.3372243077935274,
+     "daily_hist_prev2": 0.2949465728423163,
+     "daily_hist_prev3": 0.2494573113417945,
+     "daily_kdj_k": 81.2,
+     "daily_kdj_d": 69.6,
+     "daily_kdj_k_prev": 74.0,
+     "down": false,
+     "blocked": false,
+     "curl_override": false,
+     "capitulation_exception": false
+    },
+    "daily_macd_kdj": {
+     "hist": 0.43896071265875836,
+     "hist_prev": 0.3372243077935274,
+     "hist_prev2": 0.2949465728423163,
+     "hist_prev3": 0.2494573113417945,
+     "hist_shrinking_3plus": false,
+     "k": 81.2,
+     "d": 69.6,
+     "j": 104.4,
+     "k_prev": 74.0,
+     "down": false,
+     "weekly_kdj_down": false,
+     "context": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "resistance_checkpoint": {
+     "checkpoint": 93.63,
+     "checkpoint_kind": "resistance",
+     "dist_below_pct": 3.63,
+     "daily_boll_mid": 86.72100067138672,
+     "bounce_20d_low_pct": 8.12,
+     "down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "lower_band_sticking": {
+     "pct_b_d": 1.0324676724513044,
+     "sticking": false,
+     "eth_bands_down": false,
+     "blocked": false,
+     "capitulation_exception": false
+    },
+    "divergence_daily": null,
+    "price_action": {
+     "hammer": null,
+     "shooting_star": null,
+     "gap_held_up": null,
+     "gap_held_down": null
+    },
+    "regime_down": false,
+    "cooldown": null,
+    "sr_fatigue": {
+     "support": {
+      "side": "support",
+      "tests_6m": 4,
+      "bounces_pct": [
+       9.3,
+       8.1,
+       6.4,
+       4.1
+      ],
+      "gaps_bars": [
+       3,
+       9,
+       3
+      ],
+      "shrinking": true,
+      "faster": false,
+      "fatigue": true,
+      "strength": "moderate",
+      "current_test": false,
+      "last_test": "2026-11-30",
+      "excluded_wrong_side_bars": 4,
+      "key_strong": true,
+      "key_reason": "heavy consolidation + 3+ bounces",
+      "active": true
+     },
+     "resistance": {
+      "side": "resistance",
+      "tests_6m": 2,
+      "bounces_pct": [
+       11.0,
+       12.8
+      ],
+      "gaps_bars": [
+       10
+      ],
+      "shrinking": false,
+      "faster": false,
+      "fatigue": false,
+      "strength": "none",
+      "current_test": false,
+      "last_test": "2026-11-02",
+      "excluded_wrong_side_bars": 0,
+      "key_strong": true,
+      "key_reason": "3+ bounces",
+      "active": false
+     }
+    },
+    "confirmation_types": [
+     "reclaim_ema20",
+     "bos_up",
+     "above_ema20_sma50",
+     "double_bottom_sr",
+     "compression_forming_upper",
+     "sr_fatigue_support",
+     "weekly_mid_slope_up",
+     "major_support_consolidation",
+     "sr_area"
+    ],
+    "confirmation_families": [
+     "bos",
+     "reclaim"
+    ],
+    "data_used": [
+     "align_up",
+     "analyst_target",
+     "atr_pct",
+     "beta",
+     "biases",
+     "bos",
+     "bw_pct_rank",
+     "chart",
+     "cmf_daily",
+     "cmf_streak",
+     "cmf_weekly",
+     "compression",
+     "days_to_cover",
+     "earn_surprise",
+     "est_rev_pct",
+     "fcf_yield",
+     "fcf_yoy",
+     "forward_pe",
+     "health_dots",
+     "insider_net",
+     "int_coverage",
+     "macd_d",
+     "macd_w",
+     "momentum_icons",
+     "momentum_streak",
+     "options",
+     "pct_b_d",
+     "pct_b_w",
+     "pe",
+     "pe_highlight",
+     "regime_conflict",
+     "resistance",
+     "revenue_growth",
+     "roic",
+     "rs20",
+     "rs_3m_pct",
+     "rsi_d",
+     "rsi_w",
+     "score",
+     "sector_rs_pct",
+     "short_pct",
+     "specials",
+     "sr_fatigue",
+     "structure_d",
+     "support",
+     "value_verdict",
+     "vix_level",
+     "vol_ratio"
+    ],
+    "counter_evidence": "5th test of key support $86.14 in 6m, bounces 9%\u21924% shrinking \u2014 break risk higher, confirmation required",
+    "sell_trend_gate": {
+     "strong_uptrend": false,
+     "weekly_slope_positive": true,
+     "above_weekly_ema10": true,
+     "weekly_higher_highs": false,
+     "monthly_up": true,
+     "rejection": false,
+     "blowoff_legs": false,
+     "trim_cooldown": null,
+     "gated": false
+    },
+    "headline": "SOLV HOLD low \u00b7 $90.23",
+    "plan_row": "",
+    "why_bullets": [
+     "Price: daily double bottom at support, support $86.14, resistance $93.63",
+     "Trend: daily RSI 62, weekly middle band turning up, timeframes bullish 3/3",
+     "Value: Score 1/10 Weak, Value Expensive"
+    ],
+    "risk_line": "Risk: 5th test of key support $86.14 in 6m, bounces 9%\u21924% shrinking; money flow distribution",
+    "changed_line": "",
+    "form4_line": ""
+   },
+   "warning": null,
+   "warnings": [],
+   "squeeze": {
+    "ticker": "SOLV",
+    "conditions": [
+     "Bollinger bandwidth squeeze (lowest quartile of the past year) with momentum turning up"
+    ],
+    "fund_rank": 0,
+    "fund_note": null,
+    "trigger_level": 93.63,
+    "trigger_note": "Trigger: a push through $93.63 resistance",
+    "wall_note": null
+   },
+   "squeeze_coil": null,
+   "changes": []
+  },
   "SPCX": {
    "ticker": "SPCX",
    "index": null,
@@ -226528,7 +229511,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "sector_benchmark": "XLI",
    "insider_avg_buy_price_3m": null,
    "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": 0,
+   "insider_net_dollars_3m": -18870732,
    "insider_buy_shares_3m": 0,
    "insider_dollars_partial": false,
    "insider_form4": {
@@ -227901,8 +230884,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 165.0,
-     "oi": 3154,
-     "oi_share": 0.22,
+     "oi": 3156,
+     "oi_share": 0.223,
      "oi_extreme": true,
      "dist_pct": 26,
      "near": false,
@@ -227919,15 +230902,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 230.0,
-     "oi": 1330,
-     "oi_share": 0.093,
+     "oi": 1328,
+     "oi_share": 0.094,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 258,
+     "opp_oi": 233,
      "level_touches": 22,
      "level_broke": true,
      "level_broke_days": 18,
@@ -227935,19 +230918,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 230.0,
+    "max_pain": 220.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 14329,
+    "total_oi": 14172,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.1,
+     "pct": 4.13,
      "expiry": "2027-01-15",
      "strike": 220.0,
-     "straddle": 9.18
+     "straddle": 9.22
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -228816,8 +231799,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 400.0,
-     "oi": 671,
-     "oi_share": 0.07,
+     "oi": 673,
+     "oi_share": 0.066,
      "oi_extreme": true,
      "dist_pct": 15,
      "near": false,
@@ -228834,14 +231817,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 500.0,
-     "oi": 463,
-     "oi_share": 0.048,
+     "oi": 466,
+     "oi_share": 0.046,
      "oi_extreme": false,
      "dist_pct": 6,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.879,
+     "top_expiry_share": 0.873,
      "opp_oi": 20,
      "level_touches": 0,
      "level_broke": false,
@@ -228858,7 +231841,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 9610,
+    "total_oi": 10192,
     "thin": false,
     "confluence": [
      "call wall \u2248 sell zone"
@@ -229753,15 +232736,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 75.0,
-     "oi": 878,
-     "oi_share": 0.079,
+     "oi": 880,
+     "oi_share": 0.077,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 97,
+     "opp_oi": 85,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -229771,15 +232754,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 85.0,
-     "oi": 4196,
-     "oi_share": 0.378,
+     "oi": 4529,
+     "oi_share": 0.396,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 476,
+     "opp_oi": 460,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 5,
@@ -229792,14 +232775,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 11086,
+    "total_oi": 11431,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.16,
+     "pct": 3.97,
      "expiry": "2027-01-15",
      "strike": 80.0,
-     "straddle": 3.3
+     "straddle": 3.15
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -230442,8 +233425,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 269.44000244140625,
      "swing_low": 195.13999938964844,
      "near": false,
-     "confluent": false,
-     "confluent_with": null
+     "confluent": true,
+     "confluent_with": "put wall"
     },
     "daily": {
      "level": 227.7909,
@@ -230456,7 +233439,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     }
    },
    "fib_near": false,
-   "fib_confluent": false,
+   "fib_confluent": true,
    "cmf_daily": -0.2848306104642156,
    "cmf_weekly": 0.036367052080362554,
    "cmf_state": "dist",
@@ -230724,7 +233707,56 @@ window.__BOLLINGER_TA_CARDS__ = {
     "earnings": null,
     "trigger_danger_raw": true
    },
-   "options": null,
+   "options": {
+    "put_wall": {
+     "strike": 240.0,
+     "oi": 25,
+     "oi_share": 0.294,
+     "oi_extreme": true,
+     "dist_pct": 5,
+     "near": false,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 0,
+     "level_touches": 29,
+     "level_broke": true,
+     "level_broke_days": 28,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "call_wall": {
+     "strike": 260.0,
+     "oi": 26,
+     "oi_share": 0.306,
+     "oi_extreme": true,
+     "dist_pct": 3,
+     "near": true,
+     "very_near": false,
+     "top_expiry": "2027-01-15",
+     "top_expiry_share": 1.0,
+     "opp_oi": 0,
+     "level_touches": 13,
+     "level_broke": true,
+     "level_broke_days": 6,
+     "virgin": false,
+     "wall_touches": 0,
+     "wall_since": null
+    },
+    "max_pain": 250.0,
+    "max_pain_expiry": "2027-01-15",
+    "expiries": [
+     "2027-01-15"
+    ],
+    "total_oi": 85,
+    "thin": true,
+    "confluence": [
+     "call wall \u2248 resistance"
+    ],
+    "wall_breaks": [],
+    "wall_expiries": []
+   },
    "vol_ratio": 0.5023786324296441,
    "atr_pct": 2.1412848921235588,
    "atr_pct_rank": 16.733067729083665,
@@ -230764,7 +233796,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +23.2% vs support $204.92 (key strong score 28.0)",
      "daily CMF distribution -0.28",
      "daily MACD negative",
-     "momentum icons 4/5 (extended)"
+     "call wall 260 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -231018,6 +234050,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "momentum_icons",
      "momentum_streak",
      "monthly_trend",
+     "options",
      "pct_b_d",
      "pct_b_w",
      "pe",
@@ -231709,15 +234742,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 130.0,
-     "oi": 1928,
-     "oi_share": 0.048,
+     "oi": 1987,
+     "oi_share": 0.047,
      "oi_extreme": false,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.767,
-     "opp_oi": 706,
+     "top_expiry_share": 0.772,
+     "opp_oi": 705,
      "level_touches": 19,
      "level_broke": true,
      "level_broke_days": 16,
@@ -231728,7 +234761,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 270.0,
      "oi": 3238,
-     "oi_share": 0.08,
+     "oi_share": 0.077,
      "oi_extreme": true,
      "dist_pct": 102,
      "near": false,
@@ -231743,7 +234776,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 140.0,
+    "max_pain": 135.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -231751,16 +234784,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 40430,
+    "total_oi": 42172,
     "thin": false,
     "confluence": [
      "put wall \u2248 support"
     ],
     "implied_move": {
-     "pct": 2.78,
+     "pct": 2.61,
      "expiry": "2026-12-31",
-     "strike": 132.0,
-     "straddle": 3.73
+     "strike": 133.0,
+     "straddle": 3.5
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -232706,27 +235739,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 250.0,
-     "oi": 540,
-     "oi_share": 0.032,
-     "oi_extreme": false,
-     "dist_pct": 16,
-     "near": false,
+     "strike": 290.0,
+     "oi": 1112,
+     "oi_share": 0.053,
+     "oi_extreme": true,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 11,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 315,
+     "level_touches": 20,
+     "level_broke": true,
+     "level_broke_days": 14,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 370.0,
-     "oi": 2991,
-     "oi_share": 0.177,
+     "oi": 2988,
+     "oi_share": 0.143,
      "oi_extreme": true,
      "dist_pct": 24,
      "near": false,
@@ -232741,19 +235774,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 330.0,
+    "max_pain": 310.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 16946,
+    "total_oi": 20828,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.64,
+     "pct": 5.5,
      "expiry": "2027-01-15",
      "strike": 300.0,
-     "straddle": 16.85
+     "straddle": 16.45
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -232781,7 +235814,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "monthly trend up",
      "weekly MACD positive",
      "RS 3m +14% leader",
-     "put wall 250 below"
+     "put wall 290 below"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
     "risks": [
@@ -233633,8 +236666,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 1240.0,
-     "oi": 30,
-     "oi_share": 0.072,
+     "oi": 31,
+     "oi_share": 0.057,
      "oi_extreme": true,
      "dist_pct": 4,
      "near": false,
@@ -233651,8 +236684,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 1380.0,
-     "oi": 73,
-     "oi_share": 0.175,
+     "oi": 74,
+     "oi_share": 0.136,
      "oi_extreme": true,
      "dist_pct": 6,
      "near": false,
@@ -233672,7 +236705,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 417,
+    "total_oi": 543,
     "thin": true,
     "confluence": [
      "call wall \u2248 resistance"
@@ -234653,7 +237686,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 180.0,
      "oi": 749,
-     "oi_share": 0.156,
+     "oi_share": 0.147,
      "oi_extreme": true,
      "dist_pct": 18,
      "near": false,
@@ -234670,8 +237703,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 250.0,
-     "oi": 817,
-     "oi_share": 0.17,
+     "oi": 818,
+     "oi_share": 0.161,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
@@ -234691,14 +237724,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4813,
-    "thin": true,
+    "total_oi": 5092,
+    "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.19,
+     "pct": 6.1,
      "expiry": "2027-01-15",
      "strike": 220.0,
-     "straddle": 13.65
+     "straddle": 13.45
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -235670,14 +238703,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 195.0,
-     "oi": 8381,
-     "oi_share": 0.212,
+     "oi": 8583,
+     "oi_share": 0.207,
      "oi_extreme": true,
      "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.994,
+     "top_expiry_share": 0.971,
      "opp_oi": 18,
      "level_touches": 1,
      "level_broke": false,
@@ -235687,24 +238720,24 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 300.0,
-     "oi": 849,
-     "oi_share": 0.021,
+     "strike": 235.0,
+     "oi": 977,
+     "oi_share": 0.024,
      "oi_extreme": false,
-     "dist_pct": 36,
+     "dist_pct": 7,
      "near": false,
      "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.903,
-     "opp_oi": 949,
-     "level_touches": 25,
+     "top_expiry": "2026-12-31",
+     "top_expiry_share": 0.987,
+     "opp_oi": 45,
+     "level_touches": 49,
      "level_broke": true,
-     "level_broke_days": 24,
+     "level_broke_days": 44,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 235.0,
+    "max_pain": 227.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -235712,14 +238745,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 39602,
+    "total_oi": 41453,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.22,
+     "pct": 5.79,
      "expiry": "2026-12-31",
      "strike": 220.0,
-     "straddle": 13.7
+     "straddle": 12.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -236652,15 +239685,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 42.5,
-     "oi": 7308,
-     "oi_share": 0.134,
+     "oi": 7053,
+     "oi_share": 0.125,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 8821,
+     "opp_oi": 8709,
      "level_touches": 9,
      "level_broke": true,
      "level_broke_days": 9,
@@ -236671,7 +239704,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 60.0,
      "oi": 4626,
-     "oi_share": 0.085,
+     "oi_share": 0.082,
      "oi_extreme": true,
      "dist_pct": 40,
      "near": false,
@@ -236691,7 +239724,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 54517,
+    "total_oi": 56352,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -237650,7 +240683,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 95.0,
      "oi": 7011,
-     "oi_share": 0.055,
+     "oi_share": 0.051,
      "oi_extreme": true,
      "dist_pct": 40,
      "near": false,
@@ -237666,19 +240699,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 180.0,
-     "oi": 4425,
-     "oi_share": 0.035,
+     "strike": 160.0,
+     "oi": 6705,
+     "oi_share": 0.049,
      "oi_extreme": false,
-     "dist_pct": 14,
-     "near": false,
-     "very_near": false,
+     "dist_pct": 1,
+     "near": true,
+     "very_near": true,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.889,
-     "opp_oi": 497,
-     "level_touches": 1,
-     "level_broke": false,
-     "level_broke_days": 0,
+     "top_expiry_share": 0.906,
+     "opp_oi": 4346,
+     "level_touches": 35,
+     "level_broke": true,
+     "level_broke_days": 30,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
@@ -237691,9 +240724,12 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 127505,
+    "total_oi": 136388,
     "thin": false,
-    "confluence": [],
+    "confluence": [
+     "call wall \u2248 resistance",
+     "call wall \u2248 sell zone"
+    ],
     "implied_move": {
      "pct": 2.85,
      "expiry": "2026-12-31",
@@ -238605,15 +241641,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 195.0,
-     "oi": 696,
-     "oi_share": 0.13,
+     "oi": 692,
+     "oi_share": 0.115,
      "oi_extreme": true,
      "dist_pct": 14,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 27,
+     "opp_oi": 25,
      "level_touches": 45,
      "level_broke": true,
      "level_broke_days": 41,
@@ -238623,8 +241659,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 240.0,
-     "oi": 864,
-     "oi_share": 0.162,
+     "oi": 1413,
+     "oi_share": 0.234,
      "oi_extreme": true,
      "dist_pct": 6,
      "near": false,
@@ -238644,14 +241680,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 5348,
+    "total_oi": 6028,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.79,
+     "pct": 5.9,
      "expiry": "2027-01-15",
      "strike": 230.0,
-     "straddle": 13.15
+     "straddle": 13.4
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -239485,15 +242521,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 590.0,
-     "oi": 2620,
-     "oi_share": 0.101,
+     "oi": 2619,
+     "oi_share": 0.094,
      "oi_extreme": true,
      "dist_pct": 19,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 111,
+     "opp_oi": 110,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -239503,14 +242539,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 780.0,
-     "oi": 1813,
-     "oi_share": 0.07,
+     "oi": 1833,
+     "oi_share": 0.066,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 1.0,
+     "top_expiry_share": 0.997,
      "opp_oi": 0,
      "level_touches": 0,
      "level_broke": false,
@@ -239519,7 +242555,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 680.0,
+    "max_pain": 700.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -239527,7 +242563,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 25952,
+    "total_oi": 27850,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -240465,7 +243501,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 105.0,
      "oi": 3360,
-     "oi_share": 0.092,
+     "oi_share": 0.084,
      "oi_extreme": true,
      "dist_pct": 39,
      "near": false,
@@ -240482,8 +243518,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 2164,
-     "oi_share": 0.059,
+     "oi": 2163,
+     "oi_share": 0.054,
      "oi_extreme": true,
      "dist_pct": 27,
      "near": false,
@@ -240498,7 +243534,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 160.0,
+    "max_pain": 167.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -240506,14 +243542,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 36590,
+    "total_oi": 40199,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 2.63,
+     "pct": 2.41,
      "expiry": "2026-12-31",
-     "strike": 175.0,
-     "straddle": 4.55
+     "strike": 172.5,
+     "straddle": 4.17
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -241495,8 +244531,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 250.0,
-     "oi": 367,
-     "oi_share": 0.036,
+     "oi": 380,
+     "oi_share": 0.037,
      "oi_extreme": false,
      "dist_pct": 10,
      "near": false,
@@ -241534,14 +244570,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 10253,
+    "total_oi": 10239,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 7.97,
+     "pct": 7.9,
      "expiry": "2027-01-15",
      "strike": 280.0,
-     "straddle": 22.25
+     "straddle": 22.05
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -242507,8 +245543,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 270.0,
-     "oi": 531,
-     "oi_share": 0.087,
+     "oi": 530,
+     "oi_share": 0.085,
      "oi_extreme": true,
      "dist_pct": 15,
      "near": false,
@@ -242525,8 +245561,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 340.0,
-     "oi": 758,
-     "oi_share": 0.124,
+     "oi": 757,
+     "oi_share": 0.121,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -242541,19 +245577,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 290.0,
+    "max_pain": 300.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6133,
+    "total_oi": 6271,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.39,
+     "pct": 5.42,
      "expiry": "2027-01-15",
      "strike": 320.0,
-     "straddle": 17.05
+     "straddle": 17.15
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -243526,16 +246562,16 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 75.0,
-     "oi": 259,
-     "oi_share": 0.085,
+     "strike": 90.0,
+     "oi": 853,
+     "oi_share": 0.214,
      "oi_extreme": true,
-     "dist_pct": 27,
+     "dist_pct": 12,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 0,
+     "opp_oi": 2,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -243545,15 +246581,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 105.0,
-     "oi": 847,
-     "oi_share": 0.28,
+     "oi": 848,
+     "oi_share": 0.213,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 41,
+     "opp_oi": 60,
      "level_touches": 43,
      "level_broke": true,
      "level_broke_days": 37,
@@ -243566,7 +246602,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 3030,
+    "total_oi": 3978,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -243601,7 +246637,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "3rd test of key support $99.95 in 6m, bounces still strong 13%\u219214% \u2014 no fatigue yet",
      "weekly middle band turning up (+0.52%/wk)",
      "decent S/R area: +2.2% above support $99.95 (key strong score 6.7)",
-     "put wall 75 below",
+     "put wall 90 below",
      "analyst target +20% above price"
     ],
     "plan": "hold if owned; no buy/sell setup at this price",
@@ -244527,8 +247563,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 85.0,
-     "oi": 1621,
-     "oi_share": 0.14,
+     "oi": 1634,
+     "oi_share": 0.131,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -244545,8 +247581,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 115.0,
-     "oi": 1445,
-     "oi_share": 0.125,
+     "oi": 1442,
+     "oi_share": 0.116,
      "oi_extreme": true,
      "dist_pct": 21,
      "near": false,
@@ -244566,14 +247602,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 11554,
+    "total_oi": 12431,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.6,
+     "pct": 4.55,
      "expiry": "2027-01-15",
      "strike": 95.0,
-     "straddle": 4.38
+     "straddle": 4.33
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -245490,7 +248526,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 50.0,
      "oi": 2323,
-     "oi_share": 0.128,
+     "oi_share": 0.126,
      "oi_extreme": true,
      "dist_pct": 21,
      "near": false,
@@ -245507,8 +248543,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 70.0,
-     "oi": 3680,
-     "oi_share": 0.203,
+     "oi": 3681,
+     "oi_share": 0.199,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
@@ -245528,14 +248564,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 18105,
+    "total_oi": 18455,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.51,
+     "pct": 4.59,
      "expiry": "2027-01-15",
      "strike": 62.5,
-     "straddle": 2.88
+     "straddle": 2.93
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -246447,14 +249483,14 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 160.0,
-     "oi": 34107,
-     "oi_share": 0.2,
+     "oi": 34310,
+     "oi_share": 0.196,
      "oi_extreme": true,
      "dist_pct": 24,
      "near": false,
      "very_near": false,
      "top_expiry": "2026-12-31",
-     "top_expiry_share": 0.911,
+     "top_expiry_share": 0.906,
      "opp_oi": 67,
      "level_touches": 0,
      "level_broke": false,
@@ -246466,7 +249502,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 320.0,
      "oi": 7961,
-     "oi_share": 0.047,
+     "oi_share": 0.045,
      "oi_extreme": false,
      "dist_pct": 51,
      "near": false,
@@ -246489,14 +249525,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 170221,
+    "total_oi": 175412,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.6,
+     "pct": 3.49,
      "expiry": "2026-12-31",
      "strike": 210.0,
-     "straddle": 7.6
+     "straddle": 7.38
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -247453,27 +250489,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 370.0,
-     "oi": 202,
-     "oi_share": 0.172,
+     "strike": 390.0,
+     "oi": 318,
+     "oi_share": 0.178,
      "oi_extreme": true,
-     "dist_pct": 10,
+     "dist_pct": 5,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 3,
-     "level_touches": 20,
+     "opp_oi": 1,
+     "level_touches": 28,
      "level_broke": true,
-     "level_broke_days": 18,
+     "level_broke_days": 23,
      "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 450.0,
-     "oi": 210,
-     "oi_share": 0.179,
+     "oi": 329,
+     "oi_share": 0.184,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
@@ -247493,7 +250529,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1172,
+    "total_oi": 1785,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -247857,980 +250893,6 @@ window.__BOLLINGER_TA_CARDS__ = {
    "macro_notes": [
     "Rates headwind (10Y rising)"
    ]
-  },
-  "UBER": {
-   "ticker": "UBER",
-   "index": null,
-   "tf_short": "4H",
-   "as_of": "2026-12-24",
-   "price": 61.66999816894531,
-   "call": "Down",
-   "biases": {
-    "weekly": "Bearish",
-    "daily": "Bearish",
-    "4h": "Neutral"
-   },
-   "rsi_w": 39.45976688253667,
-   "rsi_d": 44.62769498078148,
-   "rsi_4h": 52.98615260748821,
-   "prediction": null,
-   "macd_sign": {
-    "weekly": -1,
-    "daily": 1,
-    "4h": 1
-   },
-   "support": 60.63,
-   "resistance": 63.415,
-   "support_tactical": 56.130001068115234,
-   "resistance_tactical": 67.76000213623047,
-   "sr": {
-    "mode": "nearest-strong",
-    "support": {
-     "lo": 60.0237,
-     "hi": 61.2363,
-     "center": 60.63,
-     "kind": "shelf",
-     "score": 6.0,
-     "evidence": "t1 (H0/L1) w3 last 2025-04-07",
-     "dist_pct": -1.7,
-     "touches": 1,
-     "weeks_in": 3,
-     "tests": 4,
-     "last_touch": "2025-04-07",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2025-04-07",
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 0
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": true,
-     "major_reason": "violent prior bounce +43% in 4w; old weekly base zone, origin 2025-04-07",
-     "major_kind": "bounce",
-     "violent_bounce_pct": 42.8,
-     "violent_bounce_episodes": [
-      35.0,
-      22.8,
-      14.9,
-      42.8
-     ],
-     "heavy_consolidation": false
-    },
-    "resistance": {
-     "lo": 62.7808,
-     "hi": 64.0491,
-     "center": 63.415,
-     "kind": "shelf",
-     "score": 12.7,
-     "evidence": "t4 (H0/L4) w2 last 2026-11-16",
-     "dist_pct": 2.8,
-     "touches": 4,
-     "weeks_in": 2,
-     "tests": 3,
-     "last_touch": "2026-11-16",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2024-05-27",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 1
-     },
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": false
-    },
-    "next_support": null,
-    "next_resistance": {
-     "lo": 64.7559,
-     "hi": 66.0641,
-     "center": 65.41,
-     "kind": "shelf",
-     "score": 8.0,
-     "evidence": "t1 (H0/L1) w6 last 2026-07-27",
-     "dist_pct": 6.1,
-     "touches": 1,
-     "weeks_in": 6,
-     "tests": 3,
-     "last_touch": "2026-07-27",
-     "monthly": false,
-     "age_years": null,
-     "formed": "2026-07-27",
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 1,
-      "bounces_pct": [
-       14.2
-      ],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": true,
-      "last_test": "2026-12-07",
-      "excluded_wrong_side_bars": 3
-     },
-     "key_strong": true,
-     "key_reason": "heavy consolidation + 3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "heavy_consolidation": true
-    },
-    "broken_support": {
-     "lo": 62.7808,
-     "hi": 64.0491,
-     "center": 63.415,
-     "kind": "broken support",
-     "score": 9.7,
-     "evidence": "t4 (H0/L4) w2 last 2026-11-16",
-     "dist_pct": 2.8,
-     "touches": null,
-     "weeks_in": null,
-     "tests": null,
-     "last_touch": null,
-     "monthly": false,
-     "age_years": null,
-     "formed": null,
-     "fatigue": null,
-     "key_strong": false,
-     "key_reason": null,
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": [],
-     "heavy_consolidation": false
-    },
-    "broken_resistance": null,
-    "ath": 101.98999786376953,
-    "ath_week": "2025-09-22",
-    "ath_dist_pct": -39.5,
-    "atl": 13.710000038146973,
-    "atl_week": "2020-03-16",
-    "atl_dist_pct": 349.8,
-    "first_bar": "2019-05-06"
-   },
-   "level_strength": {
-    "support": {
-     "label": "weak",
-     "score": 6.0,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 1,
-     "weeks_in": 3,
-     "tests": 4,
-     "last_touch": "2025-04-07",
-     "dist_pct": -1.7,
-     "evidence": "t1 (H0/L1) w3 last 2025-04-07",
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": true,
-     "major_reason": "violent prior bounce +43% in 4w; old weekly base zone, origin 2025-04-07",
-     "major_kind": "bounce",
-     "violent_bounce_pct": 42.8,
-     "violent_bounce_episodes": [
-      35.0,
-      22.8,
-      14.9,
-      42.8
-     ],
-     "fatigue": {
-      "side": "support",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 0
-     }
-    },
-    "resistance": {
-     "label": "strong",
-     "score": 12.7,
-     "kind": "shelf",
-     "monthly": false,
-     "touches": 4,
-     "weeks_in": 2,
-     "tests": 3,
-     "last_touch": "2026-11-16",
-     "dist_pct": 2.8,
-     "evidence": "t4 (H0/L4) w2 last 2026-11-16",
-     "key_strong": true,
-     "key_reason": "3+ bounces",
-     "major_support": false,
-     "major_reason": null,
-     "major_kind": null,
-     "violent_bounce_pct": null,
-     "violent_bounce_episodes": null,
-     "fatigue": {
-      "side": "resistance",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 1
-     }
-    }
-   },
-   "sr_near": {
-    "support": false,
-    "resistance": false
-   },
-   "rs20": -10.3,
-   "earnings_next": null,
-   "earnings_in_days": null,
-   "earn_suffix": null,
-   "regime_conflict": false,
-   "align_up": 1,
-   "align_down": 0,
-   "align_detail": {
-    "momentum_turn": {
-     "up": [
-      "W"
-     ]
-    }
-   },
-   "align_breadth_up": 0,
-   "align_breadth_down": 0,
-   "monthly_trend": "mixed",
-   "bearish_fade": false,
-   "monthly_conviction": "high",
-   "monthly_macd_up": false,
-   "fib": {
-    "weekly": {
-     "level": 75.974,
-     "kind": "resistance",
-     "swing_high": 88.23999786376953,
-     "swing_low": 56.130001068115234,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    },
-    "daily": {
-     "level": 72.3432,
-     "kind": "resistance",
-     "swing_high": 82.36499786376953,
-     "swing_low": 56.130001068115234,
-     "near": false,
-     "confluent": false,
-     "confluent_with": null
-    }
-   },
-   "fib_near": false,
-   "fib_confluent": false,
-   "cmf_daily": -0.13348268990590967,
-   "cmf_weekly": -0.19604752933526465,
-   "cmf_state": "dist",
-   "cmf_accumulating": false,
-   "cmf_distributing": false,
-   "cmf_streak_state": "dist",
-   "cmf_streak_days": 25,
-   "cmf_streak_prev_state": null,
-   "cmf_streak_prev_days": null,
-   "cmf_streak_quiet": false,
-   "momentum_norm": 0.3008,
-   "momentum_icons": 3,
-   "momentum_streak_state": "up",
-   "momentum_streak_days": 2,
-   "momentum_streak_prev_state": null,
-   "momentum_streak_prev_days": null,
-   "insider_avg_buy_price_3m": null,
-   "insider_buy_dollars_3m": 0,
-   "insider_net_dollars_3m": -2482448,
-   "insider_buy_shares_3m": 0,
-   "insider_dollars_partial": false,
-   "insider_form4": null,
-   "insider_marker": null,
-   "sector_rs_pct": 3.2,
-   "sector_rs_rising": false,
-   "sector_benchmark": "XLK",
-   "rs_3m_pct": -7.4,
-   "rs_dir": "falling",
-   "rs_state": "neutral",
-   "rs_3m": -7.4,
-   "rs_3m_trend": "falling",
-   "rs_bench": "SPY",
-   "rationale": "weekly downtrend, daily RSI 45 weak, daily MACD turning up, 4H MACD positive and rising, sitting on shelf support",
-   "fundamentals_note": "confirm \u2014 P/E expensive vs own history/sector",
-   "turnaround": null,
-   "area": {
-    "buy": false,
-    "sell": true,
-    "buy_reasons": [],
-    "sell_reasons": [
-     "KDJ stretched (J 117 D)"
-    ]
-   },
-   "sell_zone": {
-    "low": 62.78,
-    "high": 64.05,
-    "extension": false
-   },
-   "sell_trigger": 60.63,
-   "kdj": {
-    "weekly": {
-     "k": 24.1,
-     "d": 22.7,
-     "j": 26.7
-    },
-    "daily": {
-     "k": 76.1,
-     "d": 55.5,
-     "j": 117.3
-    },
-    "4h": {
-     "k": 90.3,
-     "d": 83.5,
-     "j": 103.9
-    }
-   },
-   "structure": {
-    "weekly": "LH/LL",
-    "daily": "mixed",
-    "4h": "LH/LL"
-   },
-   "fvg": {
-    "weekly": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "daily": {
-     "below": null,
-     "above": {
-      "low": 63.3,
-      "high": 64.45,
-      "partial": false,
-      "filled_pct": 0,
-      "bars_ago": 12
-     },
-     "below_virgin": null,
-     "above_virgin": null
-    },
-    "4h": {
-     "below": null,
-     "above": null,
-     "below_virgin": null,
-     "above_virgin": null
-    }
-   },
-   "bos": {
-    "weekly": {
-     "dir": "down",
-     "kind": "break",
-     "level": 60.63,
-     "bars_ago": 2,
-     "close": 60.37,
-     "volume_confirmed": true,
-     "dist_pct": 0.43,
-     "fresh": true
-    },
-    "daily": {
-     "dir": "down",
-     "kind": "break",
-     "level": 60.63,
-     "bars_ago": 10,
-     "close": 60.55,
-     "volume_confirmed": true,
-     "dist_pct": 0.13,
-     "fresh": false
-    }
-   },
-   "hl": {
-    "rsi_extreme": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "j_extreme": {
-     "weekly": null,
-     "daily": "ob",
-     "4h": null
-    },
-    "aligned": null,
-    "vol_tier": 0,
-    "band_break": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "trigger_proximity_pct": 1.7,
-    "trigger_danger": false,
-    "in_sell_zone": false,
-    "atr_extreme": false,
-    "macd_flip": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "fund_conflict": false,
-    "structure_flip": {
-     "weekly": true,
-     "daily": false,
-     "4h": false
-    },
-    "candle_pattern": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "compression": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "chart_pattern": {
-     "weekly": {
-      "kind": "double_bottom",
-      "neckline": 80.83,
-      "fresh_break": false,
-      "scored": false
-     },
-     "daily": {
-      "kind": "double_bottom",
-      "neckline": 72.5,
-      "fresh_break": false,
-      "scored": false
-     },
-     "4h": null
-    },
-    "gap": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "divergence": {
-     "weekly": null,
-     "daily": null,
-     "4h": null
-    },
-    "bos": {
-     "weekly": {
-      "dir": "down",
-      "kind": "break",
-      "level": 60.63,
-      "bars_ago": 2,
-      "close": 60.37,
-      "volume_confirmed": true,
-      "dist_pct": 0.43,
-      "fresh": true
-     },
-     "daily": {
-      "dir": "down",
-      "kind": "break",
-      "level": 60.63,
-      "bars_ago": 10,
-      "close": 60.55,
-      "volume_confirmed": true,
-      "dist_pct": 0.13,
-      "fresh": false
-     },
-     "4h": null
-    },
-    "fvg": {
-     "weekly": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "daily": {
-      "below": null,
-      "above": {
-       "low": 63.3,
-       "high": 64.45,
-       "partial": false,
-       "filled_pct": 0,
-       "bars_ago": 12
-      },
-      "below_virgin": null,
-      "above_virgin": null
-     },
-     "4h": {
-      "below": null,
-      "above": null,
-      "below_virgin": null,
-      "above_virgin": null
-     }
-    },
-    "fvg_near": {
-     "weekly": false,
-     "daily": false,
-     "4h": false
-    },
-    "rs20": -10.3,
-    "earnings": null,
-    "trigger_danger_raw": false
-   },
-   "options": {
-    "put_wall": {
-     "strike": 55.0,
-     "oi": 30713,
-     "oi_share": 0.068,
-     "oi_extreme": true,
-     "dist_pct": 11,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.95,
-     "opp_oi": 1331,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
-     "wall_touches": 0,
-     "wall_since": "2026-12-07"
-    },
-    "call_wall": {
-     "strike": 70.0,
-     "oi": 32921,
-     "oi_share": 0.073,
-     "oi_extreme": true,
-     "dist_pct": 14,
-     "near": false,
-     "very_near": false,
-     "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.493,
-     "opp_oi": 9373,
-     "level_touches": 20,
-     "level_broke": true,
-     "level_broke_days": 9,
-     "virgin": false,
-     "wall_touches": 0,
-     "wall_since": "2026-12-09"
-    },
-    "max_pain": 61.0,
-    "max_pain_expiry": "2026-12-31",
-    "expiries": [
-     "2026-12-31",
-     "2027-01-08",
-     "2027-01-15",
-     "2027-01-22"
-    ],
-    "total_oi": 451102,
-    "thin": false,
-    "confluence": [],
-    "implied_move": {
-     "pct": 2.88,
-     "expiry": "2026-12-31",
-     "strike": 62.0,
-     "straddle": 1.77
-    },
-    "wall_breaks": [],
-    "wall_expiries": []
-   },
-   "vol_ratio": 0.2946707865136095,
-   "atr_pct": 2.895620672122316,
-   "atr_pct_rank": 17.52988047808765,
-   "trader_flag": null,
-   "trader_note": null,
-   "trader_lt": false,
-   "trader_shadow": {
-    "target": 56.130001068115234,
-    "rr": 2.33,
-    "would_flag": true
-   },
-   "reco": {
-    "ticker": "UBER",
-    "price": 61.66999816894531,
-    "verdict": "trim",
-    "label": "TRIM",
-    "conviction": "medium",
-    "why": [
-     "at major support $60.63 (violent prior bounce +43% in 4w; old weekly base zone, origin 2025-04-07) \u2014 daily Bollinger lower -1.4%/wk + middle -1.6%/wk sloping down, major support exception",
-     "daily double bottom at support, neckline $72.50",
-     "Score 6/10 Mixed",
-     "Value Fair",
-     "support $60.63",
-     "resistance $63.41",
-     "daily RSI 45",
-     "in sell area",
-     "monthly trend mixed",
-     "decent S/R area: +1.7% above support $60.63 (key strong score 6.0)",
-     "daily MACD positive",
-     "FCF yield +6%",
-     "put wall 55 below",
-     "momentum up 2d"
-    ],
-    "plan": "trim here \u00b7 rebuy zone $60.63 \u00b7 invalidation close above $64.05",
-    "risks": [
-     "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-0.64%/wk)",
-     "trend still Down",
-     "money flow distribution",
-     "weekly middle band falling steep (-0.64%/wk) \u2014 buy conviction -1.0",
-     "timeframes bearish 2/3",
-     "fresh weekly break of structure down",
-     "weekly CMF distribution -0.20"
-    ],
-    "zone_low": null,
-    "zone_high": null,
-    "invalidation": 64.05,
-    "target": 60.63,
-    "targets": [
-     60.63
-    ],
-    "rr": 0.44,
-    "watch_price": 60.63,
-    "setup": "overbought_resistance",
-    "trend": "Down",
-    "index": false,
-    "name_cn": null,
-    "sr_area": {
-     "decent": true,
-     "support": 60.63,
-     "dist_pct": 1.7,
-     "strength_label": "weak",
-     "score": 6.0,
-     "key_strong": true,
-     "add_exception": false
-    },
-    "invalidation_atr_widened": true,
-    "invalidation_atr_capped": false,
-    "atr_daily": 1.79,
-    "double_pattern": {
-     "kind": "double_bottom",
-     "tf": "daily",
-     "neckline": 72.5,
-     "fresh_break": false
-    },
-    "weekly_guard": {
-     "ema10_dist_pct": -4.27,
-     "ema10_dist_prev_pct": -8.0,
-     "mid_slope5_pct": -3.18,
-     "mid_slope5_prev_pct": -2.7,
-     "slope_flattening": false,
-     "slope_positive": false,
-     "slope_stabilized": false,
-     "no_stabilization": true,
-     "ema10_reclaim": false,
-     "slope_bucket": "steep_down",
-     "slope_pts": -1.0,
-     "slope_pct_wk": -0.64,
-     "angle_bucket": "steep"
-    },
-    "daily_mid_slope_pct_wk": -1.59,
-    "boll_slopes": {
-     "daily_lower_pct_wk": -1.39,
-     "daily_mid_pct_wk": -1.59,
-     "weekly_lower_pct_wk": -1.51,
-     "weekly_mid_pct_wk": -0.64
-    },
-    "boll_lower_slope": {
-     "daily_pct_wk": -1.39,
-     "weekly_pct_wk": -1.51
-    },
-    "boll_mid_slope": {
-     "daily_pct_wk": -1.59,
-     "weekly_pct_wk": -0.64
-    },
-    "major_support": true,
-    "major_reason": "violent prior bounce +43% in 4w; old weekly base zone, origin 2025-04-07",
-    "boll_guard": {
-     "daily_bands_down": true,
-     "daily_lower_slope_pct_wk": -1.39,
-     "daily_mid_slope_pct_wk": -1.59,
-     "weekly_mid_slope_pct_wk": -0.64,
-     "at_major_support": true,
-     "major_support": true,
-     "major_reason": "violent prior bounce +43% in 4w; old weekly base zone, origin 2025-04-07",
-     "major_kind": "bounce",
-     "major_below": 60.63,
-     "capitulation_small_starter": false,
-     "prior_downtrend": true,
-     "prior_downtrend_txt": "weekly middle angle down 14 weeks",
-     "drawdown_60d_pct": -14.94,
-     "weekly_mid_down_weeks": 14.0,
-     "blocked": false
-    },
-    "size_cap_pct": null,
-    "lower_band_curl": {
-     "present": false,
-     "at_major_support": true,
-     "slope_pct_wk": -1.39,
-     "slope_prev_pct_wk": -2.06,
-     "slope_prev2_pct_wk": -2.95,
-     "slope_prev3_pct_wk": -4.14,
-     "slope_leg": false,
-     "macd_leg": true,
-     "kdj_leg": true,
-     "daily_macd_hist": 0.261130504228793,
-     "daily_kdj_k": 76.1,
-     "daily_kdj_d": 55.5
-    },
-    "weekly_macd_kdj": {
-     "hist": -0.7342651848485793,
-     "hist_prev": -0.8325751973198487,
-     "k": 24.1,
-     "d": 22.7,
-     "j": 26.7,
-     "k_prev": 19.2,
-     "macd_cross_down_bars_ago": 12.0,
-     "macd_cross_down_date": "2026-09-28",
-     "kdj_cross_down_bars_ago": 3.0,
-     "kdj_cross_down_date": "2026-11-30",
-     "fresh_crosses": false,
-     "expanding": false,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "failed_high_guard": {
-     "major_price": 82.36,
-     "major_date": "2026-08-24",
-     "lower_price": 72.5,
-     "lower_date": "2026-11-02",
-     "lower_pct_below": 12.0,
-     "weeks_between": 10,
-     "hist_shrinking": false,
-     "hist_prev2": -0.6978781985088278,
-     "weekly_path": false,
-     "daily_path": false,
-     "daily_hist_shrinking": false,
-     "daily_hist": 0.261130504228793,
-     "daily_hist_prev": 0.13027255405802274,
-     "daily_hist_prev2": -0.014954111500076195,
-     "daily_hist_prev3": -0.18575756657036524,
-     "daily_kdj_k": 76.1,
-     "daily_kdj_d": 55.5,
-     "daily_kdj_k_prev": 65.2,
-     "down": false,
-     "blocked": false,
-     "curl_override": false,
-     "capitulation_exception": false
-    },
-    "daily_macd_kdj": {
-     "hist": 0.261130504228793,
-     "hist_prev": 0.13027255405802274,
-     "hist_prev2": -0.014954111500076195,
-     "hist_prev3": -0.18575756657036524,
-     "hist_shrinking_3plus": false,
-     "k": 76.1,
-     "d": 55.5,
-     "j": 117.3,
-     "k_prev": 65.2,
-     "down": false,
-     "weekly_kdj_down": false,
-     "context": true,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "resistance_checkpoint": {
-     "checkpoint": 62.11599903106689,
-     "checkpoint_kind": "daily Bollinger middle band",
-     "dist_below_pct": 0.72,
-     "daily_boll_mid": 62.11599903106689,
-     "bounce_20d_low_pct": 9.87,
-     "down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "lower_band_sticking": {
-     "pct_b_d": 0.45922032952105785,
-     "sticking": false,
-     "eth_bands_down": false,
-     "blocked": false,
-     "capitulation_exception": false
-    },
-    "divergence_daily": null,
-    "price_action": {
-     "hammer": null,
-     "shooting_star": null,
-     "gap_held_up": null,
-     "gap_held_down": null
-    },
-    "regime_down": false,
-    "cooldown": null,
-    "sr_fatigue": {
-     "support": {
-      "side": "support",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 0,
-      "key_strong": true,
-      "key_reason": "3+ bounces",
-      "active": false
-     },
-     "resistance": {
-      "side": "resistance",
-      "tests_6m": 0,
-      "bounces_pct": [],
-      "gaps_bars": [],
-      "shrinking": false,
-      "faster": false,
-      "fatigue": false,
-      "strength": "none",
-      "current_test": false,
-      "last_test": null,
-      "excluded_wrong_side_bars": 1,
-      "key_strong": true,
-      "key_reason": "3+ bounces",
-      "active": false
-     }
-    },
-    "confirmation_types": [
-     "momentum_flip_up",
-     "double_bottom_sr",
-     "weekly_no_stabilization",
-     "weekly_mid_slope_steep_down",
-     "major_support_bounce",
-     "sr_area"
-    ],
-    "confirmation_families": [
-     "momentum"
-    ],
-    "data_used": [
-     "align_up",
-     "analyst_target",
-     "atr_pct",
-     "beta",
-     "biases",
-     "bos",
-     "bw_pct_rank",
-     "chart",
-     "cmf_daily",
-     "cmf_streak",
-     "cmf_weekly",
-     "days_to_cover",
-     "earn_surprise",
-     "est_rev_pct",
-     "fcf_yield",
-     "fcf_yoy",
-     "forward_pe",
-     "fvg_above",
-     "health_dots",
-     "insider_net",
-     "int_coverage",
-     "macd_d",
-     "macd_w",
-     "margin_trend",
-     "momentum_icons",
-     "momentum_streak",
-     "monthly_trend",
-     "nd_ebitda",
-     "options",
-     "pct_b_d",
-     "pct_b_w",
-     "pe",
-     "pe_highlight",
-     "regime_conflict",
-     "resistance",
-     "revenue_growth",
-     "roic",
-     "rs20",
-     "rs_3m_pct",
-     "rsi_d",
-     "rsi_w",
-     "score",
-     "sector_rs_pct",
-     "short_pct",
-     "sr_fatigue",
-     "structure_d",
-     "support",
-     "value_verdict",
-     "vix_level",
-     "vol_ratio"
-    ],
-    "counter_evidence": "no weekly stabilization: price -4.3% vs weekly EMA10, weekly middle band falling steep (-0.64%/wk)",
-    "sell_trend_gate": {
-     "strong_uptrend": false,
-     "weekly_slope_positive": false,
-     "above_weekly_ema10": false,
-     "weekly_higher_highs": false,
-     "monthly_up": false,
-     "rejection": false,
-     "blowoff_legs": false,
-     "trim_cooldown": null,
-     "gated": false
-    },
-    "stage": null,
-    "next_trigger": "rebuy at support zone",
-    "headline": "UBER TRIM medium \u00b7 $61.67 \u00b7 rebuy $60.63",
-    "plan_row": "Rebuy $60.63 \u00b7 Invalid $64.05",
-    "why_bullets": [
-     "Price: at major support $60.63, daily double bottom at support, resistance $63.41",
-     "Trend: daily RSI 45, monthly trend mixed, daily MACD positive",
-     "Value: Score 6/10 Mixed, Value Fair, FCF yield +6%"
-    ],
-    "risk_line": "Risk: no weekly stabilization; trend still Down",
-    "changed_line": "",
-    "form4_line": ""
-   },
-   "warning": {
-    "ticker": "UBER",
-    "kind": "downside",
-    "risk_score": 3,
-    "fund_boost": 0,
-    "vote": -5,
-    "why": "weekly bearish; daily EMA50 rolling over",
-    "confirm_level": 60.63,
-    "grouped_lines": [
-     "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    ],
-    "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-   },
-   "warnings": [
-    {
-     "ticker": "UBER",
-     "kind": "downside",
-     "risk_score": 3,
-     "fund_boost": 0,
-     "vote": -5,
-     "why": "weekly bearish; daily EMA50 rolling over",
-     "confirm_level": 60.63,
-     "grouped_lines": [
-      "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-     ],
-     "grouped_why": "Trend down \u00b7 weekly bearish; daily EMA50 rolling over"
-    }
-   ],
-   "squeeze": null,
-   "squeeze_coil": null,
-   "changes": []
   },
   "UDR": {
    "ticker": "UDR",
@@ -249372,14 +251434,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 621,
+    "total_oi": 622,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 7.31,
+     "pct": 7.38,
      "expiry": "2027-01-15",
      "strike": 37.5,
-     "straddle": 2.83
+     "straddle": 2.86
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -250297,7 +252359,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 145.0,
      "oi": 177,
-     "oi_share": 0.033,
+     "oi_share": 0.032,
      "oi_extreme": false,
      "dist_pct": 27,
      "near": false,
@@ -250314,8 +252376,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 200.0,
-     "oi": 218,
-     "oi_share": 0.041,
+     "oi": 238,
+     "oi_share": 0.043,
      "oi_extreme": false,
      "dist_pct": 1,
      "near": true,
@@ -250335,7 +252397,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 5365,
+    "total_oi": 5528,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -251271,15 +253333,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 100.0,
-     "oi": 7616,
+     "oi": 7725,
      "oi_share": 0.055,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.976,
-     "opp_oi": 2239,
+     "top_expiry_share": 0.983,
+     "opp_oi": 2238,
      "level_touches": 23,
      "level_broke": true,
      "level_broke_days": 19,
@@ -251289,8 +253351,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 125.0,
-     "oi": 9985,
-     "oi_share": 0.073,
+     "oi": 9956,
+     "oi_share": 0.07,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
@@ -251313,14 +253375,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 137414,
+    "total_oi": 141716,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 1.94,
+     "pct": 1.9,
      "expiry": "2026-12-31",
      "strike": 115.0,
-     "straddle": 2.23
+     "straddle": 2.19
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -252252,15 +254314,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 360.0,
-     "oi": 10026,
-     "oi_share": 0.063,
+     "oi": 10021,
+     "oi_share": 0.06,
      "oi_extreme": true,
      "dist_pct": 20,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.994,
-     "opp_oi": 8445,
+     "opp_oi": 8429,
      "level_touches": 4,
      "level_broke": true,
      "level_broke_days": 2,
@@ -252270,15 +254332,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 450.0,
-     "oi": 2954,
-     "oi_share": 0.019,
+     "oi": 3027,
+     "oi_share": 0.018,
      "oi_extreme": false,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.777,
-     "opp_oi": 52,
+     "top_expiry_share": 0.778,
+     "opp_oi": 64,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -252286,7 +254348,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 415.0,
+    "max_pain": 432.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -252294,17 +254356,17 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 159065,
+    "total_oi": 167997,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance",
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 1.63,
+     "pct": 1.6,
      "expiry": "2026-12-31",
-     "strike": 450.0,
-     "straddle": 7.31
+     "strike": 447.5,
+     "straddle": 7.15
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -256045,15 +258107,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 330.0,
-     "oi": 5692,
-     "oi_share": 0.096,
+     "oi": 5593,
+     "oi_share": 0.089,
      "oi_extreme": true,
      "dist_pct": 10,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.964,
-     "opp_oi": 265,
+     "top_expiry_share": 0.957,
+     "opp_oi": 256,
      "level_touches": 8,
      "level_broke": true,
      "level_broke_days": 5,
@@ -256063,14 +258125,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 390.0,
-     "oi": 1674,
-     "oi_share": 0.028,
+     "oi": 1704,
+     "oi_share": 0.027,
      "oi_extreme": false,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.98,
+     "top_expiry_share": 0.929,
      "opp_oi": 759,
      "level_touches": 26,
      "level_broke": true,
@@ -256079,7 +258141,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 340.0,
+    "max_pain": 352.5,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -256087,7 +258149,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 59354,
+    "total_oi": 63026,
     "thin": false,
     "confluence": [],
     "implied_move": {
@@ -256775,7 +258837,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 57 firm, 4H MACD positive and rising",
-   "fundamentals_note": "conflict \u2014 price 135% above fair value",
+   "fundamentals_note": "conflict \u2014 price 139% above fair value",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -257018,8 +259080,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 110.0,
-     "oi": 160,
-     "oi_share": 0.125,
+     "oi": 162,
+     "oi_share": 0.093,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
@@ -257035,20 +259097,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 125.0,
-     "oi": 352,
-     "oi_share": 0.275,
+     "strike": 120.0,
+     "oi": 485,
+     "oi_share": 0.279,
      "oi_extreme": true,
-     "dist_pct": 6,
-     "near": false,
+     "dist_pct": 2,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 3,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 104,
+     "level_touches": 8,
+     "level_broke": true,
+     "level_broke_days": 5,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -257057,14 +259119,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 1278,
+    "total_oi": 1741,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 7.22,
+     "pct": 7.1,
      "expiry": "2027-01-15",
      "strike": 125.0,
-     "straddle": 8.5
+     "straddle": 8.35
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -257085,7 +259147,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why": [
      "Score 7/10 Solid",
      "Value Fair",
-     "135% above fair value",
+     "139% above fair value",
      "support $108.85",
      "resistance $122.00",
      "daily RSI 57",
@@ -257102,7 +259164,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "not at decent S/R area: +8.1% vs support $108.85 (key strong score 15.0)",
      "daily CMF distribution -0.12",
      "daily MACD negative",
-     "call wall 125 overhead"
+     "call wall 120 overhead"
     ],
     "zone_low": null,
     "zone_high": null,
@@ -257394,7 +259456,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: support $108.85, resistance $122.00, unfilled bullish FVG below",
      "Trend: daily RSI 57, weekly middle band turning up, timeframes bullish 3/3",
-     "Value: Score 7/10 Solid, Value Fair, 135% above fair value"
+     "Value: Score 7/10 Solid, Value Fair, 139% above fair value"
     ],
     "risk_line": "Risk: daily Bollinger lower -0.3%/wk + middle -0.4%/wk sloping down, weekly middle +1.18%/wk; money flow distribution",
     "changed_line": "",
@@ -258024,7 +260086,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 220.0,
      "oi": 1001,
-     "oi_share": 0.242,
+     "oi_share": 0.229,
      "oi_extreme": true,
      "dist_pct": 23,
      "near": false,
@@ -258041,8 +260103,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 310.0,
-     "oi": 535,
-     "oi_share": 0.129,
+     "oi": 712,
+     "oi_share": 0.163,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
@@ -258062,7 +260124,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 4135,
+    "total_oi": 4376,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -258970,8 +261032,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 62.5,
-     "oi": 469,
-     "oi_share": 0.136,
+     "oi": 458,
+     "oi_share": 0.121,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
@@ -258988,8 +261050,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 70.0,
-     "oi": 652,
-     "oi_share": 0.189,
+     "oi": 751,
+     "oi_share": 0.199,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
@@ -259009,14 +261071,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 3446,
+    "total_oi": 3779,
     "thin": true,
     "confluence": [],
     "implied_move": {
-     "pct": 8.35,
+     "pct": 5.86,
      "expiry": "2027-01-15",
-     "strike": 62.5,
-     "straddle": 5.74
+     "strike": 65.0,
+     "straddle": 4.03
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -259966,15 +262028,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 180.0,
-     "oi": 337,
-     "oi_share": 0.345,
+     "oi": 593,
+     "oi_share": 0.373,
      "oi_extreme": true,
      "dist_pct": 16,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 3,
+     "opp_oi": 1,
      "level_touches": 14,
      "level_broke": true,
      "level_broke_days": 13,
@@ -259984,15 +262046,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 220.0,
-     "oi": 350,
-     "oi_share": 0.359,
+     "oi": 606,
+     "oi_share": 0.381,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 5,
+     "opp_oi": 6,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -260005,7 +262067,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 976,
+    "total_oi": 1591,
     "thin": true,
     "confluence": [],
     "implied_move": {
@@ -260654,8 +262716,8 @@ window.__BOLLINGER_TA_CARDS__ = {
      "swing_high": 343.8800048828125,
      "swing_low": 208.86000061035156,
      "near": false,
-     "confluent": true,
-     "confluent_with": "put wall"
+     "confluent": false,
+     "confluent_with": null
     },
     "daily": {
      "level": 284.1688,
@@ -260668,7 +262730,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     }
    },
    "fib_near": false,
-   "fib_confluent": true,
+   "fib_confluent": false,
    "cmf_daily": 0.13313781527005675,
    "cmf_weekly": 0.15305157164614622,
    "cmf_state": "acc",
@@ -260897,27 +262959,27 @@ window.__BOLLINGER_TA_CARDS__ = {
    },
    "options": {
     "put_wall": {
-     "strike": 260.0,
-     "oi": 180,
-     "oi_share": 0.025,
-     "oi_extreme": false,
-     "dist_pct": 24,
+     "strike": 320.0,
+     "oi": 2157,
+     "oi_share": 0.183,
+     "oi_extreme": true,
+     "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 15,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 111,
+     "level_touches": 48,
+     "level_broke": true,
+     "level_broke_days": 44,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
     "call_wall": {
      "strike": 360.0,
-     "oi": 2162,
-     "oi_share": 0.299,
+     "oi": 2173,
+     "oi_share": 0.185,
      "oi_extreme": true,
      "dist_pct": 5,
      "near": false,
@@ -260932,19 +262994,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 300.0,
+    "max_pain": 320.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7224,
+    "total_oi": 11770,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.91,
+     "pct": 4.89,
      "expiry": "2027-01-15",
      "strike": 340.0,
-     "straddle": 16.8
+     "straddle": 16.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -263006,15 +265068,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 105.0,
-     "oi": 14954,
-     "oi_share": 0.097,
+     "oi": 14909,
+     "oi_share": 0.093,
      "oi_extreme": true,
      "dist_pct": 29,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.996,
-     "opp_oi": 175,
+     "opp_oi": 170,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -263024,15 +265086,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 150.0,
-     "oi": 6391,
-     "oi_share": 0.041,
-     "oi_extreme": false,
+     "oi": 8485,
+     "oi_share": 0.053,
+     "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.892,
-     "opp_oi": 2150,
+     "top_expiry_share": 0.858,
+     "opp_oi": 2296,
      "level_touches": 15,
      "level_broke": true,
      "level_broke_days": 11,
@@ -263040,7 +265102,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 130.0,
+    "max_pain": 140.0,
     "max_pain_expiry": "2026-12-31",
     "expiries": [
      "2026-12-31",
@@ -263048,14 +265110,14 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 154126,
+    "total_oi": 161019,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 3.46,
+     "pct": 3.5,
      "expiry": "2026-12-31",
      "strike": 149.0,
-     "straddle": 5.14
+     "straddle": 5.21
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -263998,8 +266060,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 85.0,
-     "oi": 713,
-     "oi_share": 0.104,
+     "oi": 688,
+     "oi_share": 0.09,
      "oi_extreme": true,
      "dist_pct": 9,
      "near": false,
@@ -264016,8 +266078,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 95.0,
-     "oi": 755,
-     "oi_share": 0.111,
+     "oi": 1387,
+     "oi_share": 0.182,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
@@ -264037,7 +266099,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 6824,
+    "total_oi": 7634,
     "thin": false,
     "confluence": [
      "call wall \u2248 resistance"
@@ -266284,15 +268346,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 450.0,
-     "oi": 216,
-     "oi_share": 0.086,
+     "oi": 218,
+     "oi_share": 0.083,
      "oi_extreme": true,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 900,
+     "opp_oi": 897,
      "level_touches": 29,
      "level_broke": true,
      "level_broke_days": 21,
@@ -266301,20 +268363,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 490.0,
-     "oi": 81,
-     "oi_share": 0.032,
+     "strike": 510.0,
+     "oi": 128,
+     "oi_share": 0.049,
      "oi_extreme": false,
-     "dist_pct": 1,
-     "near": true,
-     "very_near": true,
+     "dist_pct": 5,
+     "near": false,
+     "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 2,
-     "level_touches": 3,
+     "opp_oi": 0,
+     "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
-     "virgin": false,
+     "virgin": true,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -266323,12 +268385,9 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2501,
+    "total_oi": 2611,
     "thin": true,
-    "confluence": [
-     "call wall \u2248 resistance",
-     "call wall \u2248 sell zone"
-    ],
+    "confluence": [],
     "implied_move": {
      "pct": 6.08,
      "expiry": "2027-01-15",
@@ -267320,7 +269379,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 105.0,
      "oi": 213,
-     "oi_share": 0.085,
+     "oi_share": 0.075,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -267337,8 +269396,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 120.0,
-     "oi": 906,
-     "oi_share": 0.363,
+     "oi": 1156,
+     "oi_share": 0.406,
      "oi_extreme": true,
      "dist_pct": 2,
      "near": true,
@@ -267358,16 +269417,16 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 2499,
+    "total_oi": 2846,
     "thin": true,
     "confluence": [
      "call wall \u2248 resistance"
     ],
     "implied_move": {
-     "pct": 6.83,
+     "pct": 6.79,
      "expiry": "2027-01-15",
      "strike": 125.0,
-     "straddle": 8.05
+     "straddle": 8.0
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -268318,14 +270377,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 210.0,
      "oi": 2105,
-     "oi_share": 0.102,
+     "oi_share": 0.097,
      "oi_extreme": true,
      "dist_pct": 21,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 620,
+     "opp_oi": 618,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -268335,8 +270394,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 270.0,
-     "oi": 1065,
-     "oi_share": 0.051,
+     "oi": 1180,
+     "oi_share": 0.055,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
@@ -268356,14 +270415,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 20701,
+    "total_oi": 21641,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.48,
+     "pct": 4.4,
      "expiry": "2027-01-15",
      "strike": 260.0,
-     "straddle": 11.95
+     "straddle": 11.75
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -269345,15 +271404,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 65.0,
-     "oi": 7557,
-     "oi_share": 0.125,
+     "oi": 7549,
+     "oi_share": 0.112,
      "oi_extreme": true,
      "dist_pct": 13,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 0.758,
-     "opp_oi": 2692,
+     "opp_oi": 2691,
      "level_touches": 6,
      "level_broke": true,
      "level_broke_days": 3,
@@ -269363,15 +271422,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 75.0,
-     "oi": 9070,
-     "oi_share": 0.15,
+     "oi": 9800,
+     "oi_share": 0.146,
      "oi_extreme": true,
      "dist_pct": 0,
      "near": true,
      "very_near": true,
      "top_expiry": "2027-01-15",
-     "top_expiry_share": 0.884,
-     "opp_oi": 3381,
+     "top_expiry_share": 0.844,
+     "opp_oi": 3411,
      "level_touches": 2,
      "level_broke": false,
      "level_broke_days": 0,
@@ -269387,16 +271446,16 @@ window.__BOLLINGER_TA_CARDS__ = {
      "2027-01-15",
      "2027-01-22"
     ],
-    "total_oi": 60662,
+    "total_oi": 67247,
     "thin": false,
     "confluence": [
      "call wall \u2248 sell zone"
     ],
     "implied_move": {
-     "pct": 2.37,
+     "pct": 2.17,
      "expiry": "2026-12-31",
-     "strike": 74.0,
-     "straddle": 1.78
+     "strike": 75.0,
+     "straddle": 1.62
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -270395,8 +272454,8 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 175.0,
-     "oi": 1066,
-     "oi_share": 0.151,
+     "oi": 1003,
+     "oi_share": 0.133,
      "oi_extreme": true,
      "dist_pct": 1,
      "near": true,
@@ -270413,8 +272472,8 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 280.0,
-     "oi": 615,
-     "oi_share": 0.087,
+     "oi": 614,
+     "oi_share": 0.082,
      "oi_extreme": true,
      "dist_pct": 58,
      "near": false,
@@ -270429,19 +272488,19 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_touches": 0,
      "wall_since": null
     },
-    "max_pain": 195.0,
+    "max_pain": 190.0,
     "max_pain_expiry": "2027-01-15",
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 7072,
+    "total_oi": 7524,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 6.89,
+     "pct": 6.78,
      "expiry": "2027-01-15",
      "strike": 175.0,
-     "straddle": 12.2
+     "straddle": 12.0
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -271393,15 +273452,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 18.0,
-     "oi": 1418,
-     "oi_share": 0.039,
+     "oi": 1563,
+     "oi_share": 0.044,
      "oi_extreme": false,
      "dist_pct": 7,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 107,
+     "opp_oi": 97,
      "level_touches": 0,
      "level_broke": false,
      "level_broke_days": 0,
@@ -271411,15 +273470,15 @@ window.__BOLLINGER_TA_CARDS__ = {
     },
     "call_wall": {
      "strike": 20.0,
-     "oi": 7823,
-     "oi_share": 0.213,
+     "oi": 8131,
+     "oi_share": 0.23,
      "oi_extreme": true,
      "dist_pct": 3,
      "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 1845,
+     "opp_oi": 1840,
      "level_touches": 33,
      "level_broke": true,
      "level_broke_days": 28,
@@ -271432,14 +273491,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 36750,
+    "total_oi": 35297,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 5.68,
+     "pct": 5.81,
      "expiry": "2027-01-15",
      "strike": 19.0,
-     "straddle": 1.1
+     "straddle": 1.12
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -272170,7 +274229,7 @@ window.__BOLLINGER_TA_CARDS__ = {
    "rs_3m_trend": "rising",
    "rs_bench": "SPY",
    "rationale": "weekly uptrend intact, daily RSI 57 firm",
-   "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; price 73% above fair value",
+   "fundamentals_note": "mixed \u2014 P/E cheap vs own history/sector; price 75% above fair value",
    "turnaround": null,
    "area": {
     "buy": false,
@@ -272417,15 +274476,15 @@ window.__BOLLINGER_TA_CARDS__ = {
    "options": {
     "put_wall": {
      "strike": 155.0,
-     "oi": 1062,
-     "oi_share": 0.077,
+     "oi": 1106,
+     "oi_share": 0.08,
      "oi_extreme": true,
      "dist_pct": 8,
      "near": false,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 300,
+     "opp_oi": 270,
      "level_touches": 26,
      "level_broke": true,
      "level_broke_days": 25,
@@ -272436,7 +274495,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "call_wall": {
      "strike": 195.0,
      "oi": 1489,
-     "oi_share": 0.109,
+     "oi_share": 0.108,
      "oi_extreme": true,
      "dist_pct": 16,
      "near": false,
@@ -272456,14 +274515,14 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 13721,
+    "total_oi": 13788,
     "thin": false,
     "confluence": [],
     "implied_move": {
-     "pct": 4.38,
+     "pct": 4.32,
      "expiry": "2027-01-15",
      "strike": 170.0,
-     "straddle": 7.35
+     "straddle": 7.25
     },
     "wall_breaks": [],
     "wall_expiries": []
@@ -272485,7 +274544,7 @@ window.__BOLLINGER_TA_CARDS__ = {
      "daily double bottom at support, neckline $166.16",
      "Score 4/10 Mixed",
      "Value Fair",
-     "73% above fair value",
+     "75% above fair value",
      "support $164.54",
      "resistance $171.65",
      "daily RSI 57",
@@ -272820,7 +274879,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "why_bullets": [
      "Price: daily double bottom at support, support $164.54, resistance $171.65",
      "Trend: daily RSI 57, monthly trend up, weekly middle band turning up",
-     "Value: Score 4/10 Mixed, Value Fair, 73% above fair value"
+     "Value: Score 4/10 Mixed, Value Fair, 75% above fair value"
     ],
     "risk_line": "Risk: bearish daily RSI divergence at resistance/overbought; money flow distribution",
     "changed_line": "",
@@ -272858,7 +274917,10 @@ window.__BOLLINGER_TA_CARDS__ = {
     "wall_note": null
    },
    "squeeze_coil": null,
-   "changes": []
+   "changes": [],
+   "macro_notes": [
+    "Rates headwind (10Y rising)"
+   ]
   },
   "ZBH": {
    "ticker": "ZBH",
@@ -273372,7 +275434,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "put_wall": {
      "strike": 95.0,
      "oi": 610,
-     "oi_share": 0.156,
+     "oi_share": 0.147,
      "oi_extreme": true,
      "dist_pct": 11,
      "near": false,
@@ -273388,20 +275450,20 @@ window.__BOLLINGER_TA_CARDS__ = {
      "wall_since": null
     },
     "call_wall": {
-     "strike": 115.0,
-     "oi": 121,
-     "oi_share": 0.031,
+     "strike": 110.0,
+     "oi": 165,
+     "oi_share": 0.04,
      "oi_extreme": false,
-     "dist_pct": 8,
-     "near": false,
+     "dist_pct": 3,
+     "near": true,
      "very_near": false,
      "top_expiry": "2027-01-15",
      "top_expiry_share": 1.0,
-     "opp_oi": 5,
-     "level_touches": 0,
-     "level_broke": false,
-     "level_broke_days": 0,
-     "virgin": true,
+     "opp_oi": 3,
+     "level_touches": 7,
+     "level_broke": true,
+     "level_broke_days": 3,
+     "virgin": false,
      "wall_touches": 0,
      "wall_since": null
     },
@@ -273410,10 +275472,10 @@ window.__BOLLINGER_TA_CARDS__ = {
     "expiries": [
      "2027-01-15"
     ],
-    "total_oi": 3921,
+    "total_oi": 4143,
     "thin": true,
     "confluence": [
-     "call wall \u2248 resistance"
+     "call wall \u2248 sell zone"
     ],
     "implied_move": {
      "pct": 7.62,
@@ -273765,7 +275827,7 @@ window.__BOLLINGER_TA_CARDS__ = {
     "fund_note": null,
     "trigger_level": 115.0973,
     "trigger_note": "Trigger: a push through $115.10 resistance",
-    "wall_note": null
+    "wall_note": " \u00b7 call wall $110.00 within reach (3% away)"
    },
    "squeeze_coil": null,
    "changes": []
