@@ -1,6 +1,6 @@
 window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
  "read_type": "intra-month",
- "check_date": "2026-12-20",
+ "check_date": "2026-12-28",
  "as_of": "Dec 2026 (in progress)",
  "confirmed_as_of": "Nov 2026 close",
  "confirmed_touching": [
@@ -24,26 +24,26 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
   "601985.SS",
   "601998.SS"
  ],
- "next_update": "Next check: 28 Dec 2026 (intra-month); confirmed check 1 Jan 2027",
+ "next_update": "Next check: 01 Jan 2027 (confirmed check, November close)",
  "stocks": [
   {
    "ticker": "000333.SZ",
    "status": "touch",
-   "latest": 93.3,
+   "latest": 95.7,
    "month_of": "2026-12",
    "mid": 79.15,
    "upper": 91.27,
-   "dist_to_upper_pct": 2.2,
+   "dist_to_upper_pct": 4.9,
    "months_touching": 3,
    "rsi": 62.6,
    "rsi_prev": 60.3,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.02,
-   "market_cap": 698081673216,
-   "pe": 14.9,
-   "forward_pe": 14.6,
-   "ps": 1.52,
+   "market_cap": 716038733824,
+   "pe": 15.3,
+   "forward_pe": 15.0,
+   "ps": 1.55,
    "fcf_yield": -0.6,
    "revenue_growth": -4.1,
    "rule40": 7.3,
@@ -67,20 +67,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u7f8e\u7684\u96c6\u56e2",
    "ccy": "CNY",
-   "pe15y": 12.4,
-   "pe15y_years": 13,
-   "pe10y": 13.8,
-   "pe10y_years": 10,
-   "pe15y_vs": 20,
    "fcf_ttm": 26928249000,
    "fcf_qoq": -44.4,
    "fcf_yoy": -99.0,
    "ttm_high": 96.6,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
+   "vs_ttm_high": -1,
    "pe_ttm_high": 15.4,
    "spark": [
-    79.67,
     82.02,
     84.15,
     85.13,
@@ -91,7 +85,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     92.49,
     93.56,
     93.31,
-    93.3
+    93.3,
+    95.7
    ],
    "earn_surprise": [
     -1.5,
@@ -193,7 +188,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 62918886,
     "change_pct": 7.0
    },
-   "cn_inst_net_value": 4287859474,
+   "cn_inst_net_value": 4398158110,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -210,131 +205,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 20.2,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 335.989
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 122.513
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 17.788
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 58.984
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 45.741
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 45.741
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 7.344
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 8.565
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 44.52
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 458.502,
-      "yoy": 12.1
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 335.989,
-      "yoy": 12.2
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 122.513,
-      "yoy": 11.9
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 17.788,
-      "yoy": 9.6
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 58.984,
-      "yoy": 10.7
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 45.741,
-      "yoy": 14.3
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 7.344,
-      "yoy": 9.9
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 53.085,
-      "yoy": 13.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 8.565,
-      "yoy": 8.0
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 44.52,
-      "yoy": 14.9
-     }
-    ]
-   },
    "score": 3,
    "score_raw": 2.0,
    "score_h": 2.0,
@@ -367,179 +239,168 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 25.0,
     "sbc_pct": null
    },
+   "pe_vs_sector_pct": -6.7,
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value \u2014 P/E +20% vs own history \u00b7 FCF yield -0.6% \u00b7 Fwd P/E 15 vs growth -4% \u00b7 Revenue shrinking (-4.1%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +20% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -0.6% \u00b7 \u8425\u6536\u840e\u7f29 (-4.1%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
+   "value_tip": "Value \u2014 P/E 15 vs sector 16 (-7%) \u00b7 FCF yield -0.6% \u00b7 Fwd P/E 15 vs growth -4% \u00b7 Revenue shrinking (-4.1%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -7% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -0.6% \u00b7 \u8425\u6536\u840e\u7f29 (-4.1%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
   },
   {
-   "ticker": "002422.SZ",
+   "ticker": "003816.SZ",
    "status": "near",
-   "latest": 44.08,
+   "latest": 4.78,
    "month_of": "2026-12",
-   "mid": 36.8,
-   "upper": 44.85,
-   "dist_to_upper_pct": -1.7,
-   "months_touching": 1,
-   "rsi": 66.8,
-   "rsi_prev": 60.4,
-   "rsi_dir": "up",
+   "mid": 4.05,
+   "upper": 4.85,
+   "dist_to_upper_pct": -1.5,
+   "months_touching": 0,
+   "rsi": 61.2,
+   "rsi_prev": 64.4,
+   "rsi_dir": "down",
    "overbought": false,
-   "vol_ratio": 0.76,
-   "market_cap": 70121635840,
-   "pe": 36.4,
-   "forward_pe": 33.1,
-   "ps": 3.82,
-   "fcf_yield": 0.4,
-   "revenue_growth": 1.9,
-   "rule40": 18.1,
-   "rule40_fcf": 3.3,
-   "ebitda_margin": 16.2,
+   "vol_ratio": 1.3,
+   "market_cap": 241384407040,
+   "pe": 23.9,
+   "forward_pe": 21.7,
+   "ps": 3.11,
+   "fcf_yield": -1.2,
+   "revenue_growth": 17.0,
+   "rule40": 61.9,
+   "rule40_fcf": 13.4,
+   "ebitda_margin": 44.9,
    "r40_driver": "margin",
-   "de_raw": 13.82,
-   "debt_to_equity": 0.14,
-   "cash": 11008908288,
-   "debt": 4475639808,
-   "net_cash": 6533268480,
-   "sector": "Healthcare",
-   "name": "Sichuan Kelun Pharmaceutical Co., Ltd.",
-   "analyst_rec": "none",
-   "analyst_count": 6,
-   "analyst_target": 53.41,
-   "beta": -0.17,
-   "logo": "https://assets.parqet.com/logos/symbol/002422.SZ",
-   "high_debt": false,
+   "de_raw": 184.28,
+   "debt_to_equity": 1.84,
+   "cash": 24287666176,
+   "debt": 356141170688,
+   "net_cash": -331853504512,
+   "sector": "Utilities",
+   "name": "CGN Power Co., Ltd.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.1,
+   "analyst_count": 7,
+   "analyst_target": 4.88,
+   "beta": 0.2,
+   "logo": "https://assets.parqet.com/logos/symbol/003816.SZ",
+   "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u79d1\u4f26\u836f\u4e1a",
+   "name_cn": "\u4e2d\u56fd\u5e7f\u6838",
    "ccy": "CNY",
-   "pe15y": 24.3,
-   "pe15y_years": 15,
-   "pe10y": 25.9,
-   "pe10y_years": 10,
-   "pe15y_vs": 50,
-   "fcf_ttm": 2291415718,
-   "fcf_qoq": -10.1,
-   "fcf_yoy": -66.5,
-   "ttm_high": 52.78,
-   "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -16,
-   "pe_ttm_high": 43.6,
+   "ttm_high": 4.98,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 24.9,
    "spark": [
-    40.73,
-    39.6,
-    39.83,
-    42.75,
-    40.15,
-    45.08,
-    42.67,
-    40.71,
-    45.05,
-    45.2,
-    45.35,
-    44.08
+    4.43,
+    4.59,
+    4.56,
+    4.79,
+    4.75,
+    4.67,
+    4.8,
+    4.6,
+    4.71,
+    4.87,
+    4.67,
+    4.78
    ],
-   "earn_surprise": [
-    -1.8,
-    36.5,
-    -31.3
-   ],
-   "est_rev_pct": -11.7,
-   "est_rev_up": 1,
+   "est_rev_pct": -2.2,
+   "est_rev_up": 2,
    "est_rev_down": 0,
    "est_rev_state": "down",
-   "int_coverage": 24.4,
+   "int_coverage": 5.2,
    "margin_trend": null,
-   "month_change_pct": 11.88,
+   "month_change_pct": -2.92,
    "cn_holders": [
     {
-     "name": "\u5218\u9769\u65b0",
-     "type": "\u4e2a\u4eba",
-     "pct_float": 7.3,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
-    },
-    {
-     "name": "\u96c5\u5b89\u5e02\u56fd\u6709\u8d44\u4ea7\u7ecf\u8425\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+     "name": "\u4e2d\u56fd\u5e7f\u6838\u96c6\u56e2\u6709\u9650\u516c\u53f8",
      "type": "\u5176\u5b83",
-     "pct_float": 7.22,
+     "pct_float": 58.89,
      "change_shares": 0,
      "change_pct": 0.0,
      "status": "\u4e0d\u53d8"
-    },
-    {
-     "name": "\u4e2d\u56fd\u5de5\u5546\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4e2d\u6b27\u533b\u7597\u5065\u5eb7\u6df7\u5408\u578b\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "pct_float": 4.38,
-     "change_shares": 4512448,
-     "change_pct": 8.6,
-     "status": "\u52a0\u4ed3"
     },
     {
      "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
      "type": "\u5176\u5b83",
-     "pct_float": 2.81,
-     "change_shares": -1387350,
-     "change_pct": -3.7,
-     "status": "\u51cf\u4ed3"
+     "pct_float": 15.18,
+     "change_shares": 147984524,
+     "change_pct": 2.0,
+     "status": "\u52a0\u4ed3"
     },
     {
-     "name": "\u4e0a\u6d77\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u94f6\u534e\u4e2d\u8bc1\u521b\u65b0\u836f\u4ea7\u4e1a\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "pct_float": 1.33,
-     "change_shares": -996302,
-     "change_pct": -5.4,
-     "status": "\u51cf\u4ed3"
-    },
-    {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5de5\u94f6\u745e\u4fe1\u524d\u6cbf\u533b\u7597\u80a1\u7968\u578b\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "pct_float": 1.23,
-     "change_shares": -1594000,
-     "change_pct": -9.1,
-     "status": "\u51cf\u4ed3"
-    },
-    {
-     "name": "\u5218\u4e9a\u5149",
-     "type": "\u4e2a\u4eba",
-     "pct_float": 1.16,
+     "name": "\u5e7f\u4e1c\u6052\u5065\u6295\u8d44\u63a7\u80a1\u6709\u9650\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 6.74,
      "change_shares": 0,
      "change_pct": 0.0,
      "status": "\u4e0d\u53d8"
     },
     {
-     "name": "\u5c39\u51e4\u521a",
-     "type": "\u4e2a\u4eba",
-     "pct_float": 1.11,
+     "name": "\u4e2d\u4fe1\u8bc1\u5238\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u8bc1\u5238\u516c\u53f8",
+     "pct_float": 4.52,
+     "change_shares": -99877992,
+     "change_pct": -4.2,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u6838\u5de5\u4e1a\u96c6\u56e2\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 3.33,
      "change_shares": 0,
      "change_pct": 0.0,
      "status": "\u4e0d\u53d8"
     },
     {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u6613\u65b9\u8fbe\u6caa\u6df1300\u533b\u836f\u536b\u751f\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "pct_float": 1.1,
-     "change_shares": -3852700,
-     "change_pct": -21.3,
+     "name": "\u4e2d\u56fd\u5e73\u5b89\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u81ea\u6709\u8d44\u91d1",
+     "type": "\u4fdd\u9669\u516c\u53f8",
+     "pct_float": 2.5,
+     "change_shares": -32600400,
+     "change_pct": -2.5,
      "status": "\u51cf\u4ed3"
     },
     {
-     "name": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1\u56db\u96f6\u4e00\u7ec4\u5408",
-     "type": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1",
-     "pct_float": 0.98,
-     "change_shares": 12714288,
+     "name": "BlackRock, Inc.",
+     "type": "\u5176\u5b83",
+     "pct_float": 1.63,
+     "change_shares": -15944202,
+     "change_pct": -1.9,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u5e73\u5b89\u8d44\u7ba1-\u5de5\u5546\u94f6\u884c-\u5e73\u5b89\u8d44\u4ea7\u590f\u837721\u53f7\u8d44\u4ea7\u7ba1\u7406\u4ea7\u54c1",
+     "type": "\u96c6\u5408\u7406\u8d22\u8ba1\u5212",
+     "pct_float": 0.35,
+     "change_shares": -91916585,
+     "change_pct": -34.4,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5e7f\u53d1\u4e2d\u8bc1\u5168\u6307\u7535\u529b\u516c\u7528\u4e8b\u4e1a\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "pct_float": 0.16,
+     "change_shares": 3860949,
+     "change_pct": 5.1,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u65bd\u7f57\u5fb7\u6295\u8d44\u7ba1\u7406(\u9999\u6e2f)\u6709\u9650\u516c\u53f8-\u65bd\u7f57\u5fb7\u73af\u7403\u57fa\u91d1\u7cfb\u5217\u4e2d\u56fdA\u80a1(\u4ea4\u6613\u6240)",
+     "type": "\u5176\u4ed6\u7406\u8d22\u4ea7\u54c1",
+     "pct_float": 0.1,
+     "change_shares": 51646300,
      "change_pct": null,
      "status": "\u65b0\u8fdb"
     }
    ],
    "cn_holders_period": "2026-09-30",
    "cn_northbound": {
-    "pct_float": 2.81,
-    "change_shares": -1387350,
-    "change_pct": -3.7
+    "pct_float": 15.18,
+    "change_shares": 147984524,
+    "change_pct": 2.0
    },
-   "cn_inst_net_value": 414192607,
-   "trap_count": 1,
-   "opp_count": 2,
+   "cn_inst_net_value": 569991449,
+   "trap_count": 0,
+   "opp_count": 1,
    "trap_flag": false,
    "opp_flag": false,
    "trap_tip": null,
@@ -550,189 +411,68 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "overvalued": true,
+   "overvalued": false,
    "screaming_sell": false,
-   "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 36.4 vs its 15y median of 24.3, forward P/E 33.1.",
-   "pe_vs_own_pct": 49.8,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 9.655
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 8.858
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 2.205
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 3.436
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.728
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.489
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.489
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.527
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.877
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 18.513,
-      "yoy": -15.1
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 9.655,
-      "yoy": -8.4
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 8.858,
-      "yoy": -21.4
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 2.205,
-      "yoy": 1.6
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 3.436,
-      "yoy": -11.7
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.728,
-      "yoy": -14.0
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 2.489,
-      "yoy": -43.0
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 2.489,
-      "yoy": -43.0
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.527,
-      "yoy": -42.9
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 1.877,
-      "yoy": -44.2
-     }
-    ]
-   },
-   "score": 2,
-   "score_raw": 1.5,
-   "score_h": 1.5,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
+   "score": 1,
+   "score_raw": 1.0,
+   "score_h": 1.0,
    "score_tier": "Weak",
-   "score_na": false,
-   "score_missing": 3,
-   "score_tip": "002422.SZ scores 2/10 \u2014 Weak (company quality).\nHealth dots: ROIC 7.2% \u00b7 Margins n/a \u00b7 FCF YoY -66.5% \u00b7 conversion 1.16\u00d7 \u00b7 R40 3 \u00b7 Revenue +1.9% \u00b7 Net cash \u00b7 interest coverage 24.4\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 36.4 vs its 15y median of 24.3, forward P/E 33.1.\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.\n002422.SZ \u8bc4\u5206 2/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 7.2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -66.5% \u00b7 R40 3 \u00b7 \u8425\u6536 +1.9%\n\ud83d\udd3a \u9ad8\u4f30 \u2014 \u5e02\u76c8\u7387 36.4 \u9ad8\u4e8e\u5176 15 \u5e74\u4e2d\u4f4d\u6570 24.3\uff0c\u9884\u671f\u5e02\u76c8\u7387 33.1\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_na": true,
+   "score_missing": 4,
+   "score_tip": "003816.SZ scores 1/10 \u2014 Weak (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 Cash n/a \u00b7 R40 13 \u00b7 Revenue +17.0% \u00b7 Net debt \u00b7 interest coverage 5.2\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n003816.SZ \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d4\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 R40 13 \u00b7 \u8425\u6536 +17.0%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
-    "r",
     null,
     null,
+    null,
     "r",
-    "a",
     "g",
+    "r",
     null
    ],
-   "health_tip": "Health \u2014 ROIC 7.2% \u00b7 Margins n/a \u00b7 FCF YoY -66.5% \u00b7 conversion 1.16\u00d7 \u00b7 R40 3 \u00b7 Revenue +1.9% \u00b7 Net cash \u00b7 interest coverage 24.4\u00d7 \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC 7.2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -66.5% \u00b7 R40 3 \u00b7 \u8425\u6536 +1.9%",
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 Cash n/a \u00b7 R40 13 \u00b7 Revenue +17.0% \u00b7 Net debt \u00b7 interest coverage 5.2\u00d7 \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 R40 13 \u00b7 \u8425\u6536 +17.0%",
    "health_vals": {
-    "roic": 7.2,
+    "roic": null,
     "gm": null,
     "gm_trend": null,
     "margin_trend": null,
     "fcf_margin": null,
-    "fcf_yoy": -66.5,
-    "fcf_conv": 1.16,
-    "r40": 3.3,
-    "rev_growth": 1.9,
+    "fcf_yoy": null,
+    "fcf_conv": null,
+    "r40": 13.4,
+    "rev_growth": 17.0,
     "earn_surprise": null,
     "nd_ebitda": null,
-    "int_coverage": 24.4,
+    "int_coverage": 5.2,
     "sbc_pct": null
    },
-   "peg_read": 17.42,
-   "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +50% vs own history \u00b7 FCF yield 0.4% \u00b7 Fwd P/E 33 vs growth 2%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +50% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 0.4% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 33 \u5bf9\u6bd4\u589e\u957f 2%"
+   "pe_vs_sector_pct": 0.0,
+   "peg_read": 1.28,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E 24 vs sector 24 (+0%) \u00b7 FCF yield -1.2% \u00b7 Fwd P/E 22 vs growth 17%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a +0% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -1.2% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 22 \u5bf9\u6bd4\u589e\u957f 17%",
+   "is_new": true
   },
   {
    "ticker": "300628.SZ",
    "status": "touch",
-   "latest": 44.0,
+   "latest": 46.71,
    "month_of": "2026-12",
    "mid": 36.58,
    "upper": 42.5,
-   "dist_to_upper_pct": 3.5,
+   "dist_to_upper_pct": 9.9,
    "months_touching": 2,
    "rsi": 58.2,
    "rsi_prev": 49.0,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.06,
-   "market_cap": 55744409600,
-   "pe": 18.9,
-   "forward_pe": 16.4,
-   "ps": 8.21,
+   "market_cap": 59177758720,
+   "pe": 20.3,
+   "forward_pe": 17.4,
+   "ps": 8.72,
    "fcf_yield": 1.4,
    "revenue_growth": 3.4,
    "rule40": 50.3,
@@ -756,20 +496,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u4ebf\u8054\u7f51\u7edc",
    "ccy": "CNY",
-   "pe15y": 27.2,
-   "pe15y_years": 9,
-   "pe10y": 27.2,
-   "pe10y_years": 9,
-   "pe15y_vs": -31,
    "fcf_ttm": 1775628960,
    "fcf_qoq": 7.3,
    "fcf_yoy": 23.7,
-   "ttm_high": 44.48,
+   "ttm_high": 46.95,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -1,
-   "pe_ttm_high": 19.1,
+   "pe_ttm_high": 20.4,
    "spark": [
-    39.49,
     39.98,
     35.91,
     38.5,
@@ -780,7 +514,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     42.83,
     41.87,
     42.4,
-    44.0
+    44.0,
+    46.71
    ],
    "earn_surprise": [
     -2.2,
@@ -882,13 +617,13 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 19449977,
     "change_pct": 39.0
    },
-   "cn_inst_net_value": 1612542140,
+   "cn_inst_net_value": 1711860076,
    "trap_count": 1,
    "opp_count": 4,
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big holders net added \u00a51.61B last quarter.",
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big holders net added \u00a51.71B last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -899,150 +634,15 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -30.5,
+   "pe_vs_own_pct": null,
    "pe_highlight": "green",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.213
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.82
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.53
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.237
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.336
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 2.717
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 2.717
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.121
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.238
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 2.6
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 6.033,
-      "yoy": 7.3
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 2.213,
-      "yoy": 14.0
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 3.82,
-      "yoy": 3.8
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.53,
-      "yoy": -5.2
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.237,
-      "yoy": 33.1
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.336,
-      "yoy": 12.0
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 2.717,
-      "yoy": 2.8
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 0.121,
-      "yoy": -52.2
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 2.838,
-      "yoy": -2.0
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.238,
-      "yoy": -3.6
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 2.6,
-      "yoy": -1.8
-     }
-    ]
-   },
    "score": 2,
    "score_raw": 1.5,
    "score_h": 1.5,
    "score_tier": "Weak",
    "score_na": true,
    "score_missing": 4,
-   "score_tip": "300628.SZ scores 2/10 \u2014 Weak (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +23.7% \u00b7 conversion 0.61\u00d7 \u00b7 R40 15 \u00b7 Revenue +3.4% \u00b7 Net cash \u00b7 interest coverage 7436.9\u00d7 \u00b7 Dilution n/a\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big holders net added \u00a51.61B last quarter.\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.\n300628.SZ \u8bc4\u5206 2/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d4\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +23.7% \u00b7 R40 15 \u00b7 \u8425\u6536 +3.4%\n\ud83c\udfaf \u6f5c\u5728\u673a\u4f1a \u2014 4 \u4e2a\u79ef\u6781\u4fe1\u53f7\uff1a\u8fc7\u53bb 3 \u4e2a\u5b63\u5ea6\u4e2d\u6709 2 \u4e2a\u5b63\u5ea6\u4e1a\u7ee9\u8d85\u9884\u671f\uff1b\u73b0\u91d1\u591a\u4e8e\u503a\u52a1\u4e14\u5229\u606f\u8986\u76d6\u5145\u8db3\uff1b\u589e\u957f\u5feb\u3001\u73b0\u91d1\u5229\u6da6\u7387\u5f3a\uff0840 \u6cd5\u5219\u8d85\u8fc7 40\uff09\u4e14\u4ea7\u751f\u73b0\u91d1\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u589e\u6301 \u00a51.61B\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_tip": "300628.SZ scores 2/10 \u2014 Weak (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +23.7% \u00b7 conversion 0.61\u00d7 \u00b7 R40 15 \u00b7 Revenue +3.4% \u00b7 Net cash \u00b7 interest coverage 7436.9\u00d7 \u00b7 Dilution n/a\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big holders net added \u00a51.71B last quarter.\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.\n300628.SZ \u8bc4\u5206 2/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d4\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +23.7% \u00b7 R40 15 \u00b7 \u8425\u6536 +3.4%\n\ud83c\udfaf \u6f5c\u5728\u673a\u4f1a \u2014 4 \u4e2a\u79ef\u6781\u4fe1\u53f7\uff1a\u8fc7\u53bb 3 \u4e2a\u5b63\u5ea6\u4e2d\u6709 2 \u4e2a\u5b63\u5ea6\u4e1a\u7ee9\u8d85\u9884\u671f\uff1b\u73b0\u91d1\u591a\u4e8e\u503a\u52a1\u4e14\u5229\u606f\u8986\u76d6\u5145\u8db3\uff1b\u589e\u957f\u5feb\u3001\u73b0\u91d1\u5229\u6da6\u7387\u5f3a\uff0840 \u6cd5\u5219\u8d85\u8fc7 40\uff09\u4e14\u4ea7\u751f\u73b0\u91d1\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u589e\u6301 \u00a51.71B\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     null,
     null,
@@ -1068,28 +668,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 7436.9,
     "sbc_pct": null
    },
-   "peg_read": 4.82,
+   "pe_vs_sector_pct": -37.9,
+   "peg_read": 5.12,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E -30% vs own history \u00b7 FCF yield 1.4% \u00b7 Fwd P/E 16 vs growth 3%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 -30% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 1.4% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 16 \u5bf9\u6bd4\u589e\u957f 3%"
+   "value_tip": "Value \u2014 P/E 20 vs sector 33 (-38%) \u00b7 FCF yield 1.4% \u00b7 Fwd P/E 17 vs growth 3%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -38% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 1.4% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 17 \u5bf9\u6bd4\u589e\u957f 3%"
   },
   {
    "ticker": "600018.SS",
-   "status": "near",
-   "latest": 5.98,
+   "status": "touch",
+   "latest": 6.23,
    "month_of": "2026-12",
    "mid": 5.39,
    "upper": 6.02,
-   "dist_to_upper_pct": -0.7,
-   "months_touching": 0,
+   "dist_to_upper_pct": 3.4,
+   "months_touching": 1,
    "rsi": 57.7,
    "rsi_prev": 57.0,
    "rsi_dir": "flat",
    "overbought": false,
    "vol_ratio": 1.25,
-   "market_cap": 139213996032,
-   "pe": 8.9,
-   "forward_pe": 8.9,
-   "ps": 3.28,
+   "market_cap": 145033986048,
+   "pe": 9.4,
+   "forward_pe": 9.3,
+   "ps": 3.41,
    "fcf_yield": 2.0,
    "revenue_growth": 9.9,
    "rule40": 44.3,
@@ -1112,20 +713,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": true,
    "name_cn": "\u4e0a\u6e2f\u96c6\u56e2",
    "ccy": "CNY",
-   "pe15y": 12.2,
-   "pe15y_years": 15,
-   "pe10y": 10.6,
-   "pe10y_years": 10,
-   "pe15y_vs": -27,
    "fcf_ttm": 4077420562,
    "fcf_qoq": -17.5,
    "fcf_yoy": -33.8,
-   "ttm_high": 6.07,
+   "ttm_high": 6.25,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -1,
-   "pe_ttm_high": 9.0,
+   "vs_ttm_high": 0,
+   "pe_ttm_high": 9.4,
    "spark": [
-    5.4,
     5.45,
     5.46,
     5.35,
@@ -1136,7 +731,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     5.9,
     5.97,
     5.9,
-    5.98
+    5.98,
+    6.23
    ],
    "earn_surprise": [
     23.5,
@@ -1238,13 +834,13 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 121576534,
     "change_pct": 86.3
    },
-   "cn_inst_net_value": 727027673,
+   "cn_inst_net_value": 757421807,
    "trap_count": 0,
-   "opp_count": 4,
+   "opp_count": 3,
    "trap_flag": false,
-   "opp_flag": true,
+   "opp_flag": false,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 8.9 is below its usual 12.2 over the last 15 years, and forward P/E is only 8.9; big holders net added \u00a5727.0M last quarter.",
+   "opp_tip": null,
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -1255,150 +851,15 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -27.0,
+   "pe_vs_own_pct": null,
    "pe_highlight": "green",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 25.302
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 14.309
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.186
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.48
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 2.773
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 10.87
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 10.87
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 7.341
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 3.257
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 14.954
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 39.611,
-      "yoy": 3.9
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 25.302,
-      "yoy": 2.9
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 14.309,
-      "yoy": 5.7
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.186,
-      "yoy": 7.5
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.48,
-      "yoy": -7.0
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 2.773,
-      "yoy": -10.3
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 10.87,
-      "yoy": 11.5
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 7.341,
-      "yoy": -18.1
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 18.211,
-      "yoy": -2.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 3.257,
-      "yoy": 22.8
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 14.954,
-      "yoy": -6.9
-     }
-    ]
-   },
    "score": 1,
    "score_raw": 1.0,
    "score_h": 1.0,
    "score_tier": "Weak",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "600018.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 5.2% \u00b7 Margins n/a \u00b7 FCF YoY -33.8% \u00b7 conversion 0.27\u00d7 \u00b7 R40 17 \u00b7 Revenue +9.9% \u00b7 Net debt \u00b7 interest coverage 17.7\u00d7 \u00b7 Dilution n/a\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 8.9 is below its usual 12.2 over the last 15 years, and forward P/E is only 8.9; big holders net added \u00a5727.0M last quarter.\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n600018.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 5.2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -33.8% \u00b7 R40 17 \u00b7 \u8425\u6536 +9.9%\n\ud83c\udfaf \u6f5c\u5728\u673a\u4f1a \u2014 4 \u4e2a\u79ef\u6781\u4fe1\u53f7\uff1a\u8fc7\u53bb 3 \u4e2a\u5b63\u5ea6\u4e2d\u6709 3 \u4e2a\u5b63\u5ea6\u4e1a\u7ee9\u8d85\u9884\u671f\uff1b\u589e\u957f\u5feb\u3001\u73b0\u91d1\u5229\u6da6\u7387\u5f3a\uff0840 \u6cd5\u5219\u8d85\u8fc7 40\uff09\u4e14\u4ea7\u751f\u73b0\u91d1\uff1b\u5e02\u76c8\u7387 8.9 \u4f4e\u4e8e\u8fc7\u53bb 15 \u5e74\u901a\u5e38\u7684 12.2\uff0c\u9884\u671f\u5e02\u76c8\u7387\u4ec5 8.9\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u589e\u6301 \u00a5727.0M\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_tip": "600018.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 5.2% \u00b7 Margins n/a \u00b7 FCF YoY -33.8% \u00b7 conversion 0.27\u00d7 \u00b7 R40 17 \u00b7 Revenue +9.9% \u00b7 Net debt \u00b7 interest coverage 17.7\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n600018.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 5.2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -33.8% \u00b7 R40 17 \u00b7 \u8425\u6536 +9.9%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     "r",
     null,
@@ -1424,28 +885,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 17.7,
     "sbc_pct": null
    },
-   "peg_read": 0.9,
+   "pe_vs_sector_pct": -46.6,
+   "peg_read": 0.94,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -27% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 9 vs growth 10%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 -27% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 2.0% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 9 \u5bf9\u6bd4\u589e\u957f 10%"
+   "value_tip": "Value \u2014 P/E 9 vs sector 18 (-47%) \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 9 vs growth 10%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -47% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 2.0% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 9 \u5bf9\u6bd4\u589e\u957f 10%"
   },
   {
    "ticker": "600025.SS",
    "status": "touch",
-   "latest": 11.57,
+   "latest": 11.52,
    "month_of": "2026-12",
    "mid": 9.68,
    "upper": 10.85,
-   "dist_to_upper_pct": 6.6,
+   "dist_to_upper_pct": 6.2,
    "months_touching": 3,
    "rsi": 63.3,
    "rsi_prev": 59.6,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.07,
-   "market_cap": 215561748480,
-   "pe": 26.3,
-   "forward_pe": 23.6,
-   "ps": 7.97,
+   "market_cap": 214630219776,
+   "pe": 26.2,
+   "forward_pe": 23.5,
+   "ps": 7.93,
    "fcf_yield": -2.9,
    "revenue_growth": 3.6,
    "rule40": 81.2,
@@ -1459,8 +921,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "net_cash": -121784324096,
    "sector": "Utilities",
    "name": "Huaneng Lancang River Hydropower Inc.",
-   "analyst_rec": "strong_buy",
-   "analyst_mean": 1.43,
+   "analyst_rec": "none",
    "analyst_count": 5,
    "analyst_target": 10.85,
    "beta": 0.07,
@@ -1469,20 +930,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u534e\u80fd\u6c34\u7535",
    "ccy": "CNY",
-   "pe15y": 20.2,
-   "pe15y_years": 9,
-   "pe10y": 20.2,
-   "pe10y_years": 9,
-   "pe15y_vs": 30,
    "fcf_ttm": 1996055348,
    "fcf_qoq": 39.8,
    "fcf_yoy": 26.9,
    "ttm_high": 11.94,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 27.1,
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 27.2,
    "spark": [
-    9.89,
     10.11,
     10.29,
     10.15,
@@ -1493,7 +948,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     11.46,
     11.64,
     11.54,
-    11.57
+    11.57,
+    11.52
    ],
    "earn_surprise": [
     30.8,
@@ -1595,7 +1051,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 7639627,
     "change_pct": 8.4
    },
-   "cn_inst_net_value": 646970288,
+   "cn_inst_net_value": 644174392,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -1611,151 +1067,16 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 26.3 vs its 9y median of 20.2, forward P/E 23.6.",
-   "pe_vs_own_pct": 30.2,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 11.441
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 15.154
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.097
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.121
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.787
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 13.149
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 10.768
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 2.381
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.551
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 9.217
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 26.595,
-      "yoy": 6.9
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 11.441,
-      "yoy": 4.8
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 15.154,
-      "yoy": 8.5
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.097,
-      "yoy": -35.8
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.121,
-      "yoy": -9.0
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 1.787,
-      "yoy": 92.6
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 13.149,
-      "yoy": 3.1
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 2.381,
-      "yoy": -0.3
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 10.768,
-      "yoy": 3.9
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 1.551,
-      "yoy": 6.7
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 9.217,
-      "yoy": 3.4
-     }
-    ]
-   },
+   "overvalued_tip": "Overvalued \u2014 P/E 26.2 vs its sector median of 23.9, forward P/E 23.5.",
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
    "score_tier": "Weak",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "600025.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 5.2% \u00b7 Margins n/a \u00b7 FCF YoY +26.9% \u00b7 conversion 0.23\u00d7 \u00b7 R40 -19 \u00b7 Revenue +3.6% \u00b7 Net debt \u00b7 interest coverage 5.0\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 26.3 vs its 9y median of 20.2, forward P/E 23.6.\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n600025.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 5.2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +26.9% \u00b7 R40 -19 \u00b7 \u8425\u6536 +3.6%\n\ud83d\udd3a \u9ad8\u4f30 \u2014 \u5e02\u76c8\u7387 26.3 \u9ad8\u4e8e\u5176 9 \u5e74\u4e2d\u4f4d\u6570 20.2\uff0c\u9884\u671f\u5e02\u76c8\u7387 23.6\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_tip": "600025.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 5.2% \u00b7 Margins n/a \u00b7 FCF YoY +26.9% \u00b7 conversion 0.23\u00d7 \u00b7 R40 -19 \u00b7 Revenue +3.6% \u00b7 Net debt \u00b7 interest coverage 5.0\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 26.2 vs its sector median of 23.9, forward P/E 23.5.\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n600025.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 5.2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +26.9% \u00b7 R40 -19 \u00b7 \u8425\u6536 +3.6%\n\ud83d\udd3a \u9ad8\u4f30 \u2014 \u5e02\u76c8\u7387 26.2 \u9ad8\u4e8e\u884c\u4e1a\u4e2d\u4f4d\u6570 23.9\uff0c\u9884\u671f\u5e02\u76c8\u7387 23.5\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     "r",
     null,
@@ -1781,28 +1102,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 5.0,
     "sbc_pct": null
    },
-   "peg_read": 6.56,
+   "pe_vs_sector_pct": 9.6,
+   "peg_read": 6.53,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +30% vs own history \u00b7 FCF yield -2.9% \u00b7 Fwd P/E 24 vs growth 4%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +30% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -2.9% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 24 \u5bf9\u6bd4\u589e\u957f 4%"
+   "value_tip": "Value \u2014 P/E 26 vs sector 24 (+10%) \u00b7 FCF yield -2.9% \u00b7 Fwd P/E 24 vs growth 4%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a +10% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -2.9% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 24 \u5bf9\u6bd4\u589e\u957f 4%"
   },
   {
    "ticker": "600674.SS",
    "status": "touch",
-   "latest": 18.63,
+   "latest": 18.51,
    "month_of": "2026-12",
    "mid": 15.51,
    "upper": 18.07,
-   "dist_to_upper_pct": 3.1,
+   "dist_to_upper_pct": 2.5,
    "months_touching": 3,
    "rsi": 64.9,
    "rsi_prev": 63.3,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.2,
-   "market_cap": 90813915136,
-   "pe": 18.3,
-   "forward_pe": 17.2,
-   "ps": 55.0,
+   "market_cap": 90228965376,
+   "pe": 18.1,
+   "forward_pe": 17.1,
+   "ps": 54.64,
    "fcf_yield": -2.2,
    "revenue_growth": 3.7,
    "rule40": 58.8,
@@ -1816,29 +1138,24 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "net_cash": -18827590144,
    "sector": "Utilities",
    "name": "Sichuan Chuantou Energy Co.Ltd",
-   "analyst_rec": "none",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.5,
    "analyst_count": 5,
-   "analyst_target": 19.11,
+   "analyst_target": 19.87,
    "beta": 0.1,
    "logo": "https://assets.parqet.com/logos/symbol/600674.SS",
    "high_debt": false,
    "undervalued": false,
    "name_cn": "\u5ddd\u6295\u80fd\u6e90",
    "ccy": "CNY",
-   "pe15y": 14.7,
-   "pe15y_years": 15,
-   "pe10y": 14.6,
-   "pe10y_years": 10,
-   "pe15y_vs": 24,
    "fcf_ttm": -230074270,
    "fcf_qoq": 49.1,
    "fcf_yoy": 135.5,
    "ttm_high": 19.14,
    "ttm_high_date": "2026-11-01",
    "vs_ttm_high": -3,
-   "pe_ttm_high": 18.8,
+   "pe_ttm_high": 18.7,
    "spark": [
-    16.62,
     17.04,
     17.4,
     17.22,
@@ -1849,7 +1166,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     18.4,
     18.59,
     18.29,
-    18.63
+    18.63,
+    18.51
    ],
    "earn_surprise": [
     -4.5,
@@ -1951,7 +1269,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 16687006,
     "change_pct": 14.5
    },
-   "cn_inst_net_value": 1120365984,
+   "cn_inst_net_value": 1113149456,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -1968,143 +1286,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 24.5,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.823
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 0.845
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.037
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.04
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.229
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.539
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.539
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 4.383
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.067
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 4.855
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 1.668,
-      "yoy": 3.7
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 0.823,
-      "yoy": 4.7
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 0.845,
-      "yoy": 2.7
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.037,
-      "yoy": 5.7
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.04,
-      "yoy": 29.0
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.229,
-      "yoy": 3.6
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 0.539,
-      "yoy": 0.6
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 4.383,
-      "yoy": 5.2
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 4.922,
-      "yoy": 4.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.067,
-      "yoy": -6.9
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 4.855,
-      "yoy": 4.9
-     }
-    ]
-   },
    "score": 1,
    "score_raw": 1.0,
    "score_h": 1.0,
@@ -2137,29 +1320,340 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 11.4,
     "sbc_pct": null
    },
-   "peg_read": 4.65,
+   "pe_vs_sector_pct": -24.3,
+   "peg_read": 4.62,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +24% vs own history \u00b7 FCF yield -2.2% \u00b7 Fwd P/E 17 vs growth 4%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +24% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -2.2% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 17 \u5bf9\u6bd4\u589e\u957f 4%"
+   "value_tip": "Value \u2014 P/E 18 vs sector 24 (-24%) \u00b7 FCF yield -2.2% \u00b7 Fwd P/E 17 vs growth 4%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -24% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -2.2% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 17 \u5bf9\u6bd4\u589e\u957f 4%"
+  },
+  {
+   "ticker": "600803.SS",
+   "status": "touch",
+   "latest": 22.53,
+   "month_of": "2026-12",
+   "mid": 19.44,
+   "upper": 22.31,
+   "dist_to_upper_pct": 1.0,
+   "months_touching": 1,
+   "rsi": 54.8,
+   "rsi_prev": 54.8,
+   "rsi_dir": "flat",
+   "overbought": false,
+   "vol_ratio": 1.18,
+   "market_cap": 69734522880,
+   "pe": 16.8,
+   "forward_pe": 9.6,
+   "ps": 0.53,
+   "fcf_yield": 12.8,
+   "revenue_growth": 5.4,
+   "rule40": 17.0,
+   "rule40_fcf": 12.2,
+   "ebitda_margin": 11.6,
+   "r40_driver": "margin",
+   "de_raw": 55.12,
+   "debt_to_equity": 0.55,
+   "cash": 18678380544,
+   "debt": 34012389376,
+   "net_cash": -15334008832,
+   "sector": "Utilities",
+   "name": "ENN Natural Gas Co., Ltd.",
+   "analyst_rec": "none",
+   "analyst_count": 5,
+   "analyst_target": 24.25,
+   "beta": 0.2,
+   "logo": "https://assets.parqet.com/logos/symbol/600803.SS",
+   "high_debt": false,
+   "undervalued": false,
+   "name_cn": "\u65b0\u5965\u80a1\u4efd",
+   "ccy": "CNY",
+   "fcf_ttm": 8259700000,
+   "fcf_qoq": -15.4,
+   "fcf_yoy": -53.2,
+   "ttm_high": 24.55,
+   "ttm_high_date": "2026-03-01",
+   "vs_ttm_high": -8,
+   "pe_ttm_high": 18.3,
+   "spark": [
+    19.49,
+    19.9,
+    19.57,
+    20.72,
+    21.31,
+    21.05,
+    22.97,
+    21.74,
+    21.38,
+    21.74,
+    21.79,
+    22.53
+   ],
+   "earn_surprise": [
+    -48.6,
+    2.1,
+    -38.2
+   ],
+   "est_rev_pct": 17.1,
+   "est_rev_up": 1,
+   "est_rev_down": 0,
+   "est_rev_state": "up",
+   "int_coverage": 14.2,
+   "margin_trend": null,
+   "month_change_pct": 0.0,
+   "cn_insider_net": -19125796,
+   "cn_insider_net_shares": -976300,
+   "cn_insider_buys": 0,
+   "cn_insider_sells": 13,
+   "cn_insider_buy_value_3m": 0,
+   "cn_insider_sell_value_3m": 19125796,
+   "cn_insider_buy_shares_3m": 0,
+   "cn_insider_sell_shares_3m": 976300,
+   "cn_insider_avg_buy_price_3m": null,
+   "cn_insider_avg_sell_price_3m": 19.59,
+   "cn_insider_events": [
+    {
+     "name": "\u6797\u71d5",
+     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "direction": "sell",
+     "shares": 15000,
+     "avg_price": 20.14,
+     "date": "2026-10-19"
+    },
+    {
+     "name": "\u59dc\u6768",
+     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "direction": "sell",
+     "shares": 105000,
+     "avg_price": 20.1,
+     "date": "2026-10-19"
+    },
+    {
+     "name": "\u6881\u5b8f\u7389",
+     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "direction": "sell",
+     "shares": 56500,
+     "avg_price": 19.99,
+     "date": "2026-10-16"
+    },
+    {
+     "name": "\u59dc\u6768",
+     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "direction": "sell",
+     "shares": 105000,
+     "avg_price": 19.85,
+     "date": "2026-10-15"
+    },
+    {
+     "name": "\u5f20\u747e",
+     "role": "\u8463\u4e8b",
+     "direction": "sell",
+     "shares": 4500,
+     "avg_price": 20.04,
+     "date": "2026-10-14"
+    },
+    {
+     "name": "\u4e8e\u5efa\u6f6e",
+     "role": "\u8463\u4e8b",
+     "direction": "sell",
+     "shares": 125000,
+     "avg_price": 19.63,
+     "date": "2026-10-09"
+    },
+    {
+     "name": "\u5f20\u5b87\u8fce",
+     "role": "\u8463\u4e8b",
+     "direction": "sell",
+     "shares": 154700,
+     "avg_price": 19.51,
+     "date": "2026-10-09"
+    },
+    {
+     "name": "\u5f20\u6653\u9633",
+     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "direction": "sell",
+     "shares": 125000,
+     "avg_price": 19.58,
+     "date": "2026-10-09"
+    },
+    {
+     "name": "\u5f20\u747e",
+     "role": "\u8463\u4e8b",
+     "direction": "sell",
+     "shares": 100000,
+     "avg_price": 19.62,
+     "date": "2026-10-09"
+    },
+    {
+     "name": "\u6881\u5b8f\u7389",
+     "role": "\u9ad8\u7ea7\u7ba1\u7406\u4eba\u5458",
+     "direction": "sell",
+     "shares": 500,
+     "avg_price": 19.6,
+     "date": "2026-10-09"
+    }
+   ],
+   "cn_holders": [
+    {
+     "name": "ENN GROUP INTERNATIONAL INVESTMENT LIMITED",
+     "type": "\u5176\u5b83",
+     "pct_float": 44.62,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u65b0\u5965\u63a7\u80a1\u6295\u8d44\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 12.2,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u65b0\u5965\u79d1\u6280\u53d1\u5c55\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 10.05,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 6.29,
+     "change_shares": 4654425,
+     "change_pct": 2.5,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-005L-CT001\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 3.38,
+     "change_shares": 5524000,
+     "change_pct": 5.6,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u5eca\u574a\u5408\u6e90\u6295\u8d44\u4e2d\u5fc3(\u6709\u9650\u5408\u4f19)",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 3.2,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u6cb3\u5317\u5a01\u8fdc\u96c6\u56e2\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 2.9,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1\u4e00\u96f6\u516d\u7ec4\u5408",
+     "type": "\u5168\u56fd\u793e\u4fdd\u57fa\u91d1",
+     "pct_float": 1.35,
+     "change_shares": -6792500,
+     "change_pct": -14.1,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u6cf0\u67cf\u745e\u4e2d\u8bc1\u7ea2\u5229\u4f4e\u6ce2\u52a8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "pct_float": 1.02,
+     "change_shares": -2974466,
+     "change_pct": -8.7,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u56fd\u4fe1\u8bc1\u5238\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u8bc1\u5238\u516c\u53f8",
+     "pct_float": 0.43,
+     "change_shares": 13073127,
+     "change_pct": null,
+     "status": "\u65b0\u8fdb"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 6.29,
+    "change_shares": 4654425,
+    "change_pct": 2.5
+   },
+   "cn_inst_net_value": 9270171,
+   "trap_count": 1,
+   "opp_count": 0,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": "green",
+   "score": 2,
+   "score_raw": 1.5,
+   "score_h": 1.5,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "600803.SS scores 2/10 \u2014 Weak (company quality).\nHealth dots: ROIC 12.9% \u00b7 Margins n/a \u00b7 FCF YoY -53.2% \u00b7 conversion 2.00\u00d7 \u00b7 R40 12 \u00b7 Revenue +5.4% \u00b7 Net debt \u00b7 interest coverage 14.2\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1.5/7). Value vs price is the separate Value pill.\n600803.SS \u8bc4\u5206 2/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 12.9% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -53.2% \u00b7 R40 12 \u00b7 \u8425\u6536 +5.4%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "health_dots": [
+    "a",
+    null,
+    null,
+    "r",
+    "a",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 12.9% \u00b7 Margins n/a \u00b7 FCF YoY -53.2% \u00b7 conversion 2.00\u00d7 \u00b7 R40 12 \u00b7 Revenue +5.4% \u00b7 Net debt \u00b7 interest coverage 14.2\u00d7 \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC 12.9% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -53.2% \u00b7 R40 12 \u00b7 \u8425\u6536 +5.4%",
+   "health_vals": {
+    "roic": 12.9,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": -53.2,
+    "fcf_conv": 2.0,
+    "r40": 12.2,
+    "rev_growth": 5.4,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 14.2,
+    "sbc_pct": null
+   },
+   "pe_vs_sector_pct": -29.7,
+   "peg_read": 1.78,
+   "value_verdict": "cheap",
+   "value_tip": "Value \u2014 P/E 17 vs sector 24 (-30%) \u00b7 FCF yield 12.8% \u00b7 Fwd P/E 10 vs growth 5%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -30% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 12.8% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 10 \u5bf9\u6bd4\u589e\u957f 5%",
+   "is_new": true
   },
   {
    "ticker": "600887.SS",
    "status": "touch",
-   "latest": 33.9,
+   "latest": 34.16,
    "month_of": "2026-12",
    "mid": 27.86,
    "upper": 31.61,
-   "dist_to_upper_pct": 7.3,
+   "dist_to_upper_pct": 8.1,
    "months_touching": 2,
    "rsi": 61.8,
    "rsi_prev": 57.1,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.5,
-   "market_cap": 214429728768,
-   "pe": 21.3,
-   "forward_pe": 16.3,
-   "ps": 1.8,
-   "fcf_yield": 14.7,
+   "market_cap": 216074321920,
+   "pe": 21.8,
+   "forward_pe": 16.4,
+   "ps": 1.81,
+   "fcf_yield": 14.6,
    "revenue_growth": 2.4,
    "rule40": 16.9,
    "rule40_fcf": 28.9,
@@ -2175,27 +1669,21 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "analyst_rec": "strong_buy",
    "analyst_mean": 1.26,
    "analyst_count": 21,
-   "analyst_target": 35.97,
+   "analyst_target": 36.16,
    "beta": 0.2,
    "logo": "https://assets.parqet.com/logos/symbol/600887.SS",
    "high_debt": false,
    "undervalued": false,
    "name_cn": "\u4f0a\u5229\u80a1\u4efd",
    "ccy": "CNY",
-   "pe15y": 21.6,
-   "pe15y_years": 15,
-   "pe10y": 22.1,
-   "pe10y_years": 10,
-   "pe15y_vs": -1,
    "fcf_ttm": 17453467278,
    "fcf_qoq": 26.8,
    "fcf_yoy": 314.4,
    "ttm_high": 35.43,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -4,
-   "pe_ttm_high": 22.3,
+   "pe_ttm_high": 22.6,
    "spark": [
-    26.97,
     27.33,
     27.86,
     27.85,
@@ -2206,7 +1694,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     32.24,
     32.99,
     34.28,
-    33.9
+    33.9,
+    34.16
    ],
    "earn_surprise": [
     -9.6,
@@ -2308,7 +1797,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 89034785,
     "change_pct": 16.6
    },
-   "cn_inst_net_value": 3452344982,
+   "cn_inst_net_value": 3478823144,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -2325,143 +1814,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -1.4,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 75.654
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 40.277
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.915
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 15.346
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 10.359
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 13.657
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 12.994
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.663
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.48
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 11.514
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 115.931,
-      "yoy": 0.1
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 75.654,
-      "yoy": -0.8
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 40.277,
-      "yoy": 2.0
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.915,
-      "yoy": 5.2
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 15.346,
-      "yoy": -4.0
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 10.359,
-      "yoy": 1.7
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 13.657,
-      "yoy": 9.7
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 0.663,
-      "yoy": -71.4
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 12.994,
-      "yoy": 28.3
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 1.48,
-      "yoy": -11.0
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 11.514,
-      "yoy": 36.0
-     }
-    ]
-   },
    "score": 3,
    "score_raw": 2.0,
    "score_h": 2.0,
@@ -2494,28 +1848,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 10.5,
     "sbc_pct": null
    },
-   "peg_read": 6.79,
+   "pe_vs_sector_pct": -4.0,
+   "peg_read": 6.83,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -1% vs own history \u00b7 FCF yield 14.7% \u00b7 Fwd P/E 16 vs growth 2%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 -1% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 14.7% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 16 \u5bf9\u6bd4\u589e\u957f 2%"
+   "value_tip": "Value \u2014 P/E 22 vs sector 23 (-4%) \u00b7 FCF yield 14.6% \u00b7 Fwd P/E 16 vs growth 2%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -4% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 14.6% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 16 \u5bf9\u6bd4\u589e\u957f 2%"
   },
   {
    "ticker": "600900.SS",
    "status": "near",
-   "latest": 30.44,
+   "latest": 30.91,
    "month_of": "2026-12",
    "mid": 28.19,
    "upper": 30.95,
-   "dist_to_upper_pct": -1.6,
+   "dist_to_upper_pct": -0.1,
    "months_touching": 1,
    "rsi": 64.0,
    "rsi_prev": 60.2,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.3,
-   "market_cap": 744812576768,
-   "pe": 22.9,
-   "forward_pe": 20.5,
-   "ps": 8.91,
+   "market_cap": 756312637440,
+   "pe": 23.2,
+   "forward_pe": 20.8,
+   "ps": 9.05,
    "fcf_yield": 3.0,
    "revenue_growth": -13.5,
    "rule40": 62.0,
@@ -2538,20 +1893,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u957f\u6c5f\u7535\u529b",
    "ccy": "CNY",
-   "pe15y": 16.2,
-   "pe15y_years": 15,
-   "pe10y": 19.1,
-   "pe10y_years": 10,
-   "pe15y_vs": 41,
    "fcf_ttm": 41845383894,
    "fcf_qoq": 10.8,
    "fcf_yoy": 38.8,
    "ttm_high": 32.25,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -6,
-   "pe_ttm_high": 24.3,
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 24.2,
    "spark": [
-    28.54,
     28.99,
     29.38,
     29.45,
@@ -2562,7 +1911,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     31.22,
     31.15,
     30.64,
-    30.44
+    30.44,
+    30.91
    ],
    "earn_surprise": [
     -10.7,
@@ -2664,7 +2014,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 69241590,
     "change_pct": 6.1
    },
-   "cn_inst_net_value": 618251042,
+   "cn_inst_net_value": 627796968,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -2677,154 +2027,19 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "overvalued": true,
+   "overvalued": false,
    "screaming_sell": false,
-   "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 22.9 vs its 15y median of 16.2, forward P/E 20.5.",
-   "pe_vs_own_pct": 41.4,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 33.058
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 53.184
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.167
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.527
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 4.623
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 46.867
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 41.74
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 5.127
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 6.791
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 34.949
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 86.242,
-      "yoy": 2.1
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 33.058,
-      "yoy": -4.3
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 53.184,
-      "yoy": 6.4
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 1.167,
-      "yoy": 31.0
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.527,
-      "yoy": -3.8
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 4.623,
-      "yoy": 46.1
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 46.867,
-      "yoy": 3.3
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 5.127,
-      "yoy": -21.1
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 41.74,
-      "yoy": 7.4
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 6.791,
-      "yoy": 14.5
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 34.949,
-      "yoy": 6.1
-     }
-    ]
-   },
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
    "score_tier": "Weak",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "600900.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 7.1% \u00b7 Margins n/a \u00b7 FCF YoY +38.8% \u00b7 conversion 1.28\u00d7 \u00b7 R40 14 \u00b7 Revenue -13.5% \u00b7 Net debt \u00b7 interest coverage 5.4\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 22.9 vs its 15y median of 16.2, forward P/E 20.5.\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n600900.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 7.1% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +38.8% \u00b7 R40 14 \u00b7 \u8425\u6536 -13.5%\n\ud83d\udd3a \u9ad8\u4f30 \u2014 \u5e02\u76c8\u7387 22.9 \u9ad8\u4e8e\u5176 15 \u5e74\u4e2d\u4f4d\u6570 16.2\uff0c\u9884\u671f\u5e02\u76c8\u7387 20.5\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_tip": "600900.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 7.1% \u00b7 Margins n/a \u00b7 FCF YoY +38.8% \u00b7 conversion 1.28\u00d7 \u00b7 R40 14 \u00b7 Revenue -13.5% \u00b7 Net debt \u00b7 interest coverage 5.4\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n600900.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 7.1% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +38.8% \u00b7 R40 14 \u00b7 \u8425\u6536 -13.5%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     "r",
     null,
@@ -2850,9 +2065,10 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 5.4,
     "sbc_pct": null
    },
+   "pe_vs_sector_pct": -2.9,
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value \u2014 P/E +41% vs own history \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 20 vs growth -14% \u00b7 Revenue shrinking (-13.5%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +41% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 3.0% \u00b7 \u8425\u6536\u840e\u7f29 (-13.5%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
+   "value_tip": "Value \u2014 P/E 23 vs sector 24 (-3%) \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 21 vs growth -14% \u00b7 Revenue shrinking (-13.5%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -3% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 3.0% \u00b7 \u8425\u6536\u840e\u7f29 (-13.5%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
   },
   {
    "ticker": "600919.SS",
@@ -2887,11 +2103,6 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u6c5f\u82cf\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 5.8,
-   "pe15y_years": 10,
-   "pe10y": 5.8,
-   "pe10y_years": 10,
-   "pe15y_vs": 22,
    "fcf_ttm": 370182142000,
    "fcf_qoq": -24.5,
    "fcf_yoy": -83.4,
@@ -2900,7 +2111,6 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "vs_ttm_high": -3,
    "pe_ttm_high": 7.3,
    "spark": [
-    12.38,
     12.37,
     12.3,
     12.0,
@@ -2911,6 +2121,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     13.46,
     13.79,
     13.7,
+    13.4,
     13.4
    ],
    "est_rev_pct": -3.0,
@@ -3024,71 +2235,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 22.4,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 46.849
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 41.066
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 4.783
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 36.283
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 87.915,
-      "yoy": 8.9
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 46.849,
-      "yoy": 18.7
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 41.066,
-      "yoy": -0.5
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 4.783,
-      "yoy": -39.9
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 36.283,
-      "yoy": 8.9
-     }
-    ]
-   },
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
@@ -3121,28 +2269,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
+   "pe_vs_sector_pct": -16.5,
    "peg_read": 0.67,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +22% vs own history \u00b7 Fwd P/E 6 vs growth 9%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +22% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 6 \u5bf9\u6bd4\u589e\u957f 9%"
+   "value_tip": "Value \u2014 P/E 7 vs sector 8 (-16%) \u00b7 Fwd P/E 6 vs growth 9%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -16% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 6 \u5bf9\u6bd4\u589e\u957f 9%"
   },
   {
    "ticker": "600926.SS",
-   "status": "near",
-   "latest": 17.78,
+   "status": "touch",
+   "latest": 18.11,
    "month_of": "2026-12",
    "mid": 16.18,
    "upper": 17.87,
-   "dist_to_upper_pct": -0.5,
-   "months_touching": 0,
+   "dist_to_upper_pct": 1.4,
+   "months_touching": 1,
    "rsi": 61.0,
    "rsi_prev": 60.1,
    "rsi_dir": "flat",
    "overbought": false,
    "vol_ratio": 1.03,
-   "market_cap": 128887267328,
-   "pe": 6.6,
-   "forward_pe": 5.9,
-   "ps": 3.6,
+   "market_cap": 131279437824,
+   "pe": 6.7,
+   "forward_pe": 6.0,
+   "ps": 3.67,
    "revenue_growth": 10.8,
    "cash": 405485584384,
    "debt": 509296115712,
@@ -3159,20 +2308,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u676d\u5dde\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 8.1,
-   "pe15y_years": 10,
-   "pe10y": 8.1,
-   "pe10y_years": 10,
-   "pe15y_vs": -19,
    "fcf_ttm": 99662661000,
    "fcf_qoq": 323.6,
    "fcf_yoy": 420.0,
-   "ttm_high": 18.26,
+   "ttm_high": 18.44,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
+   "vs_ttm_high": -2,
    "pe_ttm_high": 6.8,
    "spark": [
-    17.11,
     17.15,
     16.83,
     16.52,
@@ -3183,7 +2326,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     17.43,
     17.89,
     17.87,
-    17.78
+    17.78,
+    18.11
    ],
    "earn_surprise": [
     4.9,
@@ -3284,9 +2428,9 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 45041956,
     "change_pct": 25.0
    },
-   "cn_inst_net_value": 1058111394,
+   "cn_inst_net_value": 1077750132,
    "trap_count": 0,
-   "opp_count": 2,
+   "opp_count": 1,
    "trap_flag": false,
    "opp_flag": false,
    "trap_tip": null,
@@ -3301,71 +2445,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -18.5,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 17.247
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 21.189
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.159
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 19.03
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 38.436,
-      "yoy": 1.3
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 17.247,
-      "yoy": -7.8
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 21.189,
-      "yoy": 10.2
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 2.159,
-      "yoy": -3.8
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 19.03,
-      "yoy": 12.1
-     }
-    ]
-   },
    "score": 1,
    "score_raw": 1.0,
    "score_h": 1.0,
@@ -3398,28 +2479,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 0.55,
+   "pe_vs_sector_pct": -21.2,
+   "peg_read": 0.56,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -18% vs own history \u00b7 Fwd P/E 6 vs growth 11%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 -18% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 6 \u5bf9\u6bd4\u589e\u957f 11%"
+   "value_tip": "Value \u2014 P/E 7 vs sector 8 (-21%) \u00b7 Fwd P/E 6 vs growth 11%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -21% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 6 \u5bf9\u6bd4\u589e\u957f 11%"
   },
   {
    "ticker": "601009.SS",
    "status": "touch",
-   "latest": 13.0,
+   "latest": 13.06,
    "month_of": "2026-12",
    "mid": 11.38,
    "upper": 12.78,
-   "dist_to_upper_pct": 1.7,
+   "dist_to_upper_pct": 2.2,
    "months_touching": 2,
    "rsi": 64.8,
    "rsi_prev": 60.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.12,
-   "market_cap": 160726368256,
+   "market_cap": 161468186624,
    "pe": 7.3,
    "forward_pe": 6.5,
-   "ps": 3.79,
+   "ps": 3.81,
    "revenue_growth": -2.5,
    "cash": 591653371904,
    "debt": 805837668352,
@@ -3427,7 +2509,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "sector": "Financial Services",
    "name": "Bank of Nanjing Co., Ltd.",
    "analyst_rec": "buy",
-   "analyst_mean": 1.87,
+   "analyst_mean": 1.79,
    "analyst_count": 10,
    "analyst_target": 13.81,
    "beta": -0.06,
@@ -3436,11 +2518,6 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u5357\u4eac\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 6.8,
-   "pe15y_years": 15,
-   "pe10y": 6.4,
-   "pe10y_years": 10,
-   "pe15y_vs": 7,
    "fcf_ttm": 139999478000,
    "fcf_qoq": -11.9,
    "fcf_yoy": -101.1,
@@ -3449,7 +2526,6 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "vs_ttm_high": -4,
    "pe_ttm_high": 7.6,
    "spark": [
-    11.69,
     11.62,
     11.49,
     11.13,
@@ -3460,17 +2536,18 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     13.05,
     13.32,
     13.39,
-    13.0
+    13.0,
+    13.06
    ],
    "earn_surprise": [
     11.7,
     8.6,
     7.3
    ],
-   "est_rev_pct": -3.3,
+   "est_rev_pct": -0.9,
    "est_rev_up": 1,
    "est_rev_down": 2,
-   "est_rev_state": "down",
+   "est_rev_state": "flat",
    "margin_trend": null,
    "month_change_pct": 5.98,
    "cn_holders": [
@@ -3561,7 +2638,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 87666058,
     "change_pct": 39.5
    },
-   "cn_inst_net_value": 1384508125,
+   "cn_inst_net_value": 1390898162,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -3578,71 +2655,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 7.4,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 28.408
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 26.062
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 4.005
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 22.057
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 54.47,
-      "yoy": 10.3
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 28.408,
-      "yoy": 15.0
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 26.062,
-      "yoy": 5.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 4.005,
-      "yoy": -6.6
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 22.057,
-      "yoy": 8.3
-     }
-    ]
-   },
    "score": 0,
    "score_raw": 0.0,
    "score_h": 0.0,
@@ -3675,29 +2689,464 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
+   "pe_vs_sector_pct": -14.1,
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value \u2014 P/E +7% vs own history \u00b7 Fwd P/E 6 vs growth -2% \u00b7 Revenue shrinking (-2.5%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +7% \u00b7 \u8425\u6536\u840e\u7f29 (-2.5%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
+   "value_tip": "Value \u2014 P/E 7 vs sector 8 (-14%) \u00b7 Fwd P/E 6 vs growth -2% \u00b7 Revenue shrinking (-2.5%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -14% \u00b7 \u8425\u6536\u840e\u7f29 (-2.5%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
+  },
+  {
+   "ticker": "601018.SS",
+   "status": "near",
+   "latest": 4.07,
+   "month_of": "2026-12",
+   "mid": 3.65,
+   "upper": 4.13,
+   "dist_to_upper_pct": -1.4,
+   "months_touching": 0,
+   "rsi": 50.0,
+   "rsi_prev": 49.0,
+   "rsi_dir": "flat",
+   "overbought": false,
+   "vol_ratio": 0.93,
+   "market_cap": 79179366400,
+   "pe": 15.7,
+   "forward_pe": 17.7,
+   "ps": 2.39,
+   "fcf_yield": 3.0,
+   "revenue_growth": 3.1,
+   "rule40": 31.7,
+   "rule40_fcf": 10.3,
+   "ebitda_margin": 28.6,
+   "r40_driver": "margin",
+   "de_raw": 12.71,
+   "debt_to_equity": 0.13,
+   "cash": 6451198976,
+   "debt": 11681588224,
+   "net_cash": -5230389248,
+   "sector": "Industrials",
+   "name": "Ningbo Zhoushan Port Company Limited",
+   "analyst_rec": "none",
+   "beta": 0.2,
+   "logo": "https://assets.parqet.com/logos/symbol/601018.SS",
+   "high_debt": false,
+   "undervalued": false,
+   "name_cn": "\u5b81\u6ce2\u6e2f",
+   "ccy": "CNY",
+   "fcf_ttm": 1969997000,
+   "fcf_qoq": -10.3,
+   "fcf_yoy": -16.4,
+   "ttm_high": 4.35,
+   "ttm_high_date": "2026-03-01",
+   "vs_ttm_high": -6,
+   "pe_ttm_high": 16.8,
+   "spark": [
+    3.63,
+    3.59,
+    3.5,
+    3.55,
+    3.56,
+    3.56,
+    3.65,
+    3.65,
+    3.6,
+    3.63,
+    3.72,
+    4.07
+   ],
+   "earn_surprise": [
+    -14.3,
+    20.0
+   ],
+   "est_rev_pct": null,
+   "est_rev_up": null,
+   "est_rev_down": null,
+   "est_rev_state": null,
+   "int_coverage": 44.9,
+   "margin_trend": null,
+   "month_change_pct": 1.13,
+   "cn_holders": [
+    {
+     "name": "\u5b81\u6ce2\u821f\u5c71\u6e2f\u96c6\u56e2\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 61.15,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u62db\u5546\u5c40\u6e2f\u53e3\u96c6\u56e2\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 20.98,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e0a\u6d77\u56fd\u9645\u6e2f\u52a1(\u96c6\u56e2)\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 4.06,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u62db\u5546\u5c40\u56fd\u9645\u7801\u5934(\u5b81\u6ce2)\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 2.1,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u5b81\u5174\u96c6\u56e2(\u5b81\u6ce2)\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 0.54,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 0.41,
+     "change_shares": -3012685,
+     "change_pct": -3.6,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u5b81\u6ce2\u57ce\u5efa\u6295\u8d44\u96c6\u56e2\u6709\u9650\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 0.16,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e0a\u6d77\u660e\u6c6f\u6295\u8d44\u7ba1\u7406\u6709\u9650\u516c\u53f8-\u660e\u6c6f\u591a\u7b56\u7565\u5bf9\u51b21\u53f7\u57fa\u91d1",
+     "type": "\u79c1\u52df\u57fa\u91d1",
+     "pct_float": 0.14,
+     "change_shares": 27168500,
+     "change_pct": null,
+     "status": "\u65b0\u8fdb"
+    },
+    {
+     "name": "\u4e0a\u6d77\u660e\u6c6f\u6295\u8d44\u7ba1\u7406\u6709\u9650\u516c\u53f8-\u660e\u6c6f\u5b8f\u89c22\u53f7\u79c1\u52df\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "type": "\u79c1\u52df\u57fa\u91d1",
+     "pct_float": 0.11,
+     "change_shares": -5468503,
+     "change_pct": -19.7,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u4e0a\u6d77\u660e\u6c6f\u6295\u8d44\u7ba1\u7406\u6709\u9650\u516c\u53f8-\u660e\u6c6f\u591a\u7b56\u7565\u5bf9\u51b23\u53f7\u79c1\u52df\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "type": "\u79c1\u52df\u57fa\u91d1",
+     "pct_float": 0.11,
+     "change_shares": 20773900,
+     "change_pct": null,
+     "status": "\u65b0\u8fdb"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 0.41,
+    "change_shares": -3012685,
+    "change_pct": -3.6
+   },
+   "cn_inst_net_value": 160607133,
+   "trap_count": 1,
+   "opp_count": 1,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
+   "score": 1,
+   "score_raw": 1.0,
+   "score_h": 1.0,
+   "score_tier": "Weak",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "601018.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 4.6% \u00b7 Margins n/a \u00b7 FCF YoY -16.4% \u00b7 conversion 0.40\u00d7 \u00b7 R40 10 \u00b7 Revenue +3.1% \u00b7 Net debt \u00b7 interest coverage 44.9\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 1/7). Value vs price is the separate Value pill.\n601018.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 4.6% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -16.4% \u00b7 R40 10 \u00b7 \u8425\u6536 +3.1%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 1/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "health_dots": [
+    "r",
+    null,
+    null,
+    "r",
+    "a",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 4.6% \u00b7 Margins n/a \u00b7 FCF YoY -16.4% \u00b7 conversion 0.40\u00d7 \u00b7 R40 10 \u00b7 Revenue +3.1% \u00b7 Net debt \u00b7 interest coverage 44.9\u00d7 \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC 4.6% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -16.4% \u00b7 R40 10 \u00b7 \u8425\u6536 +3.1%",
+   "health_vals": {
+    "roic": 4.6,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": -16.4,
+    "fcf_conv": 0.4,
+    "r40": 10.3,
+    "rev_growth": 3.1,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 44.9,
+    "sbc_pct": null
+   },
+   "pe_vs_sector_pct": -10.8,
+   "peg_read": 5.71,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E 16 vs sector 18 (-11%) \u00b7 FCF yield 3.0% \u00b7 Fwd P/E 18 vs growth 3%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -11% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 3.0% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 18 \u5bf9\u6bd4\u589e\u957f 3%",
+   "is_new": true
+  },
+  {
+   "ticker": "601088.SS",
+   "status": "near",
+   "latest": 51.63,
+   "month_of": "2026-12",
+   "mid": 43.31,
+   "upper": 52.4,
+   "dist_to_upper_pct": -1.5,
+   "months_touching": 0,
+   "rsi": 61.8,
+   "rsi_prev": 64.7,
+   "rsi_dir": "down",
+   "overbought": false,
+   "vol_ratio": 1.14,
+   "market_cap": 1128964030464,
+   "pe": 18.7,
+   "forward_pe": 18.2,
+   "ps": 3.54,
+   "fcf_yield": 6.2,
+   "revenue_growth": 10.9,
+   "rule40": 42.3,
+   "rule40_fcf": 32.9,
+   "ebitda_margin": 31.4,
+   "r40_driver": "margin",
+   "de_raw": 28.47,
+   "debt_to_equity": 0.28,
+   "cash": 118564003840,
+   "debt": 156769992704,
+   "net_cash": -38205988864,
+   "sector": "Energy",
+   "name": "China Shenhua Energy Company Limited",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.8,
+   "analyst_count": 12,
+   "analyst_target": 52.99,
+   "beta": 0.43,
+   "logo": "https://assets.parqet.com/logos/symbol/601088.SS",
+   "high_debt": false,
+   "undervalued": false,
+   "name_cn": "\u4e2d\u56fd\u795e\u534e",
+   "ccy": "CNY",
+   "fcf_ttm": 37438000000,
+   "fcf_qoq": 34.7,
+   "fcf_yoy": 89.5,
+   "ttm_high": 53.0,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -3,
+   "pe_ttm_high": 19.2,
+   "spark": [
+    47.46,
+    49.98,
+    49.22,
+    51.99,
+    48.54,
+    50.0,
+    52.0,
+    50.86,
+    49.66,
+    50.44,
+    50.99,
+    51.63
+   ],
+   "earn_surprise": [
+    -14.6,
+    25.9,
+    -30.7
+   ],
+   "est_rev_pct": -2.0,
+   "est_rev_up": 1,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
+   "int_coverage": 34.3,
+   "margin_trend": null,
+   "month_change_pct": -3.15,
+   "cn_holders": [
+    {
+     "name": "\u56fd\u5bb6\u80fd\u6e90\u6295\u8d44\u96c6\u56e2\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 69.52,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "HKSCC NOMINEES LIMITED",
+     "type": "\u5176\u5b83",
+     "pct_float": 16.97,
+     "change_shares": 422213,
+     "change_pct": 0.0,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u8bc1\u5238\u91d1\u878d\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u8bc1\u5238\u516c\u53f8",
+     "pct_float": 2.2,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u56fd\u65b0\u6295\u8d44\u6709\u9650\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 1.0,
+     "change_shares": 8467268,
+     "change_pct": 4.4,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-005L-CT001\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 0.95,
+     "change_shares": 24224797,
+     "change_pct": 14.8,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u56fd\u65b0\u5b8f\u76db\u6295\u8d44(\u5317\u4eac)\u6709\u9650\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 0.8,
+     "change_shares": 44699506,
+     "change_pct": 39.1,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 0.43,
+     "change_shares": 2094891,
+     "change_pct": 2.5,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u56fd\u4e30\u5174\u534e(\u5317\u4eac)\u79c1\u52df\u57fa\u91d1\u7ba1\u7406\u6709\u9650\u516c\u53f8-\u9e3f\u9e44\u5fd7\u8fdc(\u4e0a\u6d77)\u79c1\u52df\u6295\u8d44\u57fa\u91d1\u6709\u9650\u516c\u53f8",
+     "type": "\u79c1\u52df\u57fa\u91d1",
+     "pct_float": 0.28,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u592a\u5e73\u4eba\u5bff\u4fdd\u9669\u6709\u9650\u516c\u53f8",
+     "type": "\u4fdd\u9669\u516c\u53f8",
+     "pct_float": 0.28,
+     "change_shares": -73000,
+     "change_pct": -0.1,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u56fd\u4e30\u5174\u534e(\u5317\u4eac)\u79c1\u52df\u57fa\u91d1\u7ba1\u7406\u6709\u9650\u516c\u53f8-\u56fd\u4e30\u5174\u534e\u9e3f\u9e44\u5fd7\u8fdc\u4e8c\u671f\u79c1\u52df\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "type": "\u79c1\u52df\u57fa\u91d1",
+     "pct_float": 0.26,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 0.43,
+    "change_shares": 2094891,
+    "change_pct": 2.5
+   },
+   "cn_inst_net_value": 4100117043,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": "red",
+   "score": 4,
+   "score_raw": 2.5,
+   "score_h": 2.5,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "601088.SS scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 11.3% \u00b7 Margins n/a \u00b7 FCF YoY +89.5% \u00b7 conversion 0.64\u00d7 \u00b7 R40 33 \u00b7 Revenue +10.9% \u00b7 Net debt \u00b7 interest coverage 34.3\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.\n601088.SS \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 11.3% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +89.5% \u00b7 R40 33 \u00b7 \u8425\u6536 +10.9%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 2.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "health_dots": [
+    "a",
+    null,
+    null,
+    "a",
+    "g",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 11.3% \u00b7 Margins n/a \u00b7 FCF YoY +89.5% \u00b7 conversion 0.64\u00d7 \u00b7 R40 33 \u00b7 Revenue +10.9% \u00b7 Net debt \u00b7 interest coverage 34.3\u00d7 \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC 11.3% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +89.5% \u00b7 R40 33 \u00b7 \u8425\u6536 +10.9%",
+   "health_vals": {
+    "roic": 11.3,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 89.5,
+    "fcf_conv": 0.64,
+    "r40": 32.9,
+    "rev_growth": 10.9,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 34.3,
+    "sbc_pct": null
+   },
+   "pe_vs_sector_pct": 38.5,
+   "peg_read": 1.67,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E 19 vs sector 14 (+39%) \u00b7 FCF yield 6.2% \u00b7 Fwd P/E 18 vs growth 11%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a +38% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 6.2% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 18 \u5bf9\u6bd4\u589e\u957f 11%",
+   "is_new": true
   },
   {
    "ticker": "601225.SS",
-   "status": "touch",
-   "latest": 29.44,
+   "status": "near",
+   "latest": 28.92,
    "month_of": "2026-12",
    "mid": 23.2,
    "upper": 29.15,
-   "dist_to_upper_pct": 1.0,
-   "months_touching": 1,
+   "dist_to_upper_pct": -0.8,
+   "months_touching": 0,
    "rsi": 58.4,
    "rsi_prev": 60.8,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 0.87,
-   "market_cap": 285420781568,
-   "pe": 13.4,
-   "forward_pe": 13.1,
-   "ps": 1.75,
-   "fcf_yield": 7.7,
+   "market_cap": 280379392000,
+   "pe": 13.3,
+   "forward_pe": 12.9,
+   "ps": 1.72,
+   "fcf_yield": 7.8,
    "revenue_growth": 9.4,
    "rule40": 39.5,
    "rule40_fcf": 22.8,
@@ -3710,8 +3159,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "net_cash": 35329056768,
    "sector": "Energy",
    "name": "Shaanxi Coal Industry Company Limited",
-   "analyst_rec": "buy",
-   "analyst_mean": 1.78,
+   "analyst_rec": "none",
    "analyst_count": 6,
    "analyst_target": 30.83,
    "beta": -0.04,
@@ -3720,20 +3168,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u9655\u897f\u7164\u4e1a",
    "ccy": "CNY",
-   "pe15y": 7.7,
-   "pe15y_years": 10,
-   "pe10y": 7.7,
-   "pe10y_years": 10,
-   "pe15y_vs": 74,
    "fcf_ttm": 30073913860,
    "fcf_qoq": 53.7,
    "fcf_yoy": 189.1,
-   "ttm_high": 29.64,
+   "ttm_high": 30.0,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -1,
-   "pe_ttm_high": 13.5,
+   "vs_ttm_high": -4,
+   "pe_ttm_high": 13.8,
    "spark": [
-    25.98,
     26.91,
     28.22,
     26.29,
@@ -3744,7 +3186,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     27.22,
     27.23,
     29.4,
-    29.44
+    29.44,
+    28.92
    ],
    "earn_surprise": [
     15.4
@@ -3844,7 +3287,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 9323455,
     "change_pct": 5.9
    },
-   "cn_inst_net_value": 1811747786,
+   "cn_inst_net_value": 1779746806,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -3861,8 +3304,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 74.0,
-   "pe_highlight": "red",
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
    "score": 4,
    "score_raw": 3.0,
    "score_h": 3.0,
@@ -3895,28 +3338,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 68.0,
     "sbc_pct": null
    },
-   "peg_read": 1.39,
+   "pe_vs_sector_pct": -1.5,
+   "peg_read": 1.37,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +74% vs own history \u00b7 FCF yield 7.7% \u00b7 Fwd P/E 13 vs growth 9%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +74% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 7.7% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 13 \u5bf9\u6bd4\u589e\u957f 9%"
+   "value_tip": "Value \u2014 P/E 13 vs sector 14 (-1%) \u00b7 FCF yield 7.8% \u00b7 Fwd P/E 13 vs growth 9%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -2% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 7.8% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 13 \u5bf9\u6bd4\u589e\u957f 9%"
   },
   {
    "ticker": "601328.SS",
    "status": "touch",
-   "latest": 8.61,
+   "latest": 8.85,
    "month_of": "2026-12",
    "mid": 7.32,
    "upper": 8.6,
-   "dist_to_upper_pct": 0.1,
+   "dist_to_upper_pct": 2.9,
    "months_touching": 3,
    "rsi": 67.8,
    "rsi_prev": 66.8,
    "rsi_dir": "flat",
    "overbought": false,
    "vol_ratio": 1.36,
-   "market_cap": 760812142592,
-   "pe": 7.9,
-   "forward_pe": 7.7,
-   "ps": 3.42,
+   "market_cap": 782019526656,
+   "pe": 8.3,
+   "forward_pe": 7.9,
+   "ps": 3.51,
    "revenue_growth": 8.1,
    "cash": 1834915987456,
    "debt": 1940436025344,
@@ -3933,20 +3377,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": true,
    "name_cn": "\u4ea4\u901a\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 5.6,
-   "pe15y_years": 15,
-   "pe10y": 5.8,
-   "pe10y_years": 10,
-   "pe15y_vs": 41,
    "fcf_ttm": 166626000000,
    "fcf_qoq": 2077.1,
    "fcf_yoy": 252.3,
    "ttm_high": 9.34,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -8,
-   "pe_ttm_high": 8.6,
+   "vs_ttm_high": -5,
+   "pe_ttm_high": 8.8,
    "spark": [
-    7.6,
     7.63,
     7.93,
     7.9,
@@ -3957,7 +3395,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     8.85,
     8.79,
     8.64,
-    8.61
+    8.61,
+    8.85
    ],
    "earn_surprise": [
     28.0,
@@ -4057,7 +3496,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 545021747,
     "change_pct": 71.0
    },
-   "cn_inst_net_value": 4692637242,
+   "cn_inst_net_value": 4823442461,
    "trap_count": 0,
    "opp_count": 1,
    "trap_flag": false,
@@ -4074,71 +3513,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 41.1,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 159.856
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 103.763
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 7.249
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 96.514
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 263.619,
-      "yoy": 2.0
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 159.856,
-      "yoy": 3.2
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 103.763,
-      "yoy": 0.3
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 7.249,
-      "yoy": -21.6
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 96.514,
-      "yoy": 2.4
-     }
-    ]
-   },
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
@@ -4171,28 +3547,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 0.95,
+   "pe_vs_sector_pct": -2.4,
+   "peg_read": 0.98,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +41% vs own history \u00b7 Fwd P/E 8 vs growth 8%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +41% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 8 \u5bf9\u6bd4\u589e\u957f 8%"
+   "value_tip": "Value \u2014 P/E 8 vs sector 8 (-2%) \u00b7 Fwd P/E 8 vs growth 8%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -2% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 8 \u5bf9\u6bd4\u589e\u957f 8%"
   },
   {
    "ticker": "601398.SS",
-   "status": "near",
-   "latest": 8.73,
+   "status": "touch",
+   "latest": 8.96,
    "month_of": "2026-12",
    "mid": 7.67,
    "upper": 8.81,
-   "dist_to_upper_pct": -0.9,
-   "months_touching": 2,
+   "dist_to_upper_pct": 1.7,
+   "months_touching": 3,
    "rsi": 72.3,
    "rsi_prev": 70.4,
    "rsi_dir": "up",
    "overbought": true,
    "vol_ratio": 1.31,
-   "market_cap": 3111426457600,
-   "pe": 8.3,
-   "forward_pe": 8.1,
-   "ps": 4.45,
+   "market_cap": 3193400197120,
+   "pe": 8.5,
+   "forward_pe": 8.3,
+   "ps": 4.56,
    "revenue_growth": 9.6,
    "cash": 4193635008512,
    "debt": 6439403257856,
@@ -4209,20 +3586,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u5de5\u5546\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 6.2,
-   "pe15y_years": 15,
-   "pe10y": 6.2,
-   "pe10y_years": 10,
-   "pe15y_vs": 34,
    "fcf_ttm": 1836474000000,
    "fcf_qoq": -24.3,
    "fcf_yoy": -78.8,
    "ttm_high": 9.49,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -8,
+   "vs_ttm_high": -6,
    "pe_ttm_high": 9.0,
    "spark": [
-    8.13,
     8.08,
     8.33,
     8.32,
@@ -4233,7 +3604,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     9.1,
     9.16,
     8.93,
-    8.73
+    8.73,
+    8.96
    ],
    "earn_surprise": [
     13.8,
@@ -4334,7 +3706,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 532005447,
     "change_pct": 35.4
    },
-   "cn_inst_net_value": 4576656161,
+   "cn_inst_net_value": 4697232440,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -4351,71 +3723,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 33.9,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 409.061
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 424.435
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 53.669
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 370.766
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 833.496,
-      "yoy": 2.0
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 409.061,
-      "yoy": 3.4
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 424.435,
-      "yoy": 0.6
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 53.669,
-      "yoy": -2.2
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 370.766,
-      "yoy": 1.0
-     }
-    ]
-   },
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
@@ -4448,28 +3757,29 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 0.84,
+   "pe_vs_sector_pct": 0.0,
+   "peg_read": 0.86,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +34% vs own history \u00b7 Fwd P/E 8 vs growth 10%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +34% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 8 \u5bf9\u6bd4\u589e\u957f 10%"
+   "value_tip": "Value \u2014 P/E 8 vs sector 8 (+0%) \u00b7 Fwd P/E 8 vs growth 10%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a +0% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 8 \u5bf9\u6bd4\u589e\u957f 10%"
   },
   {
    "ticker": "601825.SS",
    "status": "touch",
-   "latest": 9.89,
+   "latest": 9.94,
    "month_of": "2026-12",
    "mid": 8.8,
    "upper": 9.81,
-   "dist_to_upper_pct": 0.8,
+   "dist_to_upper_pct": 1.3,
    "months_touching": 1,
    "rsi": 58.9,
    "rsi_prev": 55.6,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 1.18,
-   "market_cap": 95383560192,
+   "market_cap": 95865774080,
    "pe": 7.7,
    "forward_pe": 7.5,
-   "ps": 4.06,
+   "ps": 4.08,
    "revenue_growth": -4.4,
    "cash": 206688583680,
    "debt": 307359416320,
@@ -4485,20 +3795,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u6caa\u519c\u5546\u884c",
    "ccy": "CNY",
-   "pe15y": 6.2,
-   "pe15y_years": 5,
-   "pe10y": 6.2,
-   "pe10y_years": 5,
-   "pe15y_vs": 24,
    "fcf_ttm": 4784463000,
    "fcf_qoq": 130.6,
    "fcf_yoy": 183.7,
-   "ttm_high": 9.91,
-   "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": 0,
-   "pe_ttm_high": 7.7,
+   "ttm_high": 10.05,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 7.8,
    "spark": [
-    8.61,
     8.55,
     8.65,
     8.68,
@@ -4509,7 +3813,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     9.57,
     9.81,
     9.66,
-    9.89
+    9.89,
+    9.94
    ],
    "est_rev_pct": -0.4,
    "est_rev_up": 1,
@@ -4709,71 +4014,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 24.2,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 10.323
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 14.973
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.324
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 12.649
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 25.296,
-      "yoy": -2.2
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 10.323,
-      "yoy": -5.3
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 14.973,
-      "yoy": 0.0
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 2.324,
-      "yoy": -1.8
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 12.649,
-      "yoy": 0.3
-     }
-    ]
-   },
    "score": 0,
    "score_raw": 0.0,
    "score_h": 0.0,
@@ -4806,35 +4048,37 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
+   "pe_vs_sector_pct": -9.4,
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value \u2014 P/E +24% vs own history \u00b7 Fwd P/E 8 vs growth -4% \u00b7 Revenue shrinking (-4.4%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +24% \u00b7 \u8425\u6536\u840e\u7f29 (-4.4%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
+   "value_tip": "Value \u2014 P/E 8 vs sector 8 (-9%) \u00b7 Fwd P/E 8 vs growth -4% \u00b7 Revenue shrinking (-4.4%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -9% \u00b7 \u8425\u6536\u840e\u7f29 (-4.4%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c"
   },
   {
    "ticker": "601838.SS",
-   "status": "near",
-   "latest": 20.79,
+   "status": "touch",
+   "latest": 21.2,
    "month_of": "2026-12",
    "mid": 18.15,
    "upper": 21.01,
-   "dist_to_upper_pct": -1.0,
-   "months_touching": 0,
+   "dist_to_upper_pct": 0.9,
+   "months_touching": 1,
    "rsi": 67.1,
    "rsi_prev": 63.8,
    "rsi_dir": "up",
    "overbought": false,
    "vol_ratio": 0.99,
-   "market_cap": 88117075968,
-   "pe": 6.7,
-   "forward_pe": 6.1,
-   "ps": 4.05,
+   "market_cap": 89854828544,
+   "pe": 6.8,
+   "forward_pe": 6.3,
+   "ps": 4.13,
    "revenue_growth": 0.4,
    "cash": 134428164096,
    "debt": 308758020096,
    "net_cash": -174329856000,
    "sector": "Financial Services",
    "name": "Bank of Chengdu Co., Ltd.",
-   "analyst_rec": "none",
+   "analyst_rec": "buy",
+   "analyst_mean": 1.73,
    "analyst_count": 9,
    "analyst_target": 22.63,
    "beta": 0.05,
@@ -4843,20 +4087,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u6210\u90fd\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 5.8,
-   "pe15y_years": 8,
-   "pe10y": 5.8,
-   "pe10y_years": 8,
-   "pe15y_vs": 16,
    "fcf_ttm": 96899507000,
    "fcf_qoq": 40.0,
    "fcf_yoy": 184.6,
    "ttm_high": 21.66,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -4,
-   "pe_ttm_high": 7.0,
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 6.9,
    "spark": [
-    19.31,
     19.29,
     19.09,
     18.33,
@@ -4867,7 +4105,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     21.02,
     21.28,
     21.0,
-    20.79
+    20.79,
+    21.2
    ],
    "earn_surprise": [
     -9.9,
@@ -4967,7 +4206,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 7350028,
     "change_pct": 3.7
    },
-   "cn_inst_net_value": 60310917,
+   "cn_inst_net_value": 61500310,
    "trap_count": 1,
    "opp_count": 0,
    "trap_flag": false,
@@ -4984,71 +4223,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": 15.5,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 7.843
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 15.668
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.384
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 13.284
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 23.511,
-      "yoy": 2.8
-     },
-     {
-      "id": "opex",
-      "label": "Operating expenses",
-      "label_zh": "\u8fd0\u8425\u652f\u51fa",
-      "value": 7.843,
-      "yoy": 1.8
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 15.668,
-      "yoy": 3.3
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 2.384,
-      "yoy": 2.9
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 13.284,
-      "yoy": 3.4
-     }
-    ]
-   },
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
@@ -5081,29 +4257,30 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 15.25,
+   "pe_vs_sector_pct": -20.0,
+   "peg_read": 15.75,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +16% vs own history \u00b7 Fwd P/E 6 vs growth 0%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +16% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 6 \u5bf9\u6bd4\u589e\u957f 0%"
+   "value_tip": "Value \u2014 P/E 7 vs sector 8 (-20%) \u00b7 Fwd P/E 6 vs growth 0%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -20% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 6 \u5bf9\u6bd4\u589e\u957f 0%"
   },
   {
    "ticker": "601919.SS",
    "status": "touch",
-   "latest": 17.74,
+   "latest": 18.33,
    "month_of": "2026-12",
    "mid": 15.31,
    "upper": 17.7,
-   "dist_to_upper_pct": 0.2,
+   "dist_to_upper_pct": 3.6,
    "months_touching": 1,
    "rsi": 61.6,
    "rsi_prev": 63.2,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 1.03,
-   "market_cap": 94715060224,
-   "pe": 10.0,
-   "forward_pe": 11.6,
-   "ps": 0.4,
-   "fcf_yield": 2.3,
+   "market_cap": 97865113600,
+   "pe": 10.5,
+   "forward_pe": 12.0,
+   "ps": 0.41,
+   "fcf_yield": 2.2,
    "revenue_growth": 29.4,
    "rule40": 50.4,
    "rule40_fcf": 30.3,
@@ -5126,18 +4303,12 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": true,
    "name_cn": "\u4e2d\u8fdc\u6d77\u63a7",
    "ccy": "CNY",
-   "pe15y": 12.2,
-   "pe15y_years": 12,
-   "pe10y": 8.5,
-   "pe10y_years": 10,
-   "pe15y_vs": -18,
    "fcf_ttm": 2190031616,
-   "ttm_high": 18.34,
+   "ttm_high": 18.46,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -3,
-   "pe_ttm_high": 10.3,
+   "vs_ttm_high": -1,
+   "pe_ttm_high": 10.6,
    "spark": [
-    15.94,
     16.23,
     16.43,
     15.85,
@@ -5148,7 +4319,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     17.48,
     17.92,
     17.42,
-    17.74
+    17.74,
+    18.33
    ],
    "earn_surprise": [
     156.8,
@@ -5250,13 +4422,13 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 276017206,
     "change_pct": 102.9
    },
-   "cn_inst_net_value": 5099270858,
+   "cn_inst_net_value": 5268863294,
    "trap_count": 0,
-   "opp_count": 5,
+   "opp_count": 4,
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 5 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 10 is below its usual 12.2 over the last 12 years, and forward P/E is only 11.6; big holders net added \u00a55.10B last quarter.",
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big holders net added \u00a55.27B last quarter.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
@@ -5267,138 +4439,15 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -18.0,
+   "pe_vs_own_pct": null,
    "pe_highlight": "green",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 176.802
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 42.702
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.545
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 7.159
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 33.998
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 33.998
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 7.99
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 6.772
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 35.216
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 219.504,
-      "yoy": -6.1
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 176.802,
-      "yoy": 6.4
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 42.702,
-      "yoy": -36.9
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 1.545,
-      "yoy": 9.3
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 7.159,
-      "yoy": -9.6
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 33.998,
-      "yoy": -41.7
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 7.99,
-      "yoy": -8.5
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 41.988,
-      "yoy": -37.4
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 6.772,
-      "yoy": -41.1
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 35.216,
-      "yoy": -36.7
-     }
-    ]
-   },
    "score": 4,
    "score_raw": 2.5,
    "score_h": 2.5,
    "score_tier": "Mixed",
    "score_na": true,
    "score_missing": 4,
-   "score_tip": "601919.SS scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 Cash n/a \u00b7 R40 30 \u00b7 Revenue +29.4% \u00b7 Net cash \u00b7 interest coverage 14.9\u00d7 \u00b7 Dilution n/a\n\ud83c\udfaf Potential opportunity \u2014 5 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 10 is below its usual 12.2 over the last 12 years, and forward P/E is only 11.6; big holders net added \u00a55.10B last quarter.\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.\n601919.SS \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d4\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 R40 30 \u00b7 \u8425\u6536 +29.4%\n\ud83c\udfaf \u6f5c\u5728\u673a\u4f1a \u2014 5 \u4e2a\u79ef\u6781\u4fe1\u53f7\uff1a\u8fc7\u53bb 3 \u4e2a\u5b63\u5ea6\u4e2d\u6709 2 \u4e2a\u5b63\u5ea6\u4e1a\u7ee9\u8d85\u9884\u671f\uff1b\u73b0\u91d1\u591a\u4e8e\u503a\u52a1\u4e14\u5229\u606f\u8986\u76d6\u5145\u8db3\uff1b\u589e\u957f\u5feb\u3001\u73b0\u91d1\u5229\u6da6\u7387\u5f3a\uff0840 \u6cd5\u5219\u8d85\u8fc7 40\uff09\u4e14\u4ea7\u751f\u73b0\u91d1\uff1b\u5e02\u76c8\u7387 10 \u4f4e\u4e8e\u8fc7\u53bb 12 \u5e74\u901a\u5e38\u7684 12.2\uff0c\u9884\u671f\u5e02\u76c8\u7387\u4ec5 11.6\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u589e\u6301 \u00a55.10B\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 2.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_tip": "601919.SS scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 Cash n/a \u00b7 R40 30 \u00b7 Revenue +29.4% \u00b7 Net cash \u00b7 interest coverage 14.9\u00d7 \u00b7 Dilution n/a\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 2 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big holders net added \u00a55.27B last quarter.\nScore scaled to /10 from the 7 quality points (raw 2.5/7). Value vs price is the separate Value pill.\n601919.SS \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d4\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 R40 30 \u00b7 \u8425\u6536 +29.4%\n\ud83c\udfaf \u6f5c\u5728\u673a\u4f1a \u2014 4 \u4e2a\u79ef\u6781\u4fe1\u53f7\uff1a\u8fc7\u53bb 3 \u4e2a\u5b63\u5ea6\u4e2d\u6709 2 \u4e2a\u5b63\u5ea6\u4e1a\u7ee9\u8d85\u9884\u671f\uff1b\u73b0\u91d1\u591a\u4e8e\u503a\u52a1\u4e14\u5229\u606f\u8986\u76d6\u5145\u8db3\uff1b\u589e\u957f\u5feb\u3001\u73b0\u91d1\u5229\u6da6\u7387\u5f3a\uff0840 \u6cd5\u5219\u8d85\u8fc7 40\uff09\u4e14\u4ea7\u751f\u73b0\u91d1\uff1b\u5927\u80a1\u4e1c\u4e0a\u5b63\u5ea6\u51c0\u589e\u6301 \u00a55.27B\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 2.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     null,
     null,
@@ -5424,29 +4473,30 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 14.9,
     "sbc_pct": null
    },
-   "peg_read": 0.46,
-   "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -18% vs own history \u00b7 FCF yield 2.3% \u00b7 Fwd P/E 12 vs growth 29%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 -18% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 2.3% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 12 \u5bf9\u6bd4\u589e\u957f 29%"
+   "pe_vs_sector_pct": -40.3,
+   "peg_read": 0.48,
+   "value_verdict": "cheap",
+   "value_tip": "Value \u2014 P/E 10 vs sector 18 (-40%) \u00b7 FCF yield 2.2% \u00b7 Fwd P/E 12 vs growth 29%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -40% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 2.2% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 12 \u5bf9\u6bd4\u589e\u957f 29%"
   },
   {
    "ticker": "601985.SS",
    "status": "near",
-   "latest": 9.62,
+   "latest": 9.73,
    "month_of": "2026-12",
    "mid": 9.05,
    "upper": 9.75,
-   "dist_to_upper_pct": -1.4,
+   "dist_to_upper_pct": -0.2,
    "months_touching": 0,
    "rsi": 60.6,
    "rsi_prev": 62.5,
    "rsi_dir": "down",
    "overbought": false,
    "vol_ratio": 1.01,
-   "market_cap": 197864177664,
-   "pe": 26.7,
-   "forward_pe": 21.8,
-   "ps": 2.46,
-   "fcf_yield": -25.3,
+   "market_cap": 200126660608,
+   "pe": 27.0,
+   "forward_pe": 22.1,
+   "ps": 2.49,
+   "fcf_yield": -25.0,
    "revenue_growth": 3.8,
    "rule40": 64.3,
    "rule40_fcf": -58.4,
@@ -5468,20 +4518,14 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "undervalued": false,
    "name_cn": "\u4e2d\u56fd\u6838\u7535",
    "ccy": "CNY",
-   "pe15y": 19.1,
-   "pe15y_years": 11,
-   "pe10y": 18.2,
-   "pe10y_years": 10,
-   "pe15y_vs": 40,
    "fcf_ttm": -40805802257,
    "fcf_qoq": 15.7,
    "fcf_yoy": 87.0,
    "ttm_high": 10.06,
    "ttm_high_date": "2026-11-01",
-   "vs_ttm_high": -4,
+   "vs_ttm_high": -3,
    "pe_ttm_high": 27.9,
    "spark": [
-    9.05,
     9.09,
     9.41,
     9.34,
@@ -5492,7 +4536,8 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     9.88,
     9.8,
     9.75,
-    9.62
+    9.62,
+    9.73
    ],
    "earn_surprise": [
     -37.0,
@@ -5594,7 +4639,7 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "change_shares": 46502552,
     "change_pct": 16.7
    },
-   "cn_inst_net_value": 439763408,
+   "cn_inst_net_value": 444791888,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -5610,150 +4655,16 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "overvalued": true,
    "screaming_sell": false,
    "near_screaming_sell": true,
-   "overvalued_tip": "Overvalued \u2014 P/E 26.7 vs its 11y median of 19.1, forward P/E 21.8.",
-   "pe_vs_own_pct": 39.8,
-   "pe_highlight": "red",
-   "sankey": {
-    "ccy": "CNY",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 48.161
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 33.914
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.529
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.286
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.929
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 30.17
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 23.289
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 6.881
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 5.318
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 17.971
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 82.075,
-      "yoy": 6.2
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 48.161,
-      "yoy": 9.2
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 33.914,
-      "yoy": 2.3
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 1.529,
-      "yoy": -4.3
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 1.286,
-      "yoy": -10.5
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.929
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 30.17,
-      "yoy": 0.2
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 6.881,
-      "yoy": -9.0
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 23.289,
-      "yoy": 3.2
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 5.318,
-      "yoy": -11.5
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 17.971,
-      "yoy": 8.6
-     }
-    ]
-   },
+   "overvalued_tip": "Overvalued \u2014 P/E 27.0 vs its sector median of 23.9, forward P/E 22.1.",
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
    "score": 1,
    "score_raw": 0.5,
    "score_h": 0.5,
    "score_tier": "Weak",
    "score_na": false,
    "score_missing": 3,
-   "score_tip": "601985.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 2.8% \u00b7 Margins n/a \u00b7 FCF YoY +87.0% \u00b7 conversion -5.54\u00d7 \u00b7 R40 -58 \u00b7 Revenue +3.8% \u00b7 Net debt \u00b7 interest coverage 4.6\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 26.7 vs its 11y median of 19.1, forward P/E 21.8.\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n601985.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 2.8% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +87.0% \u00b7 R40 -58 \u00b7 \u8425\u6536 +3.8%\n\ud83d\udd3a \u9ad8\u4f30 \u2014 \u5e02\u76c8\u7387 26.7 \u9ad8\u4e8e\u5176 11 \u5e74\u4e2d\u4f4d\u6570 19.1\uff0c\u9884\u671f\u5e02\u76c8\u7387 21.8\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_tip": "601985.SS scores 1/10 \u2014 Weak (company quality).\nHealth dots: ROIC 2.8% \u00b7 Margins n/a \u00b7 FCF YoY +87.0% \u00b7 conversion -5.54\u00d7 \u00b7 R40 -58 \u00b7 Revenue +3.8% \u00b7 Net debt \u00b7 interest coverage 4.6\u00d7 \u00b7 Dilution n/a\n\ud83d\udd3a Overvalued \u2014 P/E 27.0 vs its sector median of 23.9, forward P/E 22.1.\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n601985.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u5065\u5eb7 \u2014 ROIC 2.8% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +87.0% \u00b7 R40 -58 \u00b7 \u8425\u6536 +3.8%\n\ud83d\udd3a \u9ad8\u4f30 \u2014 \u5e02\u76c8\u7387 27.0 \u9ad8\u4e8e\u884c\u4e1a\u4e2d\u4f4d\u6570 23.9\uff0c\u9884\u671f\u5e02\u76c8\u7387 22.1\u3002\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     "r",
     null,
@@ -5779,178 +4690,166 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
     "int_coverage": 4.6,
     "sbc_pct": null
    },
-   "peg_read": 5.74,
+   "pe_vs_sector_pct": 13.0,
+   "peg_read": 5.82,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +40% vs own history \u00b7 FCF yield -25.3% \u00b7 Fwd P/E 22 vs growth 4%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 +40% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -25.3% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 22 \u5bf9\u6bd4\u589e\u957f 4%"
+   "value_tip": "Value \u2014 P/E 27 vs sector 24 (+13%) \u00b7 FCF yield -25.0% \u00b7 Fwd P/E 22 vs growth 4%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a +13% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -25.0% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 22 \u5bf9\u6bd4\u589e\u957f 4%"
   },
   {
-   "ticker": "603893.SS",
+   "ticker": "601988.SS",
    "status": "near",
-   "latest": 235.04,
+   "latest": 6.98,
    "month_of": "2026-12",
-   "mid": 186.17,
-   "upper": 239.57,
-   "dist_to_upper_pct": -1.9,
-   "months_touching": 0,
-   "rsi": 63.0,
-   "rsi_prev": 54.0,
+   "mid": 5.89,
+   "upper": 7.06,
+   "dist_to_upper_pct": -1.1,
+   "months_touching": 4,
+   "rsi": 75.6,
+   "rsi_prev": 74.0,
    "rsi_dir": "up",
-   "overbought": false,
-   "vol_ratio": 1.5,
-   "market_cap": 99515162624,
-   "pe": 62.5,
-   "forward_pe": 41.6,
-   "ps": 17.43,
-   "fcf_yield": -0.1,
-   "revenue_growth": 43.6,
-   "rule40": 75.1,
-   "rule40_fcf": 41.9,
-   "ebitda_margin": 31.5,
-   "r40_driver": "growth",
-   "de_raw": 0.11,
-   "debt_to_equity": 0.0,
-   "cash": 3066047488,
-   "debt": 6021948,
-   "net_cash": 3060025540,
-   "sector": "Technology",
-   "name": "Rockchip Electronics Co., Ltd.",
-   "analyst_rec": "none",
-   "analyst_count": 4,
-   "analyst_target": 239.79,
-   "beta": 0.74,
-   "logo": "https://assets.parqet.com/logos/symbol/603893.SS",
-   "high_debt": false,
+   "overbought": true,
+   "vol_ratio": 1.02,
+   "market_cap": 2249042427904,
+   "pe": 9.4,
+   "forward_pe": 8.7,
+   "ps": 3.89,
+   "revenue_growth": 1.6,
+   "cash": 2717814882304,
+   "debt": 9705450635264,
+   "net_cash": -6987635752960,
+   "sector": "Financial Services",
+   "name": "Bank of China Limited",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.17,
+   "analyst_count": 16,
+   "analyst_target": 7.52,
+   "beta": 0.11,
+   "logo": "https://assets.parqet.com/logos/symbol/601988.SS",
+   "high_debt": true,
    "undervalued": false,
-   "name_cn": "\u745e\u82af\u5fae",
+   "name_cn": "\u4e2d\u56fd\u94f6\u884c",
    "ccy": "CNY",
-   "pe15y": 93.0,
-   "pe15y_years": 6,
-   "pe10y": 93.0,
-   "pe10y_years": 6,
-   "pe15y_vs": -33,
-   "fcf_ttm": 690507554,
-   "fcf_qoq": -37.0,
-   "fcf_yoy": -126.4,
-   "ttm_high": 250.95,
-   "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -6,
-   "pe_ttm_high": 66.7,
+   "fcf_ttm": 1250093000000,
+   "fcf_qoq": 1.5,
+   "fcf_yoy": 316.8,
+   "ttm_high": 7.57,
+   "ttm_high_date": "2026-11-01",
+   "vs_ttm_high": -8,
+   "pe_ttm_high": 10.2,
    "spark": [
-    215.57,
-    202.72,
-    171.01,
-    214.04,
-    178.81,
-    212.68,
-    217.8,
-    184.44,
-    211.72,
-    224.8,
-    211.33,
-    235.04
+    6.66,
+    6.8,
+    6.81,
+    6.97,
+    6.74,
+    7.06,
+    7.42,
+    7.21,
+    7.18,
+    7.04,
+    6.84,
+    6.98
    ],
    "earn_surprise": [
-    -56.7,
-    -125.0
+    -10.0
    ],
-   "est_rev_pct": 15.9,
-   "est_rev_up": 0,
-   "est_rev_down": 1,
-   "est_rev_state": "up",
-   "int_coverage": 412.2,
+   "est_rev_pct": 2.0,
+   "est_rev_up": 4,
+   "est_rev_down": 0,
+   "est_rev_state": "flat",
    "margin_trend": null,
-   "month_change_pct": 30.24,
+   "month_change_pct": 2.82,
    "cn_holders": [
     {
-     "name": "\u52b1\u6c11",
-     "type": "\u4e2a\u4eba",
-     "pct_float": 37.2,
+     "name": "\u4e2d\u592e\u6c47\u91d1\u6295\u8d44\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+     "type": "\u6295\u8d44\u516c\u53f8",
+     "pct_float": 64.13,
      "change_shares": 0,
      "change_pct": 0.0,
      "status": "\u4e0d\u53d8"
     },
     {
-     "name": "\u9ec4\u65ed",
-     "type": "\u4e2a\u4eba",
-     "pct_float": 13.23,
-     "change_shares": -2963200,
-     "change_pct": -5.0,
-     "status": "\u51cf\u4ed3"
+     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97(\u4ee3\u7406\u4eba)\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 27.82,
+     "change_shares": 24772577,
+     "change_pct": 0.0,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u8bc1\u5238\u91d1\u878d\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u8bc1\u5238\u516c\u53f8",
+     "pct_float": 2.7,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e2d\u592e\u6c47\u91d1\u8d44\u4ea7\u7ba1\u7406\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 0.61,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
     },
     {
      "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
      "type": "\u5176\u5b83",
-     "pct_float": 4.32,
-     "change_shares": 4766725,
-     "change_pct": 35.3,
+     "pct_float": 0.41,
+     "change_shares": 315977511,
+     "change_pct": 36.0,
      "status": "\u52a0\u4ed3"
     },
     {
-     "name": "\u53a6\u95e8\u5e02\u6da6\u79d1\u6b23\u6295\u8d44\u7ba1\u7406\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
-     "pct_float": 3.87,
-     "change_shares": -2318300,
-     "change_pct": -12.4,
+     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-005L-CT001\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 0.34,
+     "change_shares": -3042200,
+     "change_pct": -0.3,
      "status": "\u51cf\u4ed3"
     },
     {
-     "name": "\u53a6\u95e8\u817e\u5174\u4f17\u548c\u6295\u8d44\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
-     "pct_float": 1.19,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
-    },
-    {
-     "name": "\u53a6\u95e8\u666e\u82af\u8fbe\u6295\u8d44\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
-     "pct_float": 0.96,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
-    },
-    {
-     "name": "\u666f\u987a\u957f\u57ce\u57fa\u91d1-\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5206\u7ea2\u9669-\u666f\u987a\u957f\u57ce\u57fa\u91d1\u56fd\u5bff\u80a1\u4efd\u6210\u957f\u80a1\u7968\u578b\u7ec4\u5408\u5355\u4e00\u8d44\u4ea7\u7ba1\u7406\u8ba1\u5212(\u53ef\u4f9b\u51fa\u552e)",
-     "type": "\u57fa\u91d1\u8d44\u4ea7\u7ba1\u7406\u8ba1\u5212",
-     "pct_float": 0.75,
-     "change_shares": 302100,
-     "change_pct": 10.4,
-     "status": "\u52a0\u4ed3"
-    },
-    {
-     "name": "\u53a6\u95e8\u82af\u7ff0\u6295\u8d44\u5408\u4f19\u4f01\u4e1a(\u6709\u9650\u5408\u4f19)",
-     "type": "\u6295\u8d44\u516c\u53f8",
-     "pct_float": 0.67,
-     "change_shares": 0,
-     "change_pct": 0.0,
-     "status": "\u4e0d\u53d8"
-    },
-    {
-     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u590f\u56fd\u8bc1\u534a\u5bfc\u4f53\u82af\u7247\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
-     "pct_float": 0.44,
-     "change_shares": 209500,
-     "change_pct": 12.6,
-     "status": "\u52a0\u4ed3"
-    },
-    {
-     "name": "\u963f\u5e03\u8fbe\u6bd4\u6295\u8d44\u5c40-\u81ea\u6709\u8d44\u91d1",
+     "name": "MUFG Bank, Ltd.",
      "type": "QFII",
-     "pct_float": 0.38,
-     "change_shares": 1605300,
+     "pct_float": 0.18,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5206\u7ea2-\u4e2a\u4eba\u5206\u7ea2-005L-FH002\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 0.07,
+     "change_shares": 32601700,
+     "change_pct": 20.2,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u592a\u5e73\u4eba\u5bff\u4fdd\u9669\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-022L-CT001\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 0.06,
+     "change_shares": 172301195,
      "change_pct": null,
      "status": "\u65b0\u8fdb"
+    },
+    {
+     "name": "\u4e2d\u56fd\u4eba\u6c11\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 0.06,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
     }
    ],
    "cn_holders_period": "2026-09-30",
    "cn_northbound": {
-    "pct_float": 4.32,
-    "change_shares": 4766725,
-    "change_pct": 35.3
+    "pct_float": 0.41,
+    "change_shares": 315977511,
+    "change_pct": 36.0
    },
-   "cn_inst_net_value": 1073033988,
+   "cn_inst_net_value": 3614510678,
    "trap_count": 1,
-   "opp_count": 3,
+   "opp_count": 1,
    "trap_flag": false,
    "opp_flag": false,
    "trap_tip": null,
@@ -5965,79 +4864,288 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
    "screaming_sell": false,
    "near_screaming_sell": false,
    "overvalued_tip": null,
-   "pe_vs_own_pct": -32.8,
+   "pe_vs_own_pct": null,
    "pe_highlight": null,
-   "score": 4,
-   "score_raw": 3.0,
-   "score_h": 3.0,
-   "score_tier": "Mixed",
+   "score": 1,
+   "score_raw": 0.5,
+   "score_h": 0.5,
+   "score_tier": "Weak",
    "score_na": true,
-   "score_missing": 4,
-   "score_tip": "603893.SS scores 4/10 \u2014 Mixed (company quality).\nInsufficient comparable data (4/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -126.4% \u00b7 conversion 0.43\u00d7 \u00b7 R40 42 \u00b7 Revenue +43.6% \u00b7 Net cash \u00b7 interest coverage 412.2\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.\n603893.SS \u8bc4\u5206 4/10 \u2014 \u4e2d\u7b49\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d4\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -126.4% \u00b7 R40 42 \u00b7 \u8425\u6536 +43.6%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 3/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "score_missing": 6,
+   "score_tip": "601988.SS scores 1/10 \u2014 Weak (company quality).\nInsufficient comparable data (6/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +316.8% \u00b7 conversion 4.94\u00d7 \u00b7 R40 n/a \u00b7 Revenue +1.6% \u00b7 Leverage n/a \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0.5/7). Value vs price is the separate Value pill.\n601988.SS \u8bc4\u5206 1/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d6\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +316.8% \u00b7 \u8425\u6536 +1.6%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0.5/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
    "health_dots": [
     null,
     null,
     null,
-    "g",
-    "g",
-    "g",
+    null,
+    "a",
+    null,
     null
    ],
-   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY -126.4% \u00b7 conversion 0.43\u00d7 \u00b7 R40 42 \u00b7 Revenue +43.6% \u00b7 Net cash \u00b7 interest coverage 412.2\u00d7 \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 -126.4% \u00b7 R40 42 \u00b7 \u8425\u6536 +43.6%",
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +316.8% \u00b7 conversion 4.94\u00d7 \u00b7 R40 n/a \u00b7 Revenue +1.6% \u00b7 Leverage n/a \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +316.8% \u00b7 \u8425\u6536 +1.6%",
    "health_vals": {
     "roic": null,
     "gm": null,
     "gm_trend": null,
     "margin_trend": null,
     "fcf_margin": null,
-    "fcf_yoy": -126.4,
-    "fcf_conv": 0.43,
-    "r40": 41.9,
-    "rev_growth": 43.6,
+    "fcf_yoy": 316.8,
+    "fcf_conv": 4.94,
+    "r40": null,
+    "rev_growth": 1.6,
     "earn_surprise": null,
     "nd_ebitda": null,
-    "int_coverage": 412.2,
+    "int_coverage": null,
     "sbc_pct": null
    },
-   "peg_read": 1.66,
+   "pe_vs_sector_pct": 10.6,
+   "peg_read": 5.44,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -33% vs own history \u00b7 FCF yield -0.1% \u00b7 Fwd P/E 42 vs growth 44%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u81ea\u8eab\u5386\u53f2 -33% \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u6536\u76ca\u7387 -0.1% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 42 \u5bf9\u6bd4\u589e\u957f 44%",
+   "value_tip": "Value \u2014 P/E 9 vs sector 8 (+11%) \u00b7 Fwd P/E 9 vs growth 2%\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a +11% \u00b7 \u9884\u671f\u5e02\u76c8\u7387 9 \u5bf9\u6bd4\u589e\u957f 2%",
+   "is_new": true
+  },
+  {
+   "ticker": "601998.SS",
+   "status": "touch",
+   "latest": 9.72,
+   "month_of": "2026-12",
+   "mid": 8.01,
+   "upper": 9.52,
+   "dist_to_upper_pct": 2.1,
+   "months_touching": 1,
+   "rsi": 64.3,
+   "rsi_prev": 65.2,
+   "rsi_dir": "flat",
+   "overbought": false,
+   "vol_ratio": 0.84,
+   "market_cap": 540871000064,
+   "pe": 7.9,
+   "forward_pe": 7.6,
+   "ps": 3.5,
+   "revenue_growth": -2.1,
+   "cash": 1704914059264,
+   "debt": 1687749001216,
+   "net_cash": 17165058048,
+   "sector": "Financial Services",
+   "name": "China CITIC Bank Corporation Limited",
+   "analyst_rec": "none",
+   "analyst_count": 8,
+   "analyst_target": 9.67,
+   "beta": -0.06,
+   "logo": "https://assets.parqet.com/logos/symbol/601998.SS",
+   "high_debt": false,
+   "undervalued": true,
+   "name_cn": "\u4e2d\u4fe1\u94f6\u884c",
+   "ccy": "CNY",
+   "fcf_ttm": 517338000000,
+   "fcf_qoq": 23.0,
+   "fcf_yoy": 384.9,
+   "ttm_high": 9.88,
+   "ttm_high_date": "2026-12-01",
+   "vs_ttm_high": -2,
+   "pe_ttm_high": 8.0,
+   "spark": [
+    8.81,
+    8.9,
+    8.61,
+    9.26,
+    8.96,
+    9.11,
+    9.66,
+    9.5,
+    9.57,
+    9.26,
+    9.26,
+    9.72
+   ],
+   "earn_surprise": [
+    -10.7,
+    -7.7,
+    7.1
+   ],
+   "est_rev_pct": 2.8,
+   "est_rev_up": 4,
+   "est_rev_down": 1,
+   "est_rev_state": "up",
+   "margin_trend": null,
+   "month_change_pct": -0.85,
+   "cn_holders": [
+    {
+     "name": "\u4e2d\u56fd\u4e2d\u4fe1\u91d1\u878d\u63a7\u80a1\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 64.75,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97(\u4ee3\u7406\u4eba)\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 21.3,
+     "change_shares": 825792,
+     "change_pct": 0.0,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u70df\u8349\u603b\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 4.64,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u4f20\u7edf-\u666e\u901a\u4fdd\u9669\u4ea7\u54c1-005L-CT001\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 2.3,
+     "change_shares": 37782172,
+     "change_pct": 3.0,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u8bc1\u5238\u91d1\u878d\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u8bc1\u5238\u516c\u53f8",
+     "pct_float": 1.16,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u9999\u6e2f\u4e2d\u592e\u7ed3\u7b97\u6709\u9650\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 0.65,
+     "change_shares": 90269148,
+     "change_pct": 33.4,
+     "status": "\u52a0\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u592e\u6c47\u91d1\u8d44\u4ea7\u7ba1\u7406\u6709\u9650\u8d23\u4efb\u516c\u53f8",
+     "type": "\u5176\u5b83",
+     "pct_float": 0.48,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8",
+     "type": "\u91d1\u878d",
+     "pct_float": 0.3,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "\u4e0d\u53d8"
+    },
+    {
+     "name": "\u4e2d\u56fd\u4eba\u5bff\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u5206\u7ea2-\u4e2a\u4eba\u5206\u7ea2-005L-FH002\u6caa",
+     "type": "\u4fdd\u9669\u4ea7\u54c1",
+     "pct_float": 0.19,
+     "change_shares": -2679699,
+     "change_pct": -2.5,
+     "status": "\u51cf\u4ed3"
+    },
+    {
+     "name": "\u4e2d\u56fd\u5efa\u8bbe\u94f6\u884c\u80a1\u4efd\u6709\u9650\u516c\u53f8-\u534e\u6cf0\u67cf\u745e\u4e2d\u8bc1\u7ea2\u5229\u4f4e\u6ce2\u52a8\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "type": "\u8bc1\u5238\u6295\u8d44\u57fa\u91d1",
+     "pct_float": 0.15,
+     "change_shares": -7887580,
+     "change_pct": -8.9,
+     "status": "\u51cf\u4ed3"
+    }
+   ],
+   "cn_holders_period": "2026-09-30",
+   "cn_northbound": {
+    "pct_float": 0.65,
+    "change_shares": 90269148,
+    "change_pct": 33.4
+   },
+   "cn_inst_net_value": 1141944879,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "overvalued": false,
+   "screaming_sell": false,
+   "near_screaming_sell": false,
+   "overvalued_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": null,
+   "score": 0,
+   "score_raw": 0.0,
+   "score_h": 0.0,
+   "score_tier": "Weak",
+   "score_na": true,
+   "score_missing": 6,
+   "score_tip": "601998.SS scores 0/10 \u2014 Weak (company quality).\nInsufficient comparable data (6/7 measures missing) \u2014 score not meaningful.\nHealth dots: ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +384.9% \u00b7 conversion 7.13\u00d7 \u00b7 R40 n/a \u00b7 Revenue -2.1% \u00b7 Leverage n/a \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 0/7). Value vs price is the separate Value pill.\n601998.SS \u8bc4\u5206 0/10 \u2014 \u5f31\uff08\u516c\u53f8\u8d28\u91cf\uff09\u3002\n\u53ef\u6bd4\u6570\u636e\u4e0d\u8db3\uff087\u9879\u4e2d6\u9879\u7f3a\u5931\uff09\u2014 \u8bc4\u5206\u65e0\u610f\u4e49\u3002\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +384.9% \u00b7 \u8425\u6536 -2.1%\n\u8bc4\u5206\u6309 7 \u4e2a\u8d28\u91cf\u5206\u9879\u6362\u7b97\u4e3a /10\uff08\u539f\u59cb\u5206 0/7\uff09\u3002\u4ef7\u683c\u4e0e\u57fa\u672c\u9762\u7684\u5173\u7cfb\u89c1\u5355\u72ec\u7684\u4f30\u503c\u6807\u7b7e\u3002",
+   "health_dots": [
+    null,
+    null,
+    null,
+    null,
+    "r",
+    null,
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC n/a \u00b7 Margins n/a \u00b7 FCF YoY +384.9% \u00b7 conversion 7.13\u00d7 \u00b7 R40 n/a \u00b7 Revenue -2.1% \u00b7 Leverage n/a \u00b7 Dilution n/a\n\u5065\u5eb7 \u2014 ROIC \u65e0\u6570\u636e \u00b7 \u81ea\u7531\u73b0\u91d1\u6d41\u540c\u6bd4 +384.9% \u00b7 \u8425\u6536 -2.1%",
+   "health_vals": {
+    "roic": null,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 384.9,
+    "fcf_conv": 7.13,
+    "r40": null,
+    "rev_growth": -2.1,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": null,
+    "sbc_pct": null
+   },
+   "pe_vs_sector_pct": -7.1,
+   "peg_read": null,
+   "value_verdict": "shrinking",
+   "value_tip": "Value \u2014 P/E 8 vs sector 8 (-7%) \u00b7 Fwd P/E 8 vs growth -2% \u00b7 Revenue shrinking (-2.1%) \u2014 no PEG read; multiple alone would read Fair\n\u4f30\u503c \u2014 \u5e02\u76c8\u7387\u8f83\u884c\u4e1a -7% \u00b7 \u8425\u6536\u840e\u7f29 (-2.1%) \u2014 \u65e0 PEG \u8bfb\u6570\uff1b\u4ec5\u770b\u500d\u6570\u4f1a\u8bfb\u4f5c\u516c\u5141/\u4fbf\u5b9c",
    "is_new": true
   }
  ],
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3619.74,
-   "change_pct": 0.1,
-   "week_change_pct": -0.26
+   "value": 3557.74,
+   "change_pct": -0.73,
+   "week_change_pct": -1.71
   },
   {
    "name": "CSI 300",
-   "value": 3990.7,
-   "change_pct": -0.04
+   "value": 3902.84,
+   "change_pct": -0.63
   },
   {
    "name": "Shenzhen Component",
-   "value": 10722.55,
-   "change_pct": -0.84,
-   "week_change_pct": 0.36
+   "value": 10310.05,
+   "change_pct": -1.6,
+   "week_change_pct": -3.85
   }
  ],
  "regime": {
   "state": "down",
   "label": "Downtrend",
   "basis": "Shanghai Composite vs 20-week middle band",
-  "price_vs_mid_pct": -3.9,
-  "mid_slope_pct": -0.72,
-  "as_of": "2026-12-14"
+  "price_vs_mid_pct": -5.0,
+  "mid_slope_pct": -1.03,
+  "as_of": "2026-12-21"
  },
- "indices_date": "2026-12-18",
+ "indices_date": "2026-12-25",
  "screaming_sells": [],
  "overvalued": [
-  "002422.SZ",
   "600025.SS",
-  "600900.SS",
   "601985.SS"
  ],
  "overbought": [
@@ -6048,6 +5156,10 @@ window.__BOLLINGER_CN_MONTHLY_TOPS__ = {
   [
    "601398.SS",
    72.3
+  ],
+  [
+   "601988.SS",
+   75.6
   ]
  ]
 };
