@@ -1,31 +1,31 @@
 {
- "read_type": "confirmed",
- "check_date": "2026-12-27",
- "as_of": "2026-12-24 close (Thu)",
- "intraweek": false,
+ "read_type": "intra-week",
+ "check_date": "2026-12-30",
+ "as_of": "2026-12-29 close (Tue)",
+ "intraweek": true,
  "note": "Watchlist \u2014 separate display-only list; updated Sun/Wed/Fri with the news refresh.",
  "stocks": [
   {
    "ticker": "VG",
    "status": "watch",
    "close": 11.56,
-   "latest": 11.56,
+   "latest": 11.69,
    "week_of": "2026-12-21",
    "mid": 13.07,
    "lower": 10.37,
    "upper": 15.77,
-   "dist_to_lower_pct": 11.5,
+   "dist_to_lower_pct": 12.7,
    "weeks_touching": 0,
    "rsi": 45.7,
    "rsi_prev": 44.2,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.73,
-   "market_cap": 29104025600,
+   "vol_ratio": 0.67,
+   "market_cap": 29431318528,
    "pe": 5.6,
-   "forward_pe": 6.8,
-   "ps": 1.58,
-   "fcf_yield": -28.0,
+   "forward_pe": 6.9,
+   "ps": 1.6,
+   "fcf_yield": -27.7,
    "revenue_growth": 42.9,
    "rule40": 88.4,
    "rule40_fcf": -1.4,
@@ -38,9 +38,9 @@
    "sector": "Energy",
    "name": "Venture Global, Inc.",
    "analyst_rec": "buy",
-   "analyst_mean": 1.94,
+   "analyst_mean": 2.0,
    "analyst_count": 19,
-   "analyst_target": 17.26,
+   "analyst_target": 17.11,
    "logo": "https://assets.parqet.com/logos/symbol/VG",
    "short_pct": 73.7,
    "days_to_cover": 3.9,
@@ -223,11 +223,10 @@
    "ttm_high": 17.62,
    "ttm_high_date": "2026-03-01",
    "vs_ttm_high": -34,
-   "pe_ttm_high": 8.5,
-   "put_call": 2.47,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 8.4,
+   "put_call": 0.7,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    13.11,
     12.67,
     13.95,
     14.73,
@@ -238,21 +237,22 @@
     12.19,
     10.61,
     11.22,
-    11.56
+    11.56,
+    11.69
    ],
    "earn_surprise": [
     82.5,
     4.5,
     63.5
    ],
-   "est_rev_pct": 36.5,
+   "est_rev_pct": 37.7,
    "est_rev_up": 5,
    "est_rev_down": 0,
    "est_rev_state": "up",
    "int_coverage": 3.3,
    "shares_3y": 2.3,
    "margin_trend": 44.6,
-   "day_change_pct": 1.58,
+   "day_change_pct": 1.21,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -300,9 +300,9 @@
     "sbc_pct": 0.3
    },
    "pe_vs_sector_pct": -60.6,
-   "peg_read": 0.27,
+   "peg_read": 0.28,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E 6 vs sector 14 (-61%) \u00b7 FCF yield -28.0% \u00b7 Fwd P/E 7 vs growth 43%",
+   "value_tip": "Value \u2014 P/E 6 vs sector 14 (-61%) \u00b7 FCF yield -27.7% \u00b7 Fwd P/E 7 vs growth 43%",
    "news": [
     {
      "title": "Venture Global Benefits From Strong LNG Contracting and Expansion",
@@ -317,23 +317,23 @@
    "ticker": "NVO",
    "status": "watch",
    "close": 39.61,
-   "latest": 39.61,
+   "latest": 40.31,
    "week_of": "2026-12-21",
    "mid": 41.23,
    "lower": 35.24,
    "upper": 47.22,
-   "dist_to_lower_pct": 12.4,
+   "dist_to_lower_pct": 14.4,
    "weeks_touching": 0,
    "rsi": 44.1,
    "rsi_prev": 41.1,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.67,
-   "market_cap": 174400733184,
-   "pe": 10.0,
-   "forward_pe": 11.4,
-   "ps": 0.52,
-   "fcf_yield": 18.8,
+   "vol_ratio": 0.61,
+   "market_cap": 177421107200,
+   "pe": 10.2,
+   "forward_pe": 11.5,
+   "ps": 0.53,
+   "fcf_yield": 18.5,
    "revenue_growth": 5.6,
    "rule40": 60.0,
    "rule40_fcf": 15.4,
@@ -348,13 +348,13 @@
    "analyst_rec": "hold",
    "analyst_mean": 2.86,
    "analyst_count": 13,
-   "analyst_target": 45.05,
+   "analyst_target": 44.74,
    "beta": 0.34,
    "logo": "https://assets.parqet.com/logos/symbol/NVO",
    "short_pct": 1.2,
    "days_to_cover": 3.3,
-   "high_debt": true,
-   "undervalued": false,
+   "high_debt": false,
+   "undervalued": true,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": false,
@@ -388,55 +388,8 @@
    "pe10y": null,
    "pe10y_years": 0,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 58.788
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 250.276
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 52.039
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 70.279
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 127.958
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 127.958
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 2.582
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 28.106
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 102.434
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -507,17 +460,63 @@
       "value": 102.434,
       "yoy": 1.4
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 58.788
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 250.276
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 52.039
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 70.279
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 127.958
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 127.958
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 2.582
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 28.106
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 102.434
+     }
     ]
    },
    "sma4h": "flat",
    "ttm_high": 64.16,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -38,
+   "vs_ttm_high": -37,
    "pe_ttm_high": 16.2,
-   "put_call": 1.01,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 3.74,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    38.64,
     38.83,
     39.05,
     40.0,
@@ -528,7 +527,8 @@
     41.23,
     40.67,
     38.49,
-    39.61
+    39.61,
+    40.31
    ],
    "earn_surprise": [
     25.3,
@@ -541,7 +541,7 @@
    "est_rev_state": "up",
    "int_coverage": 32.0,
    "margin_trend": 5.3,
-   "day_change_pct": 0.84,
+   "day_change_pct": -0.59,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -556,20 +556,20 @@
    "share_flag_tip": null,
    "pe_vs_own_pct": null,
    "pe_highlight": "green",
-   "score": 4,
-   "score_raw": 3.0,
-   "score_h": 3.0,
+   "score": 6,
+   "score_raw": 4.0,
+   "score_h": 4.0,
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 1,
-   "score_tip": "NVO scores 4/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 36.3% \u00b7 Gross margin 80.8% (+0.9pp) \u00b7 Margin trend +5.3pp \u00b7 FCF margin 13.5% \u00b7 FCF YoY -9.1% \u00b7 conversion 0.40\u00d7 \u00b7 R40 15 \u00b7 Revenue +5.6% \u00b7 Net debt/EBITDA 0.5\u00d7 \u00b7 interest coverage 32.0\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3/7). Value vs price is the separate Value pill.",
+   "score_tip": "NVO scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 36.3% \u00b7 Gross margin 80.8% (+0.9pp) \u00b7 Margin trend +5.3pp \u00b7 FCF margin 13.5% \u00b7 FCF YoY -9.1% \u00b7 conversion 0.40\u00d7 \u00b7 R40 15 \u00b7 Revenue +5.6% \u00b7 Net debt/EBITDA 0.5\u00d7 \u00b7 interest coverage 32.0\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     "g",
     "a",
     "r",
     "a",
-    "r",
+    "g",
     null
    ],
    "health_tip": "Health \u2014 ROIC 36.3% \u00b7 Gross margin 80.8% (+0.9pp) \u00b7 Margin trend +5.3pp \u00b7 FCF margin 13.5% \u00b7 FCF YoY -9.1% \u00b7 conversion 0.40\u00d7 \u00b7 R40 15 \u00b7 Revenue +5.6% \u00b7 Net debt/EBITDA 0.5\u00d7 \u00b7 interest coverage 32.0\u00d7 \u00b7 Dilution n/a",
@@ -588,10 +588,10 @@
     "int_coverage": 32.0,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": -68.6,
-   "peg_read": 2.04,
+   "pe_vs_sector_pct": -67.9,
+   "peg_read": 2.05,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E 10 vs sector 32 (-69%) \u00b7 FCF yield 18.8% \u00b7 Fwd P/E 11 vs growth 6%",
+   "value_tip": "Value \u2014 P/E 10 vs sector 32 (-68%) \u00b7 FCF yield 18.5% \u00b7 Fwd P/E 12 vs growth 6%",
    "news": [
     {
      "title": "Novo Nordisk (NVO) After The Downgrade Is The Obesity Story Still Mispriced",
@@ -613,22 +613,22 @@
    "ticker": "ADBE",
    "status": "watch",
    "close": 209.3,
-   "latest": 209.3,
+   "latest": 205.01,
    "week_of": "2026-12-21",
    "mid": 242.45,
    "lower": 196.1,
    "upper": 288.8,
-   "dist_to_lower_pct": 6.7,
+   "dist_to_lower_pct": 4.5,
    "weeks_touching": 0,
-   "rsi": 40.1,
+   "rsi": 40.0,
    "rsi_prev": 38.4,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.68,
-   "market_cap": 81459560448,
-   "pe": 11.5,
-   "forward_pe": 6.8,
-   "ps": 3.06,
+   "vol_ratio": 0.58,
+   "market_cap": 79789891584,
+   "pe": 11.2,
+   "forward_pe": 6.7,
+   "ps": 2.99,
    "revenue_growth": 10.8,
    "rule40": 49.1,
    "ebitda_margin": 38.3,
@@ -653,12 +653,12 @@
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 58960,
-   "insider_buy_trans_6m": 20,
+   "insider_buy_shares_6m": 48960,
+   "insider_buy_trans_6m": 19,
    "insider_sell_shares_6m": 100416,
    "insider_sell_trans_6m": 2,
-   "insider_net_shares_6m": -41456,
-   "insider_pct_buy_6m": 5.6,
+   "insider_net_shares_6m": -51456,
+   "insider_pct_buy_6m": 4.6,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 19845474,
    "insider_net_dollars_3m": -19845474,
@@ -687,146 +687,22 @@
    "pe15y_years": 15,
    "pe10y": 46.1,
    "pe10y_years": 10,
-   "pe15y_vs": -76,
+   "pe15y_vs": -77,
    "fv_growth": 21.7,
    "fv_window": 10,
    "fair_pe": 21.7,
    "fair_value": 608.19,
-   "fv_pct": -65.6,
+   "fv_pct": -66.3,
    "fv_eps": 28.03,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2025-11-30",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.551
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 21.218
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 4.294
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 8.061
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 8.863
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 8.734
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.129
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.604
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 7.13
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 23.769,
-      "yoy": 10.5
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 2.551,
-      "yoy": 8.2
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 21.218,
-      "yoy": 10.8
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 4.294,
-      "yoy": 8.9
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 8.061,
-      "yoy": 10.5
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 8.863,
-      "yoy": 12.0
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 0.129,
-      "yoy": -86.8
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 8.734,
-      "yoy": 26.0
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 1.604,
-      "yoy": 17.0
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 7.13,
-      "yoy": 28.2
-     }
-    ]
-   },
-   "sma4h": "up",
+   "sma4h": "flat",
    "ttm_high": 351.12,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -40,
-   "pe_ttm_high": 19.3,
-   "put_call": 0.48,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -42,
+   "pe_ttm_high": 19.2,
+   "put_call": 1.04,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    242.27,
     245.2,
     263.82,
     250.23,
@@ -837,7 +713,8 @@
     218.6,
     207.89,
     205.09,
-    209.3
+    209.3,
+    205.01
    ],
    "earn_surprise": [
     0.8,
@@ -850,7 +727,7 @@
    "est_rev_state": "flat",
    "int_coverage": 34.2,
    "margin_trend": null,
-   "day_change_pct": 2.07,
+   "day_change_pct": -1.08,
    "trap_count": 0,
    "opp_count": 3,
    "trap_flag": false,
@@ -863,7 +740,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -76.1,
+   "pe_vs_own_pct": -76.8,
    "pe_highlight": "green",
    "score": 5,
    "score_raw": 3.5,
@@ -899,7 +776,7 @@
    },
    "peg_read": 0.31,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -76% vs own history \u00b7 Fwd P/E 7 vs growth 22%",
+   "value_tip": "Value \u2014 P/E -77% vs own history \u00b7 Fwd P/E 7 vs growth 22%",
    "news": [
     {
      "title": "Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?",
@@ -921,21 +798,21 @@
    "ticker": "VZ",
    "status": "watch",
    "close": 51.29,
-   "latest": 51.29,
+   "latest": 51.45,
    "week_of": "2026-12-21",
    "mid": 47.48,
    "lower": 42.53,
    "upper": 52.43,
-   "dist_to_lower_pct": 20.6,
+   "dist_to_lower_pct": 21.0,
    "weeks_touching": 0,
-   "rsi": 63.1,
+   "rsi": 63.0,
    "rsi_prev": 60.3,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.59,
-   "market_cap": 212576452608,
+   "vol_ratio": 0.52,
+   "market_cap": 213239578624,
    "pe": 13.1,
-   "forward_pe": 9.6,
+   "forward_pe": 9.7,
    "ps": 1.53,
    "fcf_yield": 7.5,
    "revenue_growth": 1.5,
@@ -970,14 +847,14 @@
    "insider_net_shares_6m": 0,
    "insider_pct_buy_6m": 0.0,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 446952,
-   "insider_net_dollars_3m": -446952,
+   "insider_sell_dollars_3m": 395912,
+   "insider_net_dollars_3m": -395912,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 9,
+   "insider_sell_trans_3m": 8,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 9900,
+   "insider_sell_shares_3m": 8800,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 45.15,
+   "insider_avg_sell_price_3m": 44.99,
    "insider_dollars_partial": false,
    "fcf_ttm": 17882000000,
    "fcf_qoq": -11.3,
@@ -993,7 +870,7 @@
    "fv_window": 10,
    "fair_pe": 8.5,
    "fair_value": 43.01,
-   "fv_pct": 19.3,
+   "fv_pct": 19.6,
    "fv_eps": 5.06,
    "fv_eps_src": "est",
    "sankey": {
@@ -1122,12 +999,11 @@
    "sma4h": "up",
    "ttm_high": 51.68,
    "ttm_high_date": "2026-03-01",
-   "vs_ttm_high": -1,
+   "vs_ttm_high": 0,
    "pe_ttm_high": 13.2,
-   "put_call": 0.77,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 1.29,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    41.65,
     44.79,
     44.66,
     44.73,
@@ -1138,7 +1014,8 @@
     48.45,
     47.93,
     50.11,
-    51.29
+    51.29,
+    51.45
    ],
    "earn_surprise": [
     2.8,
@@ -1152,7 +1029,7 @@
    "int_coverage": 4.4,
    "shares_3y": 0.6,
    "margin_trend": 2.5,
-   "day_change_pct": 0.85,
+   "day_change_pct": 0.23,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -1216,20 +1093,20 @@
    "ticker": "CRM",
    "status": "watch",
    "close": 156.67,
-   "latest": 156.67,
+   "latest": 156.29,
    "week_of": "2026-12-21",
    "mid": 214.6,
    "lower": 148.95,
    "upper": 280.25,
-   "dist_to_lower_pct": 5.2,
+   "dist_to_lower_pct": 4.9,
    "weeks_touching": 0,
    "rsi": 36.1,
    "rsi_prev": 36.3,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.63,
-   "market_cap": 124709314560,
-   "pe": 14.0,
+   "vol_ratio": 0.55,
+   "market_cap": 124406833152,
+   "pe": 13.9,
    "forward_pe": 9.7,
    "ps": 2.75,
    "fcf_yield": 13.8,
@@ -1251,7 +1128,7 @@
    "beta": 1.27,
    "logo": "https://assets.parqet.com/logos/symbol/CRM",
    "short_pct": 3.0,
-   "days_to_cover": 2.4,
+   "days_to_cover": 2.5,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -1309,60 +1186,8 @@
    "fv_eps": 17.29,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2026-01-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 9.27
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 32.255
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 5.993
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 16.35
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.995
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 8.917
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 8.917
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.603
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.063
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 7.457
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -1440,17 +1265,68 @@
       "value": 7.457,
       "yoy": 20.3
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 9.27
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 32.255
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 5.993
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 16.35
+     },
+     {
+      "from": "gp",
+      "to": "othop",
+      "value": 0.995
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 8.917
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 8.917
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.603
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 2.063
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 7.457
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "flat",
    "ttm_high": 268.27,
    "ttm_high_date": "2026-09-01",
    "vs_ttm_high": -42,
-   "pe_ttm_high": 24.0,
-   "put_call": 0.93,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 23.9,
+   "put_call": 0.88,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    228.49,
     240.02,
     247.87,
     228.53,
@@ -1461,7 +1337,8 @@
     179.72,
     164.09,
     157.66,
-    156.67
+    156.67,
+    156.29
    ],
    "earn_surprise": [
     20.1,
@@ -1473,20 +1350,20 @@
    "est_rev_down": 0,
    "est_rev_state": "up",
    "margin_trend": 20.7,
-   "day_change_pct": 1.87,
+   "day_change_pct": 0.17,
    "trap_count": 1,
    "opp_count": 4,
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 14 is below its usual 131.8 over the last 10 years, and forward P/E is only 9.7.",
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 13.9 is below its usual 131.8 over the last 10 years, and forward P/E is only 9.7.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -89.4,
+   "pe_vs_own_pct": -89.5,
    "pe_highlight": "green",
    "score": 6,
    "score_raw": 4.5,
@@ -1494,7 +1371,7 @@
    "score_tier": "Mixed",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "CRM scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 9.7% \u00b7 Gross margin 77.3% (-1.4pp) \u00b7 Margin trend +20.7pp \u00b7 FCF margin 34.5% \u00b7 FCF YoY +81.5% \u00b7 conversion 1.57\u00d7 \u00b7 R40 51 \u00b7 Revenue +13.4% \u00b7 Net debt/EBITDA 2.1\u00d7 \u00b7 SBC 8.3% of revenue\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 14 is below its usual 131.8 over the last 10 years, and forward P/E is only 9.7.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
+   "score_tip": "CRM scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 9.7% \u00b7 Gross margin 77.3% (-1.4pp) \u00b7 Margin trend +20.7pp \u00b7 FCF margin 34.5% \u00b7 FCF YoY +81.5% \u00b7 conversion 1.57\u00d7 \u00b7 R40 51 \u00b7 Revenue +13.4% \u00b7 Net debt/EBITDA 2.1\u00d7 \u00b7 SBC 8.3% of revenue\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; big funds added $1.90B last quarter; P/E 13.9 is below its usual 131.8 over the last 10 years, and forward P/E is only 9.7.\nScore scaled to /10 from the 7 quality points (raw 4.5/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "a",
     "r",
@@ -1522,7 +1399,7 @@
    },
    "peg_read": 0.39,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -89% vs own history \u00b7 FCF yield 13.8% \u00b7 Fwd P/E 10 vs growth 34%",
+   "value_tip": "Value \u2014 P/E -90% vs own history \u00b7 FCF yield 13.8% \u00b7 Fwd P/E 10 vs growth 34%",
    "news": [
     {
      "title": "What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story?",
@@ -1537,22 +1414,22 @@
    "ticker": "GOOG",
    "status": "watch",
    "close": 289.2,
-   "latest": 289.2,
+   "latest": 281.75,
    "week_of": "2026-12-21",
    "mid": 311.61,
    "lower": 247.52,
    "upper": 375.71,
-   "dist_to_lower_pct": 16.8,
+   "dist_to_lower_pct": 13.8,
    "weeks_touching": 0,
    "rsi": 43.9,
    "rsi_prev": 40.4,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.64,
-   "market_cap": 3555424731136,
-   "pe": 15.1,
-   "forward_pe": 18.7,
-   "ps": 7.55,
+   "vol_ratio": 0.57,
+   "market_cap": 3463834501120,
+   "pe": 14.7,
+   "forward_pe": 18.2,
+   "ps": 7.35,
    "fcf_yield": -0.0,
    "revenue_growth": 24.7,
    "rule40": 64.1,
@@ -1568,7 +1445,7 @@
    "analyst_rec": "strong_buy",
    "analyst_mean": 1.44,
    "analyst_count": 15,
-   "analyst_target": 389.2,
+   "analyst_target": 389.87,
    "beta": 1.2,
    "logo": "https://assets.parqet.com/logos/symbol/GOOG",
    "days_to_cover": 2.5,
@@ -1628,12 +1505,12 @@
    "pe15y_years": 12,
    "pe10y": 26.5,
    "pe10y_years": 10,
-   "pe15y_vs": -43,
+   "pe15y_vs": -45,
    "fv_growth": 28.3,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 321.74,
-   "fv_pct": -10.1,
+   "fv_pct": -12.4,
    "fv_eps": 12.87,
    "fv_eps_src": "est",
    "sankey": {
@@ -1762,12 +1639,11 @@
    "sma4h": "up",
    "ttm_high": 404.47,
    "ttm_high_date": "2026-05-01",
-   "vs_ttm_high": -28,
+   "vs_ttm_high": -30,
    "pe_ttm_high": 21.1,
-   "put_call": 0.49,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.75,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    347.59,
     336.65,
     317.03,
     278.0,
@@ -1778,7 +1654,8 @@
     281.53,
     264.8,
     278.61,
-    289.2
+    289.2,
+    281.75
    ],
    "earn_surprise": [
     -29.5,
@@ -1791,7 +1668,7 @@
    "est_rev_state": "down",
    "int_coverage": 216.8,
    "margin_trend": -15.9,
-   "day_change_pct": 1.3,
+   "day_change_pct": -1.4,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -1804,7 +1681,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -43.0,
+   "pe_vs_own_pct": -44.5,
    "pe_highlight": "green",
    "score": 6,
    "score_raw": 4.0,
@@ -1838,9 +1715,9 @@
     "int_coverage": 216.8,
     "sbc_pct": 6.5
    },
-   "peg_read": 0.75,
+   "peg_read": 0.73,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -43% vs own history \u00b7 FCF yield -0.0% \u00b7 Fwd P/E 19 vs growth 28%",
+   "value_tip": "Value \u2014 P/E -44% vs own history \u00b7 FCF yield -0.0% \u00b7 Fwd P/E 18 vs growth 28%",
    "news": [
     {
      "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here\u2019s What That Means for Alphabet",
@@ -1855,22 +1732,22 @@
    "ticker": "NVDA",
    "status": "watch",
    "close": 141.83,
-   "latest": 141.83,
+   "latest": 140.11,
    "week_of": "2026-12-21",
    "mid": 191.06,
    "lower": 112.01,
    "upper": 270.12,
-   "dist_to_lower_pct": 26.6,
+   "dist_to_lower_pct": 25.1,
    "weeks_touching": 0,
    "rsi": 36.8,
-   "rsi_prev": 36.6,
+   "rsi_prev": 36.5,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.94,
-   "market_cap": 3403919917056,
-   "pe": 15.2,
-   "forward_pe": 8.5,
-   "ps": 9.41,
+   "vol_ratio": 0.82,
+   "market_cap": 3362640101376,
+   "pe": 15.0,
+   "forward_pe": 8.4,
+   "ps": 9.29,
    "fcf_yield": 2.3,
    "revenue_growth": 103.2,
    "rule40": 170.4,
@@ -1897,12 +1774,12 @@
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 2236134,
-   "insider_buy_trans_6m": 18,
+   "insider_buy_shares_6m": 3204134,
+   "insider_buy_trans_6m": 20,
    "insider_sell_shares_6m": 4358102,
    "insider_sell_trans_6m": 8,
-   "insider_net_shares_6m": -2121968,
-   "insider_pct_buy_6m": 0.2,
+   "insider_net_shares_6m": -1153968,
+   "insider_pct_buy_6m": 0.3,
    "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 8515103,
    "insider_net_dollars_3m": -8515103,
@@ -1955,12 +1832,12 @@
    "pe15y_years": 15,
    "pe10y": 50.9,
    "pe10y_years": 10,
-   "pe15y_vs": -65,
+   "pe15y_vs": -66,
    "fv_growth": 56.8,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 241.33,
-   "fv_pct": -41.2,
+   "fv_pct": -41.9,
    "fv_eps": 9.65,
    "fv_eps_src": "est",
    "sankey": {
@@ -2091,10 +1968,9 @@
    "ttm_high_date": "2026-10-01",
    "vs_ttm_high": -42,
    "pe_ttm_high": 26.1,
-   "put_call": 0.76,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.81,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    228.91,
     213.79,
     210.62,
     204.31,
@@ -2105,7 +1981,8 @@
     138.81,
     127.53,
     141.22,
-    141.83
+    141.83,
+    140.11
    ],
    "earn_surprise": [
     8.4,
@@ -2119,20 +1996,20 @@
    "int_coverage": 547.1,
    "shares_3y": -2.2,
    "margin_trend": 7.4,
-   "day_change_pct": 0.72,
+   "day_change_pct": -1.23,
    "trap_count": 0,
    "opp_count": 4,
    "trap_flag": false,
    "opp_flag": true,
    "trap_tip": null,
-   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 15.2 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.5.",
+   "opp_tip": "Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 15 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.",
    "burning_cash": false,
    "burning_cash_tip": null,
    "runway_years": null,
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -65.1,
+   "pe_vs_own_pct": -65.5,
    "pe_highlight": "green",
    "score": 10,
    "score_raw": 7.0,
@@ -2140,7 +2017,7 @@
    "score_tier": "Strongest",
    "score_na": false,
    "score_missing": 0,
-   "score_tip": "NVDA scores 10/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 75.4% \u00b7 Gross margin 74.7% (+2.6pp) \u00b7 Margin trend +7.4pp \u00b7 FCF margin 41.9% \u00b7 FCF YoY +58.9% \u00b7 conversion 0.66\u00d7 \u00b7 R40 125 \u00b7 Revenue +103.2% \u00b7 Net cash \u00b7 interest coverage 547.1\u00d7 \u00b7 SBC 2.4% of revenue\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 15.2 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.5.\nScore scaled to /10 from the 7 quality points (raw 7/7). Value vs price is the separate Value pill.",
+   "score_tip": "NVDA scores 10/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 75.4% \u00b7 Gross margin 74.7% (+2.6pp) \u00b7 Margin trend +7.4pp \u00b7 FCF margin 41.9% \u00b7 FCF YoY +58.9% \u00b7 conversion 0.66\u00d7 \u00b7 R40 125 \u00b7 Revenue +103.2% \u00b7 Net cash \u00b7 interest coverage 547.1\u00d7 \u00b7 SBC 2.4% of revenue\n\ud83c\udfaf Potential opportunity \u2014 4 positive signs: beat earnings in 3 of the last 3 quarters; holds more cash than debt and interest cover is comfortable; growing fast with strong cash margins (Rule of 40 over 40) and generating cash; P/E 15 is below its usual 43.5 over the last 15 years, and forward P/E is only 8.4.\nScore scaled to /10 from the 7 quality points (raw 7/7). Value vs price is the separate Value pill.",
    "health_dots": [
     "g",
     "g",
@@ -2168,7 +2045,7 @@
    },
    "peg_read": 0.34,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -65% vs own history \u00b7 FCF yield 2.3% \u00b7 Fwd P/E 8 vs growth 57%",
+   "value_tip": "Value \u2014 P/E -66% vs own history \u00b7 FCF yield 2.3% \u00b7 Fwd P/E 8 vs growth 57%",
    "news": [
     {
      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
@@ -2190,21 +2067,21 @@
    "ticker": "AXP",
    "status": "watch",
    "close": 306.66,
-   "latest": 306.66,
+   "latest": 305.86,
    "week_of": "2026-12-21",
    "mid": 315.9,
    "lower": 291.96,
    "upper": 339.83,
-   "dist_to_lower_pct": 5.0,
+   "dist_to_lower_pct": 4.8,
    "weeks_touching": 0,
-   "rsi": 44.2,
-   "rsi_prev": 41.5,
+   "rsi": 44.1,
+   "rsi_prev": 41.4,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.9,
-   "market_cap": 205631471616,
-   "pe": 17.3,
-   "forward_pe": 15.2,
+   "vol_ratio": 0.82,
+   "market_cap": 205095026688,
+   "pe": 17.2,
+   "forward_pe": 15.1,
    "ps": 2.82,
    "revenue_growth": 11.3,
    "debt_to_equity": 1.68,
@@ -2261,12 +2138,12 @@
    "pe15y_years": 14,
    "pe10y": 16.5,
    "pe10y_years": 10,
-   "pe15y_vs": 9,
+   "pe15y_vs": 8,
    "fv_growth": 12.9,
    "fv_window": 5,
    "fair_pe": 15.0,
    "fair_value": 275.97,
-   "fv_pct": 11.1,
+   "fv_pct": 10.8,
    "fv_eps": 18.4,
    "fv_eps_src": "est",
    "sankey": {
@@ -2336,11 +2213,10 @@
    "ttm_high": 386.26,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -21,
-   "pe_ttm_high": 21.8,
-   "put_call": 0.87,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 21.7,
+   "put_call": 5.34,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    308.17,
     313.59,
     313.22,
     319.11,
@@ -2351,7 +2227,8 @@
     309.04,
     300.52,
     302.22,
-    306.66
+    306.66,
+    305.86
    ],
    "earn_surprise": [
     20.4,
@@ -2364,7 +2241,7 @@
    "est_rev_state": "up",
    "shares_3y": -7.4,
    "margin_trend": null,
-   "day_change_pct": 1.36,
+   "day_change_pct": -0.33,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -2377,7 +2254,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": 8.8,
+   "pe_vs_own_pct": 8.2,
    "pe_highlight": "red",
    "score": 3,
    "score_raw": 2.0,
@@ -2411,9 +2288,9 @@
     "int_coverage": null,
     "sbc_pct": 0.8
    },
-   "peg_read": 1.18,
+   "peg_read": 1.17,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +9% vs own history \u00b7 Fwd P/E 15 vs growth 13%",
+   "value_tip": "Value \u2014 P/E +8% vs own history \u00b7 Fwd P/E 15 vs growth 13%",
    "news": [
     {
      "title": "American Express Has a $48 Billion Berkshire Problem After Warren Buffett\u2019s Death",
@@ -2439,190 +2316,26 @@
    ]
   },
   {
-   "ticker": "PATH",
-   "status": "watch",
-   "close": 9.28,
-   "latest": 9.28,
-   "week_of": "2026-12-21",
-   "mid": 13.02,
-   "lower": 8.21,
-   "upper": 17.83,
-   "dist_to_lower_pct": 13.0,
-   "weeks_touching": 0,
-   "rsi": 39.0,
-   "rsi_prev": 38.2,
-   "rsi_dir": "flat",
-   "oversold": false,
-   "vol_ratio": 0.31,
-   "market_cap": 4866440192,
-   "pe": 18.9,
-   "forward_pe": 10.3,
-   "ps": 2.75,
-   "fcf_yield": 9.0,
-   "revenue_growth": 12.2,
-   "rule40": 26.3,
-   "rule40_fcf": 37.0,
-   "ebitda_margin": 14.1,
-   "r40_driver": "margin",
-   "debt_to_equity": 0.04,
-   "cash": 1204786048,
-   "debt": 87211000,
-   "net_cash": 1117575048,
-   "sector": "Technology",
-   "name": "UiPath, Inc.",
-   "analyst_rec": "hold",
-   "analyst_mean": 2.85,
-   "analyst_count": 16,
-   "analyst_target": 12.37,
-   "beta": 1.06,
-   "logo": "https://assets.parqet.com/logos/symbol/PATH",
-   "short_pct": 20.3,
-   "days_to_cover": 2.9,
-   "high_debt": false,
-   "undervalued": false,
-   "squeeze": false,
-   "insider_data": true,
-   "insider_buying": true,
-   "insider_selling": false,
-   "insider_buy_shares_6m": 10855000,
-   "insider_buy_trans_6m": 13,
-   "insider_sell_shares_6m": 4388568,
-   "insider_sell_trans_6m": 11,
-   "insider_net_shares_6m": 6466432,
-   "insider_pct_buy_6m": 22.3,
-   "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 35483692,
-   "insider_net_dollars_3m": -35483692,
-   "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 6,
-   "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 2679989,
-   "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 13.24,
-   "insider_dollars_partial": false,
-   "fcf_ttm": 362957000,
-   "fcf_qoq": -3.3,
-   "fcf_yoy": -29.5,
-   "f13_moves": [],
-   "f13_net_dollars": 0,
-   "pe15y": 24.2,
-   "pe15y_years": 1,
-   "pe10y": 24.2,
-   "pe10y_years": 1,
-   "pe15y_vs": -22,
-   "sma4h": "flat",
-   "ttm_high": 18.83,
-   "ttm_high_date": "2026-09-01",
-   "vs_ttm_high": -51,
-   "pe_ttm_high": 38.3,
-   "put_call": 1.39,
-   "put_call_expiry": "2027-01-22..2027-02-19",
-   "spark": [
-    13.48,
-    12.85,
-    14.13,
-    13.73,
-    13.0,
-    13.27,
-    10.96,
-    12.65,
-    10.44,
-    9.1,
-    9.12,
-    9.28
-   ],
-   "earn_surprise": [
-    9.6,
-    1.6,
-    -5.5
-   ],
-   "est_rev_pct": -0.2,
-   "est_rev_up": 10,
-   "est_rev_down": 7,
-   "est_rev_state": "flat",
-   "margin_trend": 14.3,
-   "day_change_pct": 3.23,
-   "trap_count": 1,
-   "opp_count": 2,
-   "trap_flag": false,
-   "opp_flag": false,
-   "trap_tip": null,
-   "opp_tip": null,
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": false,
-   "buyback": false,
-   "share_flag_tip": null,
-   "pe_vs_own_pct": null,
-   "pe_highlight": "green",
-   "score": 6,
-   "score_raw": 4.0,
-   "score_h": 4.0,
-   "score_tier": "Mixed",
-   "score_na": false,
-   "score_missing": 0,
-   "score_tip": "PATH scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 14.4% \u00b7 Gross margin 82.6% (-1.8pp) \u00b7 Margin trend +14.3pp \u00b7 FCF margin 21.1% \u00b7 FCF YoY -29.5% \u00b7 conversion 1.00\u00d7 \u00b7 R40 37 \u00b7 Revenue +12.2% \u00b7 Net cash \u00b7 SBC 13.6% of revenue\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
-   "health_dots": [
-    "a",
-    "r",
-    "g",
-    "a",
-    "g",
-    "g",
-    "r"
-   ],
-   "health_tip": "Health \u2014 ROIC 14.4% \u00b7 Gross margin 82.6% (-1.8pp) \u00b7 Margin trend +14.3pp \u00b7 FCF margin 21.1% \u00b7 FCF YoY -29.5% \u00b7 conversion 1.00\u00d7 \u00b7 R40 37 \u00b7 Revenue +12.2% \u00b7 Net cash \u00b7 SBC 13.6% of revenue",
-   "health_vals": {
-    "roic": 14.4,
-    "gm": 82.6,
-    "gm_trend": -1.8,
-    "margin_trend": 14.3,
-    "fcf_margin": 21.1,
-    "fcf_yoy": -29.5,
-    "fcf_conv": 1.0,
-    "r40": 37.0,
-    "rev_growth": 12.2,
-    "earn_surprise": null,
-    "nd_ebitda": -6.25,
-    "int_coverage": null,
-    "sbc_pct": 13.6
-   },
-   "pe_vs_sector_pct": -38.0,
-   "peg_read": 0.84,
-   "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E 19 vs sector 30 (-38%) \u00b7 FCF yield 9.0% \u00b7 Fwd P/E 10 vs growth 12%",
-   "news": [
-    {
-     "title": "UiPath Stock Crashes 12% Despite Beating Earnings",
-     "summary": "UiPath delivered a clean quarter, yet investors rushed for the exits within minutes. The real story hides in one forecast number and a pair\u2026",
-     "provider": "24/7 Wall St.",
-     "pubDate": "2026-12-04T16:07:17+00:00",
-     "url": "https://247wallst.com/investing/2026/12/04/uipath-stock-crashes-12-despite-beating-earnings/"
-    }
-   ]
-  },
-  {
    "ticker": "NFLX",
    "status": "watch",
    "close": 65.59,
-   "latest": 65.59,
+   "latest": 63.03,
    "week_of": "2026-12-21",
    "mid": 68.2,
    "lower": 52.9,
    "upper": 83.51,
-   "dist_to_lower_pct": 24.0,
+   "dist_to_lower_pct": 19.1,
    "weeks_touching": 0,
    "rsi": 44.6,
    "rsi_prev": 38.7,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.84,
-   "market_cap": 269333905408,
-   "pe": 19.0,
-   "forward_pe": 17.5,
-   "ps": 5.42,
-   "fcf_yield": 9.5,
+   "vol_ratio": 0.74,
+   "market_cap": 258821718016,
+   "pe": 18.2,
+   "forward_pe": 16.8,
+   "ps": 5.2,
+   "fcf_yield": 9.8,
    "revenue_growth": 11.8,
    "rule40": 43.9,
    "rule40_fcf": 63.0,
@@ -2690,64 +2403,17 @@
    "pe15y_years": 15,
    "pe10y": 66.0,
    "pe10y_years": 10,
-   "pe15y_vs": -76,
+   "pe15y_vs": -77,
    "fv_growth": 49.9,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 89.61,
-   "fv_pct": -26.8,
+   "fv_pct": -29.7,
    "fv_eps": 3.58,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 23.275
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 21.908
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 3.391
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 5.19
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 13.327
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 12.723
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.604
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 1.741
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 10.982
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -2819,17 +2485,63 @@
       "value": 10.982,
       "yoy": 26.1
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 23.275
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 21.908
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 3.391
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 5.19
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 13.327
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 12.723
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.604
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 1.741
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 10.982
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 108.95,
    "ttm_high_date": "2026-04-01",
-   "vs_ttm_high": -40,
-   "pe_ttm_high": 31.6,
-   "put_call": 0.81,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -42,
+   "pe_ttm_high": 31.5,
+   "put_call": 1.38,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    70.3,
     70.53,
     65.85,
     62.08,
@@ -2840,7 +2552,8 @@
     57.98,
     61.89,
     61.53,
-    65.59
+    65.59,
+    63.03
    ],
    "earn_surprise": [
     5.8,
@@ -2853,7 +2566,7 @@
    "est_rev_state": "flat",
    "int_coverage": 17.4,
    "margin_trend": 4.6,
-   "day_change_pct": 1.3,
+   "day_change_pct": -2.43,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -2866,7 +2579,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -75.9,
+   "pe_vs_own_pct": -76.9,
    "pe_highlight": "green",
    "score": 10,
    "score_raw": 7.0,
@@ -2900,9 +2613,9 @@
     "int_coverage": 17.4,
     "sbc_pct": 1.1
    },
-   "peg_read": 0.7,
+   "peg_read": 0.67,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E -76% vs own history \u00b7 FCF yield 9.5% \u00b7 Fwd P/E 18 vs growth 50%",
+   "value_tip": "Value \u2014 P/E -77% vs own history \u00b7 FCF yield 9.8% \u00b7 Fwd P/E 17 vs growth 50%",
    "news": [
     {
      "title": "Netflix appears to have a movie night problem as YouTube surges",
@@ -2921,26 +2634,190 @@
    ]
   },
   {
+   "ticker": "PATH",
+   "status": "watch",
+   "close": 9.28,
+   "latest": 9.16,
+   "week_of": "2026-12-21",
+   "mid": 13.02,
+   "lower": 8.21,
+   "upper": 17.83,
+   "dist_to_lower_pct": 11.5,
+   "weeks_touching": 0,
+   "rsi": 38.9,
+   "rsi_prev": 38.2,
+   "rsi_dir": "flat",
+   "oversold": false,
+   "vol_ratio": 0.27,
+   "market_cap": 4803512320,
+   "pe": 18.7,
+   "forward_pe": 10.1,
+   "ps": 2.71,
+   "fcf_yield": 9.2,
+   "revenue_growth": 12.2,
+   "rule40": 26.3,
+   "rule40_fcf": 37.0,
+   "ebitda_margin": 14.1,
+   "r40_driver": "margin",
+   "debt_to_equity": 0.04,
+   "cash": 1204786048,
+   "debt": 87211000,
+   "net_cash": 1117575048,
+   "sector": "Technology",
+   "name": "UiPath, Inc.",
+   "analyst_rec": "hold",
+   "analyst_mean": 2.85,
+   "analyst_count": 16,
+   "analyst_target": 12.37,
+   "beta": 1.06,
+   "logo": "https://assets.parqet.com/logos/symbol/PATH",
+   "short_pct": 20.3,
+   "days_to_cover": 3.0,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": true,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 10855000,
+   "insider_buy_trans_6m": 13,
+   "insider_sell_shares_6m": 4388568,
+   "insider_sell_trans_6m": 11,
+   "insider_net_shares_6m": 6466432,
+   "insider_pct_buy_6m": 22.3,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 35483692,
+   "insider_net_dollars_3m": -35483692,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 6,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 2679989,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 13.24,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 362957000,
+   "fcf_qoq": -3.3,
+   "fcf_yoy": -29.5,
+   "f13_moves": [],
+   "f13_net_dollars": 0,
+   "pe15y": 24.2,
+   "pe15y_years": 1,
+   "pe10y": 24.2,
+   "pe10y_years": 1,
+   "pe15y_vs": -23,
+   "sma4h": "flat",
+   "ttm_high": 18.83,
+   "ttm_high_date": "2026-09-01",
+   "vs_ttm_high": -51,
+   "pe_ttm_high": 38.4,
+   "put_call": 1.71,
+   "put_call_expiry": "2027-01-29..2027-02-19",
+   "spark": [
+    12.85,
+    14.13,
+    13.73,
+    13.0,
+    13.27,
+    10.96,
+    12.65,
+    10.44,
+    9.1,
+    9.12,
+    9.28,
+    9.16
+   ],
+   "earn_surprise": [
+    9.6,
+    1.6,
+    -5.5
+   ],
+   "est_rev_pct": -0.2,
+   "est_rev_up": 10,
+   "est_rev_down": 7,
+   "est_rev_state": "flat",
+   "margin_trend": 14.3,
+   "day_change_pct": 0.11,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": null,
+   "pe_highlight": "green",
+   "score": 6,
+   "score_raw": 4.0,
+   "score_h": 4.0,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "PATH scores 6/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 14.4% \u00b7 Gross margin 82.6% (-1.8pp) \u00b7 Margin trend +14.3pp \u00b7 FCF margin 21.1% \u00b7 FCF YoY -29.5% \u00b7 conversion 1.00\u00d7 \u00b7 R40 37 \u00b7 Revenue +12.2% \u00b7 Net cash \u00b7 SBC 13.6% of revenue\nScore scaled to /10 from the 7 quality points (raw 4/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "a",
+    "r",
+    "g",
+    "a",
+    "g",
+    "g",
+    "r"
+   ],
+   "health_tip": "Health \u2014 ROIC 14.4% \u00b7 Gross margin 82.6% (-1.8pp) \u00b7 Margin trend +14.3pp \u00b7 FCF margin 21.1% \u00b7 FCF YoY -29.5% \u00b7 conversion 1.00\u00d7 \u00b7 R40 37 \u00b7 Revenue +12.2% \u00b7 Net cash \u00b7 SBC 13.6% of revenue",
+   "health_vals": {
+    "roic": 14.4,
+    "gm": 82.6,
+    "gm_trend": -1.8,
+    "margin_trend": 14.3,
+    "fcf_margin": 21.1,
+    "fcf_yoy": -29.5,
+    "fcf_conv": 1.0,
+    "r40": 37.0,
+    "rev_growth": 12.2,
+    "earn_surprise": null,
+    "nd_ebitda": -6.25,
+    "int_coverage": null,
+    "sbc_pct": 13.6
+   },
+   "pe_vs_sector_pct": -38.7,
+   "peg_read": 0.83,
+   "value_verdict": "cheap",
+   "value_tip": "Value \u2014 P/E 19 vs sector 30 (-39%) \u00b7 FCF yield 9.2% \u00b7 Fwd P/E 10 vs growth 12%",
+   "news": [
+    {
+     "title": "UiPath Stock Crashes 12% Despite Beating Earnings",
+     "summary": "UiPath delivered a clean quarter, yet investors rushed for the exits within minutes. The real story hides in one forecast number and a pair\u2026",
+     "provider": "24/7 Wall St.",
+     "pubDate": "2026-12-04T16:07:17+00:00",
+     "url": "https://247wallst.com/investing/2026/12/04/uipath-stock-crashes-12-despite-beating-earnings/"
+    }
+   ]
+  },
+  {
    "ticker": "ORCL",
    "status": "watch",
    "close": 120.04,
-   "latest": 120.04,
+   "latest": 115.26,
    "week_of": "2026-12-21",
    "mid": 129.77,
    "lower": 91.61,
    "upper": 167.92,
-   "dist_to_lower_pct": 31.0,
+   "dist_to_lower_pct": 25.8,
    "weeks_touching": 0,
-   "rsi": 44.9,
+   "rsi": 44.8,
    "rsi_prev": 45.0,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.52,
-   "market_cap": 376859230208,
-   "pe": 20.5,
-   "forward_pe": 11.0,
-   "ps": 4.84,
-   "fcf_yield": -14.3,
+   "vol_ratio": 0.46,
+   "market_cap": 361852665856,
+   "pe": 19.7,
+   "forward_pe": 10.6,
+   "ps": 4.65,
+   "fcf_yield": -14.9,
    "revenue_growth": 37.6,
    "rule40": 88.6,
    "rule40_fcf": -31.6,
@@ -2959,27 +2836,27 @@
    "beta": 1.81,
    "logo": "https://assets.parqet.com/logos/symbol/ORCL",
    "short_pct": 2.8,
-   "days_to_cover": 1.5,
+   "days_to_cover": 1.6,
    "high_debt": true,
    "undervalued": false,
    "squeeze": false,
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 917942,
-   "insider_buy_trans_6m": 15,
-   "insider_sell_shares_6m": 436075,
-   "insider_sell_trans_6m": 4,
+   "insider_buy_shares_6m": 517942,
+   "insider_buy_trans_6m": 14,
+   "insider_sell_shares_6m": 36075,
+   "insider_sell_trans_6m": 3,
    "insider_net_shares_6m": 481867,
    "insider_pct_buy_6m": 0.0,
-   "insider_buy_dollars_3m": 3483800,
+   "insider_buy_dollars_3m": 0,
    "insider_sell_dollars_3m": 0,
-   "insider_net_dollars_3m": 3483800,
-   "insider_buy_trans_3m": 1,
+   "insider_net_dollars_3m": 0,
+   "insider_buy_trans_3m": 0,
    "insider_sell_trans_3m": 0,
-   "insider_buy_shares_3m": 25000,
+   "insider_buy_shares_3m": 0,
    "insider_sell_shares_3m": 0,
-   "insider_avg_buy_price_3m": 139.35,
+   "insider_avg_buy_price_3m": null,
    "insider_avg_sell_price_3m": null,
    "insider_dollars_partial": false,
    "fcf_ttm": -28720000000,
@@ -3008,158 +2885,22 @@
    "pe15y_years": 15,
    "pe10y": 30.7,
    "pe10y_years": 10,
-   "pe15y_vs": 4,
+   "pe15y_vs": 0,
    "fv_growth": 13.2,
    "fv_window": 10,
    "fair_pe": 15.0,
    "fair_value": 123.03,
-   "fv_pct": -2.4,
+   "fv_pct": -6.3,
    "fv_eps": 8.2,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2026-05-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 23.021
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 44.336
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 10.272
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 9.949
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.671
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 22.444
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 19.554
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 2.89
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.467
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 17.087
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 67.357,
-      "yoy": 17.3
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 23.021,
-      "yoy": 36.0
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 44.336,
-      "yoy": 9.5
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 10.272,
-      "yoy": 4.2
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 9.949,
-      "yoy": -3.0
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 1.671,
-      "yoy": -27.6
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 22.444,
-      "yoy": 24.3
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 2.89,
-      "yoy": -25.7
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 19.554,
-      "yoy": 38.1
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 2.467,
-      "yoy": 43.7
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 17.087,
-      "yoy": 37.3
-     }
-    ]
-   },
-   "sma4h": "up",
+   "sma4h": "flat",
    "ttm_high": 250.25,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -52,
-   "pe_ttm_high": 42.7,
-   "put_call": 0.89,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -54,
+   "pe_ttm_high": 42.8,
+   "put_call": 1.18,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    141.4,
     128.23,
     126.16,
     130.67,
@@ -3170,7 +2911,8 @@
     97.52,
     97.18,
     120.46,
-    120.04
+    120.04,
+    115.26
    ],
    "earn_surprise": [
     8.0,
@@ -3183,7 +2925,7 @@
    "est_rev_state": "flat",
    "int_coverage": 5.3,
    "margin_trend": null,
-   "day_change_pct": 1.88,
+   "day_change_pct": -2.08,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -3196,7 +2938,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": 4.1,
+   "pe_vs_own_pct": 0.0,
    "pe_highlight": "green",
    "score": 2,
    "score_raw": 1.5,
@@ -3230,9 +2972,9 @@
     "int_coverage": 5.3,
     "sbc_pct": null
    },
-   "peg_read": 0.83,
+   "peg_read": 0.8,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +4% vs own history \u00b7 FCF yield -14.3% \u00b7 Fwd P/E 11 vs growth 13%",
+   "value_tip": "Value \u2014 P/E +0% vs own history \u00b7 FCF yield -14.9% \u00b7 Fwd P/E 11 vs growth 13%",
    "news": [
     {
      "title": "Michael Burry sends a strong signal to Oracle stock investors",
@@ -3251,22 +2993,299 @@
    ]
   },
   {
+   "ticker": "RDDT",
+   "status": "watch",
+   "close": 115.27,
+   "latest": 107.67,
+   "week_of": "2026-12-21",
+   "mid": 129.26,
+   "lower": 68.28,
+   "upper": 190.24,
+   "dist_to_lower_pct": 57.7,
+   "weeks_touching": 0,
+   "rsi": 44.4,
+   "rsi_prev": 41.5,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.54,
+   "market_cap": 20790401024,
+   "pe": 22.0,
+   "forward_pe": 11.8,
+   "ps": 6.73,
+   "fcf_yield": 3.9,
+   "revenue_growth": 53.0,
+   "rule40": 82.9,
+   "rule40_fcf": 79.3,
+   "ebitda_margin": 29.9,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.01,
+   "cash": 3033432064,
+   "debt": 31409000,
+   "net_cash": 3002023064,
+   "sector": "Communication Services",
+   "name": "Reddit, Inc.",
+   "analyst_rec": "buy",
+   "analyst_mean": 2.18,
+   "analyst_count": 30,
+   "analyst_target": 138.92,
+   "beta": 2.17,
+   "logo": "https://assets.parqet.com/logos/symbol/RDDT",
+   "short_pct": 16.9,
+   "days_to_cover": 4.6,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": true,
+   "insider_data": true,
+   "insider_buying": true,
+   "insider_selling": false,
+   "insider_buy_shares_6m": 520754,
+   "insider_buy_trans_6m": 28,
+   "insider_sell_shares_6m": 422928,
+   "insider_sell_trans_6m": 18,
+   "insider_net_shares_6m": 97826,
+   "insider_pct_buy_6m": 40.3,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 12637482,
+   "insider_net_dollars_3m": -12637482,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 6,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 118209,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 106.91,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 1198116000,
+   "fcf_qoq": 17.6,
+   "fcf_yoy": 98.0,
+   "f13_moves": [
+    {
+     "mgr": "Viking",
+     "action": "EXIT",
+     "shares": -1565518,
+     "dollars": -231477492,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": -231477492,
+   "pe15y": 87.7,
+   "pe15y_years": 1,
+   "pe10y": 87.7,
+   "pe10y_years": 1,
+   "pe15y_vs": -75,
+   "sankey": {
+    "ccy": "USD",
+    "fy_end": "2025-12-31",
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 0.195
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 2.008
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.783
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.783
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.442
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.442
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.087
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.529
+     }
+    ],
+    "nodes": [
+     {
+      "id": "rev",
+      "label": "Revenue",
+      "label_zh": "\u8425\u4e1a\u6536\u5165",
+      "value": 2.203
+     },
+     {
+      "id": "cogs",
+      "label": "Cost of revenue",
+      "label_zh": "\u8425\u4e1a\u6210\u672c",
+      "value": 0.195
+     },
+     {
+      "id": "gp",
+      "label": "Gross profit",
+      "label_zh": "\u6bdb\u5229\u6da6",
+      "value": 2.008
+     },
+     {
+      "id": "rnd",
+      "label": "R&D",
+      "label_zh": "\u7814\u53d1",
+      "value": 0.783
+     },
+     {
+      "id": "sga",
+      "label": "SG&A",
+      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
+      "value": 0.783
+     },
+     {
+      "id": "opinc",
+      "label": "Operating income",
+      "label_zh": "\u8425\u4e1a\u5229\u6da6",
+      "value": 0.442
+     },
+     {
+      "id": "oth",
+      "label": "Interest & other income",
+      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
+      "value": 0.087
+     },
+     {
+      "id": "pre",
+      "label": "Pre-tax income",
+      "label_zh": "\u7a0e\u524d\u5229\u6da6",
+      "value": 0.529
+     },
+     {
+      "id": "net",
+      "label": "Net income",
+      "label_zh": "\u51c0\u5229\u6da6",
+      "value": 0.529
+     }
+    ]
+   },
+   "sma4h": "up",
+   "ttm_high": 263.5,
+   "ttm_high_date": "2026-01-01",
+   "vs_ttm_high": -59,
+   "pe_ttm_high": 53.8,
+   "put_call": 7.41,
+   "put_call_expiry": "2027-01-29..2027-02-19",
+   "spark": [
+    156.14,
+    144.25,
+    91.73,
+    95.1,
+    98.45,
+    85.33,
+    93.83,
+    97.39,
+    94.78,
+    107.84,
+    115.27,
+    107.67
+   ],
+   "earn_surprise": [
+    5.6,
+    29.6,
+    26.1
+   ],
+   "est_rev_pct": 2.1,
+   "est_rev_up": 17,
+   "est_rev_down": 8,
+   "est_rev_state": "up",
+   "shares_3y": 36.8,
+   "margin_trend": 5.4,
+   "day_change_pct": -3.93,
+   "trap_count": 1,
+   "opp_count": 3,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": true,
+   "buyback": false,
+   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.",
+   "pe_vs_own_pct": null,
+   "pe_highlight": "red",
+   "score": 9,
+   "score_raw": 6.0,
+   "score_h": 6.0,
+   "score_tier": "Strongest",
+   "score_na": false,
+   "score_missing": 0,
+   "score_tip": "RDDT scores 9/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 644.3% \u00b7 Gross margin 91.5% (+0.5pp) \u00b7 Margin trend +5.4pp \u00b7 FCF margin 38.8% \u00b7 FCF YoY +98.0% \u00b7 conversion 1.21\u00d7 \u00b7 R40 79 \u00b7 Revenue +53.0% \u00b7 Net cash \u00b7 SBC 12.5% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 6/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    "g",
+    "g",
+    "g",
+    "g",
+    "g",
+    "r"
+   ],
+   "health_tip": "Health \u2014 ROIC 644.3% \u00b7 Gross margin 91.5% (+0.5pp) \u00b7 Margin trend +5.4pp \u00b7 FCF margin 38.8% \u00b7 FCF YoY +98.0% \u00b7 conversion 1.21\u00d7 \u00b7 R40 79 \u00b7 Revenue +53.0% \u00b7 Net cash \u00b7 SBC 12.5% of revenue \u00b7 diluting",
+   "health_vals": {
+    "roic": 644.3,
+    "gm": 91.5,
+    "gm_trend": 0.5,
+    "margin_trend": 5.4,
+    "fcf_margin": 38.8,
+    "fcf_yoy": 98.0,
+    "fcf_conv": 1.21,
+    "r40": 79.3,
+    "rev_growth": 53.0,
+    "earn_surprise": null,
+    "nd_ebitda": -3.25,
+    "int_coverage": null,
+    "sbc_pct": 12.5
+   },
+   "pe_vs_sector_pct": 32.5,
+   "peg_read": 0.47,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E 22 vs sector 17 (+33%) \u00b7 FCF yield 3.9% \u00b7 Fwd P/E 12 vs growth 53%",
+   "news": [
+    {
+     "title": "Musk Says \u201cData Starvation Will Be the Training Challenge Next Year.\u201d That\u2019s Good News for Reddit",
+     "summary": "Key TakeawaysElon Musk, whose SpaceX builds the Grok AI models, wrote on X on Nov. 22 that \u201cdata starvation will be the training challenge\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-12-04T14:37:01+00:00",
+     "url": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v"
+    }
+   ]
+  },
+  {
    "ticker": "AMZN",
    "status": "watch",
    "close": 274.21,
+   "latest": 273.99,
    "week_of": "2026-12-21",
-   "partial_week_dropped": false,
    "mid": 256.55,
+   "lower": 240.39,
    "upper": 272.72,
-   "dist_to_upper_pct": 0.5,
-   "weeks_touching": 1,
-   "rsi": 59.1,
+   "dist_to_lower_pct": 14.0,
+   "weeks_touching": 0,
+   "rsi": 59.0,
    "rsi_prev": 55.4,
    "rsi_dir": "up",
-   "overbought": false,
-   "vol_ratio": 0.68,
-   "market_cap": 2965070413824,
-   "pe": 22.2,
+   "oversold": false,
+   "vol_ratio": 0.61,
+   "market_cap": 2962691457024,
+   "pe": 22.1,
    "forward_pe": 25.1,
    "ps": 3.72,
    "fcf_yield": -1.2,
@@ -3287,8 +3306,8 @@
    "analyst_target": 327.2,
    "beta": 1.46,
    "logo": "https://assets.parqet.com/logos/symbol/AMZN",
-   "short_pct": 1.0,
-   "days_to_cover": 2.3,
+   "short_pct": 1.1,
+   "days_to_cover": 2.5,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -3382,7 +3401,7 @@
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 319.97,
-   "fv_pct": -14.3,
+   "fv_pct": -14.4,
    "fv_eps": 12.8,
    "fv_eps_src": "est",
    "sankey": {
@@ -3511,11 +3530,10 @@
    "ttm_high": 287.2,
    "ttm_high_date": "2026-08-01",
    "vs_ttm_high": -5,
-   "pe_ttm_high": 23.3,
-   "put_call": 0.52,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 23.2,
+   "put_call": 0.64,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    262.43,
     250.0,
     248.0,
     240.35,
@@ -3526,7 +3544,8 @@
     254.52,
     252.39,
     264.38,
-    274.21
+    274.21,
+    273.99
    ],
    "earn_surprise": [
     -3.5,
@@ -3539,7 +3558,7 @@
    "est_rev_state": "flat",
    "int_coverage": 43.8,
    "margin_trend": 2.7,
-   "day_change_pct": 0.35,
+   "day_change_pct": -0.02,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -3552,11 +3571,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "overvalued": false,
-   "screaming_sell": false,
-   "near_screaming_sell": false,
-   "overvalued_tip": null,
-   "pe_vs_own_pct": -71.9,
+   "pe_vs_own_pct": -72.1,
    "pe_highlight": "green",
    "score": 6,
    "score_raw": 4.5,
@@ -3614,23 +3629,23 @@
    "ticker": "CEG",
    "status": "watch",
    "close": 280.65,
-   "latest": 280.65,
+   "latest": 278.82,
    "week_of": "2026-12-21",
    "mid": 265.53,
    "lower": 225.63,
    "upper": 305.42,
-   "dist_to_lower_pct": 24.4,
+   "dist_to_lower_pct": 23.6,
    "weeks_touching": 0,
    "rsi": 53.0,
    "rsi_prev": 51.7,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.6,
-   "market_cap": 98680684544,
-   "pe": 22.6,
-   "forward_pe": 21.0,
-   "ps": 2.88,
-   "fcf_yield": -5.4,
+   "vol_ratio": 0.54,
+   "market_cap": 98035490816,
+   "pe": 22.4,
+   "forward_pe": 20.8,
+   "ps": 2.86,
+   "fcf_yield": -5.5,
    "revenue_growth": 45.4,
    "rule40": 73.1,
    "rule40_fcf": 29.7,
@@ -3690,7 +3705,7 @@
    "pe15y_years": 3,
    "pe10y": 23.3,
    "pe10y_years": 3,
-   "pe15y_vs": -3,
+   "pe15y_vs": -4,
    "sankey": {
     "ccy": "USD",
     "fy_end": "2025-12-31",
@@ -3806,11 +3821,10 @@
    "ttm_high": 378.5,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -26,
-   "pe_ttm_high": 30.5,
-   "put_call": 0.7,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 30.4,
+   "put_call": 0.45,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    297.62,
     270.96,
     253.06,
     261.98,
@@ -3821,7 +3835,8 @@
     248.05,
     225.93,
     273.67,
-    280.65
+    280.65,
+    278.82
    ],
    "earn_surprise": [
     30.1,
@@ -3834,7 +3849,7 @@
    "est_rev_state": "up",
    "int_coverage": 7.9,
    "margin_trend": 3.8,
-   "day_change_pct": -0.36,
+   "day_change_pct": 1.37,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -3881,32 +3896,32 @@
     "int_coverage": 7.9,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 15.9,
-   "peg_read": 0.84,
+   "pe_vs_sector_pct": 14.9,
+   "peg_read": 0.83,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 23 vs sector 20 (+16%) \u00b7 FCF yield -5.4% \u00b7 Fwd P/E 21 vs growth 45%",
+   "value_tip": "Value \u2014 P/E 22 vs sector 20 (+15%) \u00b7 FCF yield -5.5% \u00b7 Fwd P/E 21 vs growth 45%",
    "news": []
   },
   {
    "ticker": "CAT",
    "status": "watch",
    "close": 588.78,
-   "latest": 588.78,
+   "latest": 584.0,
    "week_of": "2026-12-21",
    "mid": 697.08,
    "lower": 446.37,
    "upper": 947.78,
-   "dist_to_lower_pct": 31.9,
+   "dist_to_lower_pct": 30.8,
    "weeks_touching": 0,
    "rsi": 39.8,
    "rsi_prev": 37.7,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.58,
-   "market_cap": 269422313472,
-   "pe": 23.1,
-   "forward_pe": 18.3,
-   "ps": 3.46,
+   "vol_ratio": 0.52,
+   "market_cap": 267235000320,
+   "pe": 22.9,
+   "forward_pe": 18.1,
+   "ps": 3.44,
    "fcf_yield": 1.5,
    "revenue_growth": 17.3,
    "rule40": 39.1,
@@ -3967,157 +3982,22 @@
    "pe15y_years": 14,
    "pe10y": 17.0,
    "pe10y_years": 10,
-   "pe15y_vs": 41,
+   "pe15y_vs": 40,
    "fv_growth": 28.8,
    "fv_window": 10,
    "fair_pe": 25.0,
    "fair_value": 676.36,
-   "fv_pct": -12.9,
+   "fv_pct": -13.7,
    "fv_eps": 27.05,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 46.111
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 21.478
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 2.148
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 6.985
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 1.194
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 11.151
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 11.151
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.39
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 2.768
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 8.773
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 67.589,
-      "yoy": 4.3
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 46.111,
-      "yoy": 11.2
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 21.478,
-      "yoy": -7.9
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 2.148,
-      "yoy": 1.9
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 6.985,
-      "yoy": 4.8
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 1.194,
-      "yoy": -19.2
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 11.151,
-      "yoy": -14.7
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 0.39
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 11.541,
-      "yoy": -13.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 2.768,
-      "yoy": 5.3
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 8.773,
-      "yoy": -18.3
-     }
-    ]
-   },
    "sma4h": "up",
    "ttm_high": 1073.46,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -45,
+   "vs_ttm_high": -46,
    "pe_ttm_high": 42.1,
-   "put_call": 1.29,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.96,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    798.57,
     729.03,
     685.37,
     622.75,
@@ -4128,7 +4008,8 @@
     586.44,
     530.0,
     571.11,
-    588.78
+    588.78,
+    584.0
    ],
    "earn_surprise": [
     2.4,
@@ -4141,7 +4022,7 @@
    "est_rev_state": "flat",
    "int_coverage": 24.0,
    "margin_trend": null,
-   "day_change_pct": 0.41,
+   "day_change_pct": -0.39,
    "trap_count": 0,
    "opp_count": 1,
    "trap_flag": false,
@@ -4154,7 +4035,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": 40.9,
+   "pe_vs_own_pct": 39.6,
    "pe_highlight": "red",
    "score": 4,
    "score_raw": 2.5,
@@ -4188,307 +4069,31 @@
     "int_coverage": 24.0,
     "sbc_pct": null
    },
-   "peg_read": 0.73,
+   "peg_read": 0.72,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +41% vs own history \u00b7 FCF yield 1.5% \u00b7 Fwd P/E 18 vs growth 29%",
+   "value_tip": "Value \u2014 P/E +40% vs own history \u00b7 FCF yield 1.5% \u00b7 Fwd P/E 18 vs growth 29%",
    "news": []
-  },
-  {
-   "ticker": "RDDT",
-   "status": "watch",
-   "close": 115.27,
-   "latest": 115.27,
-   "week_of": "2026-12-21",
-   "mid": 129.26,
-   "lower": 68.28,
-   "upper": 190.24,
-   "dist_to_lower_pct": 68.8,
-   "weeks_touching": 0,
-   "rsi": 44.4,
-   "rsi_prev": 41.5,
-   "rsi_dir": "up",
-   "oversold": false,
-   "vol_ratio": 0.61,
-   "market_cap": 22257913856,
-   "pe": 23.5,
-   "forward_pe": 12.7,
-   "ps": 7.21,
-   "fcf_yield": 3.6,
-   "revenue_growth": 53.0,
-   "rule40": 82.9,
-   "rule40_fcf": 79.3,
-   "ebitda_margin": 29.9,
-   "r40_driver": "growth",
-   "debt_to_equity": 0.01,
-   "cash": 3033432064,
-   "debt": 31409000,
-   "net_cash": 3002023064,
-   "sector": "Communication Services",
-   "name": "Reddit, Inc.",
-   "analyst_rec": "buy",
-   "analyst_mean": 2.18,
-   "analyst_count": 30,
-   "analyst_target": 138.92,
-   "beta": 2.17,
-   "logo": "https://assets.parqet.com/logos/symbol/RDDT",
-   "short_pct": 16.9,
-   "days_to_cover": 4.6,
-   "high_debt": false,
-   "undervalued": false,
-   "squeeze": true,
-   "insider_data": true,
-   "insider_buying": true,
-   "insider_selling": false,
-   "insider_buy_shares_6m": 503446,
-   "insider_buy_trans_6m": 27,
-   "insider_sell_shares_6m": 405620,
-   "insider_sell_trans_6m": 17,
-   "insider_net_shares_6m": 97826,
-   "insider_pct_buy_6m": 38.9,
-   "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 13182823,
-   "insider_net_dollars_3m": -13182823,
-   "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 6,
-   "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 118209,
-   "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 111.52,
-   "insider_dollars_partial": false,
-   "fcf_ttm": 1198116000,
-   "fcf_qoq": 17.6,
-   "fcf_yoy": 98.0,
-   "f13_moves": [
-    {
-     "mgr": "Viking",
-     "action": "EXIT",
-     "shares": -1565518,
-     "dollars": -231477492,
-     "pct": null,
-     "period": "2026-09-30"
-    }
-   ],
-   "f13_net_dollars": -231477492,
-   "pe15y": 87.7,
-   "pe15y_years": 1,
-   "pe10y": 87.7,
-   "pe10y_years": 1,
-   "pe15y_vs": -73,
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 0.195
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 2.008
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.783
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.783
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.442
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.442
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.087
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.529
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 2.203
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 0.195
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 2.008
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 0.783
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 0.783
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 0.442
-     },
-     {
-      "id": "oth",
-      "label": "Interest & other income",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u6536\u5165",
-      "value": 0.087
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 0.529
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 0.529
-     }
-    ]
-   },
-   "sma4h": "up",
-   "ttm_high": 263.5,
-   "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -56,
-   "pe_ttm_high": 53.7,
-   "put_call": 0.66,
-   "put_call_expiry": "2027-01-22..2027-02-19",
-   "spark": [
-    159.91,
-    156.14,
-    144.25,
-    91.73,
-    95.1,
-    98.45,
-    85.33,
-    93.83,
-    97.39,
-    94.78,
-    107.84,
-    115.27
-   ],
-   "earn_surprise": [
-    5.6,
-    29.6,
-    26.1
-   ],
-   "est_rev_pct": 2.1,
-   "est_rev_up": 17,
-   "est_rev_down": 8,
-   "est_rev_state": "up",
-   "shares_3y": 36.8,
-   "margin_trend": 5.4,
-   "day_change_pct": -0.16,
-   "trap_count": 1,
-   "opp_count": 3,
-   "trap_flag": false,
-   "opp_flag": false,
-   "trap_tip": null,
-   "opp_tip": null,
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": true,
-   "buyback": false,
-   "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.",
-   "pe_vs_own_pct": null,
-   "pe_highlight": "red",
-   "score": 9,
-   "score_raw": 6.0,
-   "score_h": 6.0,
-   "score_tier": "Strongest",
-   "score_na": false,
-   "score_missing": 0,
-   "score_tip": "RDDT scores 9/10 \u2014 Strongest (company quality).\nHealth dots: ROIC 644.3% \u00b7 Gross margin 91.5% (+0.5pp) \u00b7 Margin trend +5.4pp \u00b7 FCF margin 38.8% \u00b7 FCF YoY +98.0% \u00b7 conversion 1.21\u00d7 \u00b7 R40 79 \u00b7 Revenue +53.0% \u00b7 Net cash \u00b7 SBC 12.5% of revenue \u00b7 diluting\n\ud83d\udca7 Diluting shareholders \u2014 shares outstanding up 36.8% over 3 years, so each share owns a smaller slice of the company.\nScore scaled to /10 from the 7 quality points (raw 6/7). Value vs price is the separate Value pill.",
-   "health_dots": [
-    "g",
-    "g",
-    "g",
-    "g",
-    "g",
-    "g",
-    "r"
-   ],
-   "health_tip": "Health \u2014 ROIC 644.3% \u00b7 Gross margin 91.5% (+0.5pp) \u00b7 Margin trend +5.4pp \u00b7 FCF margin 38.8% \u00b7 FCF YoY +98.0% \u00b7 conversion 1.21\u00d7 \u00b7 R40 79 \u00b7 Revenue +53.0% \u00b7 Net cash \u00b7 SBC 12.5% of revenue \u00b7 diluting",
-   "health_vals": {
-    "roic": 644.3,
-    "gm": 91.5,
-    "gm_trend": 0.5,
-    "margin_trend": 5.4,
-    "fcf_margin": 38.8,
-    "fcf_yoy": 98.0,
-    "fcf_conv": 1.21,
-    "r40": 79.3,
-    "rev_growth": 53.0,
-    "earn_surprise": null,
-    "nd_ebitda": -3.25,
-    "int_coverage": null,
-    "sbc_pct": 12.5
-   },
-   "pe_vs_sector_pct": 41.6,
-   "peg_read": 0.51,
-   "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 24 vs sector 17 (+42%) \u00b7 FCF yield 3.6% \u00b7 Fwd P/E 13 vs growth 53%",
-   "news": [
-    {
-     "title": "Musk Says \u201cData Starvation Will Be the Training Challenge Next Year.\u201d That\u2019s Good News for Reddit",
-     "summary": "Key TakeawaysElon Musk, whose SpaceX builds the Grok AI models, wrote on X on Nov. 22 that \u201cdata starvation will be the training challenge\u2026",
-     "provider": "TIKR",
-     "pubDate": "2026-12-04T14:37:01+00:00",
-     "url": "https://www.tikr.com/blog/musk-says-data-starvation-will-be-the-training-challenge-next-year-thats-good-news-for-reddit?ref=yahoofinance&tlnk=yf-261204-jwmg9x4v"
-    }
-   ]
   },
   {
    "ticker": "SOFI",
    "status": "watch",
    "close": 13.36,
-   "latest": 13.36,
+   "latest": 12.78,
    "week_of": "2026-12-21",
    "mid": 15.57,
    "lower": 11.42,
    "upper": 19.72,
-   "dist_to_lower_pct": 17.0,
+   "dist_to_lower_pct": 11.9,
    "weeks_touching": 0,
    "rsi": 39.1,
    "rsi_prev": 37.8,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.76,
-   "market_cap": 17339146240,
-   "pe": 24.3,
-   "forward_pe": 14.9,
-   "ps": 3.7,
+   "vol_ratio": 0.67,
+   "market_cap": 16586399744,
+   "pe": 23.2,
+   "forward_pe": 14.2,
+   "ps": 3.54,
    "revenue_growth": 43.9,
    "debt_to_equity": 0.35,
    "cash": 2845937920,
@@ -4512,19 +4117,19 @@
    "insider_selling": false,
    "insider_buy_shares_6m": 1819149,
    "insider_buy_trans_6m": 22,
-   "insider_sell_shares_6m": 71782,
-   "insider_sell_trans_6m": 6,
-   "insider_net_shares_6m": 1747367,
+   "insider_sell_shares_6m": 81652,
+   "insider_sell_trans_6m": 7,
+   "insider_net_shares_6m": 1737497,
    "insider_pct_buy_6m": 10.4,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 285126,
-   "insider_net_dollars_3m": -285126,
+   "insider_sell_dollars_3m": 414016,
+   "insider_net_dollars_3m": -414016,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 2,
+   "insider_sell_trans_3m": 3,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 20715,
+   "insider_sell_shares_3m": 30585,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 13.76,
+   "insider_avg_sell_price_3m": 13.54,
    "insider_dollars_partial": false,
    "fcf_ttm": -10545926000,
    "fcf_qoq": -19.8,
@@ -4535,32 +4140,10 @@
    "pe15y_years": 2,
    "pe10y": 53.3,
    "pe10y_years": 2,
-   "pe15y_vs": -54,
+   "pe15y_vs": -56,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "opex",
-      "value": 3.087
-     },
-     {
-      "from": "rev",
-      "to": "pre",
-      "value": 0.526
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.045
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.481
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -4592,17 +4175,38 @@
       "label_zh": "\u51c0\u5229\u6da6",
       "value": 0.481
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "opex",
+      "value": 3.087
+     },
+     {
+      "from": "rev",
+      "to": "pre",
+      "value": 0.526
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.045
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.481
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 29.86,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -55,
-   "pe_ttm_high": 54.3,
-   "put_call": 0.73,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -57,
+   "pe_ttm_high": 54.2,
+   "put_call": 1.01,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    15.8,
     14.55,
     14.61,
     16.76,
@@ -4613,7 +4217,8 @@
     12.94,
     12.74,
     13.13,
-    13.36
+    13.36,
+    12.78
    ],
    "earn_surprise": [
     7.5,
@@ -4625,7 +4230,7 @@
    "est_rev_down": 0,
    "est_rev_state": "up",
    "margin_trend": null,
-   "day_change_pct": 0.41,
+   "day_change_pct": -2.81,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -4672,32 +4277,32 @@
     "int_coverage": null,
     "sbc_pct": 6.1
    },
-   "pe_vs_sector_pct": 85.5,
-   "peg_read": 0.6,
+   "pe_vs_sector_pct": 77.1,
+   "peg_read": 0.57,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 24 vs sector 13 (+85%) \u00b7 Fwd P/E 15 vs growth 44%",
+   "value_tip": "Value \u2014 P/E 23 vs sector 13 (+77%) \u00b7 Fwd P/E 14 vs growth 44%",
    "news": []
   },
   {
    "ticker": "MSFT",
    "status": "watch",
    "close": 466.63,
-   "latest": 466.63,
+   "latest": 461.84,
    "week_of": "2026-12-21",
    "mid": 498.3,
    "lower": 441.14,
    "upper": 555.47,
-   "dist_to_lower_pct": 5.8,
+   "dist_to_lower_pct": 4.7,
    "weeks_touching": 0,
    "rsi": 47.8,
    "rsi_prev": 44.1,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.62,
-   "market_cap": 3465285206016,
-   "pe": 24.4,
-   "forward_pe": 19.3,
-   "ps": 10.0,
+   "vol_ratio": 0.56,
+   "market_cap": 3429713575936,
+   "pe": 24.1,
+   "forward_pe": 19.0,
+   "ps": 9.9,
    "fcf_yield": 0.1,
    "revenue_growth": 18.8,
    "rule40": 78.2,
@@ -4798,12 +4403,12 @@
    "pe15y_years": 15,
    "pe10y": 34.5,
    "pe10y_years": 10,
-   "pe15y_vs": -8,
+   "pe15y_vs": -9,
    "fv_growth": 23.1,
    "fv_window": 10,
    "fair_pe": 23.1,
    "fair_value": 463.91,
-   "fv_pct": 0.6,
+   "fv_pct": -0.4,
    "fv_eps": 20.08,
    "fv_eps_src": "est",
    "sankey": {
@@ -4933,10 +4538,9 @@
    "ttm_high_date": "2026-11-01",
    "vs_ttm_high": -17,
    "pe_ttm_high": 29.2,
-   "put_call": 0.65,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.31,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    534.04,
     528.03,
     523.5,
     520.9,
@@ -4947,7 +4551,8 @@
     450.0,
     439.91,
     452.15,
-    466.63
+    466.63,
+    461.84
    ],
    "earn_surprise": [
     3.6,
@@ -4961,7 +4566,7 @@
    "int_coverage": 55.4,
    "shares_3y": -0.3,
    "margin_trend": 7.9,
-   "day_change_pct": 1.4,
+   "day_change_pct": -0.41,
    "trap_count": 0,
    "opp_count": 2,
    "trap_flag": false,
@@ -4974,7 +4579,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -8.3,
+   "pe_vs_own_pct": -9.4,
    "pe_highlight": null,
    "score": 6,
    "score_raw": 4.0,
@@ -5008,31 +4613,31 @@
     "int_coverage": 55.4,
     "sbc_pct": 3.6
    },
-   "peg_read": 0.84,
+   "peg_read": 0.82,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -8% vs own history \u00b7 FCF yield 0.1% \u00b7 Fwd P/E 19 vs growth 23%",
+   "value_tip": "Value \u2014 P/E -9% vs own history \u00b7 FCF yield 0.1% \u00b7 Fwd P/E 19 vs growth 23%",
    "news": []
   },
   {
    "ticker": "META",
    "status": "watch",
    "close": 736.89,
-   "latest": 736.89,
+   "latest": 722.07,
    "week_of": "2026-12-21",
    "mid": 650.89,
    "lower": 529.84,
    "upper": 771.93,
-   "dist_to_lower_pct": 39.1,
+   "dist_to_lower_pct": 36.3,
    "weeks_touching": 0,
    "rsi": 59.8,
    "rsi_prev": 57.7,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.49,
-   "market_cap": 1883668611072,
-   "pe": 25.1,
-   "forward_pe": 20.7,
-   "ps": 7.8,
+   "vol_ratio": 0.43,
+   "market_cap": 1845785001984,
+   "pe": 24.6,
+   "forward_pe": 20.3,
+   "ps": 7.64,
    "fcf_yield": 0.9,
    "revenue_growth": 26.1,
    "rule40": 74.2,
@@ -5052,7 +4657,7 @@
    "beta": 1.26,
    "logo": "https://assets.parqet.com/logos/symbol/META",
    "short_pct": 2.5,
-   "days_to_cover": 3.1,
+   "days_to_cover": 3.2,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -5066,14 +4671,14 @@
    "insider_net_shares_6m": 1129636,
    "insider_pct_buy_6m": 43.7,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 39360220,
-   "insider_net_dollars_3m": -39360220,
+   "insider_sell_dollars_3m": 38179254,
+   "insider_net_dollars_3m": -38179254,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 19,
+   "insider_sell_trans_3m": 18,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 61993,
+   "insider_sell_shares_3m": 60418,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 634.91,
+   "insider_avg_sell_price_3m": 631.92,
    "insider_dollars_partial": false,
    "fcf_ttm": 28649000000,
    "fcf_qoq": -30.1,
@@ -5157,64 +4762,17 @@
    "pe15y_years": 14,
    "pe10y": 25.8,
    "pe10y_years": 10,
-   "pe15y_vs": -16,
+   "pe15y_vs": -18,
    "fv_growth": 21.5,
    "fv_window": 10,
    "fair_pe": 21.5,
    "fair_value": 623.47,
-   "fv_pct": 18.2,
+   "fv_pct": 15.8,
    "fv_eps": 29.0,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 36.175
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 164.791
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 57.372
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 24.143
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 83.276
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 83.276
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 2.656
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 25.474
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 60.458
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -5286,17 +4844,63 @@
       "value": 60.458,
       "yoy": -3.1
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 36.175
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 164.791
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 57.372
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 24.143
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 83.276
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 83.276
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 2.656
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 25.474
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 60.458
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 779.82,
    "ttm_high_date": "2026-09-01",
-   "vs_ttm_high": -6,
+   "vs_ttm_high": -7,
    "pe_ttm_high": 26.6,
-   "put_call": 1.05,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 1.1,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    718.12,
     708.79,
     642.13,
     614.52,
@@ -5307,7 +4911,8 @@
     625.22,
     686.82,
     712.46,
-    736.89
+    736.89,
+    722.07
    ],
    "earn_surprise": [
     -29.3,
@@ -5320,7 +4925,7 @@
    "est_rev_state": "down",
    "int_coverage": 74.8,
    "margin_trend": -19.7,
-   "day_change_pct": 0.91,
+   "day_change_pct": -0.97,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -5333,7 +4938,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -16.3,
+   "pe_vs_own_pct": -18.0,
    "pe_highlight": "red",
    "score": 5,
    "score_raw": 3.5,
@@ -5367,9 +4972,9 @@
     "int_coverage": 74.8,
     "sbc_pct": 11.2
    },
-   "peg_read": 0.96,
+   "peg_read": 0.94,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -16% vs own history \u00b7 FCF yield 0.9% \u00b7 Fwd P/E 21 vs growth 22%",
+   "value_tip": "Value \u2014 P/E -18% vs own history \u00b7 FCF yield 0.9% \u00b7 Fwd P/E 20 vs growth 22%",
    "news": [
     {
      "title": "Meta\u2019s Muse Puts Britain\u2019s Banks on the Offensive Over AI Agents",
@@ -5384,23 +4989,23 @@
    "ticker": "GRAB",
    "status": "watch",
    "close": 2.75,
-   "latest": 2.75,
+   "latest": 2.67,
    "week_of": "2026-12-21",
    "mid": 3.06,
    "lower": 2.43,
    "upper": 3.68,
-   "dist_to_lower_pct": 13.2,
+   "dist_to_lower_pct": 9.9,
    "weeks_touching": 0,
    "rsi": 41.0,
    "rsi_prev": 40.3,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.87,
-   "market_cap": 11101750272,
-   "pe": 27.5,
-   "forward_pe": 17.5,
-   "ps": 2.8,
-   "fcf_yield": 7.1,
+   "vol_ratio": 0.77,
+   "market_cap": 10778789888,
+   "pe": 26.7,
+   "forward_pe": 17.0,
+   "ps": 2.72,
+   "fcf_yield": 7.3,
    "revenue_growth": 27.4,
    "rule40": 38.6,
    "rule40_fcf": 47.2,
@@ -5452,55 +5057,8 @@
    "pe10y": null,
    "pe10y_years": 0,
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 1.914
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 1.456
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 0.428
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 0.826
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 0.202
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 0.202
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.067
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.069
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 0.2
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -5562,17 +5120,63 @@
       "label_zh": "\u51c0\u5229\u6da6",
       "value": 0.2
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 1.914
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 1.456
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 0.428
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 0.826
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 0.202
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 0.202
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.067
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.069
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 0.2
+     }
     ]
    },
-   "sma4h": "down",
+   "sma4h": "flat",
    "ttm_high": 5.36,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -49,
+   "vs_ttm_high": -50,
    "pe_ttm_high": 53.6,
-   "put_call": 0.11,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.34,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    3.19,
     2.94,
     2.79,
     2.71,
@@ -5583,7 +5187,8 @@
     2.79,
     2.79,
     2.72,
-    2.75
+    2.75,
+    2.67
    ],
    "earn_surprise": [
     -55.0,
@@ -5596,7 +5201,7 @@
    "est_rev_state": "down",
    "int_coverage": 4.8,
    "margin_trend": -0.3,
-   "day_change_pct": 2.61,
+   "day_change_pct": -1.48,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -5643,32 +5248,32 @@
     "int_coverage": 4.8,
     "sbc_pct": 5.9
    },
-   "pe_vs_sector_pct": -9.8,
-   "peg_read": 0.7,
+   "pe_vs_sector_pct": -12.5,
+   "peg_read": 0.68,
    "value_verdict": "cheap",
-   "value_tip": "Value \u2014 P/E 28 vs sector 30 (-10%) \u00b7 FCF yield 7.1% \u00b7 Fwd P/E 18 vs growth 27%",
+   "value_tip": "Value \u2014 P/E 27 vs sector 30 (-12%) \u00b7 FCF yield 7.3% \u00b7 Fwd P/E 17 vs growth 27%",
    "news": []
   },
   {
    "ticker": "ASML",
    "status": "watch",
    "close": 1344.54,
-   "latest": 1344.54,
+   "latest": 1375.28,
    "week_of": "2026-12-21",
    "mid": 1574.76,
    "lower": 1185.34,
    "upper": 1964.19,
-   "dist_to_lower_pct": 13.4,
+   "dist_to_lower_pct": 16.0,
    "weeks_touching": 0,
    "rsi": 41.2,
    "rsi_prev": 45.0,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.71,
-   "market_cap": 518209568768,
-   "pe": 33.2,
-   "forward_pe": 21.0,
-   "ps": 13.13,
+   "vol_ratio": 0.62,
+   "market_cap": 530057297920,
+   "pe": 33.8,
+   "forward_pe": 21.5,
+   "ps": 13.43,
    "fcf_yield": 2.0,
    "revenue_growth": 55.2,
    "rule40": 96.2,
@@ -5683,8 +5288,8 @@
    "name": "ASML Holding N.V.",
    "analyst_rec": "strong_buy",
    "analyst_mean": 1.37,
-   "analyst_count": 16,
-   "analyst_target": 1969.89,
+   "analyst_count": 17,
+   "analyst_target": 1953.56,
    "beta": 1.37,
    "logo": "https://assets.parqet.com/logos/symbol/ASML",
    "short_pct": 0.8,
@@ -5755,12 +5360,12 @@
    "pe15y_years": 15,
    "pe10y": 38.4,
    "pe10y_years": 10,
-   "pe15y_vs": -13,
+   "pe15y_vs": -11,
    "fv_growth": 24.3,
    "fv_window": 10,
    "fair_pe": 24.3,
    "fair_value": 1007.44,
-   "fv_pct": 33.5,
+   "fv_pct": 36.5,
    "fv_eps": 41.46,
    "fv_eps_src": "est",
    "sankey": {
@@ -5874,15 +5479,14 @@
      }
     ]
    },
-   "sma4h": "up",
+   "sma4h": "flat",
    "ttm_high": 1999.96,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -33,
-   "pe_ttm_high": 49.4,
-   "put_call": 0.72,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -31,
+   "pe_ttm_high": 49.2,
+   "put_call": 1.04,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    1777.99,
     1639.36,
     1569.73,
     1565.9,
@@ -5893,7 +5497,8 @@
     1323.35,
     1313.11,
     1434.43,
-    1344.54
+    1344.54,
+    1375.28
    ],
    "earn_surprise": [
     9.9,
@@ -5907,7 +5512,7 @@
    "int_coverage": 97.4,
    "shares_3y": -2.3,
    "margin_trend": 10.1,
-   "day_change_pct": -1.5,
+   "day_change_pct": -1.91,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -5920,7 +5525,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -12.9,
+   "pe_vs_own_pct": -11.3,
    "pe_highlight": null,
    "score": 10,
    "score_raw": 7.0,
@@ -5954,9 +5559,9 @@
     "int_coverage": 97.4,
     "sbc_pct": 0.6
    },
-   "peg_read": 0.86,
+   "peg_read": 0.88,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -13% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 21 vs growth 24%",
+   "value_tip": "Value \u2014 P/E -11% vs own history \u00b7 FCF yield 2.0% \u00b7 Fwd P/E 22 vs growth 24%",
    "news": [
     {
      "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer\u2019s AI Chip Ramp",
@@ -5978,23 +5583,23 @@
    "ticker": "VRT",
    "status": "watch",
    "close": 185.55,
-   "latest": 185.55,
+   "latest": 183.45,
    "week_of": "2026-12-21",
    "mid": 222.62,
    "lower": 143.98,
    "upper": 301.26,
-   "dist_to_lower_pct": 28.9,
+   "dist_to_lower_pct": 27.4,
    "weeks_touching": 0,
-   "rsi": 42.4,
-   "rsi_prev": 43.4,
+   "rsi": 42.3,
+   "rsi_prev": 43.3,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.56,
-   "market_cap": 71447961600,
-   "pe": 37.3,
-   "forward_pe": 18.7,
-   "ps": 5.45,
-   "fcf_yield": 4.1,
+   "vol_ratio": 0.51,
+   "market_cap": 70639329280,
+   "pe": 34.3,
+   "forward_pe": 18.6,
+   "ps": 5.39,
+   "fcf_yield": 4.2,
    "revenue_growth": 61.2,
    "rule40": 85.5,
    "rule40_fcf": 83.8,
@@ -6020,21 +5625,21 @@
    "insider_data": true,
    "insider_buying": true,
    "insider_selling": false,
-   "insider_buy_shares_6m": 137035,
-   "insider_buy_trans_6m": 13,
-   "insider_sell_shares_6m": 15287,
-   "insider_sell_trans_6m": 1,
-   "insider_net_shares_6m": 121748,
-   "insider_pct_buy_6m": 16.7,
+   "insider_buy_shares_6m": 244594,
+   "insider_buy_trans_6m": 4,
+   "insider_sell_shares_6m": 122878,
+   "insider_sell_trans_6m": 2,
+   "insider_net_shares_6m": 121716,
+   "insider_pct_buy_6m": 29.7,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 0,
-   "insider_net_dollars_3m": 0,
+   "insider_sell_dollars_3m": 19656162,
+   "insider_net_dollars_3m": -19656162,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 0,
+   "insider_sell_trans_3m": 1,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 0,
+   "insider_sell_shares_3m": 107591,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": null,
+   "insider_avg_sell_price_3m": 182.69,
    "insider_dollars_partial": false,
    "fcf_ttm": 3114200000,
    "fcf_qoq": 7.5,
@@ -6045,146 +5650,22 @@
    "pe15y_years": 4,
    "pe10y": 61.6,
    "pe10y_years": 4,
-   "pe15y_vs": -39,
+   "pe15y_vs": -44,
    "fv_growth": 72.7,
    "fv_window": 5,
    "fair_pe": 25.0,
    "fair_value": 179.77,
-   "fv_pct": 3.2,
+   "fv_pct": 2.0,
    "fv_eps": 7.19,
    "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 6.515
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 3.715
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 1.618
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 0.201
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.896
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.742
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.154
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.409
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.333
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 10.23,
-      "yoy": 27.7
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 6.515,
-      "yoy": 28.3
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 3.715,
-      "yoy": 26.6
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 1.618,
-      "yoy": 17.8
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 0.201,
-      "yoy": 12.9
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 1.896,
-      "yoy": 37.2
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 0.154,
-      "yoy": -75.0
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 1.742,
-      "yoy": 127.7
-     },
-     {
-      "id": "tax",
-      "label": "Tax",
-      "label_zh": "\u6240\u5f97\u7a0e",
-      "value": 0.409,
-      "yoy": 51.5
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 1.333,
-      "yoy": 169.3
-     }
-    ]
-   },
-   "sma4h": "up",
+   "sma4h": "flat",
    "ttm_high": 379.93,
    "ttm_high_date": "2026-05-01",
-   "vs_ttm_high": -51,
-   "pe_ttm_high": 76.4,
-   "put_call": 0.9,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -52,
+   "pe_ttm_high": 71.0,
+   "put_call": 1.97,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    242.65,
     206.31,
     194.22,
     232.38,
@@ -6195,7 +5676,8 @@
     191.54,
     172.29,
     191.81,
-    185.55
+    185.55,
+    183.45
    ],
    "earn_surprise": [
     21.2,
@@ -6208,7 +5690,7 @@
    "est_rev_state": "up",
    "int_coverage": 21.2,
    "margin_trend": null,
-   "day_change_pct": -0.76,
+   "day_change_pct": -2.2,
    "trap_count": 0,
    "opp_count": 3,
    "trap_flag": false,
@@ -6255,32 +5737,228 @@
     "int_coverage": 21.2,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 40.8,
-   "peg_read": 0.75,
+   "pe_vs_sector_pct": 29.4,
+   "peg_read": 0.74,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 37 vs sector 26 (+41%) \u00b7 FCF yield 4.1% \u00b7 Fwd P/E 19 vs growth 73%",
+   "value_tip": "Value \u2014 P/E 34 vs sector 26 (+29%) \u00b7 FCF yield 4.2% \u00b7 Fwd P/E 19 vs growth 73%",
    "news": []
+  },
+  {
+   "ticker": "AVGO",
+   "status": "watch",
+   "close": 398.38,
+   "latest": 397.98,
+   "week_of": "2026-12-21",
+   "mid": 348.43,
+   "lower": 289.44,
+   "upper": 407.42,
+   "dist_to_lower_pct": 37.5,
+   "weeks_touching": 0,
+   "rsi": 58.4,
+   "rsi_prev": 57.3,
+   "rsi_dir": "up",
+   "oversold": false,
+   "vol_ratio": 0.62,
+   "market_cap": 1903926968320,
+   "pe": 42.7,
+   "forward_pe": 12.9,
+   "ps": 17.87,
+   "fcf_yield": 1.7,
+   "revenue_growth": 96.7,
+   "rule40": 156.7,
+   "rule40_fcf": 127.9,
+   "ebitda_margin": 60.0,
+   "r40_driver": "growth",
+   "debt_to_equity": 0.52,
+   "cash": 29607999488,
+   "debt": 58382000128,
+   "net_cash": -28774000640,
+   "sector": "Technology",
+   "name": "Broadcom Inc.",
+   "analyst_rec": "strong_buy",
+   "analyst_mean": 1.29,
+   "analyst_count": 47,
+   "analyst_target": 502.07,
+   "beta": 1.5,
+   "logo": "https://assets.parqet.com/logos/symbol/AVGO",
+   "short_pct": 1.4,
+   "days_to_cover": 2.2,
+   "high_debt": false,
+   "undervalued": false,
+   "squeeze": false,
+   "insider_data": true,
+   "insider_buying": false,
+   "insider_selling": true,
+   "insider_buy_shares_6m": 83156,
+   "insider_buy_trans_6m": 3,
+   "insider_sell_shares_6m": 846768,
+   "insider_sell_trans_6m": 11,
+   "insider_net_shares_6m": -763612,
+   "insider_pct_buy_6m": 0.0,
+   "insider_buy_dollars_3m": 0,
+   "insider_sell_dollars_3m": 276211997,
+   "insider_net_dollars_3m": -276211997,
+   "insider_buy_trans_3m": 0,
+   "insider_sell_trans_3m": 6,
+   "insider_buy_shares_3m": 0,
+   "insider_sell_shares_3m": 768276,
+   "insider_avg_buy_price_3m": null,
+   "insider_avg_sell_price_3m": 359.52,
+   "insider_dollars_partial": false,
+   "fcf_ttm": 39403000000,
+   "fcf_qoq": 20.3,
+   "fcf_yoy": 94.5,
+   "f13_moves": [
+    {
+     "mgr": "Coatue",
+     "action": "ADD",
+     "shares": 819619,
+     "dollars": 291079504,
+     "pct": 14.0,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Cohen",
+     "action": "TRIM",
+     "shares": -573000,
+     "dollars": -203495228,
+     "pct": -56.0,
+     "period": "2026-09-30"
+    },
+    {
+     "mgr": "Tepper",
+     "action": "EXIT",
+     "shares": -150000,
+     "dollars": -53271002,
+     "pct": null,
+     "period": "2026-09-30"
+    }
+   ],
+   "f13_net_dollars": 34313274,
+   "pe15y": 40.8,
+   "pe15y_years": 10,
+   "pe10y": 40.8,
+   "pe10y_years": 10,
+   "pe15y_vs": 5,
+   "fv_growth": 27.9,
+   "fv_window": 10,
+   "fair_pe": 25.0,
+   "fair_value": 493.79,
+   "fv_pct": -19.4,
+   "fv_eps": 19.75,
+   "fv_eps_src": "est",
+   "sma4h": "up",
+   "ttm_high": 495.0,
+   "ttm_high_date": "2026-06-01",
+   "vs_ttm_high": -20,
+   "pe_ttm_high": 53.1,
+   "put_call": 0.71,
+   "put_call_expiry": "2027-01-29..2027-02-19",
+   "spark": [
+    328.14,
+    321.09,
+    325.48,
+    293.15,
+    346.37,
+    303.85,
+    311.76,
+    316.6,
+    350.15,
+    390.33,
+    398.38,
+    397.98
+   ],
+   "earn_surprise": [
+    2.1,
+    1.7,
+    1.3
+   ],
+   "est_rev_pct": 2.0,
+   "est_rev_up": 1,
+   "est_rev_down": 3,
+   "est_rev_state": "flat",
+   "int_coverage": 8.1,
+   "margin_trend": null,
+   "day_change_pct": -1.52,
+   "trap_count": 1,
+   "opp_count": 2,
+   "trap_flag": false,
+   "opp_flag": false,
+   "trap_tip": null,
+   "opp_tip": null,
+   "burning_cash": false,
+   "burning_cash_tip": null,
+   "runway_years": null,
+   "diluting": false,
+   "buyback": false,
+   "share_flag_tip": null,
+   "pe_vs_own_pct": 4.7,
+   "pe_highlight": "red",
+   "score": 5,
+   "score_raw": 3.5,
+   "score_h": 3.5,
+   "score_tier": "Mixed",
+   "score_na": false,
+   "score_missing": 3,
+   "score_tip": "AVGO scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 29.0% \u00b7 Margins n/a \u00b7 FCF YoY +94.5% \u00b7 conversion 1.03\u00d7 \u00b7 R40 128 \u00b7 Revenue +96.7% \u00b7 Net debt \u00b7 interest coverage 8.1\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
+   "health_dots": [
+    "g",
+    null,
+    null,
+    "g",
+    "g",
+    "a",
+    null
+   ],
+   "health_tip": "Health \u2014 ROIC 29.0% \u00b7 Margins n/a \u00b7 FCF YoY +94.5% \u00b7 conversion 1.03\u00d7 \u00b7 R40 128 \u00b7 Revenue +96.7% \u00b7 Net debt \u00b7 interest coverage 8.1\u00d7 \u00b7 Dilution n/a",
+   "health_vals": {
+    "roic": 29.0,
+    "gm": null,
+    "gm_trend": null,
+    "margin_trend": null,
+    "fcf_margin": null,
+    "fcf_yoy": 94.5,
+    "fcf_conv": 1.03,
+    "r40": 127.9,
+    "rev_growth": 96.7,
+    "earn_surprise": null,
+    "nd_ebitda": null,
+    "int_coverage": 8.1,
+    "sbc_pct": null
+   },
+   "peg_read": 0.52,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 P/E +5% vs own history \u00b7 FCF yield 1.7% \u00b7 Fwd P/E 13 vs growth 28%",
+   "news": [
+    {
+     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?",
+     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI\u2019s revenue fell\u2026",
+     "provider": "TIKR",
+     "pubDate": "2026-12-05T19:35:26+00:00",
+     "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
+    }
+   ]
   },
   {
    "ticker": "VEEV",
    "status": "watch",
    "close": 274.38,
-   "latest": 274.38,
+   "latest": 277.2,
    "week_of": "2026-12-21",
    "mid": 279.49,
    "lower": 236.17,
    "upper": 322.81,
-   "dist_to_lower_pct": 16.2,
+   "dist_to_lower_pct": 17.4,
    "weeks_touching": 0,
    "rsi": 55.1,
    "rsi_prev": 53.9,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.49,
-   "market_cap": 44934942720,
-   "pe": 42.3,
-   "forward_pe": 26.7,
-   "ps": 12.48,
+   "vol_ratio": 0.42,
+   "market_cap": 45396770816,
+   "pe": 42.8,
+   "forward_pe": 27.0,
+   "ps": 12.61,
    "fcf_yield": 2.8,
    "revenue_growth": 17.5,
    "rule40": 49.1,
@@ -6341,12 +6019,12 @@
    "pe15y_years": 13,
    "pe10y": 69.3,
    "pe10y_years": 10,
-   "pe15y_vs": -43,
+   "pe15y_vs": -42,
    "fv_growth": 24.9,
    "fv_window": 10,
    "fair_pe": 24.9,
    "fair_value": 231.26,
-   "fv_pct": 18.6,
+   "fv_pct": 19.9,
    "fv_eps": 9.29,
    "fv_eps_src": "est",
    "sankey": {
@@ -6475,10 +6153,9 @@
    "sma4h": "up",
    "ttm_high": 325.99,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -16,
+   "vs_ttm_high": -15,
    "pe_ttm_high": 50.3,
    "spark": [
-    296.13,
     310.36,
     323.04,
     312.96,
@@ -6489,7 +6166,8 @@
     274.73,
     264.62,
     270.53,
-    274.38
+    274.38,
+    277.2
    ],
    "earn_surprise": [
     2.4,
@@ -6501,7 +6179,7 @@
    "est_rev_down": 2,
    "est_rev_state": "flat",
    "margin_trend": 4.7,
-   "day_change_pct": 0.77,
+   "day_change_pct": -0.17,
    "trap_count": 0,
    "opp_count": 4,
    "trap_flag": false,
@@ -6514,7 +6192,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": -43.0,
+   "pe_vs_own_pct": -42.3,
    "pe_highlight": null,
    "score": 6,
    "score_raw": 4.5,
@@ -6548,9 +6226,9 @@
     "int_coverage": null,
     "sbc_pct": 14.3
    },
-   "peg_read": 1.07,
+   "peg_read": 1.08,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E -43% vs own history \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 27 vs growth 25%",
+   "value_tip": "Value \u2014 P/E -42% vs own history \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 27 vs growth 25%",
    "news": [
     {
      "title": "Veeva Systems earnings analysis: questions answered and next catalysts",
@@ -6562,343 +6240,24 @@
    ]
   },
   {
-   "ticker": "AVGO",
-   "status": "watch",
-   "close": 398.38,
-   "latest": 398.38,
-   "week_of": "2026-12-21",
-   "mid": 348.43,
-   "lower": 289.44,
-   "upper": 407.42,
-   "dist_to_lower_pct": 37.6,
-   "weeks_touching": 0,
-   "rsi": 58.4,
-   "rsi_prev": 57.3,
-   "rsi_dir": "up",
-   "oversold": false,
-   "vol_ratio": 0.7,
-   "market_cap": 1905840619520,
-   "pe": 42.8,
-   "forward_pe": 12.9,
-   "ps": 17.89,
-   "fcf_yield": 1.7,
-   "revenue_growth": 96.7,
-   "rule40": 156.7,
-   "rule40_fcf": 127.9,
-   "ebitda_margin": 60.0,
-   "r40_driver": "growth",
-   "debt_to_equity": 0.52,
-   "cash": 29607999488,
-   "debt": 58382000128,
-   "net_cash": -28774000640,
-   "sector": "Technology",
-   "name": "Broadcom Inc.",
-   "analyst_rec": "strong_buy",
-   "analyst_mean": 1.29,
-   "analyst_count": 47,
-   "analyst_target": 502.07,
-   "beta": 1.5,
-   "logo": "https://assets.parqet.com/logos/symbol/AVGO",
-   "short_pct": 1.4,
-   "days_to_cover": 2.2,
-   "high_debt": false,
-   "undervalued": false,
-   "squeeze": false,
-   "insider_data": true,
-   "insider_buying": false,
-   "insider_selling": true,
-   "insider_buy_shares_6m": 420049,
-   "insider_buy_trans_6m": 4,
-   "insider_sell_shares_6m": 1501009,
-   "insider_sell_trans_6m": 12,
-   "insider_net_shares_6m": -1080960,
-   "insider_pct_buy_6m": 0.4,
-   "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 276211997,
-   "insider_net_dollars_3m": -276211997,
-   "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 6,
-   "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 768276,
-   "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 359.52,
-   "insider_dollars_partial": false,
-   "fcf_ttm": 39403000000,
-   "fcf_qoq": 20.3,
-   "fcf_yoy": 94.5,
-   "f13_moves": [
-    {
-     "mgr": "Coatue",
-     "action": "ADD",
-     "shares": 819619,
-     "dollars": 291079504,
-     "pct": 14.0,
-     "period": "2026-09-30"
-    },
-    {
-     "mgr": "Cohen",
-     "action": "TRIM",
-     "shares": -573000,
-     "dollars": -203495228,
-     "pct": -56.0,
-     "period": "2026-09-30"
-    },
-    {
-     "mgr": "Tepper",
-     "action": "EXIT",
-     "shares": -150000,
-     "dollars": -53271002,
-     "pct": null,
-     "period": "2026-09-30"
-    }
-   ],
-   "f13_net_dollars": 34313274,
-   "pe15y": 40.8,
-   "pe15y_years": 10,
-   "pe10y": 40.8,
-   "pe10y_years": 10,
-   "pe15y_vs": 5,
-   "fv_growth": 22.3,
-   "fv_window": 10,
-   "fair_pe": 22.3,
-   "fair_value": 440.46,
-   "fv_pct": -9.6,
-   "fv_eps": 19.75,
-   "fv_eps_src": "est",
-   "sankey": {
-    "ccy": "USD",
-    "fy_end": "2025-10-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 20.593
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 43.294
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 10.977
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 4.211
-     },
-     {
-      "from": "gp",
-      "to": "othop",
-      "value": 2.031
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 26.075
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 22.729
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 3.346
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 22.729
-     }
-    ],
-    "nodes": [
-     {
-      "id": "rev",
-      "label": "Revenue",
-      "label_zh": "\u8425\u4e1a\u6536\u5165",
-      "value": 63.887,
-      "yoy": 23.9
-     },
-     {
-      "id": "cogs",
-      "label": "Cost of revenue",
-      "label_zh": "\u8425\u4e1a\u6210\u672c",
-      "value": 20.593,
-      "yoy": 8.0
-     },
-     {
-      "id": "gp",
-      "label": "Gross profit",
-      "label_zh": "\u6bdb\u5229\u6da6",
-      "value": 43.294,
-      "yoy": 33.2
-     },
-     {
-      "id": "rnd",
-      "label": "R&D",
-      "label_zh": "\u7814\u53d1",
-      "value": 10.977,
-      "yoy": 17.9
-     },
-     {
-      "id": "sga",
-      "label": "SG&A",
-      "label_zh": "\u9500\u552e\u53ca\u7ba1\u7406",
-      "value": 4.211,
-      "yoy": -15.1
-     },
-     {
-      "id": "othop",
-      "label": "Other operating costs",
-      "label_zh": "\u5176\u4ed6\u8fd0\u8425\u6210\u672c",
-      "value": 2.031,
-      "yoy": -37.4
-     },
-     {
-      "id": "opinc",
-      "label": "Operating income",
-      "label_zh": "\u8425\u4e1a\u5229\u6da6",
-      "value": 26.075,
-      "yoy": 73.9
-     },
-     {
-      "id": "othexp",
-      "label": "Interest & other expense",
-      "label_zh": "\u5229\u606f\u53ca\u5176\u4ed6\u652f\u51fa",
-      "value": 3.346,
-      "yoy": -34.1
-     },
-     {
-      "id": "pre",
-      "label": "Pre-tax income",
-      "label_zh": "\u7a0e\u524d\u5229\u6da6",
-      "value": 22.729,
-      "yoy": 129.2
-     },
-     {
-      "id": "net",
-      "label": "Net income",
-      "label_zh": "\u51c0\u5229\u6da6",
-      "value": 22.729,
-      "yoy": 268.5
-     }
-    ]
-   },
-   "sma4h": "up",
-   "ttm_high": 495.0,
-   "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -20,
-   "pe_ttm_high": 53.2,
-   "put_call": 0.86,
-   "put_call_expiry": "2027-01-22..2027-02-19",
-   "spark": [
-    360.87,
-    328.14,
-    321.09,
-    325.48,
-    293.15,
-    346.37,
-    303.85,
-    311.76,
-    316.6,
-    350.15,
-    390.33,
-    398.38
-   ],
-   "earn_surprise": [
-    2.1,
-    1.7,
-    1.3
-   ],
-   "est_rev_pct": 2.0,
-   "est_rev_up": 1,
-   "est_rev_down": 3,
-   "est_rev_state": "flat",
-   "int_coverage": 8.1,
-   "margin_trend": null,
-   "day_change_pct": -0.32,
-   "trap_count": 1,
-   "opp_count": 2,
-   "trap_flag": false,
-   "opp_flag": false,
-   "trap_tip": null,
-   "opp_tip": null,
-   "burning_cash": false,
-   "burning_cash_tip": null,
-   "runway_years": null,
-   "diluting": false,
-   "buyback": false,
-   "share_flag_tip": null,
-   "pe_vs_own_pct": 4.9,
-   "pe_highlight": "red",
-   "score": 5,
-   "score_raw": 3.5,
-   "score_h": 3.5,
-   "score_tier": "Mixed",
-   "score_na": false,
-   "score_missing": 3,
-   "score_tip": "AVGO scores 5/10 \u2014 Mixed (company quality).\nHealth dots: ROIC 29.0% \u00b7 Margins n/a \u00b7 FCF YoY +94.5% \u00b7 conversion 1.03\u00d7 \u00b7 R40 128 \u00b7 Revenue +96.7% \u00b7 Net debt \u00b7 interest coverage 8.1\u00d7 \u00b7 Dilution n/a\nScore scaled to /10 from the 7 quality points (raw 3.5/7). Value vs price is the separate Value pill.",
-   "health_dots": [
-    "g",
-    null,
-    null,
-    "g",
-    "g",
-    "a",
-    null
-   ],
-   "health_tip": "Health \u2014 ROIC 29.0% \u00b7 Margins n/a \u00b7 FCF YoY +94.5% \u00b7 conversion 1.03\u00d7 \u00b7 R40 128 \u00b7 Revenue +96.7% \u00b7 Net debt \u00b7 interest coverage 8.1\u00d7 \u00b7 Dilution n/a",
-   "health_vals": {
-    "roic": 29.0,
-    "gm": null,
-    "gm_trend": null,
-    "margin_trend": null,
-    "fcf_margin": null,
-    "fcf_yoy": 94.5,
-    "fcf_conv": 1.03,
-    "r40": 127.9,
-    "rev_growth": 96.7,
-    "earn_surprise": null,
-    "nd_ebitda": null,
-    "int_coverage": 8.1,
-    "sbc_pct": null
-   },
-   "peg_read": 0.58,
-   "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E +5% vs own history \u00b7 FCF yield 1.7% \u00b7 Fwd P/E 13 vs growth 22%",
-   "news": [
-    {
-     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?",
-     "summary": "Key TakeawaysOracle, Broadcom and Microsoft fell 9%, 8% and 4% on Dec. 4 after the Wall Street Journal reported that OpenAI\u2019s revenue fell\u2026",
-     "provider": "TIKR",
-     "pubDate": "2026-12-05T19:35:26+00:00",
-     "url": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
-    }
-   ]
-  },
-  {
    "ticker": "NOW",
    "status": "watch",
    "close": 80.26,
-   "latest": 80.26,
+   "latest": 80.25,
    "week_of": "2026-12-21",
    "mid": 116.39,
    "lower": 63.51,
    "upper": 169.27,
    "dist_to_lower_pct": 26.4,
    "weeks_touching": 0,
-   "rsi": 36.7,
+   "rsi": 36.6,
    "rsi_prev": 36.2,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.78,
-   "market_cap": 83303219200,
+   "vol_ratio": 0.69,
+   "market_cap": 83292839936,
    "pe": 57.7,
-   "forward_pe": 16.7,
+   "forward_pe": 16.8,
    "ps": 5.4,
    "fcf_yield": 6.9,
    "revenue_growth": 20.5,
@@ -6969,55 +6328,8 @@
    "fv_eps": 3.95,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 2.983
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 10.295
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 2.96
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 5.511
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.824
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.824
-     },
-     {
-      "from": "oth",
-      "to": "pre",
-      "value": 0.437
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.513
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.748
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -7089,17 +6401,63 @@
       "value": 1.748,
       "yoy": 22.7
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 2.983
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 10.295
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 2.96
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 5.511
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.824
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.824
+     },
+     {
+      "from": "oth",
+      "to": "pre",
+      "value": 0.437
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.513
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.748
+     }
     ]
    },
-   "sma4h": "flat",
+   "sma4h": "up",
    "ttm_high": 159.5,
    "ttm_high_date": "2026-10-01",
    "vs_ttm_high": -50,
    "pe_ttm_high": 114.7,
-   "put_call": 0.51,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.65,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    140.86,
     141.97,
     158.96,
     105.12,
@@ -7110,7 +6468,8 @@
     84.46,
     75.55,
     79.49,
-    80.26
+    80.26,
+    80.25
    ],
    "earn_surprise": [
     -2.3,
@@ -7123,7 +6482,7 @@
    "est_rev_state": "down",
    "int_coverage": 99.3,
    "margin_trend": -5.8,
-   "day_change_pct": 2.79,
+   "day_change_pct": 0.79,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -7187,22 +6546,22 @@
    "ticker": "MRVL",
    "status": "watch",
    "close": 160.61,
-   "latest": 160.61,
+   "latest": 159.62,
    "week_of": "2026-12-21",
    "mid": 201.96,
    "lower": 105.5,
    "upper": 298.42,
-   "dist_to_lower_pct": 52.2,
+   "dist_to_lower_pct": 51.3,
    "weeks_touching": 0,
-   "rsi": 44.8,
+   "rsi": 44.7,
    "rsi_prev": 47.4,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.57,
-   "market_cap": 144434774016,
-   "pe": 100.4,
-   "forward_pe": 18.5,
-   "ps": 13.72,
+   "vol_ratio": 0.51,
+   "market_cap": 143544467456,
+   "pe": 99.8,
+   "forward_pe": 18.4,
+   "ps": 13.63,
    "fcf_yield": 1.1,
    "revenue_growth": 52.1,
    "rule40": 82.1,
@@ -7215,8 +6574,7 @@
    "net_cash": -1374300160,
    "sector": "Technology",
    "name": "Marvell Technology, Inc.",
-   "analyst_rec": "strong_buy",
-   "analyst_mean": 1.4,
+   "analyst_rec": "none",
    "analyst_count": 38,
    "analyst_target": 254.86,
    "beta": 2.4,
@@ -7263,7 +6621,7 @@
    "pe15y_years": 2,
    "pe10y": 18.0,
    "pe10y_years": 2,
-   "pe15y_vs": 458,
+   "pe15y_vs": 454,
    "sankey": {
     "ccy": "USD",
     "fy_end": "2026-01-31",
@@ -7377,15 +6735,14 @@
      }
     ]
    },
-   "sma4h": "up",
+   "sma4h": "down",
    "ttm_high": 329.88,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -51,
-   "pe_ttm_high": 206.2,
-   "put_call": 0.65,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -52,
+   "pe_ttm_high": 206.3,
+   "put_call": 1.29,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    275.28,
     227.83,
     228.51,
     196.4,
@@ -7396,7 +6753,8 @@
     151.91,
     148.86,
     175.2,
-    160.61
+    160.61,
+    159.62
    ],
    "earn_surprise": [
     0.8,
@@ -7409,7 +6767,7 @@
    "est_rev_state": "up",
    "int_coverage": 16.0,
    "margin_trend": -2.8,
-   "day_change_pct": -2.41,
+   "day_change_pct": -1.41,
    "trap_count": 0,
    "opp_count": 3,
    "trap_flag": false,
@@ -7456,10 +6814,10 @@
     "int_coverage": 16.0,
     "sbc_pct": 8.8
    },
-   "pe_vs_sector_pct": 229.2,
+   "pe_vs_sector_pct": 227.2,
    "peg_read": 0.74,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E 100 vs sector 30 (+229%) \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 18 vs growth 52%",
+   "value_tip": "Value \u2014 P/E 100 vs sector 30 (+227%) \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 18 vs growth 52%",
    "news": [
     {
      "title": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
@@ -7488,22 +6846,22 @@
    "ticker": "AMD",
    "status": "watch",
    "close": 481.1,
-   "latest": 481.1,
+   "latest": 476.95,
    "week_of": "2026-12-21",
    "mid": 506.36,
    "lower": 378.3,
    "upper": 634.41,
-   "dist_to_lower_pct": 27.2,
+   "dist_to_lower_pct": 26.1,
    "weeks_touching": 0,
    "rsi": 50.6,
    "rsi_prev": 53.6,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.61,
-   "market_cap": 796252045312,
-   "pe": 102.8,
-   "forward_pe": 27.3,
-   "ps": 17.52,
+   "vol_ratio": 0.54,
+   "market_cap": 789383544832,
+   "pe": 101.9,
+   "forward_pe": 27.0,
+   "ps": 17.37,
    "fcf_yield": 0.9,
    "revenue_growth": 44.7,
    "rule40": 69.2,
@@ -7588,12 +6946,12 @@
    "pe15y_years": 9,
    "pe10y": 77.1,
    "pe10y_years": 9,
-   "pe15y_vs": 33,
+   "pe15y_vs": 32,
    "fv_growth": 20.4,
    "fv_window": 10,
    "fair_pe": 20.4,
    "fair_value": 165.12,
-   "fv_pct": 191.4,
+   "fv_pct": 188.8,
    "fv_eps": 8.09,
    "fv_eps_src": "est",
    "sankey": {
@@ -7718,15 +7076,14 @@
      }
     ]
    },
-   "sma4h": "up",
+   "sma4h": "flat",
    "ttm_high": 658.52,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -27,
+   "vs_ttm_high": -28,
    "pe_ttm_high": 140.7,
-   "put_call": 0.85,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 1.25,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    608.1,
     528.75,
     516.79,
     504.8,
@@ -7737,7 +7094,8 @@
     451.14,
     420.28,
     512.84,
-    481.1
+    481.1,
+    476.95
    ],
    "earn_surprise": [
     7.4,
@@ -7750,7 +7108,7 @@
    "est_rev_state": "up",
    "int_coverage": 32.6,
    "margin_trend": -2.6,
-   "day_change_pct": -1.34,
+   "day_change_pct": -1.48,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -7763,7 +7121,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "pe_vs_own_pct": 33.3,
+   "pe_vs_own_pct": 32.2,
    "pe_highlight": "red",
    "score": 6,
    "score_raw": 4.5,
@@ -7797,9 +7155,9 @@
     "int_coverage": 32.6,
     "sbc_pct": 4.4
    },
-   "peg_read": 1.34,
+   "peg_read": 1.32,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E +33% vs own history \u00b7 FCF yield 0.9% \u00b7 Fwd P/E 27 vs growth 20%",
+   "value_tip": "Value \u2014 P/E +32% vs own history \u00b7 FCF yield 0.9% \u00b7 Fwd P/E 27 vs growth 20%",
    "news": [
     {
      "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
@@ -7814,21 +7172,22 @@
    "ticker": "SHOP",
    "status": "watch",
    "close": 179.99,
+   "latest": 177.28,
    "week_of": "2026-12-21",
-   "partial_week_dropped": false,
    "mid": 151.46,
+   "lower": 121.32,
    "upper": 181.6,
-   "dist_to_upper_pct": -0.9,
+   "dist_to_lower_pct": 46.1,
    "weeks_touching": 0,
    "rsi": 63.4,
-   "rsi_prev": 59.1,
+   "rsi_prev": 59.0,
    "rsi_dir": "up",
-   "overbought": false,
-   "vol_ratio": 1.3,
-   "market_cap": 231561101312,
-   "pe": 110.4,
-   "forward_pe": 73.0,
-   "ps": 16.35,
+   "oversold": false,
+   "vol_ratio": 1.19,
+   "market_cap": 228074618880,
+   "pe": 108.8,
+   "forward_pe": 71.9,
+   "ps": 16.1,
    "fcf_yield": 0.7,
    "revenue_growth": 31.6,
    "rule40": 49.9,
@@ -7847,8 +7206,8 @@
    "analyst_target": 177.72,
    "beta": 2.68,
    "logo": "https://assets.parqet.com/logos/symbol/SHOP",
-   "short_pct": 1.4,
-   "days_to_cover": 1.5,
+   "short_pct": 3.0,
+   "days_to_cover": 3.2,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -7926,59 +7285,12 @@
    "fv_window": 5,
    "fair_pe": 8.5,
    "fair_value": 16.18,
-   "fv_pct": 1012.3,
+   "fv_pct": 995.5,
    "fv_eps": 1.9,
    "fv_eps_src": "est",
    "sankey": {
-    "ccy": "USD",
     "fy_end": "2025-12-31",
-    "links": [
-     {
-      "from": "rev",
-      "to": "cogs",
-      "value": 6.001
-     },
-     {
-      "from": "rev",
-      "to": "gp",
-      "value": 5.555
-     },
-     {
-      "from": "gp",
-      "to": "rnd",
-      "value": 1.536
-     },
-     {
-      "from": "gp",
-      "to": "sga",
-      "value": 2.134
-     },
-     {
-      "from": "gp",
-      "to": "opinc",
-      "value": 1.885
-     },
-     {
-      "from": "opinc",
-      "to": "pre",
-      "value": 1.509
-     },
-     {
-      "from": "opinc",
-      "to": "othexp",
-      "value": 0.376
-     },
-     {
-      "from": "pre",
-      "to": "tax",
-      "value": 0.278
-     },
-     {
-      "from": "pre",
-      "to": "net",
-      "value": 1.231
-     }
-    ],
+    "ccy": "USD",
     "nodes": [
      {
       "id": "rev",
@@ -8049,17 +7361,63 @@
       "value": 1.231,
       "yoy": -39.0
      }
+    ],
+    "links": [
+     {
+      "from": "rev",
+      "to": "cogs",
+      "value": 6.001
+     },
+     {
+      "from": "rev",
+      "to": "gp",
+      "value": 5.555
+     },
+     {
+      "from": "gp",
+      "to": "rnd",
+      "value": 1.536
+     },
+     {
+      "from": "gp",
+      "to": "sga",
+      "value": 2.134
+     },
+     {
+      "from": "gp",
+      "to": "opinc",
+      "value": 1.885
+     },
+     {
+      "from": "opinc",
+      "to": "pre",
+      "value": 1.509
+     },
+     {
+      "from": "opinc",
+      "to": "othexp",
+      "value": 0.376
+     },
+     {
+      "from": "pre",
+      "to": "tax",
+      "value": 0.278
+     },
+     {
+      "from": "pre",
+      "to": "net",
+      "value": 1.231
+     }
     ]
    },
    "sma4h": "up",
    "ttm_high": 184.5,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -2,
+   "vs_ttm_high": -4,
    "pe_ttm_high": 113.2,
-   "put_call": 1.25,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 1.31,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    170.85,
     169.52,
     168.68,
     157.49,
@@ -8070,7 +7428,8 @@
     141.67,
     161.28,
     165.71,
-    179.99
+    179.99,
+    177.28
    ],
    "earn_surprise": [
     6.6,
@@ -8083,7 +7442,7 @@
    "est_rev_state": "flat",
    "shares_3y": 3.0,
    "margin_trend": 1.0,
-   "day_change_pct": 0.85,
+   "day_change_pct": 1.26,
    "trap_count": 0,
    "opp_count": 4,
    "trap_flag": false,
@@ -8096,11 +7455,7 @@
    "diluting": false,
    "buyback": false,
    "share_flag_tip": null,
-   "overvalued": false,
-   "screaming_sell": false,
-   "near_screaming_sell": false,
-   "overvalued_tip": null,
-   "pe_vs_own_pct": -35.5,
+   "pe_vs_own_pct": -36.4,
    "pe_highlight": null,
    "score": 8,
    "score_raw": 5.5,
@@ -8136,7 +7491,7 @@
    },
    "peg_read": null,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E -36% vs own history \u00b7 FCF yield 0.7% \u00b7 Fwd P/E 73 vs growth -12%",
+   "value_tip": "Value \u2014 P/E -36% vs own history \u00b7 FCF yield 0.7% \u00b7 Fwd P/E 72 vs growth -12%",
    "news": [
     {
      "title": "Musk Says Grok Bot \u201cIs Great at Finding You the Best Deals.\u201d Shopify Says AI Agents Shaped Black Friday",
@@ -8151,22 +7506,22 @@
    "ticker": "BE",
    "status": "watch",
    "close": 212.42,
-   "latest": 212.42,
+   "latest": 208.51,
    "week_of": "2026-12-21",
    "mid": 220.0,
    "lower": 133.83,
    "upper": 306.16,
-   "dist_to_lower_pct": 58.7,
+   "dist_to_lower_pct": 55.8,
    "weeks_touching": 0,
    "rsi": 50.2,
    "rsi_prev": 50.3,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.48,
-   "market_cap": 62803394560,
-   "pe": 131.1,
-   "forward_pe": 39.4,
-   "ps": 16.4,
+   "vol_ratio": 0.43,
+   "market_cap": 61647376384,
+   "pe": 128.7,
+   "forward_pe": 38.7,
+   "ps": 16.1,
    "fcf_yield": -0.0,
    "revenue_growth": 138.1,
    "rule40": 153.8,
@@ -8186,7 +7541,7 @@
    "beta": 3.62,
    "logo": "https://assets.parqet.com/logos/symbol/BE",
    "short_pct": 9.2,
-   "days_to_cover": 1.5,
+   "days_to_cover": 1.6,
    "high_debt": false,
    "undervalued": false,
    "squeeze": false,
@@ -8230,12 +7585,11 @@
    "sma4h": "up",
    "ttm_high": 351.28,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -40,
+   "vs_ttm_high": -41,
    "pe_ttm_high": 216.8,
-   "put_call": 1.01,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 1.15,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    280.5,
     221.31,
     193.3,
     203.17,
@@ -8246,7 +7600,8 @@
     215.51,
     175.94,
     212.87,
-    212.42
+    212.42,
+    208.51
    ],
    "earn_surprise": [
     39.1,
@@ -8259,7 +7614,7 @@
    "est_rev_state": "up",
    "int_coverage": -0.6,
    "margin_trend": 21.1,
-   "day_change_pct": -2.34,
+   "day_change_pct": -2.63,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -8306,10 +7661,10 @@
     "int_coverage": -0.6,
     "sbc_pct": 5.3
    },
-   "pe_vs_sector_pct": 394.7,
-   "peg_read": 1.58,
+   "pe_vs_sector_pct": 385.7,
+   "peg_read": 1.55,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/E 131 vs sector 26 (+395%) \u00b7 FCF yield -0.0% \u00b7 Fwd P/E 39 vs growth 138%",
+   "value_tip": "Value \u2014 P/E 129 vs sector 26 (+386%) \u00b7 FCF yield -0.0% \u00b7 Fwd P/E 39 vs growth 138%",
    "news": [
     {
      "title": "Elon Musk's SpaceX Just Gave Bloom Energy Investors 4.3 Billion Reasons to Be Optimistic",
@@ -8338,22 +7693,22 @@
    "ticker": "PLTR",
    "status": "watch",
    "close": 208.16,
-   "latest": 208.16,
+   "latest": 208.53,
    "week_of": "2026-12-21",
    "mid": 181.4,
    "lower": 149.3,
    "upper": 213.5,
-   "dist_to_lower_pct": 39.4,
+   "dist_to_lower_pct": 39.7,
    "weeks_touching": 0,
    "rsi": 60.7,
-   "rsi_prev": 59.9,
+   "rsi_prev": 59.8,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.61,
-   "market_cap": 501561032704,
-   "pe": 136.9,
-   "forward_pe": 81.1,
-   "ps": 68.82,
+   "vol_ratio": 0.55,
+   "market_cap": 502452518912,
+   "pe": 146.9,
+   "forward_pe": 81.2,
+   "ps": 68.94,
    "fcf_yield": 0.5,
    "revenue_growth": 95.9,
    "rule40": 141.9,
@@ -8422,7 +7777,7 @@
    "pe15y_years": 3,
    "pe10y": 282.1,
    "pe10y_years": 3,
-   "pe15y_vs": -51,
+   "pe15y_vs": -48,
    "sankey": {
     "ccy": "USD",
     "fy_end": "2025-12-31",
@@ -8550,11 +7905,10 @@
    "ttm_high": 212.94,
    "ttm_high_date": "2026-10-01",
    "vs_ttm_high": -2,
-   "pe_ttm_high": 140.0,
-   "put_call": 1.05,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 150.0,
+   "put_call": 1.45,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    209.05,
     186.03,
     196.75,
     184.11,
@@ -8565,7 +7919,8 @@
     177.92,
     179.83,
     204.26,
-    208.16
+    208.16,
+    208.53
    ],
    "earn_surprise": [
     8.4,
@@ -8577,7 +7932,7 @@
    "est_rev_down": 0,
    "est_rev_state": "up",
    "margin_trend": 13.4,
-   "day_change_pct": 0.16,
+   "day_change_pct": 0.83,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -8625,7 +7980,7 @@
     "sbc_pct": 13.5
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 3.24,
+   "peg_read": 3.25,
    "value_verdict": "expensive",
    "value_tip": "Value \u2014 Fwd P/E 81 \u00b7 FCF yield 0.5% \u00b7 Fwd P/E 81 vs growth 96%",
    "news": [
@@ -8656,23 +8011,23 @@
    "ticker": "ZETA",
    "status": "watch",
    "close": 37.25,
-   "latest": 37.25,
+   "latest": 36.76,
    "week_of": "2026-12-21",
    "mid": 32.45,
    "lower": 26.68,
    "upper": 38.23,
-   "dist_to_lower_pct": 39.6,
+   "dist_to_lower_pct": 37.8,
    "weeks_touching": 0,
    "rsi": 61.4,
    "rsi_prev": 64.7,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.68,
-   "market_cap": 9794720768,
-   "pe": 232.8,
-   "forward_pe": 26.8,
-   "ps": 5.67,
-   "fcf_yield": 2.8,
+   "vol_ratio": 0.63,
+   "market_cap": 9665876992,
+   "pe": 229.8,
+   "forward_pe": 26.5,
+   "ps": 5.6,
+   "fcf_yield": 2.9,
    "revenue_growth": 46.1,
    "rule40": 55.1,
    "rule40_fcf": 62.2,
@@ -8740,15 +8095,14 @@
    "pe15y_years": 0,
    "pe10y": null,
    "pe10y_years": 0,
-   "sma4h": "up",
+   "sma4h": "flat",
    "ttm_high": 39.34,
    "ttm_high_date": "2026-12-01",
-   "vs_ttm_high": -5,
+   "vs_ttm_high": -7,
    "pe_ttm_high": 245.9,
-   "put_call": 0.78,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.23,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    33.09,
     31.81,
     33.98,
     31.17,
@@ -8759,7 +8113,8 @@
     35.54,
     34.2,
     38.92,
-    37.25
+    37.25,
+    36.76
    ],
    "earn_surprise": [
     39.2,
@@ -8773,7 +8128,7 @@
    "int_coverage": -88.2,
    "shares_3y": 76.1,
    "margin_trend": 4.8,
-   "day_change_pct": 1.22,
+   "day_change_pct": 0.57,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -8820,10 +8175,10 @@
     "int_coverage": -88.2,
     "sbc_pct": 11.5
    },
-   "pe_vs_sector_pct": 663.3,
-   "peg_read": 1.07,
+   "pe_vs_sector_pct": 653.4,
+   "peg_read": 1.06,
    "value_verdict": "fair",
-   "value_tip": "Value \u2014 P/E 233 vs sector 30 (+663%) \u00b7 FCF yield 2.8% \u00b7 Fwd P/E 27 vs growth 46%",
+   "value_tip": "Value \u2014 P/E 230 vs sector 30 (+653%) \u00b7 FCF yield 2.9% \u00b7 Fwd P/E 26 vs growth 46%",
    "news": [
     {
      "title": "Zeta Global to Acquire Tealium for $525 Million; 2026 Revenue Guidance Raised",
@@ -8852,22 +8207,22 @@
    "ticker": "SPCX",
    "status": "watch",
    "close": 155.15,
-   "latest": 155.15,
+   "latest": 154.5,
    "week_of": "2026-12-21",
    "mid": 144.47,
    "lower": 125.21,
    "upper": 163.73,
-   "dist_to_lower_pct": 23.9,
+   "dist_to_lower_pct": 23.4,
    "weeks_touching": 0,
    "rsi": 69.5,
    "rsi_prev": 69.3,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.78,
-   "market_cap": 2107102068736,
-   "pe": 646.5,
-   "forward_pe": 56.6,
-   "ps": 65.76,
+   "vol_ratio": 0.7,
+   "market_cap": 2098274369536,
+   "pe": 671.7,
+   "forward_pe": 46.4,
+   "ps": 65.48,
    "revenue_growth": 161.4,
    "rule40": 198.0,
    "ebitda_margin": 36.6,
@@ -8881,7 +8236,7 @@
    "analyst_rec": "buy",
    "analyst_mean": 1.72,
    "analyst_count": 40,
-   "analyst_target": 254.1,
+   "analyst_target": 251.71,
    "logo": "https://assets.parqet.com/logos/symbol/SPCX",
    "short_pct": 2.5,
    "days_to_cover": 1.6,
@@ -8976,12 +8331,11 @@
    "sma4h": "up",
    "ttm_high": 225.64,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -31,
-   "pe_ttm_high": 940.2,
-   "put_call": 0.57,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -32,
+   "pe_ttm_high": 981.0,
+   "put_call": 0.61,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    162.57,
     146.03,
     147.49,
     134.72,
@@ -8992,7 +8346,8 @@
     132.01,
     144.76,
     154.0,
-    155.15
+    155.15,
+    154.5
    ],
    "earn_surprise": [
     112.5,
@@ -9004,7 +8359,7 @@
    "est_rev_state": null,
    "int_coverage": -1.2,
    "margin_trend": 24.2,
-   "day_change_pct": 0.15,
+   "day_change_pct": 0.02,
    "trap_count": 2,
    "opp_count": 1,
    "trap_flag": false,
@@ -9052,30 +8407,31 @@
     "sbc_pct": 14.8
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 2.26,
-   "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 57 \u00b7 Fwd P/E 57 vs growth 161%",
+   "peg_read": 1.86,
+   "value_verdict": "fair",
+   "value_tip": "Value \u2014 Fwd P/E 46 \u00b7 Fwd P/E 46 vs growth 161%",
    "news": []
   },
   {
    "ticker": "PANW",
    "status": "watch",
    "close": 500.95,
+   "latest": 507.71,
    "week_of": "2026-12-21",
-   "partial_week_dropped": false,
    "mid": 383.37,
+   "lower": 275.33,
    "upper": 491.41,
-   "dist_to_upper_pct": 1.9,
-   "weeks_touching": 2,
+   "dist_to_lower_pct": 84.4,
+   "weeks_touching": 0,
    "rsi": 67.5,
    "rsi_prev": 66.4,
    "rsi_dir": "up",
-   "overbought": false,
-   "vol_ratio": 0.7,
-   "market_cap": 411279949824,
-   "pe": 878.9,
-   "forward_pe": 101.6,
-   "ps": 33.03,
+   "oversold": false,
+   "vol_ratio": 0.62,
+   "market_cap": 416829898752,
+   "pe": 890.7,
+   "forward_pe": 103.0,
+   "ps": 33.48,
    "fcf_yield": 1.1,
    "revenue_growth": 39.2,
    "rule40": 52.3,
@@ -9094,7 +8450,7 @@
    "analyst_target": 436.18,
    "beta": 0.93,
    "logo": "https://assets.parqet.com/logos/symbol/PANW",
-   "short_pct": 2.9,
+   "short_pct": 2.8,
    "days_to_cover": 3.3,
    "high_debt": false,
    "undervalued": false,
@@ -9136,7 +8492,7 @@
    "pe15y_years": 4,
    "pe10y": 151.9,
    "pe10y_years": 4,
-   "pe15y_vs": 479,
+   "pe15y_vs": 486,
    "sankey": {
     "ccy": "USD",
     "fy_end": "2026-07-31",
@@ -9260,14 +8616,13 @@
     ]
    },
    "sma4h": "up",
-   "ttm_high": 506.91,
+   "ttm_high": 513.68,
    "ttm_high_date": "2026-12-01",
    "vs_ttm_high": -1,
-   "pe_ttm_high": 889.4,
-   "put_call": 1.47,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "pe_ttm_high": 901.2,
+   "put_call": 0.87,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    418.78,
     342.0,
     380.55,
     365.87,
@@ -9278,7 +8633,8 @@
     466.61,
     439.82,
     487.45,
-    500.95
+    500.95,
+    507.71
    ],
    "earn_surprise": [
     8.2,
@@ -9291,7 +8647,7 @@
    "est_rev_state": "up",
    "shares_3y": 11.6,
    "margin_trend": -3.2,
-   "day_change_pct": 0.88,
+   "day_change_pct": 1.52,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -9304,10 +8660,6 @@
    "diluting": true,
    "buyback": false,
    "share_flag_tip": "Diluting shareholders \u2014 shares outstanding up 11.6% over 3 years, so each share owns a smaller slice of the company.",
-   "overvalued": false,
-   "screaming_sell": false,
-   "near_screaming_sell": false,
-   "overvalued_tip": null,
    "pe_vs_own_pct": null,
    "pe_highlight": "red",
    "score": 6,
@@ -9343,31 +8695,31 @@
     "sbc_pct": 16.1
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 4.06,
+   "peg_read": 4.12,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 102 \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 102 vs growth 39%",
+   "value_tip": "Value \u2014 Fwd P/E 103 \u00b7 FCF yield 1.1% \u00b7 Fwd P/E 103 vs growth 39%",
    "news": []
   },
   {
    "ticker": "CRWD",
    "status": "watch",
    "close": 259.64,
-   "latest": 259.64,
+   "latest": 263.13,
    "week_of": "2026-12-21",
    "mid": 236.05,
    "lower": 189.12,
    "upper": 282.98,
-   "dist_to_lower_pct": 37.3,
+   "dist_to_lower_pct": 39.1,
    "weeks_touching": 0,
-   "rsi": 58.2,
+   "rsi": 58.1,
    "rsi_prev": 57.4,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.57,
-   "market_cap": 267584094208,
-   "pe": 2163.7,
-   "forward_pe": 156.4,
-   "ps": 46.57,
+   "vol_ratio": 0.5,
+   "market_cap": 271180873728,
+   "pe": 2192.8,
+   "forward_pe": 158.5,
+   "ps": 47.2,
    "fcf_yield": 0.8,
    "revenue_growth": 28.3,
    "rule40": 31.6,
@@ -9394,21 +8746,21 @@
    "insider_data": true,
    "insider_buying": false,
    "insider_selling": true,
-   "insider_buy_shares_6m": 100805,
-   "insider_buy_trans_6m": 15,
-   "insider_sell_shares_6m": 1890368,
+   "insider_buy_shares_6m": 120805,
+   "insider_buy_trans_6m": 16,
+   "insider_sell_shares_6m": 1911466,
    "insider_sell_trans_6m": 87,
-   "insider_net_shares_6m": -1789563,
-   "insider_pct_buy_6m": 0.7,
+   "insider_net_shares_6m": -1790661,
+   "insider_pct_buy_6m": 0.8,
    "insider_buy_dollars_3m": 0,
-   "insider_sell_dollars_3m": 203888980,
-   "insider_net_dollars_3m": -203888980,
+   "insider_sell_dollars_3m": 205429307,
+   "insider_net_dollars_3m": -205429307,
    "insider_buy_trans_3m": 0,
-   "insider_sell_trans_3m": 37,
+   "insider_sell_trans_3m": 38,
    "insider_buy_shares_3m": 0,
-   "insider_sell_shares_3m": 823515,
+   "insider_sell_shares_3m": 829613,
    "insider_avg_buy_price_3m": null,
-   "insider_avg_sell_price_3m": 247.58,
+   "insider_avg_sell_price_3m": 247.62,
    "insider_dollars_partial": false,
    "fcf_ttm": 1522603000,
    "fcf_qoq": 6.4,
@@ -9428,16 +8780,15 @@
    "pe15y_years": 1,
    "pe10y": 975.0,
    "pe10y_years": 1,
-   "pe15y_vs": 122,
+   "pe15y_vs": 125,
    "sma4h": "up",
    "ttm_high": 286.99,
    "ttm_high_date": "2026-10-01",
-   "vs_ttm_high": -10,
+   "vs_ttm_high": -8,
    "pe_ttm_high": 2391.6,
-   "put_call": 1.81,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "put_call": 0.93,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    275.04,
     227.39,
     257.57,
     250.43,
@@ -9448,7 +8799,8 @@
     267.31,
     231.4,
     255.14,
-    259.64
+    259.64,
+    263.13
    ],
    "earn_surprise": [
     9.2,
@@ -9461,7 +8813,7 @@
    "est_rev_state": "up",
    "int_coverage": -3.5,
    "margin_trend": null,
-   "day_change_pct": 1.0,
+   "day_change_pct": 1.48,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -9509,31 +8861,31 @@
     "sbc_pct": null
    },
    "fwd_pe_guardrail": true,
-   "peg_read": 6.26,
+   "peg_read": 6.34,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 Fwd P/E 156 \u00b7 FCF yield 0.8% \u00b7 Fwd P/E 156 vs growth 28%",
+   "value_tip": "Value \u2014 Fwd P/E 158 \u00b7 FCF yield 0.8% \u00b7 Fwd P/E 158 vs growth 28%",
    "news": []
   },
   {
    "ticker": "BMNR",
    "status": "watch",
    "close": 13.7,
-   "latest": 13.7,
+   "latest": 12.75,
    "week_of": "2026-12-21",
    "mid": 19.8,
    "lower": 8.99,
    "upper": 30.61,
-   "dist_to_lower_pct": 52.5,
+   "dist_to_lower_pct": 41.9,
    "weeks_touching": 0,
    "rsi": 38.6,
    "rsi_prev": 35.7,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.95,
-   "market_cap": 8582378496,
-   "forward_pe": 14.6,
-   "ps": 68.76,
-   "fcf_yield": -1.2,
+   "vol_ratio": 0.79,
+   "market_cap": 7987250176,
+   "forward_pe": 13.6,
+   "ps": 63.99,
+   "fcf_yield": -1.3,
    "revenue_growth": 4801.3,
    "rule40": 4585.7,
    "rule40_fcf": 4720.5,
@@ -9595,11 +8947,10 @@
    "sma4h": "up",
    "ttm_high": 34.39,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -60,
-   "put_call": 0.31,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -63,
+   "put_call": 0.28,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    24.01,
     21.64,
     22.38,
     20.16,
@@ -9610,7 +8961,8 @@
     12.26,
     11.31,
     12.67,
-    13.7
+    13.7,
+    12.75
    ],
    "earn_surprise": [
     49233.3,
@@ -9622,7 +8974,7 @@
    "est_rev_down": 0,
    "est_rev_state": null,
    "margin_trend": -29157.0,
-   "day_change_pct": 3.4,
+   "day_change_pct": -4.06,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -9669,10 +9021,10 @@
     "int_coverage": null,
     "sbc_pct": 47.3
    },
-   "ps_vs_sector_pct": 2312.6,
-   "peg_read": 0.58,
+   "ps_vs_sector_pct": 2145.3,
+   "peg_read": 0.54,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/S 68.8 vs sector 2.9 (+2313%) \u00b7 FCF yield -1.2% \u00b7 Fwd P/E 15 vs growth 4801%",
+   "value_tip": "Value \u2014 P/S 64.0 vs sector 2.9 (+2145%) \u00b7 FCF yield -1.3% \u00b7 Fwd P/E 14 vs growth 4801%",
    "news": [
     {
      "title": "3 Valuation Clues For Bitmine Immersion Technologies (BMNR) Following Its $0.01 Dividend",
@@ -9687,18 +9039,18 @@
    "ticker": "GLD",
    "status": "watch",
    "close": 332.44,
-   "latest": 332.44,
+   "latest": 324.24,
    "week_of": "2026-12-21",
    "mid": 372.12,
    "lower": 311.53,
    "upper": 432.7,
-   "dist_to_lower_pct": 6.7,
+   "dist_to_lower_pct": 4.1,
    "weeks_touching": 0,
    "rsi": 36.5,
    "rsi_prev": 36.9,
    "rsi_dir": "flat",
    "oversold": false,
-   "vol_ratio": 0.53,
+   "vol_ratio": 0.47,
    "name": "SPDR Gold Shares",
    "logo": "https://assets.parqet.com/logos/symbol/GLD",
    "high_debt": false,
@@ -9732,14 +9084,13 @@
    "pe15y_years": 0,
    "pe10y": null,
    "pe10y_years": 0,
-   "sma4h": "flat",
+   "sma4h": "down",
    "ttm_high": 509.7,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -35,
-   "put_call": 0.28,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -36,
+   "put_call": 0.75,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    384.58,
     382.01,
     366.61,
     355.78,
@@ -9750,14 +9101,15 @@
     346.91,
     340.79,
     333.99,
-    332.44
+    332.44,
+    324.24
    ],
    "est_rev_pct": null,
    "est_rev_up": null,
    "est_rev_down": null,
    "est_rev_state": null,
    "margin_trend": null,
-   "day_change_pct": 0.34,
+   "day_change_pct": -1.45,
    "trap_count": 0,
    "opp_count": 0,
    "trap_flag": false,
@@ -9812,22 +9164,22 @@
    "ticker": "NBIS",
    "status": "watch",
    "close": 95.17,
-   "latest": 95.17,
+   "latest": 91.11,
    "week_of": "2026-12-21",
    "mid": 168.17,
    "lower": 40.06,
    "upper": 296.28,
-   "dist_to_lower_pct": 137.5,
+   "dist_to_lower_pct": 127.4,
    "weeks_touching": 0,
    "rsi": 38.1,
    "rsi_prev": 39.9,
    "rsi_dir": "down",
    "oversold": false,
-   "vol_ratio": 0.53,
-   "market_cap": 27875520512,
-   "forward_pe": -32.6,
-   "ps": 12.73,
-   "fcf_yield": -73.1,
+   "vol_ratio": 0.47,
+   "market_cap": 26686337024,
+   "forward_pe": -31.2,
+   "ps": 12.19,
+   "fcf_yield": -76.4,
    "revenue_growth": 571.3,
    "rule40": 599.3,
    "rule40_fcf": -359.9,
@@ -9907,17 +9259,16 @@
    "fv_window": 10,
    "fair_pe": 8.5,
    "fair_value": 0.68,
-   "fv_pct": 13895.6,
+   "fv_pct": 13298.5,
    "fv_eps": 0.08,
    "fv_eps_src": "est",
-   "sma4h": "up",
+   "sma4h": "down",
    "ttm_high": 299.86,
    "ttm_high_date": "2026-06-01",
-   "vs_ttm_high": -68,
-   "put_call": 0.73,
-   "put_call_expiry": "2027-01-22..2027-02-19",
+   "vs_ttm_high": -70,
+   "put_call": 0.69,
+   "put_call_expiry": "2027-01-29..2027-02-19",
    "spark": [
-    221.07,
     165.47,
     158.74,
     154.14,
@@ -9928,7 +9279,8 @@
     101.65,
     84.29,
     106.17,
-    95.17
+    95.17,
+    91.11
    ],
    "earn_surprise": [
     89.5,
@@ -9942,7 +9294,7 @@
    "int_coverage": 1.2,
    "shares_3y": -34.3,
    "margin_trend": 43.4,
-   "day_change_pct": -0.15,
+   "day_change_pct": -2.93,
    "trap_count": 3,
    "opp_count": 1,
    "trap_flag": true,
@@ -9989,9 +9341,9 @@
     "int_coverage": 1.2,
     "sbc_pct": 10.1
    },
-   "ps_vs_sector_pct": 476.0,
+   "ps_vs_sector_pct": 451.6,
    "value_verdict": "expensive",
-   "value_tip": "Value \u2014 P/S 12.7 vs sector 2.2 (+476%) \u00b7 FCF yield -73.1%",
+   "value_tip": "Value \u2014 P/S 12.2 vs sector 2.2 (+452%) \u00b7 FCF yield -76.4%",
    "news": [
     {
      "title": "Vineland Residents Sued Over \u201c62 Gas Generators.\u201d Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
@@ -10020,21 +9372,21 @@
    "ticker": "NEXT",
    "status": "watch",
    "close": 6.77,
-   "latest": 6.77,
+   "latest": 6.91,
    "week_of": "2026-12-21",
    "mid": 6.62,
    "lower": 5.46,
    "upper": 7.77,
-   "dist_to_lower_pct": 23.9,
+   "dist_to_lower_pct": 26.5,
    "weeks_touching": 0,
-   "rsi": 51.0,
-   "rsi_prev": 46.1,
+   "rsi": 50.9,
+   "rsi_prev": 46.0,
    "rsi_dir": "up",
    "oversold": false,
-   "vol_ratio": 0.8,
-   "market_cap": 1819791360,
-   "forward_pe": -8.1,
-   "fcf_yield": -269.4,
+   "vol_ratio": 0.72,
+   "market_cap": 1857423616,
+   "forward_pe": -8.5,
+   "fcf_yield": -264.0,
    "debt_to_equity": 3.25,
    "cash": 129915000,
    "debt": 12208748544,
@@ -10083,9 +9435,10 @@
    "sma4h": "up",
    "ttm_high": 9.24,
    "ttm_high_date": "2026-05-01",
-   "vs_ttm_high": -27,
+   "vs_ttm_high": -25,
+   "put_call": 0.02,
+   "put_call_expiry": "2027-02-19",
    "spark": [
-    6.62,
     6.26,
     6.29,
     7.38,
@@ -10096,7 +9449,8 @@
     6.22,
     5.72,
     6.15,
-    6.77
+    6.77,
+    6.91
    ],
    "earn_surprise": [
     -275.5,
@@ -10109,7 +9463,7 @@
    "est_rev_state": null,
    "int_coverage": -3.8,
    "margin_trend": null,
-   "day_change_pct": 2.89,
+   "day_change_pct": 1.02,
    "trap_count": 3,
    "opp_count": 0,
    "trap_flag": true,
@@ -10157,7 +9511,7 @@
     "sbc_pct": null
    },
    "value_verdict": null,
-   "value_tip": "Value \u2014 FCF yield -269.4%",
+   "value_tip": "Value \u2014 FCF yield -264.0%",
    "news": [
     {
      "title": "NextDecade: 3 Key Takeaways for Long-Term Investors",
@@ -10173,21 +9527,21 @@
  "indices": [
   {
    "name": "S&P 500",
-   "value": 7430.93,
-   "change_pct": 0.71,
-   "week_change_pct": 1.78
+   "value": 7393.4,
+   "change_pct": -0.34,
+   "week_change_pct": -0.51
   },
   {
    "name": "Nasdaq",
-   "value": 25187.15,
-   "change_pct": 0.63,
-   "week_change_pct": 1.2
+   "value": 24936.33,
+   "change_pct": -0.61,
+   "week_change_pct": -1.0
   },
   {
    "name": "Dow",
-   "value": 50539.15,
-   "change_pct": 0.86,
-   "week_change_pct": 1.95
+   "value": 50455.94,
+   "change_pct": -0.05,
+   "week_change_pct": -0.16
   }
  ],
  "regime": {
@@ -10206,9 +9560,10 @@
   "prev_month": "Oct-26",
   "prev_debit_bn": 1448.4
  },
- "indices_date": "2026-12-24",
+ "indices_date": "2026-12-29",
  "screaming_buys": [],
  "undervalued": [
+  "NVO",
   "ADBE"
  ],
  "oversold": []
