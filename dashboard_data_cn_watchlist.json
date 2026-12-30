@@ -1,7 +1,7 @@
 {
  "read_type": "intra-week",
- "check_date": "2026-12-29",
- "as_of": "2026-12-29 close (Tue)",
+ "check_date": "2026-12-30",
+ "as_of": "2026-12-30 close (Wed)",
  "intraweek": true,
  "note": "CN Watchlist — separate display-only list; updated with the CN TA run.",
  "stocks": [
@@ -9,23 +9,23 @@
    "ticker": "000807.SZ",
    "status": "watch",
    "close": 19.39,
-   "latest": 19.2,
+   "latest": 19.44,
    "week_of": "2026-12-21",
    "mid": 24.25,
    "lower": 18.61,
    "upper": 29.88,
-   "dist_to_lower_pct": 3.2,
+   "dist_to_lower_pct": 4.5,
    "weeks_touching": 0,
    "rsi": 29.3,
    "rsi_prev": 31.5,
    "rsi_dir": "down",
    "oversold": true,
    "vol_ratio": 0.71,
-   "market_cap": 66584784896,
-   "pe": 5.0,
-   "forward_pe": 5.1,
-   "ps": 0.97,
-   "fcf_yield": 16.7,
+   "market_cap": 67417096192,
+   "pe": 5.1,
+   "forward_pe": 5.2,
+   "ps": 0.98,
+   "fcf_yield": 16.5,
    "revenue_growth": 17.6,
    "rule40": 47.1,
    "rule40_fcf": 33.8,
@@ -53,7 +53,7 @@
    "fcf_yoy": 208.9,
    "ttm_high": 38.23,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -50,
+   "vs_ttm_high": -49,
    "pe_ttm_high": 10.0,
    "spark": [
     24.35,
@@ -67,7 +67,7 @@
     19.9,
     20.22,
     19.39,
-    19.2
+    19.44
    ],
    "earn_surprise": [
     18.9,
@@ -80,7 +80,7 @@
    "est_rev_state": "up",
    "int_coverage": 127.7,
    "margin_trend": null,
-   "day_change_pct": -1.23,
+   "day_change_pct": 1.25,
    "cn_holders": [
     {
      "name": "中国铝业股份有限公司",
@@ -169,7 +169,7 @@
     "change_shares": -50577861,
     "change_pct": -17.4
    },
-   "cn_inst_net_value": -465847546,
+   "cn_inst_net_value": -471670640,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -218,32 +218,32 @@
     "int_coverage": 127.7,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": -55.0,
-   "peg_read": 0.29,
+   "pe_vs_sector_pct": -54.1,
+   "peg_read": 0.3,
    "value_verdict": "cheap",
-   "value_tip": "Value — P/E 5 vs sector 11 (-55%) · FCF yield 16.7% · Fwd P/E 5 vs growth 18%\n估值 — 市盈率较行业 -55% · 自由现金流收益率 16.7% · 预期市盈率 5 对比增长 18%"
+   "value_tip": "Value — P/E 5 vs sector 11 (-54%) · FCF yield 16.5% · Fwd P/E 5 vs growth 18%\n估值 — 市盈率较行业 -54% · 自由现金流收益率 16.5% · 预期市盈率 5 对比增长 18%"
   },
   {
    "ticker": "601600.SS",
    "status": "watch",
    "close": 7.5,
-   "latest": 7.42,
+   "latest": 7.55,
    "week_of": "2026-12-21",
    "mid": 8.63,
    "lower": 7.13,
    "upper": 10.13,
-   "dist_to_lower_pct": 4.1,
+   "dist_to_lower_pct": 6.0,
    "weeks_touching": 0,
    "rsi": 32.0,
    "rsi_prev": 35.1,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 0.68,
-   "market_cap": 133141159936,
-   "pe": 6.5,
-   "forward_pe": 6.3,
-   "ps": 0.53,
-   "fcf_yield": 25.7,
+   "market_cap": 135473823744,
+   "pe": 6.6,
+   "forward_pe": 6.4,
+   "ps": 0.54,
+   "fcf_yield": 25.3,
    "revenue_growth": 1.7,
    "rule40": 24.6,
    "rule40_fcf": 15.3,
@@ -271,7 +271,7 @@
    "fcf_yoy": 138.7,
    "ttm_high": 15.85,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -53,
+   "vs_ttm_high": -52,
    "pe_ttm_high": 13.9,
    "spark": [
     8.5,
@@ -285,7 +285,7 @@
     7.75,
     7.84,
     7.5,
-    7.42
+    7.55
    ],
    "earn_surprise": [
     4.6,
@@ -298,7 +298,7 @@
    "est_rev_state": "up",
    "int_coverage": 12.0,
    "margin_trend": null,
-   "day_change_pct": -0.93,
+   "day_change_pct": 1.75,
    "cn_holders": [
     {
      "name": "中国铝业集团有限公司",
@@ -387,7 +387,7 @@
     "change_shares": -18447996,
     "change_pct": -2.4
    },
-   "cn_inst_net_value": -22295913,
+   "cn_inst_net_value": -22686542,
    "trap_count": 0,
    "opp_count": 1,
    "trap_flag": false,
@@ -436,32 +436,32 @@
     "int_coverage": 12.0,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": -41.4,
-   "peg_read": 3.71,
+   "pe_vs_sector_pct": -40.5,
+   "peg_read": 3.76,
    "value_verdict": "cheap",
-   "value_tip": "Value — P/E 6 vs sector 11 (-41%) · FCF yield 25.7% · Fwd P/E 6 vs growth 2%\n估值 — 市盈率较行业 -41% · 自由现金流收益率 25.7% · 预期市盈率 6 对比增长 2%"
+   "value_tip": "Value — P/E 7 vs sector 11 (-41%) · FCF yield 25.3% · Fwd P/E 6 vs growth 2%\n估值 — 市盈率较行业 -40% · 自由现金流收益率 25.3% · 预期市盈率 6 对比增长 2%"
   },
   {
    "ticker": "300390.SZ",
    "status": "watch",
    "close": 31.26,
-   "latest": 30.68,
+   "latest": 31.77,
    "week_of": "2026-12-21",
    "mid": 44.85,
    "lower": 20.09,
    "upper": 69.6,
-   "dist_to_lower_pct": 52.7,
+   "dist_to_lower_pct": 58.1,
    "weeks_touching": 0,
    "rsi": 33.9,
    "rsi_prev": 35.4,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 0.84,
-   "market_cap": 25487433728,
-   "pe": 8.9,
-   "forward_pe": 18.7,
-   "ps": 1.92,
-   "fcf_yield": -3.4,
+   "market_cap": 26392952832,
+   "pe": 9.2,
+   "forward_pe": 19.4,
+   "ps": 1.98,
+   "fcf_yield": -3.3,
    "revenue_growth": 67.5,
    "rule40": 100.4,
    "rule40_fcf": 61.0,
@@ -485,7 +485,7 @@
    "fcf_yoy": 38.4,
    "ttm_high": 119.06,
    "ttm_high_date": "2026-05-01",
-   "vs_ttm_high": -74,
+   "vs_ttm_high": -73,
    "pe_ttm_high": 34.5,
    "spark": [
     41.81,
@@ -499,7 +499,7 @@
     32.65,
     33.48,
     31.26,
-    30.68
+    31.77
    ],
    "est_rev_pct": null,
    "est_rev_up": null,
@@ -507,7 +507,7 @@
    "est_rev_state": null,
    "int_coverage": 7.0,
    "margin_trend": null,
-   "day_change_pct": -2.04,
+   "day_change_pct": 3.55,
    "cn_insider_net": 115680,
    "cn_insider_net_shares": 3000,
    "cn_insider_buys": 1,
@@ -616,7 +616,7 @@
     "change_shares": -2611726,
     "change_pct": -12.6
    },
-   "cn_inst_net_value": 407051717,
+   "cn_inst_net_value": 421513463,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -665,32 +665,32 @@
     "int_coverage": 7.0,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": -19.8,
-   "peg_read": 0.75,
+   "pe_vs_sector_pct": -17.1,
+   "peg_read": 0.78,
    "value_verdict": "fair",
-   "value_tip": "Value — P/E 9 vs sector 11 (-20%) · FCF yield -3.4% · Fwd P/E 19 vs growth 68%\n估值 — 市盈率较行业 -20% · 自由现金流收益率 -3.4% · 预期市盈率 19 对比增长 68%"
+   "value_tip": "Value — P/E 9 vs sector 11 (-17%) · FCF yield -3.3% · Fwd P/E 19 vs growth 68%\n估值 — 市盈率较行业 -17% · 自由现金流收益率 -3.3% · 预期市盈率 19 对比增长 68%"
   },
   {
    "ticker": "002001.SZ",
    "status": "watch",
    "close": 26.15,
-   "latest": 26.26,
+   "latest": 26.68,
    "week_of": "2026-12-21",
    "mid": 26.12,
    "lower": 24.26,
    "upper": 27.98,
-   "dist_to_lower_pct": 8.3,
+   "dist_to_lower_pct": 10.0,
    "weeks_touching": 0,
    "rsi": 46.1,
    "rsi_prev": 44.1,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.68,
-   "market_cap": 80708050944,
-   "pe": 11.0,
-   "forward_pe": 9.8,
-   "ps": 3.25,
-   "fcf_yield": 5.9,
+   "market_cap": 81998888960,
+   "pe": 11.2,
+   "forward_pe": 10.0,
+   "ps": 3.3,
+   "fcf_yield": 5.8,
    "revenue_growth": 10.1,
    "rule40": 53.3,
    "rule40_fcf": 29.3,
@@ -717,8 +717,8 @@
    "fcf_yoy": -25.8,
    "ttm_high": 40.19,
    "ttm_high_date": "2026-03-01",
-   "vs_ttm_high": -35,
-   "pe_ttm_high": 16.8,
+   "vs_ttm_high": -34,
+   "pe_ttm_high": 16.9,
    "spark": [
     25.93,
     25.54,
@@ -731,7 +731,7 @@
     25.48,
     25.79,
     26.15,
-    26.26
+    26.68
    ],
    "earn_surprise": [
     -15.4,
@@ -744,7 +744,7 @@
    "est_rev_state": "flat",
    "int_coverage": 36.2,
    "margin_trend": null,
-   "day_change_pct": 0.11,
+   "day_change_pct": 1.6,
    "cn_holders": [
     {
      "name": "新和成控股集团有限公司",
@@ -833,7 +833,7 @@
     "change_shares": -30125620,
     "change_pct": -16.3
    },
-   "cn_inst_net_value": -646029245,
+   "cn_inst_net_value": -656361777,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -882,31 +882,31 @@
     "int_coverage": 36.2,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": -58.2,
-   "peg_read": 0.97,
+   "pe_vs_sector_pct": -57.4,
+   "peg_read": 0.99,
    "value_verdict": "cheap",
-   "value_tip": "Value — P/E 11 vs sector 26 (-58%) · FCF yield 5.9% · Fwd P/E 10 vs growth 10%\n估值 — 市盈率较行业 -58% · 自由现金流收益率 5.9% · 预期市盈率 10 对比增长 10%"
+   "value_tip": "Value — P/E 11 vs sector 26 (-57%) · FCF yield 5.8% · Fwd P/E 10 vs growth 10%\n估值 — 市盈率较行业 -57% · 自由现金流收益率 5.8% · 预期市盈率 10 对比增长 10%"
   },
   {
    "ticker": "688825.SS",
    "status": "watch",
    "close": 36.98,
-   "latest": 36.67,
+   "latest": 35.95,
    "week_of": "2026-12-21",
    "mid": 47.02,
    "lower": 30.24,
    "upper": 63.81,
-   "dist_to_lower_pct": 21.3,
+   "dist_to_lower_pct": 18.9,
    "weeks_touching": 0,
    "rsi": 25.7,
    "rsi_prev": 30.1,
    "rsi_dir": "down",
    "oversold": true,
    "vol_ratio": 0.62,
-   "market_cap": 2489309724672,
-   "pe": 16.2,
-   "forward_pe": 7.9,
-   "ps": 8.33,
+   "market_cap": 2440433238016,
+   "pe": 15.9,
+   "forward_pe": 7.7,
+   "ps": 8.17,
    "revenue_growth": 613.2,
    "rule40": 702.5,
    "ebitda_margin": 89.3,
@@ -927,7 +927,7 @@
    "ccy": "CNY",
    "ttm_high": 61.8,
    "ttm_high_date": "2026-08-01",
-   "vs_ttm_high": -41,
+   "vs_ttm_high": -42,
    "pe_ttm_high": 27.3,
    "spark": [
     45.02,
@@ -941,7 +941,7 @@
     39.77,
     41.38,
     36.98,
-    36.67
+    35.95
    ],
    "earn_surprise": [
     -21.9,
@@ -952,7 +952,7 @@
    "est_rev_down": 3,
    "est_rev_state": "down",
    "margin_trend": null,
-   "day_change_pct": 0.63,
+   "day_change_pct": -1.96,
    "cn_insider_net": 113161,
    "cn_insider_net_shares": 2256,
    "cn_insider_buys": 1,
@@ -1056,7 +1056,7 @@
     }
    ],
    "cn_holders_period": "2026-11-19",
-   "cn_inst_net_value": 2160793318,
+   "cn_inst_net_value": 2118367052,
    "trap_count": 1,
    "opp_count": 1,
    "trap_flag": false,
@@ -1105,32 +1105,32 @@
     "int_coverage": null,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": -50.5,
-   "peg_read": 0.32,
+   "pe_vs_sector_pct": -51.4,
+   "peg_read": 0.31,
    "value_verdict": "cheap",
-   "value_tip": "Value — P/E 16 vs sector 33 (-50%) · Fwd P/E 8 vs growth 613%\n估值 — 市盈率较行业 -50% · 预期市盈率 8 对比增长 613%",
+   "value_tip": "Value — P/E 16 vs sector 33 (-51%) · Fwd P/E 8 vs growth 613%\n估值 — 市盈率较行业 -51% · 预期市盈率 8 对比增长 613%",
    "name_cn": "长鑫科技"
   },
   {
    "ticker": "300450.SZ",
    "status": "watch",
    "close": 30.13,
-   "latest": 28.95,
+   "latest": 29.04,
    "week_of": "2026-12-21",
    "mid": 31.14,
    "lower": 25.6,
    "upper": 36.68,
-   "dist_to_lower_pct": 13.1,
+   "dist_to_lower_pct": 13.4,
    "weeks_touching": 0,
    "rsi": 42.7,
    "rsi_prev": 41.2,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 0.9,
-   "market_cap": 48468713472,
-   "pe": 24.1,
-   "forward_pe": 15.1,
-   "ps": 2.87,
+   "market_cap": 48619393024,
+   "pe": 24.2,
+   "forward_pe": 15.2,
+   "ps": 2.88,
    "fcf_yield": 12.7,
    "revenue_growth": 22.3,
    "rule40": 36.6,
@@ -1172,7 +1172,7 @@
     27.5,
     29.5,
     30.13,
-    28.95
+    29.04
    ],
    "earn_surprise": [
     -25.8,
@@ -1185,7 +1185,7 @@
    "est_rev_state": "down",
    "int_coverage": 15.0,
    "margin_trend": null,
-   "day_change_pct": -2.85,
+   "day_change_pct": 0.31,
    "cn_holders": [
     {
      "name": "拉萨欣导创业投资有限公司",
@@ -1274,7 +1274,7 @@
     "change_shares": -13848331,
     "change_pct": -27.7
    },
-   "cn_inst_net_value": 88369701,
+   "cn_inst_net_value": 88644426,
    "trap_count": 1,
    "opp_count": 3,
    "trap_flag": false,
@@ -1323,32 +1323,32 @@
     "int_coverage": 15.0,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 36.9,
+   "pe_vs_sector_pct": 37.5,
    "peg_read": 0.68,
    "value_verdict": "cheap",
-   "value_tip": "Value — P/E 24 vs sector 18 (+37%) · FCF yield 12.7% · Fwd P/E 15 vs growth 22%\n估值 — 市盈率较行业 +37% · 自由现金流收益率 12.7% · 预期市盈率 15 对比增长 22%"
+   "value_tip": "Value — P/E 24 vs sector 18 (+37%) · FCF yield 12.7% · Fwd P/E 15 vs growth 22%\n估值 — 市盈率较行业 +38% · 自由现金流收益率 12.7% · 预期市盈率 15 对比增长 22%"
   },
   {
    "ticker": "601888.SS",
    "status": "watch",
    "close": 50.01,
-   "latest": 49.25,
+   "latest": 49.97,
    "week_of": "2026-12-21",
    "mid": 51.62,
    "lower": 48.3,
    "upper": 54.94,
-   "dist_to_lower_pct": 2.0,
+   "dist_to_lower_pct": 3.5,
    "weeks_touching": 0,
    "rsi": 40.9,
    "rsi_prev": 45.2,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 0.81,
-   "market_cap": 102331482112,
-   "pe": 24.3,
-   "forward_pe": 19.4,
-   "ps": 1.94,
-   "fcf_yield": -5.8,
+   "market_cap": 103827496960,
+   "pe": 24.6,
+   "forward_pe": 19.7,
+   "ps": 1.97,
+   "fcf_yield": -5.7,
    "revenue_growth": -4.7,
    "rule40": 5.3,
    "rule40_fcf": -16.0,
@@ -1376,8 +1376,8 @@
    "fcf_yoy": 72.1,
    "ttm_high": 99.81,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -51,
-   "pe_ttm_high": 49.2,
+   "vs_ttm_high": -50,
+   "pe_ttm_high": 49.1,
    "spark": [
     48.82,
     49.62,
@@ -1390,7 +1390,7 @@
     53.4,
     52.27,
     50.01,
-    49.25
+    49.97
    ],
    "earn_surprise": [
     -27.5,
@@ -1403,7 +1403,7 @@
    "est_rev_state": "down",
    "int_coverage": 30.7,
    "margin_trend": null,
-   "day_change_pct": -0.95,
+   "day_change_pct": 1.46,
    "cn_holders": [
     {
      "name": "中国旅游集团有限公司",
@@ -1492,7 +1492,7 @@
     "change_shares": -121012,
     "change_pct": -0.2
    },
-   "cn_inst_net_value": 354623246,
+   "cn_inst_net_value": 359807586,
    "trap_count": 2,
    "opp_count": 3,
    "trap_flag": false,
@@ -1664,31 +1664,31 @@
     "int_coverage": 30.7,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 48.2,
+   "pe_vs_sector_pct": 50.0,
    "peg_read": null,
    "value_verdict": "expensive",
-   "value_tip": "Value — P/E 24 vs sector 16 (+48%) · FCF yield -5.8% · Fwd P/E 19 vs growth -5%\n估值 — 市盈率较行业 +48% · 自由现金流收益率 -5.8%"
+   "value_tip": "Value — P/E 25 vs sector 16 (+50%) · FCF yield -5.7% · Fwd P/E 20 vs growth -5%\n估值 — 市盈率较行业 +50% · 自由现金流收益率 -5.7%"
   },
   {
    "ticker": "002049.SZ",
    "status": "watch",
    "close": 52.46,
-   "latest": 53.64,
+   "latest": 53.3,
    "week_of": "2026-12-21",
    "mid": 55.82,
    "lower": 44.3,
    "upper": 67.35,
-   "dist_to_lower_pct": 21.1,
+   "dist_to_lower_pct": 20.3,
    "weeks_touching": 0,
    "rsi": 41.2,
    "rsi_prev": 39.3,
    "rsi_dir": "up",
    "oversold": false,
    "vol_ratio": 1.21,
-   "market_cap": 45231058944,
-   "pe": 37.0,
-   "forward_pe": 18.9,
-   "ps": 7.42,
+   "market_cap": 44944359424,
+   "pe": 36.8,
+   "forward_pe": 18.8,
+   "ps": 7.37,
    "fcf_yield": 0.1,
    "revenue_growth": -23.9,
    "rule40": -2.1,
@@ -1729,7 +1729,7 @@
     52.86,
     51.3,
     52.46,
-    53.64
+    53.3
    ],
    "earn_surprise": [
     -59.1,
@@ -1742,7 +1742,7 @@
    "est_rev_state": "down",
    "int_coverage": 20.8,
    "margin_trend": null,
-   "day_change_pct": 5.49,
+   "day_change_pct": -0.63,
    "cn_holders": [
     {
      "name": "西藏紫光春华科技有限公司",
@@ -1831,7 +1831,7 @@
     "change_shares": -363698,
     "change_pct": -2.0
    },
-   "cn_inst_net_value": 456072920,
+   "cn_inst_net_value": 453182077,
    "trap_count": 2,
    "opp_count": 2,
    "trap_flag": false,
@@ -1880,32 +1880,32 @@
     "int_coverage": 20.8,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 13.1,
+   "pe_vs_sector_pct": 12.5,
    "peg_read": null,
    "value_verdict": "shrinking",
-   "value_tip": "Value — P/E 37 vs sector 33 (+13%) · FCF yield 0.1% · Fwd P/E 19 vs growth -24% · Revenue shrinking (-23.9%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较行业 +13% · 自由现金流收益率 0.1% · 营收萎缩 (-23.9%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
+   "value_tip": "Value — P/E 37 vs sector 33 (+13%) · FCF yield 0.1% · Fwd P/E 19 vs growth -24% · Revenue shrinking (-23.9%) — no PEG read; multiple alone would read Fair\n估值 — 市盈率较行业 +12% · 自由现金流收益率 0.1% · 营收萎缩 (-23.9%) — 无 PEG 读数；仅看倍数会读作公允/便宜"
   },
   {
    "ticker": "300458.SZ",
    "status": "watch",
    "close": 25.65,
-   "latest": 25.29,
+   "latest": 24.84,
    "week_of": "2026-12-21",
    "mid": 28.92,
    "lower": 23.01,
    "upper": 34.83,
-   "dist_to_lower_pct": 9.9,
+   "dist_to_lower_pct": 7.9,
    "weeks_touching": 0,
    "rsi": 43.1,
    "rsi_prev": 45.9,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 1.05,
-   "market_cap": 25134344192,
-   "pe": 39.5,
-   "forward_pe": 35.1,
-   "ps": 7.23,
-   "fcf_yield": -2.2,
+   "market_cap": 24687112192,
+   "pe": 38.8,
+   "forward_pe": 34.5,
+   "ps": 7.1,
+   "fcf_yield": -2.3,
    "revenue_growth": 10.4,
    "rule40": 28.9,
    "rule40_fcf": -5.6,
@@ -1929,7 +1929,7 @@
    "fcf_yoy": -456.5,
    "ttm_high": 43.13,
    "ttm_high_date": "2026-07-01",
-   "vs_ttm_high": -41,
+   "vs_ttm_high": -42,
    "pe_ttm_high": 67.4,
    "spark": [
     26.03,
@@ -1943,7 +1943,7 @@
     26.04,
     27.61,
     25.65,
-    25.29
+    24.84
    ],
    "est_rev_pct": null,
    "est_rev_up": 0,
@@ -1951,7 +1951,7 @@
    "est_rev_state": null,
    "int_coverage": 51.7,
    "margin_trend": null,
-   "day_change_pct": 0.96,
+   "day_change_pct": -1.78,
    "cn_holders": [
     {
      "name": "龚晖",
@@ -2040,7 +2040,7 @@
     "change_shares": -2675921,
     "change_pct": -11.2
    },
-   "cn_inst_net_value": 390502131,
+   "cn_inst_net_value": 383553695,
    "trap_count": 1,
    "opp_count": 2,
    "trap_flag": false,
@@ -2222,32 +2222,32 @@
     "int_coverage": 51.7,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 20.8,
-   "peg_read": 3.38,
+   "pe_vs_sector_pct": 18.7,
+   "peg_read": 3.32,
    "value_verdict": "expensive",
-   "value_tip": "Value — P/E 40 vs sector 33 (+21%) · FCF yield -2.2% · Fwd P/E 35 vs growth 10%\n估值 — 市盈率较行业 +21% · 自由现金流收益率 -2.2% · 预期市盈率 35 对比增长 10%",
+   "value_tip": "Value — P/E 39 vs sector 33 (+19%) · FCF yield -2.3% · Fwd P/E 34 vs growth 10%\n估值 — 市盈率较行业 +19% · 自由现金流收益率 -2.3% · 预期市盈率 34 对比增长 10%",
    "name_cn": "全志科技"
   },
   {
    "ticker": "001280.SZ",
    "status": "watch",
    "close": 49.13,
-   "latest": 48.49,
+   "latest": 48.96,
    "week_of": "2026-12-21",
    "mid": 57.78,
    "lower": 43.85,
    "upper": 71.71,
-   "dist_to_lower_pct": 10.6,
+   "dist_to_lower_pct": 11.6,
    "weeks_touching": 0,
    "rsi": 36.2,
    "rsi_prev": 40.3,
    "rsi_dir": "down",
    "oversold": false,
    "vol_ratio": 0.95,
-   "market_cap": 100286136320,
-   "pe": 52.1,
-   "forward_pe": 29.7,
-   "ps": 4.57,
+   "market_cap": 101258174464,
+   "pe": 52.6,
+   "forward_pe": 30.0,
+   "ps": 4.62,
    "revenue_growth": 23.8,
    "rule40": 39.5,
    "ebitda_margin": 15.8,
@@ -2272,7 +2272,7 @@
    "fcf_yoy": -343.5,
    "ttm_high": 104.87,
    "ttm_high_date": "2026-01-01",
-   "vs_ttm_high": -54,
+   "vs_ttm_high": -53,
    "pe_ttm_high": 112.7,
    "spark": [
     57.13,
@@ -2286,7 +2286,7 @@
     50.58,
     52.68,
     49.13,
-    48.49
+    48.96
    ],
    "est_rev_pct": 1.9,
    "est_rev_up": 0,
@@ -2294,7 +2294,7 @@
    "est_rev_state": "flat",
    "int_coverage": 13.0,
    "margin_trend": null,
-   "day_change_pct": -0.47,
+   "day_change_pct": 0.97,
    "cn_holders": [
     {
      "name": "香港中央结算有限公司",
@@ -2383,7 +2383,7 @@
     "change_shares": -1191348,
     "change_pct": -23.6
    },
-   "cn_inst_net_value": 32447132,
+   "cn_inst_net_value": 32761633,
    "trap_count": 1,
    "opp_count": 0,
    "trap_flag": false,
@@ -2432,29 +2432,29 @@
     "int_coverage": 13.0,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 285.9,
-   "peg_read": 1.25,
+   "pe_vs_sector_pct": 289.6,
+   "peg_read": 1.26,
    "value_verdict": "fair",
-   "value_tip": "Value — P/E 52 vs sector 14 (+286%) · Fwd P/E 30 vs growth 24%\n估值 — 市盈率较行业 +286% · 预期市盈率 30 对比增长 24%"
+   "value_tip": "Value — P/E 53 vs sector 14 (+290%) · Fwd P/E 30 vs growth 24%\n估值 — 市盈率较行业 +290% · 预期市盈率 30 对比增长 24%"
   }
  ],
  "indices": [
   {
    "name": "Shanghai Composite",
-   "value": 3562.5,
-   "change_pct": 0.25,
-   "week_change_pct": 0.13
+   "value": 3583.57,
+   "change_pct": 0.59,
+   "week_change_pct": 0.73
   },
   {
    "name": "CSI 300",
-   "value": 3912.01,
-   "change_pct": 0.35
+   "value": 3950.52,
+   "change_pct": 0.95
   },
   {
    "name": "Shenzhen Component",
-   "value": 10317.81,
-   "change_pct": 0.42,
-   "week_change_pct": 0.08
+   "value": 10324.18,
+   "change_pct": 0.06,
+   "week_change_pct": 0.14
   }
  ],
  "regime": {
@@ -2465,7 +2465,7 @@
   "mid_slope_pct": -1.03,
   "as_of": "2026-12-21"
  },
- "indices_date": "2026-12-29",
+ "indices_date": "2026-12-30",
  "screaming_buys": [
   "000807.SZ"
  ],
