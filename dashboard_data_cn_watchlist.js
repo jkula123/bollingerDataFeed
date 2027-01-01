@@ -1,6 +1,6 @@
 window.__BOLLINGER_CN_WATCHLIST__ = {
  "read_type": "intra-week",
- "check_date": "2026-12-31",
+ "check_date": "2027-01-01",
  "as_of": "2026-12-31 close (Thu)",
  "intraweek": true,
  "note": "CN Watchlist — separate display-only list; updated with the CN TA run.",
@@ -1128,7 +1128,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "oversold": false,
    "vol_ratio": 0.81,
    "market_cap": 105032613888,
-   "pe": 24.5,
+   "pe": 24.9,
    "forward_pe": 20.0,
    "ps": 1.99,
    "fcf_yield": -5.7,
@@ -1160,7 +1160,7 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
    "ttm_high": 99.81,
    "ttm_high_date": "2026-01-01",
    "vs_ttm_high": -49,
-   "pe_ttm_high": 48.4,
+   "pe_ttm_high": 49.2,
    "spark": [
     48.82,
     49.62,
@@ -1447,10 +1447,10 @@ window.__BOLLINGER_CN_WATCHLIST__ = {
     "int_coverage": 30.7,
     "sbc_pct": null
    },
-   "pe_vs_sector_pct": 49.4,
+   "pe_vs_sector_pct": 51.8,
    "peg_read": null,
    "value_verdict": "expensive",
-   "value_tip": "Value — P/E 24 vs sector 16 (+49%) · FCF yield -5.7% · Fwd P/E 20 vs growth -5%\n估值 — 市盈率较行业 +49% · 自由现金流收益率 -5.7%"
+   "value_tip": "Value — P/E 25 vs sector 16 (+52%) · FCF yield -5.7% · Fwd P/E 20 vs growth -5%\n估值 — 市盈率较行业 +52% · 自由现金流收益率 -5.7%"
   },
   {
    "ticker": "300450.SZ",
