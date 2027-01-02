@@ -185,4 +185,3 @@ window.__BOLLINGER_CAPITULATION__ = {
   }
  ]
 };
-
